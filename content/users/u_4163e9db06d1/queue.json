@@ -176,11 +176,11 @@
     "publishAt": "2026-11-28T21:02:00+01:00",
     "caption": "Si tus neumáticos se pasan de presión, pierdes agarre y el coche desliza.\n\n→ No mires las presiones en frío porque engañan y no muestran el comportamiento real en pista.\n→ Entra a boxes tras unas vueltas rápidas y comprueba los valores actuales.\n→ Ajusta cada rueda para dejarla dentro del rango óptimo de tu coche.\n\nLAPRIQ te ayuda a monitorizar el comportamiento de tus neumáticos en cada sesión.\nDescárgala gratis desde el enlace de la bio.\n\n#simracing #assettocorsa #iracing #setup\n\n🎵 «Spencer Newton - We Need A Speed (Original Mix)(Electro House)» de Spencer Newton (CC BY 3.0)",
     "media": [
-      "media/u_4163e9db06d1/2026-11-28/2026-11-28-r001313-reel/video.mp4"
+      "media/u_4163e9db06d1/2026-11-28/2026-11-28-r001313-reel-veo/video.mp4"
     ],
-    "status": "esperando_veo",
+    "status": "scheduled",
     "attempts": 0,
-    "cover": "media/u_4163e9db06d1/2026-11-28/2026-11-28-r001313-reel/cover.jpg",
+    "cover": "media/u_4163e9db06d1/2026-11-28/2026-11-28-r001313-reel-veo/cover.jpg",
     "veo": {
       "clips": [
         {
@@ -207,8 +207,10 @@
       "voz": "Gemini Charon",
       "ritmo": "+8%",
       "musica": "energetica",
-      "hashtags": "#simracing #assettocorsa #iracing #setup"
-    }
+      "hashtags": "#simracing #assettocorsa #iracing #setup",
+      "done": "2026-11-28T20:15:34.707797+01:00"
+    },
+    "zernioPostId": "6b0b28584db21288ce0a624e"
   },
   {
     "id": "2026-11-28-r003214-post",
