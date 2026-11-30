@@ -628,7 +628,7 @@ def write_script(piece, user, key, log=print):
     frase a frase, con la duración que toca. Una llamada dedicada por vídeo da mucho mejor guion
     que pedir toda la semana de golpe."""
     story = piece.get("tipo") == "historia"
-    nmin, nmax, wmin, wmax = (4, 6, 38, 65) if story else (8, 11, 75, 115)
+    nmin, nmax, wmin, wmax = (4, 6, 38, 65) if story else (6, 8, 45, 70)  # reels de ~17-26 s: la gente veía solo ~10 s de los de 35-40 s
     prod = producto(user) if piece.get("producto") else None
     marca = ((user.get("config") or {}).get("marca") or {})
     negocio = json.dumps({k: marca.get(k) for k in ("name", "about", "aud", "pillars", "tone") if marca.get(k)}, ensure_ascii=False)[:1500]
@@ -651,8 +651,9 @@ CÓMO TIENE QUE SER
 1. UNA sola idea por vídeo, explicada de principio a fin: gancho → por qué pasa → qué hacer exactamente (pasos concretos que el espectador puede aplicar hoy) → qué nota cuando lo hace bien → cierre.
 2. Entre {nmin} y {nmax} frases y entre {wmin} y {wmax} palabras en total. Cada frase de 6 a 14 palabras, una idea y UNA imagen posible por frase (algo que se pueda ver: una acción, un objeto, un lugar).
 3. Primera frase: gancho que atrapa en un segundo (error común, pregunta directa o "nadie te cuenta esto"). Sin saludar ni presentarte.
+3b. RETENCIÓN (lo que más cuenta en Instagram es que lo vean entero): la segunda frase va directa al grano y promete lo que se va a ver ("y se arregla cambiando una sola cosa"), sin contexto ni introducción. Cada frase avanza: ninguna repite lo dicho con otras palabras. Deja la solución concreta para la segunda mitad, para que haya un motivo para quedarse.
 4. Habla de tú, como un amigo que sabe del tema. Lenguaje llano; si usas un término técnico, lo explicas en la misma frase. Nada de frases vacías ("es muy importante", "marca la diferencia") ni relleno.
-5. Nada de vender: ni precios, ni ofertas, ni "apúntate". La última frase invita con naturalidad a seguir la cuenta para más consejos.""" + (f"""
+5. Nada de vender: ni precios, ni ofertas, ni "apúntate". La última frase cierra el círculo del gancho (vuelve a la idea del principio, ya resuelta) y en pocas palabras invita a seguir la cuenta para más consejos así.""" + (f"""
 5b. ESTE VÍDEO ES DE PRODUCTO: el consejo se enseña igual de bien, pero la PENÚLTIMA frase empieza por "{prod['nombre']}" y dice qué función CONCRETA de las que pone EL PRODUCTO te ayuda justo con este consejo (por ejemplo "{prod['nombre']} te dice en qué curva sueltas el freno de golpe"), sin exagerar ni prometer resultados. La ÚLTIMA frase es exactamente: "{prod['cta']}." (esto sustituye a la regla 5).""" if prod else "") + f"""
 6. NO inventes cifras, porcentajes, tiempos, estudios, testimonios ni nombres. Si no estás seguro de un número, explica la idea sin número ("un poco antes", "con menos fuerza").
 6b. NO inventes funciones, apps, herramientas, IA ni servicios del negocio: del negocio solo puedes decir lo que pone en NEGOCIO. Si el tema o el borrador hablan de algo que NEGOCIO no menciona, reconviértelo en un consejo práctico del oficio sobre ese mismo asunto (qué hacer tú, paso a paso) sin atribuírselo al negocio.

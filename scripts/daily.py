@@ -348,6 +348,15 @@ def zernio_upload(path):
     raise RuntimeError(err)
 
 
+def first_comment(user):
+    """Primer comentario de cada publicación (lo escribe la cuenta al publicarse): qué es el producto y dónde está.
+    Se cambia o se quita en ajustes.json → "primer_comentario" (texto, o "" para no poner ninguno)."""
+    aj = load_json(CONTENT / "users" / str(user.get("id", "")) / "ajustes.json", {})
+    if "primer_comentario" in aj:
+        return str(aj["primer_comentario"] or "").strip()[:2000]
+    return ""
+
+
 def zernio_schedule(user, item, piece, tz):
     """Programa la pieza en Zernio para las redes conectadas. Devuelve el id del post o None."""
     social = user.get("social") or []
@@ -360,6 +369,10 @@ def zernio_schedule(user, item, piece, tz):
         pl = {"platform": "instagram", "accountId": by["instagram"]["id"]}
         if tipo == "historia":
             pl["platformSpecificData"] = {"contentType": "story"}
+        else:
+            fc = first_comment(user)
+            if fc:  # el primer comentario lo pone la propia cuenta en cuanto sale la publicación
+                pl["platformSpecificData"] = {"firstComment": fc}
         platforms.append(pl)
     if tipo == "reel":
         if "tiktok" in by:
