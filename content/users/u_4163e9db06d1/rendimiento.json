@@ -50,18 +50,18 @@
    "tema": "Primera curva: punto de referencia y trail braking",
    "formula": "directo",
    "m": {
-    "views": 1045,
-    "reach": 896,
-    "impressions": 1045,
+    "views": 1053,
+    "reach": 901,
+    "impressions": 1053,
     "likes": 26,
     "comments": 0,
     "shares": 0,
     "saves": 6,
     "follows": 0,
-    "avg_watch": 10.54,
+    "avg_watch": 10.5,
     "retencion": 0.38
    },
-   "medido": "2026-11-30T14:58:45.914712+00:00",
+   "medido": "2026-11-30T22:28:13.549108+00:00",
    "media": [
     "media/u_4163e9db06d1/bolsa/b-2026-11-25-01-reel/video.mp4"
    ]
@@ -156,8 +156,38 @@
     "media/u_4163e9db06d1/2026-11-30/2026-11-30-01-carrusel/01.jpg"
    ],
    "formula": "resultado concreto"
+  },
+  "6b0df87b2a30560ce909ccad": {
+   "fecha": "2026-12-02T14:00:00+01:00",
+   "tipo": "reel",
+   "tema": "Cómo hacer trail braking para que el coche giré mejor",
+   "gancho": "En ACC, si tu coche subvira al girar, estás soltando mal el freno",
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-11-27-02-reel/video.mp4"
+   ],
+   "formula": "error común"
+  },
+  "6b0df877441b9dc8e5560ea2": {
+   "fecha": "2026-12-01T09:00:00+01:00",
+   "tipo": "historia",
+   "tema": "Pedal de freno de célula de carga",
+   "gancho": "¿Pedal de freno de dos piezas, mito o realidad?",
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-11-27-01-historia/video.mp4"
+   ],
+   "formula": "mito"
+  },
+  "6b0dfee9c3044043d0c8f8e4": {
+   "fecha": "2026-12-05T13:00:00+01:00",
+   "tipo": "carrusel",
+   "tema": "Desafío de la semana: comparte tu setup para la primera curva",
+   "gancho": "Comparte tu setup y recibe feedback",
+   "media": [
+    "media/u_4163e9db06d1/2026-11-30/2026-11-30-01-carrusel/01.jpg"
+   ],
+   "formula": "directo"
   }
  },
- "actualizado": "2026-11-30T17:31:07.654071+00:00",
+ "actualizado": "2026-11-30T22:55:40.408715+00:00",
  "ultimo_reciclado": "2026-11-30T17:36:15.795859+01:00"
 }

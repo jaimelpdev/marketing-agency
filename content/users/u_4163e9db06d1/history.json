@@ -1,41 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-13",
-      "tipo": "reel",
-      "src": "red",
-      "tema": "[IG · ❤️4] Descarga la app para dejar de adivinar donde pierdes tiempo en cada vuelta/pasada!!"
-    },
-    {
-      "date": "2026-11-14",
-      "tipo": "post",
-      "src": "red",
-      "tema": "[IG · ❤️3] 🚦 La zona de frenado que más te cuesta puede robarte décimas. Descubre cómo identificarla y ajustarla. ¿Cuál es tu mayor desafío?"
-    },
-    {
-      "date": "2026-11-15",
-      "tipo": "reel",
-      "src": "red",
-      "tema": "[IG · ❤️68] En iRacing, calcula el combustible para preparar y clasificar sin cargar peso de más. Guarda esta fórmula y pruébala en tu próxima sesión."
-    },
-    {
-      "date": "2026-11-17",
-      "tipo": "reel",
-      "src": "red",
-      "tema": "[IG · ❤️57] Un coche que toca fondo pierde estabilidad justo cuando más necesitas apoyo. Comprueba el recorrido de suspensión en iRacing antes de bajar "
-    },
-    {
-      "date": "2026-11-18",
-      "tema": "Setup del seguidor",
-      "formato": "checklist",
-      "tipo": "carrusel",
-      "layout": "cine",
-      "plantilla": 391,
-      "look": 55,
-      "serie": "Setup del seguidor",
-      "objetivo": "confianza"
-    },
-    {
       "date": "2026-11-18",
       "tema": "Setup del seguidor – llamado a participar",
       "formato": "call to action",
@@ -551,7 +516,7 @@
       "date": "2026-11-22",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️104] En ACC, compara un clic de barra delantera en curvas medias: cambia solo ese ajuste y mide la salida. Guarda el método para tu próxima sesió"
+      "tema": "[IG · ❤️103] En ACC, compara un clic de barra delantera en curvas medias: cambia solo ese ajuste y mide la salida. Guarda el método para tu próxima sesió"
     },
     {
       "date": "2026-11-23",
@@ -1174,9 +1139,20 @@
     },
     {
       "date": "2026-11-30",
+      "tema": "Trail braking en la primera curva (ACC)",
+      "formato": "lista",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 472,
+      "look": 15,
+      "serie": "Tip rápido del día",
+      "objetivo": "alcance"
+    },
+    {
+      "date": "2026-11-30",
       "tipo": "carrusel",
       "src": "red",
-      "tema": "[IG · ❤️2] ¿Perdiendo tiempo en pista? Evita estos fallos de setup. → Frenar antes de la recta corta la tracción. → Demasiada presión en los neumáticos"
+      "tema": "[IG · ❤️4] ¿Perdiendo tiempo en pista? Evita estos fallos de setup. → Frenar antes de la recta corta la tracción. → Demasiada presión en los neumáticos"
     },
     {
       "date": "2026-12-01",
@@ -1212,6 +1188,17 @@
       "objetivo": "confianza"
     },
     {
+      "date": "2026-12-02",
+      "tema": "Detrás de la app: telemetría en tiempo real",
+      "formato": "mini tutorial",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1743,
+      "look": 125,
+      "serie": "Detrás de la app",
+      "objetivo": "confianza"
+    },
+    {
       "date": "2026-12-03",
       "tema": "Puntos de referencia en curvas rápidas (Assetto Corsa)",
       "formato": "lista rápida",
@@ -1219,6 +1206,17 @@
       "layout": "faceless",
       "plantilla": 316,
       "look": 89,
+      "serie": "Tip rápido del día",
+      "objetivo": "alcance"
+    },
+    {
+      "date": "2026-12-03",
+      "tema": "Puntos de referencia en curvas rápidas (ACC)",
+      "formato": "lista",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 710,
+      "look": 235,
       "serie": "Tip rápido del día",
       "objetivo": "alcance"
     },
@@ -1231,6 +1229,17 @@
       "plantilla": 1365,
       "look": 199,
       "serie": "Mito o realidad",
+      "objetivo": ""
+    },
+    {
+      "date": "2026-12-04",
+      "tema": "Setup lluvia vs seco – qué cambia",
+      "formato": "comparativa",
+      "tipo": "carrusel",
+      "layout": "cine",
+      "plantilla": 1119,
+      "look": 89,
+      "serie": "",
       "objetivo": ""
     },
     {
@@ -1256,50 +1265,6 @@
       "objetivo": "comunidad"
     },
     {
-      "date": "2026-11-30",
-      "tema": "Trail braking en la primera curva (ACC)",
-      "formato": "lista",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 472,
-      "look": 15,
-      "serie": "Tip rápido del día",
-      "objetivo": "alcance"
-    },
-    {
-      "date": "2026-12-02",
-      "tema": "Detrás de la app: telemetría en tiempo real",
-      "formato": "mini tutorial",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 1743,
-      "look": 125,
-      "serie": "Detrás de la app",
-      "objetivo": "confianza"
-    },
-    {
-      "date": "2026-12-03",
-      "tema": "Puntos de referencia en curvas rápidas (ACC)",
-      "formato": "lista",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 710,
-      "look": 235,
-      "serie": "Tip rápido del día",
-      "objetivo": "alcance"
-    },
-    {
-      "date": "2026-12-04",
-      "tema": "Setup lluvia vs seco – qué cambia",
-      "formato": "comparativa",
-      "tipo": "carrusel",
-      "layout": "cine",
-      "plantilla": 1119,
-      "look": 89,
-      "serie": "",
-      "objetivo": ""
-    },
-    {
       "date": "2026-12-06",
       "tema": "Telemetría en tiempo real – cómo usarla para mejorar la primera curva",
       "formato": "mini tutorial",
@@ -1307,6 +1272,72 @@
       "layout": "faceless",
       "plantilla": 948,
       "look": 199,
+      "serie": "",
+      "objetivo": "conversion"
+    },
+    {
+      "date": "2026-11-30",
+      "tema": "Transferencia de peso en curvas",
+      "formato": "Tip rápido del día",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1458,
+      "look": 112,
+      "serie": "Tip rápido del día",
+      "objetivo": "alcance"
+    },
+    {
+      "date": "2026-12-02",
+      "tema": "Calibración de presión de neumáticos en tiempo real",
+      "formato": "Detrás de la app",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1632,
+      "look": 125,
+      "serie": "Detrás de la app",
+      "objetivo": "confianza"
+    },
+    {
+      "date": "2026-12-03",
+      "tema": "Mira lejos: anticipación de la línea en curvas largas",
+      "formato": "Tip rápido del día",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1190,
+      "look": 235,
+      "serie": "Tip rápido del día",
+      "objetivo": "alcance"
+    },
+    {
+      "date": "2026-12-04",
+      "tema": "Más presión de neumáticos siempre mejora la velocidad",
+      "formato": "Mito o realidad",
+      "tipo": "historia",
+      "layout": "faceless",
+      "plantilla": 1437,
+      "look": 89,
+      "serie": "Mito o realidad",
+      "objetivo": ""
+    },
+    {
+      "date": "2026-12-05",
+      "tema": "Desafío de la semana: comparte tu setup para la primera curva",
+      "formato": "Desafío comunitario",
+      "tipo": "carrusel",
+      "layout": "cine",
+      "plantilla": 471,
+      "look": 199,
+      "serie": "",
+      "objetivo": "comunidad"
+    },
+    {
+      "date": "2026-12-06",
+      "tema": "Explora los retos semanales de la app",
+      "formato": "Conversión suave",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 2219,
+      "look": 53,
       "serie": "",
       "objetivo": "conversion"
     }
