@@ -242,7 +242,7 @@ def hora_reel(user, tz, queue=(), now=None):
     cands = _horas(user)
     now = now or datetime.now(tz)
     medidos = por_hora(user, tz)
-    futuros = {c: ASIGNADAS.get((user.get("id"), c), 0) for c in cands}
+    futuros = {c: 0 for c in cands}
     for q in queue:
         if q.get("tipo") == "reel" and q.get("publishAt") and q.get("status") in ("pending", "scheduled", "esperando_veo", "hueco"):
             dt = datetime.fromisoformat(q["publishAt"]).astimezone(tz)
@@ -256,7 +256,6 @@ def hora_reel(user, tz, queue=(), now=None):
         ranked = sorted(cands, key=lambda c: -med[c])
         total = sum(len(v) for v in medidos.values()) + sum(futuros.values())
         pick = ranked[1] if total % 4 == 3 else ranked[0]
-    ASIGNADAS[(user.get("id"), pick)] = ASIGNADAS.get((user.get("id"), pick), 0) + 1
     return pick
 
 

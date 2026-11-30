@@ -4,6 +4,7 @@ La estrategia ya no ata cada vídeo a un día: escribe guiones de reels e histor
 Cada día se generan en Google Flow los clips que dé el cupo gratis (acumulando para los días siguientes).
 Cuando un guion tiene todos sus clips, la agencia lo monta. En cada hueco de vídeo del calendario se publica
 el mejor vídeo ya montado de ese tipo; si no hay ninguno listo, ese hueco no se publica."""
+import os
 import shutil
 import tempfile
 from datetime import datetime, timedelta
@@ -168,6 +169,50 @@ def assemble(user, bid, log=print):
     return True
 
 
+def assemble_stock(user, bid, log=print):
+    """Como assemble, pero con vídeo de archivo de Pexels en vez de clips de Veo (días sin el PC del dueño)."""
+    import daily
+    import stock
+    import veo
+    uid = user["id"]
+    bolsa = load(uid)
+    b = next((x for x in bolsa if x["id"] == bid), None)
+    if not b or b.get("status") != "pendiente":
+        return False
+    frases = stock.frases_de(b)
+    if len(frases) < 2:
+        return False
+    v = b["veo"]
+    log(f"🎞 Montando con vídeo de archivo (Pexels) «{b.get('tema', '')}»: {len(frases)} planos")
+    with tempfile.TemporaryDirectory() as td:
+        try:
+            segs = stock.build(user, frases, b.get("tema", ""), td, os.environ.get("GROQ_API_KEY", ""), log)
+        except Exception as e:  # noqa: BLE001
+            log(f"    ✗ Sin vídeo de archivo: {str(e)[:150]}")
+            return False
+        if v.get("captura"):
+            try:
+                segs.append({"clip": veo.image_clip(v["captura"]["url"], Path(td) / "captura.mp4"), "t": v["captura"]["t"]})
+            except Exception as e:  # noqa: BLE001
+                log(f"    ⚠ No se pudo usar la captura ({e})")
+        folder = daily.DOCS / "media" / uid / "bolsa" / bid
+        if folder.exists():
+            shutil.rmtree(folder)
+        total, meta = veo.compose(segs, v.get("voz") or daily.VOICES["hombre"], v.get("ritmo") or "+8%", v.get("musica") or "energetica",
+                                  folder / "video.mp4", log, music_free_only=b["tipo"] == "historia", hook=b.get("gancho", ""))
+    import music_lib
+    credit = music_lib.credit((meta or {}).get("track") if isinstance(meta, dict) else None) if b["tipo"] != "historia" else ""
+    b["media"] = [str((folder / "video.mp4").relative_to(daily.DOCS))]
+    if (folder / "cover.jpg").exists():
+        b["cover"] = str((folder / "cover.jpg").relative_to(daily.DOCS))
+    if credit and b.get("caption"):
+        b["caption"] = (b["caption"] + "\n\n" + credit)[:2200]
+    b.update({"status": "lista", "fuente": "pexels", "listo": datetime.now().isoformat(timespec="minutes")})
+    save(uid, bolsa)
+    log(f"    ✓ Listo con vídeo de archivo: {total:.1f}s")
+    return True
+
+
 HORA = {"reel": "19:30", "historia": "09:00"}
 
 
@@ -178,16 +223,20 @@ def add_slots(queue, bolsa, now, tz, log=print, days=3, user=None):
     listos = Counter(b["tipo"] for b in bolsa if b.get("status") == "lista")
     huecos = Counter(q["tipo"] for q in queue if q.get("status") == "hueco")
     added = False
+    pend = Counter(b["tipo"] for b in bolsa if b.get("status") == "pendiente")
+    import stock
     for tipo in ("reel", "historia"):
         libres = listos.get(tipo, 0) - huecos.get(tipo, 0)
-        if libres <= 0:
+        extra = pend.get(tipo, 0) if user and any(stock.fuente(user, (now + timedelta(days=d)).date()) == "pexels" for d in range(1, days + 1)) else 0
+        if libres <= 0 and extra <= 0:
             continue
         horas = Counter(datetime.fromisoformat(q["publishAt"]).astimezone(tz).strftime("%H:%M") for q in queue if q.get("tipo") == tipo and q.get("publishAt"))
         hora = horas.most_common(1)[0][0] if horas else HORA[tipo]
         for d in range(1, days + 1):
-            if libres <= 0:
-                break
             day = (now + timedelta(days=d)).date()
+            de_archivo = libres <= 0 and extra > 0 and stock.fuente(user, day) == "pexels"
+            if libres <= 0 and not de_archivo:
+                continue
             mismos = ("reel", "post", "carrusel") if tipo == "reel" else ("historia",)  # un solo contenido de feed al día
             if any(q.get("tipo") in mismos and q.get("status") not in ("removed", "cancelled", "failed", "sin_veo")
                    and datetime.fromisoformat(q["publishAt"]).astimezone(tz).date() == day for q in queue):
@@ -203,9 +252,12 @@ def add_slots(queue, bolsa, now, tz, log=print, days=3, user=None):
             when = datetime(day.year, day.month, day.day, hh, mm, tzinfo=tz)
             queue.append({"id": f"{day.isoformat()}-auto-{tipo}", "date": now.date().isoformat(), "source": "auto", "tipo": tipo, "tema": "",
                           "publishAt": when.isoformat(), "caption": "", "media": [], "status": "hueco", "attempts": 0})
-            libres -= 1
+            if de_archivo:
+                extra -= 1
+            else:
+                libres -= 1
             added = True
-            log(f"  ➕ Hueco nuevo de {tipo} el {when.strftime('%d/%m %H:%M')} para un vídeo de Veo ya montado")
+            log(f"  ➕ Hueco nuevo de {tipo} el {when.strftime('%d/%m %H:%M')} para un vídeo de Veo ya montado" if not de_archivo else f"  ➕ Hueco nuevo de {tipo} el {when.strftime('%d/%m %H:%M')} (se montará con vídeo de archivo)")
     return added
 
 
@@ -274,6 +326,22 @@ def fill(user, queue, tz, log=print):
     bolsa = load(uid)
     now = datetime.now(tz)
     changed = add_slots(queue, bolsa, now, tz, log, user=user)
+    try:  # días sin el PC del dueño: los huecos de las próximas 30 h sin vídeo de Veo listo se montan con Pexels
+        import stock
+        for h in sorted([q for q in queue if q.get("status") == "hueco"], key=lambda q: q["publishAt"]):
+            when = datetime.fromisoformat(h["publishAt"]).astimezone(tz)
+            if not (now < when <= now + timedelta(hours=30)) or stock.fuente(user, when.date()) != "pexels":
+                continue
+            ocupados = sum(1 for q in queue if q.get("status") == "hueco" and q["tipo"] == h["tipo"] and q["publishAt"] < h["publishAt"])
+            if sum(1 for b in bolsa if b.get("status") == "lista" and b["tipo"] == h["tipo"]) > ocupados:
+                continue
+            for e in summary(uid):
+                if e.get("tipo") == h["tipo"] and e.get("status") == "pendiente" and assemble_stock(user, e["id"], log):
+                    changed = True
+                    break
+            bolsa = load(uid)
+    except Exception as e:  # noqa: BLE001
+        log(f"  ⚠ Vídeo de archivo no disponible: {str(e)[:150]}")
     for h in sorted([q for q in queue if q.get("status") == "hueco"], key=lambda q: q["publishAt"]):
         when = datetime.fromisoformat(h["publishAt"])
         if when < now + timedelta(minutes=15):

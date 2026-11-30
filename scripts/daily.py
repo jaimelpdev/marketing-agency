@@ -882,7 +882,7 @@ def plan_user(browser, user, key, force=False, redo=None):
             if p.get("tipo") == "reel" and not redo:
                 try:  # prueba de horario: se alternan dos franjas y luego gana la que más visualizaciones da
                     import rendimiento
-                    hora_p = rendimiento.hora_reel(user, tz, queue)
+                    hora_p = rendimiento.hora_reel(user, tz, queue + new_items)
                 except Exception as e:  # noqa: BLE001
                     log("    ⚠ Horario de prueba no disponible:", str(e)[:100])
             when = publish_time(today, p.get("dia", 0), hora_p, tz, i)
@@ -924,7 +924,7 @@ def plan_user(browser, user, key, force=False, redo=None):
             if h["tipo"] == "reel":
                 try:
                     import rendimiento
-                    hora_h = rendimiento.hora_reel(user, tz, queue)
+                    hora_h = rendimiento.hora_reel(user, tz, queue + new_items)
                 except Exception:  # noqa: BLE001
                     pass
             when = publish_time(today, h["dia"], hora_h, tz, h["idx"])

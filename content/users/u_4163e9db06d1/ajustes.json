@@ -2,5 +2,13 @@
  "no_publicar_antes": "2026-11-26T00:00:00+01:00",
  "persona_veo": "a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt",
  "escenario_veo": "a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in that same place",
- "primer_comentario": "📲 LAPRIQ analiza tu vuelta curva a curva y te dice dónde pierdes tiempo y qué hacer. Funciona con 20 simuladores y tiene plan gratis para PC: el enlace está en el perfil 🏁"
+ "primer_comentario": "📲 LAPRIQ analiza tu vuelta curva a curva y te dice dónde pierdes tiempo y qué hacer. Funciona con 20 simuladores y tiene plan gratis para PC: el enlace está en el perfil 🏁",
+ "fuente_video": [
+  {
+   "desde": "2026-12-03",
+   "hasta": "2026-12-08",
+   "fuente": "pexels",
+   "nota": "viaje de Jaime: sin PC para Flow"
+  }
+ ]
 }
