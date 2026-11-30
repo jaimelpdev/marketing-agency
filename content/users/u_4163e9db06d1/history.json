@@ -1,30 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-10-25",
-      "tipo": "reel",
-      "src": "red",
-      "tema": "[IG · ❤️67 💬1] ¿La trasera se descoloca en las eses? Prueba este ajuste de barras en iRacing GT4 y gana estabilidad sin perder ritmo."
-    },
-    {
-      "date": "2026-10-27",
-      "tipo": "reel",
-      "src": "red",
-      "tema": "[IG · ❤️60] En Spa, una entrada limpia a boxes puede salvarte tiempo y evitar una penalización. Guarda este consejo para tu próxima sesión."
-    },
-    {
-      "date": "2026-10-29",
-      "tipo": "reel",
-      "src": "red",
-      "tema": "[IG · ❤️87] En Daytona, el rebufo puede darte la pasada o dejarte sin tracción. Aprende a elegir el momento y la línea para adelantar con control."
-    },
-    {
-      "date": "2026-11-01",
-      "tipo": "reel",
-      "src": "red",
-      "tema": "[IG · ❤️69] El coche de delante cambia tu frenada, aunque la curva sea la misma. Prueba esta referencia en iRacing y gana control en tráfico."
-    },
-    {
       "date": "2026-11-03",
       "tipo": "reel",
       "src": "red",
@@ -617,7 +593,7 @@
       "date": "2026-11-22",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️103] En ACC, compara un clic de barra delantera en curvas medias: cambia solo ese ajuste y mide la salida. Guarda el método para tu próxima sesió"
+      "tema": "[IG · ❤️104] En ACC, compara un clic de barra delantera en curvas medias: cambia solo ese ajuste y mide la salida. Guarda el método para tu próxima sesió"
     },
     {
       "date": "2026-11-23",
@@ -898,7 +874,7 @@
       "date": "2026-11-24",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️52] En iRacing, una salida lanzada limpia empieza antes de acelerar: conserva tu posición y una separación constante durante la formación."
+      "tema": "[IG · ❤️53] En iRacing, una salida lanzada limpia empieza antes de acelerar: conserva tu posición y una separación constante durante la formación."
     },
     {
       "date": "2026-11-25",
@@ -1058,13 +1034,13 @@
       "date": "2026-11-26",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️33] Aprende a dosificar el gas en la salida de las curvas para ganar velocidad sin perder el control. ¿En qué curva te cuesta más mantener la tr"
+      "tema": "[IG · ❤️34] Aprende a dosificar el gas en la salida de las curvas para ganar velocidad sin perder el control. ¿En qué curva te cuesta más mantener la tr"
     },
     {
       "date": "2026-11-26",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️76] En ACC y Spa, la lluvia vuelve resbaladiza la goma acumulada. Prueba una trazada alternativa, frena antes y compara vueltas limpias."
+      "tema": "[IG · ❤️77] En ACC y Spa, la lluvia vuelve resbaladiza la goma acumulada. Prueba una trazada alternativa, frena antes y compara vueltas limpias."
     },
     {
       "date": "2026-11-27",
@@ -1145,9 +1121,26 @@
     },
     {
       "date": "2026-11-27",
+      "tema": "Setup avanzado para Spa bajo lluvia y presión de neumáticos",
+      "formato": "antes y después",
+      "tipo": "carrusel",
+      "layout": "cine",
+      "plantilla": 930,
+      "look": 39,
+      "serie": "",
+      "objetivo": ""
+    },
+    {
+      "date": "2026-11-27",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️10] Frena con un punto de referencia y suelta suavemente al girar. La mirada al vértice te ayuda a trazar la línea perfecta. ¿Cuál es tu referen"
+      "tema": "[IG · ❤️26] Frena con un punto de referencia y suelta suavemente al girar. La mirada al vértice te ayuda a trazar la línea perfecta. ¿Cuál es tu referen"
+    },
+    {
+      "date": "2026-11-28",
+      "tipo": "reel",
+      "src": "red",
+      "tema": "[IG · ❤️37 💬2] Si tus neumáticos se pasan de presión, pierdes agarre y el coche desliza. → No mires las presiones en frío porque engañan y no muestran el c"
     },
     {
       "date": "2026-11-29",
@@ -1170,6 +1163,12 @@
       "look": 3,
       "serie": "",
       "objetivo": "confianza"
+    },
+    {
+      "date": "2026-11-29",
+      "tipo": "post",
+      "src": "red",
+      "tema": "[IG · ❤️2] ¿Por qué pierdes tiempo en las rectas? ⏱️ → Reduce la velocidad en la entrada de la curva. → Acelera antes para salir con más tracción. Guar"
     },
     {
       "date": "2026-11-30",
@@ -1205,6 +1204,12 @@
       "objetivo": ""
     },
     {
+      "date": "2026-11-30",
+      "tipo": "carrusel",
+      "src": "red",
+      "tema": "[IG · ❤️1] ¿Perdiendo tiempo en pista? Evita estos fallos de setup. → Frenar antes de la recta corta la tracción. → Demasiada presión en los neumáticos"
+    },
+    {
       "date": "2026-12-01",
       "tema": "Setup paso a paso para Spa con enlaces a la app",
       "formato": "carrusel",
@@ -1216,15 +1221,81 @@
       "objetivo": ""
     },
     {
-      "date": "2026-11-27",
-      "tema": "Setup avanzado para Spa bajo lluvia y presión de neumáticos",
-      "formato": "antes y después",
-      "tipo": "carrusel",
-      "layout": "cine",
-      "plantilla": 930,
-      "look": 39,
+      "date": "2026-11-30",
+      "tema": "Trail braking en la primera curva (ACC)",
+      "formato": "lista rápida",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1777,
+      "look": 112,
+      "serie": "Tip rápido del día",
+      "objetivo": "alcance"
+    },
+    {
+      "date": "2026-12-01",
+      "tema": "Pregunta a la comunidad sobre la primera curva",
+      "formato": "pregunta abierta",
+      "tipo": "historia",
+      "layout": "faceless",
+      "plantilla": 522,
+      "look": 125,
       "serie": "",
       "objetivo": ""
+    },
+    {
+      "date": "2026-12-02",
+      "tema": "Telemetría en tiempo real para la primera curva (ACC)",
+      "formato": "demostración en tiempo real",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1571,
+      "look": 235,
+      "serie": "Detrás de la app",
+      "objetivo": "confianza"
+    },
+    {
+      "date": "2026-12-03",
+      "tema": "Puntos de referencia en curvas rápidas (Assetto Corsa)",
+      "formato": "lista rápida",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 316,
+      "look": 89,
+      "serie": "Tip rápido del día",
+      "objetivo": "alcance"
+    },
+    {
+      "date": "2026-12-04",
+      "tema": "Mito del pedal de freno de dos piezas",
+      "formato": "mito vs realidad",
+      "tipo": "historia",
+      "layout": "faceless",
+      "plantilla": 1365,
+      "look": 199,
+      "serie": "Mito o realidad",
+      "objetivo": ""
+    },
+    {
+      "date": "2026-12-05",
+      "tema": "Guía paso a paso para configurar coche en Spa",
+      "formato": "guía paso a paso",
+      "tipo": "carrusel",
+      "layout": "dividido",
+      "plantilla": 110,
+      "look": 53,
+      "serie": "",
+      "objetivo": "conversion"
+    },
+    {
+      "date": "2026-12-06",
+      "tema": "Checklist para la primera curva bajo lluvia",
+      "formato": "checklist visual",
+      "tipo": "post",
+      "layout": "cine",
+      "plantilla": 1159,
+      "look": 163,
+      "serie": "",
+      "objetivo": "comunidad"
     }
   ]
 }
