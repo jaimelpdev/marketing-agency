@@ -116,7 +116,8 @@ def update(user, queue, api, log=print, now=None):
         hook = str(it.get("gancho") or "").strip()
         rec.update({"fecha": when.isoformat(), "tipo": it.get("tipo"), "tema": str(it.get("tema") or "")[:140],
                     **({"gancho": hook[:160]} if hook else {}), **({"producto": True} if it.get("producto") else {}),
-                    **({"media": it["media"][:1]} if it.get("media") else {})})
+                    **({"media": it["media"][:1]} if it.get("media") else {}),
+                    **({"bolsa": it["bolsa"]} if it.get("bolsa") else {})})
         rec["formula"] = formula(rec.get("gancho") or rec.get("tema"))
     hechas = 0
     for zid, rec in sorted(posts.items(), key=lambda kv: kv[1].get("fecha", ""), reverse=True):

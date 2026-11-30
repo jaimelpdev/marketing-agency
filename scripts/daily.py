@@ -1177,6 +1177,11 @@ def assemble_veo(user, iid):
                     pass
                 log(f"    ↺ {len(malos)} clip(s) a repetir en Flow antes de montar «{item.get('tema', '')}»")
                 return False
+        try:  # los clips buenos, a la galería para poder reutilizarlos
+            import galeria
+            galeria.guardar(user, iid, v["clips"], segs, log)
+        except Exception as e:  # noqa: BLE001
+            log(f"    ⚠ Galería: {str(e)[:120]}")
         if v.get("captura"):
             try:
                 segs.append({"clip": veo.image_clip(v["captura"]["url"], Path(td) / "captura.mp4"), "t": v["captura"]["t"]})

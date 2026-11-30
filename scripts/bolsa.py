@@ -143,6 +143,11 @@ def assemble(user, bid, log=print):
         if malos:
             reject_clips(user, bolsa, b, malos, log)
             return False
+        try:  # los clips buenos, a la galería para poder reutilizarlos
+            import galeria
+            galeria.guardar(user, bid, v["clips"], segs, log)
+        except Exception as e:  # noqa: BLE001
+            log(f"    ⚠ Galería: {str(e)[:120]}")
         if v.get("captura"):  # el final del vídeo de producto: captura real de la app
             try:
                 segs.append({"clip": veo.image_clip(v["captura"]["url"], Path(td) / "captura.mp4"), "t": v["captura"]["t"]})
@@ -183,10 +188,10 @@ def assemble_stock(user, bid, log=print):
     if len(frases) < 2:
         return False
     v = b["veo"]
-    log(f"🎞 Montando con vídeo de archivo (Pexels) «{b.get('tema', '')}»: {len(frases)} planos")
+    log(f"🎞 Montando sin Flow (galería de Veo + Pexels) «{b.get('tema', '')}»: {len(frases)} planos")
     with tempfile.TemporaryDirectory() as td:
         try:
-            segs = stock.build(user, frases, b.get("tema", ""), td, os.environ.get("GROQ_API_KEY", ""), log)
+            segs = stock.build(user, frases, b.get("tema", ""), td, os.environ.get("GROQ_API_KEY", ""), log, origen=bid)
         except Exception as e:  # noqa: BLE001
             log(f"    ✗ Sin vídeo de archivo: {str(e)[:150]}")
             return False
@@ -207,7 +212,7 @@ def assemble_stock(user, bid, log=print):
         b["cover"] = str((folder / "cover.jpg").relative_to(daily.DOCS))
     if credit and b.get("caption"):
         b["caption"] = (b["caption"] + "\n\n" + credit)[:2200]
-    b.update({"status": "lista", "fuente": "pexels", "listo": datetime.now().isoformat(timespec="minutes")})
+    b.update({"status": "lista", "fuente": "galeria+pexels", "listo": datetime.now().isoformat(timespec="minutes")})
     save(uid, bolsa)
     log(f"    ✓ Listo con vídeo de archivo: {total:.1f}s")
     return True
