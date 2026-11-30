@@ -219,6 +219,7 @@ def compose(segments, voice, rate, mood, out, log=print, music_free_only=False, 
                                for m, (_, _, x) in enumerate(chunk))
                 ev.append(f"Dialogue: 0,{_ts(a)},{_ts(end)},Cap,,0,0,0,,{{\\pos({W // 2},{int(H * 0.62)})}}{txt}")
     hook = re.sub(r"\s+", " ", str(hook or "")).strip()
+    cover_txt = hook or (texts[0] if texts else "")
     if len(hook.split()) > 9:  # gancho largo: su primera parte, si se entiende sola
         first = re.split(r"(?<=[?!.,:])\s+", hook)[0].strip(" ,:")
         hook = first if 2 <= len(first.split()) <= 9 else ""
@@ -317,7 +318,83 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p", "-profile:v", "high", "-r", str(FPS),
             "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", str(out)]
     subprocess.run(cmd, check=True)
-    # portada: un fotograma del primer clip con la primera frase
     cover = Path(out).with_name("cover.jpg")
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "0.6", "-i", str(out), "-frames:v", "1", "-q:v", "3", str(cover)], check=False)
+    if not make_cover(segs[0]["clip"] if segs else None, cover_txt, cover, tmp, fonts, font, bold, log):
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "0.6", "-i", str(out), "-frames:v", "1", "-q:v", "3", str(cover)], check=False)
     return total, meta
+
+
+STOP_COVER = {"en", "de", "del", "la", "el", "los", "las", "un", "una", "que", "y", "o", "a", "al", "con", "por", "para",
+              "sin", "cada", "tu", "tus", "su", "sus", "mi", "lo", "se", "te", "es", "más", "muy"}
+
+
+def cover_lines(text, maxw=7, width=13):
+    """El gancho para la portada: como mucho `maxw` palabras, en 2-3 líneas cortas y equilibradas."""
+    t = re.sub(r"\s+", " ", str(text or "")).strip().strip(".")
+    ws = t.split()
+    if len(ws) > maxw:  # gancho largo: su primera frase si cabe; si no, las primeras palabras con puntos suspensivos
+        first = re.split(r"(?<=[?!.,:])\s+", t)[0].strip(" ,:.")
+        if 2 <= len(first.split()) <= maxw:
+            ws = first.split()
+        else:  # cortar sin dejar colgando «en», «de», «que»… y cerrar la pregunta si la había
+            ws = ws[:maxw]
+            while len(ws) > 3 and ws[-1].lower().strip(",") in STOP_COVER:
+                ws.pop()
+            ws[-1] = ws[-1].rstrip(",:;") + ("…?" if t.startswith("¿") else "…")
+    lines, cur = [], ""
+    for w in ws:
+        if cur and len(cur) + 1 + len(w) > width:
+            head, _, last = cur.rpartition(" ")
+            if head and last.lower() in STOP_COVER:  # «FRENAS MAL Y / NO LO SABES» → «FRENAS MAL / Y NO LO SABES»
+                lines.append(head)
+                cur = last + " " + w
+            else:
+                lines.append(cur)
+                cur = w
+        else:
+            cur = (cur + " " + w).strip()
+    if cur:
+        lines.append(cur)
+    if len(lines) > 3:
+        lines = lines[:2] + [" ".join(lines[2:])]
+    return [x.upper().replace("{", "(").replace("}", ")") for x in lines]
+
+
+def make_cover(clip, text, out, tmp, fonts, font, bold, log=print):
+    """Portada del reel: un fotograma limpio (sin subtítulos) del primer clip, oscurecido, con el gancho en grande
+    dentro del cuadrado central. Así se lee en la cuadrícula del perfil (3:4) y en el feed (1:1), que recortan el centro."""
+    lines = cover_lines(text)
+    if not clip or not lines:
+        return False
+    try:
+        import daily
+        cd = daily.probe_duration(clip)
+        at = min(max(0.8, cd * 0.45), max(0.0, cd - 0.2))
+        frame = Path(tmp) / "cover_raw.png"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{at:.2f}", "-i", str(clip), "-frames:v", "1", str(frame)], check=True)
+        size = 132 if max(len(x) for x in lines) <= 10 else 112
+        n = len(lines)
+        y0 = H // 2 - (n - 1) * int(size * 0.62)
+        ev = [f"Dialogue: 0,0:00:00.00,0:00:05.00,Cov,,0,0,0,,{{\\pos({W // 2},{y0 + k * int(size * 1.24)})}}{x}" for k, x in enumerate(lines)]
+        ass = Path(tmp) / "cover.ass"
+        ass.write_text(f"""[Script Info]
+ScriptType: v4.00+
+PlayResX: {W}
+PlayResY: {H}
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cov,{font},{size},&H00000000,&H00000000,&H000AD6FF,&H000AD6FF,{bold},0,0,0,100,100,1,0,3,26,0,5,80,80,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+""" + "\n".join(ev) + "\n", encoding="utf-8")
+        sub = str(ass).replace(":", "\\:")
+        vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},setsar=1,"
+              f"eq=brightness=-0.06:saturation=1.08,vignette=PI/4,subtitles='{sub}':fontsdir='{fonts}'")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(frame), "-vf", vf, "-frames:v", "1", "-q:v", "2", str(out)], check=True)
+        return Path(out).exists()
+    except Exception as e:  # noqa: BLE001
+        log(f"    ⚠ portada diseñada no disponible ({str(e)[:100]}); uso un fotograma")
+        return False
