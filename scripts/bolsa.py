@@ -280,7 +280,8 @@ def fill(user, queue, tz, log=print):
         if not cands:
             continue
         b = cands[0]
-        h.update({"tema": b.get("tema", ""), "caption": b.get("caption", ""), "media": b.get("media", []),
+        h.update({"tema": b.get("tema", ""), "caption": b.get("caption", ""), "media": b.get("media", []), "gancho": b.get("gancho", ""),
+                  **({"producto": True} if (b.get("veo") or {}).get("captura") else {}),
                   "status": "pending" if (user.get("social") or (user.get("ig") or {}).get("connected")) else "prueba",
                   "bolsa": b["id"], "attempts": 0})
         if b.get("cover"):
