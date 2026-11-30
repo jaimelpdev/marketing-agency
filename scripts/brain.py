@@ -778,13 +778,39 @@ Responde SOLO con JSON: {"tema":"…","gancho":"…","escenas":[{"titulo":"…",
 HASH_BAN = {"linkenbio", "linkinbio", "viral", "fyp", "foryou", "parati", "reels", "reel", "instagood", "instagram", "explore", "explorepage", "trending", "follow", "like4like"}
 
 
-def _tags(raw, marca_name):
+def hashtag_pool(user):
+    """Hashtags buenos y conocidos del sector (banco de conocimiento, «hashtags:»)."""
+    marca = ((user.get("config") or {}).get("marca") or {})
+    hay = " ".join(str(marca.get(k, "")) for k in ("name", "about", "aud", "pillars", "tone")).lower()
+    pool = []
+    for f in sorted(KNOW_DIR.glob("*.md")):
+        txt = f.read_text(encoding="utf-8")
+        m = re.search(r"claves:\s*\[(.*?)\]", txt)
+        claves = [c.strip().lower() for c in (m.group(1).split(",") if m else []) if c.strip()]
+        if not any(c and c in hay for c in claves):
+            continue
+        m2 = re.search(r"^hashtags:\s*\n((?:\s*-\s*\".*\"\s*\n)+)", txt.split("\n---", 1)[0] + "\n", re.M)
+        if m2:
+            for line in re.findall(r'"(.*?)"', m2.group(1)):
+                pool += [w.lower() for w in line.split() if w.strip()]
+    return pool
+
+
+def _tags(raw, marca_name, pool=None):
     out = []
     for h in re.findall(r"#?([A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9_]{3,30})", str(raw or "")):
         t = h.lower()
         if t in HASH_BAN or t in out or t.isdigit():
             continue
         out.append(t)
+    if pool:  # solo hashtags conocidos del sector (nada de inventos como #assettoemplace); si faltan, los generales
+        ok = [t for t in out if t in pool]
+        for t in pool[:2]:
+            if len(ok) >= 3:
+                break
+            if t not in ok:
+                ok.append(t)
+        out = ok
     brand = re.sub(r"[^a-z0-9ñ]", "", str(marca_name or "").lower())
     if brand and 3 <= len(brand) <= 25:
         out = [t for t in out if t != brand][:4] + [brand]
@@ -797,6 +823,7 @@ def write_caption(piece, user, key, log=print):
     if piece.get("tipo") == "historia":
         return False
     prod = producto(user) if piece.get("producto") else None
+    pool = hashtag_pool(user)
     cta_regla = (f'la llamada a la acción es exactamente "{prod["cta"]}"; justo antes, en una línea, qué hace {prod["nombre"]} para este consejo (solo con lo que dice EL PRODUCTO, en el CONOCIMIENTO).'
                  if prod else 'UNA llamada a la acción concreta y relacionada (guardarlo para la próxima sesión, comentar cómo lo hacen ellos, o comentar una palabra). Nada de "link en la bio" ni "sígueme para más".')
     marca = ((user.get("config") or {}).get("marca") or {})
@@ -818,7 +845,7 @@ REGLAS
 - Después, en 2-4 líneas cortas, el consejo resumido para que sirva aunque no vean la publicación: qué hacer y por qué. Puedes usar líneas que empiecen por "→". Solo cosas que dice la publicación; nada nuevo.
 - Última línea: {cta_regla}
 - Español de España, tuteo, sin voseo. Como mucho 1 emoji en todo el texto. Nada de cifras que no estén en la publicación, ni exageraciones ("duplica", "x2"), ni funciones de la app o el producto que NEGOCIO no explique.
-- "hashtags": de 3 a 5, en minúsculas y sin tildes, relevantes para este tema (uno general del sector y el resto concretos del tema). Nada de #viral, #reels, #linkenbio ni parecidos.
+- "hashtags": de 3 a 5, en minúsculas y sin tildes, relevantes para este tema (uno general del sector y el resto concretos del tema). Nada de #viral, #reels, #linkenbio ni parecidos.{(" Elígelos SOLO de esta lista (si la publicación nombra un simulador, incluye el suyo): " + " ".join("#" + t for t in pool)) if pool else ""}
 
 Responde SOLO con JSON: {{"caption":"…","hashtags":"#… #… #…"}}"""
     for _ in range(2):
@@ -834,14 +861,14 @@ Responde SOLO con JSON: {{"caption":"…","hashtags":"#… #… #…"}}"""
         first = cap.split("\n", 1)[0]
         if 60 <= len(cap) <= 900 and len(first) <= 130 and not bad and (prod or not re.search(r"link en (la )?bio|sígueme para", cap, re.I)):
             piece["caption"] = cap
-            tags = _tags(j.get("hashtags"), marca.get("name"))
+            tags = _tags(j.get("hashtags"), marca.get("name") or (prod or {}).get("nombre") or (producto(user) or {}).get("nombre"), pool)
             if tags:
                 piece["hashtags"] = tags
             log(f"    🏷 Caption: «{first[:70]}» · {piece.get('hashtags', '')}")
             return True
         prompt += "\n\nTu respuesta anterior no cumplía las reglas (" + (f"cifras inventadas: {', '.join(bad[:3])}" if bad else "longitud o llamada a la acción") + "). Corrígelo."
     log("    ⚠ Caption: no cumplió las reglas; se mantiene el anterior")
-    piece["hashtags"] = _tags(piece.get("hashtags"), marca.get("name")) or piece.get("hashtags", "")
+    piece["hashtags"] = _tags(piece.get("hashtags"), marca.get("name") or (producto(user) or {}).get("nombre"), pool) or piece.get("hashtags", "")
     return False
 
 

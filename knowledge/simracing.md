@@ -1,5 +1,9 @@
 ---
 claves: [simracing, sim racing, simulador de conducción, simulación de carreras, iracing, assetto corsa, acc, le mans ultimate, gran turismo, f1 25, volante, pilotaje virtual]
+hashtags:
+  - "simracing simracer simracingsetup simracinglife simracingcommunity pilotajevirtual simracingespana simracinges"
+  - "iracing assettocorsa assettocorsacompetizione acc lemansultimate granturismo7 f125 automobilista2 rfactor2 eawrc"
+  - "trailbraking frenada trazada telemetria setup ffb volante pedales racingtips consejossimracing"
 planos:
   - "sígueme|sigueme|enlace|biografía|biografia|tu perfil|practica|prueba|pruébalo|próxima sesión|proxima sesion|cuéntame|comenta => medium shot of the driver in the sim racing rig smiling and nodding at the camera"
   - "telemetr|gráfica|grafica|gráficas|graficas|los datos|esos datos|cronómetro|cronometro|vuelta de referencia => over-the-shoulder view of the big monitor showing colourful telemetry graphs, no readable text"
