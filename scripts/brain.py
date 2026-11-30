@@ -875,15 +875,75 @@ def _tags(raw, marca_name, pool=None):
     return " ".join("#" + t for t in out[:5])
 
 
+def fix_puntuacion(t):
+    """Signos de apertura del español que los modelos se comen: «Llueve y pierdes el control?» → «¿Llueve y…?»."""
+    out = []
+    for line in str(t or "").split("\n"):
+        for close, open_ in (("?", "¿"), ("!", "¡")):
+            parts = re.split(r"(\{}+)".format(close), line)
+            fixed, prev_end = "", 0
+            for k in range(0, len(parts) - 1, 2):
+                seg = parts[k]
+                if open_ not in seg:
+                    m = re.search(r"^(.*(?:[.:;…?!]|→)\s+|\s*(?:→|-|•)?\s*)(.*)$", seg)
+                    head, body = (m.group(1), m.group(2)) if m else ("", seg)
+                    if body and body[0].isalnum():
+                        seg = head + open_ + body
+                fixed += seg + parts[k + 1]
+            line = fixed + (parts[-1] if len(parts) % 2 else "")
+        out.append(line)
+    return "\n".join(out)
+
+
+def _prod_line_ok(cita, prod):
+    """La frase del producto tiene que salir de una línea real de EL PRODUCTO (no inventar funciones)."""
+    if not prod or not cita:
+        return False
+    w = set(re.findall(r"\w{4,}", str(cita).lower()))
+    if len(w) < 3:
+        return False
+    for line in re.split(r"\n|(?<=[.;:])\s", prod.get("texto", "")):
+        lw = set(re.findall(r"\w{4,}", line.lower()))
+        if lw and len(w & lw) / len(w) >= 0.6:
+            return True
+    return False
+
+
+def review_caption(cap, contenido, prod, saber, key, log=print):
+    """Segundo par de ojos: busca afirmaciones falsas, dudosas, que no dice la publicación o que no hace el producto."""
+    prompt = f"""Eres un experto exigente del sector y revisas el pie de foto de una publicación de Instagram antes de publicarla.
+PIE DE FOTO:
+{cap}
+
+LO QUE DICE LA PUBLICACIÓN: {contenido[:1500]}
+{("LO ÚNICO QUE HACE EL PRODUCTO: " + prod["texto"][:1500]) if prod else ""}
+CONOCIMIENTO VERIFICADO DEL SECTOR:
+{(saber or "")[:5000]}
+
+Marca como fallo SOLO lo que sea de verdad un problema:
+- Un consejo técnico falso, dudoso o mal explicado según el conocimiento (o que un experto vería mal).
+- Algo que no dice la publicación (el pie solo resume, no añade consejos nuevos).
+- Una función o promesa del producto que no está en LO ÚNICO QUE HACE EL PRODUCTO.
+- Frases sin sentido, mal escritas o que se contradicen.
+Responde SOLO con JSON: {{"ok":true,"fallos":["…"]}}"""
+    try:
+        j = writer_json(prompt, key, log)
+        return bool(j.get("ok")) and not j.get("fallos"), [str(x) for x in (j.get("fallos") or [])][:4]
+    except Exception as e:  # noqa: BLE001
+        log(f"    ⚠ Revisor del pie: {e}")
+        return True, []
+
+
 def write_caption(piece, user, key, log=print):
-    """Pie de foto que funciona por sí solo: primera línea que engancha, el consejo resumido (sirve aunque no veas
-    el vídeo), una llamada a la acción concreta y 3-5 hashtags relevantes."""
+    """Pie de foto que funciona por sí solo: primera línea que engancha (con las palabras que alguien buscaría),
+    el consejo resumido (sirve aunque no veas la publicación), una pregunta o acción concreta para comentar o guardar
+    y 3-5 hashtags relevantes. Un revisor comprueba que no haya nada falso ni funciones del producto inventadas."""
     if piece.get("tipo") == "historia":
         return False
     prod = producto(user) if piece.get("producto") else None
     pool = hashtag_pool(user)
-    cta_regla = (f'la llamada a la acción es exactamente "{prod["cta"]}"; justo antes, en una línea, qué hace {prod["nombre"]} para este consejo (solo con lo que dice EL PRODUCTO, en el CONOCIMIENTO).'
-                 if prod else 'UNA llamada a la acción concreta y relacionada (guardarlo para la próxima sesión, comentar cómo lo hacen ellos, o comentar una palabra). Nada de "link en la bio" ni "sígueme para más".')
+    cta_regla = (f'penúltima línea: qué hace {prod["nombre"]} justo para este problema, en una frase y basada en UNA línea concreta de EL PRODUCTO (cópiala en "cita_producto"); última línea, exactamente: "{prod["cta"]}".'
+                 if prod else 'última línea: UNA invitación concreta y fácil de cumplir relacionada con el tema: una pregunta cerrada para comentar ("¿Tú frenas en recto o ya girando?"), comentar una palabra, o guardarlo para la próxima sesión. Nada de "link en la bio" ni "sígueme para más".')
     marca = ((user.get("config") or {}).get("marca") or {})
     negocio = json.dumps({k: marca.get(k) for k in ("name", "about", "aud", "tone") if marca.get(k)}, ensure_ascii=False)[:900]
     if piece.get("beats"):
@@ -892,39 +952,62 @@ def write_caption(piece, user, key, log=print):
         contenido = " | ".join(f"{e.get('titulo', '')}: {e.get('texto', '')}" for e in piece.get("escenas") or [])
     saber = knowledge_for(user)
     formato = {"reel": "un reel", "carrusel": "un carrusel", "post": "un post de imagen"}.get(piece.get("tipo"), "una publicación")
+    gancho = str(piece.get("gancho") or "").strip()
     prompt = f"""Escribe el pie de foto (caption) de Instagram para {formato}.
 NEGOCIO: {negocio}
 TEMA: {piece.get('tema', '')}
+{("GANCHO DEL VÍDEO (lo primero que se oye; NO lo repitas igual en la línea 1): " + gancho) if gancho else ""}
 LO QUE DICE LA PUBLICACIÓN: {contenido[:1500]}
-{("EL PRODUCTO (lo único que puedes decir de él): " + prod["texto"][:1200]) if prod else ""}
+{("EL PRODUCTO (lo único que puedes decir de él): " + prod["texto"][:1500]) if prod else ""}
+
+ESTRUCTURA (con saltos de línea)
+1. Línea 1 (40-90 caracteres): lo único que se ve antes de «más», así que tiene que hacer pulsar. Nombra el problema o el resultado con las palabras que alguien buscaría en Instagram (la maniobra, la parte del coche, el simulador si lo hay). Ejemplos de forma: "Si bloqueas al frenar, el fallo está en cómo sueltas el pedal" · "Subviraje en curvas lentas: casi siempre es la entrada". No empieces con "¿Sabías que", "Descubre", "En este vídeo" ni "Aprende".
+2. Línea en blanco y, en 2-4 líneas que empiecen por "→", el consejo resumido para que sirva aunque no vean la publicación: qué hacer y por qué, en frases cortas y concretas. Solo lo que dice la publicación.
+3. Línea en blanco y {cta_regla}
 
 REGLAS
-- Línea 1 (máximo 100 caracteres): engancha con el problema o el resultado, usando las palabras que alguien buscaría (por ejemplo "Si bloqueas al frenar, esto es lo que falla"). No empieces con "¿Sabías que", "Descubre" ni "En este vídeo".
-- Después, en 2-4 líneas cortas, el consejo resumido para que sirva aunque no vean la publicación: qué hacer y por qué. Puedes usar líneas que empiecen por "→". Solo cosas que dice la publicación; nada nuevo.
-- Última línea: {cta_regla}
-- Español de España, tuteo, sin voseo. Como mucho 1 emoji en todo el texto. Nada de cifras que no estén en la publicación, ni exageraciones ("duplica", "x2"), ni funciones de la app o el producto que NEGOCIO no explique.
-- "hashtags": de 3 a 5, en minúsculas y sin tildes, relevantes para este tema (uno general del sector y el resto concretos del tema). Nada de #viral, #reels, #linkenbio ni parecidos.{(" Elígelos SOLO de esta lista (si la publicación nombra un simulador, incluye el suyo): " + " ".join("#" + t for t in pool)) if pool else ""}
+- Español de España correcto, con signos de apertura (¿ ¡), tuteo y sin voseo. Como mucho 1 emoji en todo el texto.
+- Nada de cifras que no estén en la publicación, exageraciones ("duplica", "x2", "el truco definitivo") ni promesas.
+- "hashtags": de 3 a 5, en minúsculas y sin tildes, relevantes para este tema (uno general del sector y el resto concretos del tema). Nada de #viral, #reels, #linkenbio, #app ni parecidos.{(" Elígelos SOLO de esta lista (si la publicación nombra un simulador, incluye el suyo): " + " ".join("#" + t for t in pool)) if pool else ""}
 
-Responde SOLO con JSON: {{"caption":"…","hashtags":"#… #… #…"}}"""
-    for _ in range(2):
+Responde SOLO con JSON: {{"caption":"…","hashtags":"#… #… #…"{', "cita_producto":"la línea de EL PRODUCTO en que te basas, copiada"' if prod else ''}}}"""
+    for intento in range(3):
         try:
             j = writer_json(prompt, key, log)
         except Exception as e:  # noqa: BLE001
             log(f"    ⚠ Caption: {e}")
             return False
-        cap = de_voseo(str(j.get("caption") or "").strip())
+        cap = fix_puntuacion(de_voseo(str(j.get("caption") or "").strip()))
         cap = re.sub(r"[ \t]+\n", "\n", cap)
         cap = re.sub(r"\n{3,}", "\n\n", cap)
         bad = [n for n in re.findall(r"\d+(?:[.,]\d+)?", cap) if n not in contenido and n not in (saber or "")]
         first = cap.split("\n", 1)[0]
-        if 60 <= len(cap) <= 900 and len(first) <= 130 and not bad and (prod or not re.search(r"link en (la )?bio|sígueme para", cap, re.I)):
+        motivos = []
+        if bad:
+            motivos.append(f"cifras inventadas: {', '.join(bad[:3])}")
+        if not (60 <= len(cap) <= 900) or len(first) > 110:
+            motivos.append("la línea 1 es demasiado larga o el texto no tiene la longitud pedida")
+        if re.match(r"(¿)?(sabías que|descubre|en este vídeo|aprende)", first, re.I):
+            motivos.append("la línea 1 empieza con una fórmula prohibida")
+        if gancho and _overlap(first, gancho) > 0.8:
+            motivos.append("la línea 1 repite el gancho del vídeo")
+        if not prod and re.search(r"link en (la )?bio|sígueme para", cap, re.I):
+            motivos.append("llamada a la acción prohibida")
+        if prod and not _prod_line_ok(j.get("cita_producto"), prod):
+            motivos.append("la frase del producto no sale de una línea real de EL PRODUCTO")
+        if not motivos:
+            ok, fallos = review_caption(cap, contenido, prod, saber, key, log)
+            if not ok and fallos and intento < 2:
+                motivos.extend(fallos)
+        if not motivos or intento == 2 and not bad and not any("producto" in m for m in motivos) and 60 <= len(cap) <= 900:
             piece["caption"] = cap
             tags = _tags(j.get("hashtags"), marca.get("name") or (prod or {}).get("nombre") or (producto(user) or {}).get("nombre"), pool)
             if tags:
                 piece["hashtags"] = tags
-            log(f"    🏷 Caption: «{first[:70]}» · {piece.get('hashtags', '')}")
+            log(f"    🏷 Caption: «{first[:70]}» · {piece.get('hashtags', '')}" + (" (revisado)" if intento else ""))
             return True
-        prompt += "\n\nTu respuesta anterior no cumplía las reglas (" + (f"cifras inventadas: {', '.join(bad[:3])}" if bad else "longitud o llamada a la acción") + "). Corrígelo."
+        log(f"    ↻ Caption: {'; '.join(motivos)[:160]}")
+        prompt += "\n\nTu respuesta anterior tenía estos problemas: " + "; ".join(motivos) + ". Corrígelos sin cambiar lo que estaba bien."
     log("    ⚠ Caption: no cumplió las reglas; se mantiene el anterior")
     piece["hashtags"] = _tags(piece.get("hashtags"), marca.get("name") or (producto(user) or {}).get("nombre"), pool) or piece.get("hashtags", "")
     return False
