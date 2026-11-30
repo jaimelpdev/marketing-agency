@@ -115,7 +115,8 @@ def update(user, queue, api, log=print, now=None):
         rec = posts.setdefault(zid, {})
         hook = str(it.get("gancho") or "").strip()
         rec.update({"fecha": when.isoformat(), "tipo": it.get("tipo"), "tema": str(it.get("tema") or "")[:140],
-                    **({"gancho": hook[:160]} if hook else {}), **({"producto": True} if it.get("producto") else {})})
+                    **({"gancho": hook[:160]} if hook else {}), **({"producto": True} if it.get("producto") else {}),
+                    **({"media": it["media"][:1]} if it.get("media") else {})})
         rec["formula"] = formula(rec.get("gancho") or rec.get("tema"))
     hechas = 0
     for zid, rec in sorted(posts.items(), key=lambda kv: kv[1].get("fecha", ""), reverse=True):
@@ -201,3 +202,109 @@ def hooks_text(user):
         lines.append(f"  · ❌ «{str(r['gancho'])[:110]}» → {r['vistas']} vistas")
     lines.append("  Usa más los tipos de gancho que están por encima de la mediana y varía el resto; nunca copies un gancho entero.")
     return "\n".join(lines)
+
+
+# ---------------------------------------------------------------- horario de los reels (prueba A/B)
+HORAS_PRUEBA = ["14:00", "20:30"]
+ASIGNADAS = {}  # reels a los que ya se ha puesto hora en esta ejecución
+
+
+def _horas(user):
+    try:
+        aj = json.loads((_path(user).parent / "ajustes.json").read_text(encoding="utf-8"))
+        h = [x for x in aj.get("horas_prueba") or [] if re.match(r"^\d{1,2}:\d{2}$", str(x))]
+        return h or HORAS_PRUEBA
+    except Exception:  # noqa: BLE001
+        return HORAS_PRUEBA
+
+
+def _franja(dt, cands):
+    mins = dt.hour * 60 + dt.minute
+    best = min(cands, key=lambda c: abs(int(c.split(":")[0]) * 60 + int(c.split(":")[1]) - mins))
+    d = abs(int(best.split(":")[0]) * 60 + int(best.split(":")[1]) - mins)
+    return best if d <= 120 else None
+
+
+def por_hora(user, tz):
+    cands = _horas(user)
+    out = {c: [] for c in cands}
+    for r in load(user).get("posts", {}).values():
+        if r.get("tipo") == "reel" and _score(r):
+            c = _franja(datetime.fromisoformat(r["fecha"]).astimezone(tz), cands)
+            if c:
+                out[c].append(_score(r))
+    return out
+
+
+def hora_reel(user, tz, queue=(), now=None):
+    """A qué hora sale el próximo reel: primero se prueban las franjas por igual (3 reels medidos en cada una);
+    luego gana la de más visualizaciones (mediana), y 1 de cada 4 reels sigue probando la otra."""
+    cands = _horas(user)
+    now = now or datetime.now(tz)
+    medidos = por_hora(user, tz)
+    futuros = {c: ASIGNADAS.get((user.get("id"), c), 0) for c in cands}
+    for q in queue:
+        if q.get("tipo") == "reel" and q.get("publishAt") and q.get("status") in ("pending", "scheduled", "esperando_veo", "hueco"):
+            dt = datetime.fromisoformat(q["publishAt"]).astimezone(tz)
+            c = _franja(dt, cands) if dt > now else None
+            if c:
+                futuros[c] += 1
+    if min(len(v) for v in medidos.values()) < 3:
+        pick = min(cands, key=lambda c: (len(medidos[c]) + futuros[c], cands.index(c)))
+    else:
+        med = {c: sorted(v)[len(v) // 2] for c, v in medidos.items()}
+        ranked = sorted(cands, key=lambda c: -med[c])
+        total = sum(len(v) for v in medidos.values()) + sum(futuros.values())
+        pick = ranked[1] if total % 4 == 3 else ranked[0]
+    ASIGNADAS[(user.get("id"), pick)] = ASIGNADAS.get((user.get("id"), pick), 0) + 1
+    return pick
+
+
+def horas_text(user, tz):
+    m = por_hora(user, tz)
+    if sum(len(v) for v in m.values()) < 2:
+        return ""
+    parts = [f"{c} → {round(sum(v) / len(v))} vistas de media ({len(v)} reels)" for c, v in m.items() if v]
+    return "\n- HORA DE LOS REELS (prueba en curso): " + " · ".join(parts)
+
+
+# ---------------------------------------------------------------- reciclar el mejor reel como historia
+def reciclar(user, queue, tz, docs, now=None):
+    """Si un reel de hace 3-21 días va por encima de la mediana, lo vuelve a sacar como historia (como mucho uno
+    cada 3 días y en un día sin otra historia). Devuelve la pieza nueva de la cola o None."""
+    now = now or datetime.now(tz)
+    led = load(user)
+    posts = led.get("posts", {})
+    reels = [r for r in posts.values() if r.get("tipo") == "reel" and _score(r)]
+    if len(reels) < 3:
+        return None
+    ult = led.get("ultimo_reciclado")
+    if ult and now.date() < (datetime.fromisoformat(ult).date() + timedelta(days=3)):
+        return None
+    med = sorted(_score(r) for r in reels)[len(reels) // 2]
+    cands = []
+    for zid, r in posts.items():
+        if r.get("tipo") != "reel" or r.get("reciclado") or not r.get("media") or _score(r) < med:
+            continue
+        age = now - datetime.fromisoformat(r["fecha"])
+        if timedelta(days=3) <= age <= timedelta(days=21) and (Path(docs) / r["media"][0]).exists():
+            cands.append((zid, r))
+    if not cands:
+        return None
+    zid, r = max(cands, key=lambda x: _score(x[1]))
+    historias = {datetime.fromisoformat(q["publishAt"]).astimezone(tz).date() for q in queue
+                 if q.get("tipo") == "historia" and q.get("status") in ("pending", "scheduled", "esperando_veo", "hueco")}
+    for d in range(1, 4):
+        day = (now + timedelta(days=d)).date()
+        if day not in historias:
+            when = datetime(day.year, day.month, day.day, 19, 0, tzinfo=tz)
+            break
+    else:
+        return None
+    item = {"id": f"rc-{now.strftime('%Y%m%d')}-{zid[-6:]}", "date": now.date().isoformat(), "source": "reciclado",
+            "tipo": "historia", "tema": "De nuevo: " + str(r.get("tema") or ""), "publishAt": when.isoformat(),
+            "caption": "", "media": list(r["media"]), "status": "pending", "attempts": 0}
+    r["reciclado"] = when.isoformat()
+    led["ultimo_reciclado"] = now.isoformat()
+    _path(user).write_text(json.dumps(led, ensure_ascii=False, indent=1), encoding="utf-8")
+    return item

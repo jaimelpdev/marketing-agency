@@ -567,6 +567,15 @@ def plan_user(browser, user, key, force=False, redo=None):
     try:  # 📈 cuántas visualizaciones tuvo cada pieza publicada (para aprender qué ganchos funcionan)
         import rendimiento
         rendimiento.update(user, queue, api, lambda *a: log(*a))
+        rc = rendimiento.reciclar(user, queue, tz, DOCS) if user.get("social") else None
+        if rc:  # el mejor reel reciente, otra vez como historia
+            rc_id = zernio_schedule(user, rc, {"tema": rc["tema"]}, tz)
+            if rc_id:
+                rc.update({"status": "scheduled", "zernioPostId": rc_id})
+                queue.append(rc)
+                queue.sort(key=lambda q: q["publishAt"])
+                save_json(queue_path, queue)
+                log(f"  ♻ Reel con buenas visualizaciones de nuevo como historia el {rc['publishAt'][:16]}: «{rc['tema']}»")
     except Exception as e:  # noqa: BLE001
         log("  ⚠ No se pudo medir el rendimiento:", str(e)[:150])
     if expire_veo(user, queue, udir, tz):
@@ -869,7 +878,14 @@ def plan_user(browser, user, key, force=False, redo=None):
             caption = brain.de_voseo((p.get("caption", "") + "\n\n" + p.get("hashtags", "")).strip()) if p["tipo"] != "historia" else ""
             if caption and info["video"] and credit:
                 caption += "\n\n" + credit
-            when = publish_time(today, p.get("dia", 0), p.get("hora"), tz, i)
+            hora_p = p.get("hora")
+            if p.get("tipo") == "reel" and not redo:
+                try:  # prueba de horario: se alternan dos franjas y luego gana la que más visualizaciones da
+                    import rendimiento
+                    hora_p = rendimiento.hora_reel(user, tz, queue)
+                except Exception as e:  # noqa: BLE001
+                    log("    ⚠ Horario de prueba no disponible:", str(e)[:100])
+            when = publish_time(today, p.get("dia", 0), hora_p, tz, i)
             if when < now + timedelta(minutes=15):  # la hora de hoy ya pasó: se publica en un rato
                 when = now + timedelta(minutes=15 + 20 * i)
             if redo:
@@ -904,7 +920,14 @@ def plan_user(browser, user, key, force=False, redo=None):
                 **({"producto": True} if p.get("producto") else {}), **({"gancho": str(p.get("gancho"))[:140]} if p.get("gancho") else {}),
             })
         for h in huecos:  # el hueco: tipo y hora; el vídeo lo pone luego la bolsa (el mejor que esté listo)
-            when = publish_time(today, h["dia"], h["hora"], tz, h["idx"])
+            hora_h = h["hora"]
+            if h["tipo"] == "reel":
+                try:
+                    import rendimiento
+                    hora_h = rendimiento.hora_reel(user, tz, queue)
+                except Exception:  # noqa: BLE001
+                    pass
+            when = publish_time(today, h["dia"], hora_h, tz, h["idx"])
             floor = publish_floor(user, tz)
             if floor and when < floor:
                 log(f"    ⏸ Hueco de {h['tipo']} del {when.strftime('%d/%m %H:%M')} descartado (no publicar antes de {floor.strftime('%d/%m %H:%M')})")

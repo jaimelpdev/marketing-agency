@@ -389,7 +389,9 @@ MEMORIA Y ESTRATEGIA DE MARCA (decidida por el director de estrategia; síguela)
 def _hooks(user):
     try:
         import rendimiento
-        return rendimiento.hooks_text(user)
+        from zoneinfo import ZoneInfo
+        tz = ZoneInfo(((user.get("config") or {}).get("plan") or {}).get("zona_horaria", "Europe/Madrid"))
+        return rendimiento.hooks_text(user) + rendimiento.horas_text(user, tz)
     except Exception:  # noqa: BLE001
         return ""
 
