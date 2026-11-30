@@ -399,5 +399,29 @@
     "media": [],
     "status": "hueco",
     "attempts": 0
+  },
+  {
+    "id": "2026-12-04-auto-reel",
+    "date": "2026-12-01",
+    "source": "auto",
+    "tipo": "reel",
+    "tema": "",
+    "publishAt": "2026-12-04T14:00:00+01:00",
+    "caption": "",
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
+  },
+  {
+    "id": "2026-12-03-auto-historia",
+    "date": "2026-12-01",
+    "source": "auto",
+    "tipo": "historia",
+    "tema": "",
+    "publishAt": "2026-12-03T09:00:00+01:00",
+    "caption": "",
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
   }
 ]
