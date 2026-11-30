@@ -100,15 +100,30 @@ def _ledger(uid):
     return p, daily.load_json(p, {"usados": []})
 
 
-def build(user, frases, tema, td, key, log=print):
-    """Descarga y recorta un clip por frase. Devuelve [{"clip": ruta, "t": frase}] o lanza error."""
+def build(user, frases, tema, td, key, log=print, origen=None):
+    """Un plano por frase: primero de la galería de Veo de la agencia (los más recientes, mejores y menos usados) y,
+    si ninguno encaja, de Pexels. Devuelve [{"clip": ruta, "t": frase}] o lanza error."""
     uid = str(user.get("id", ""))
     lp, led = _ledger(uid)
     hist = list(led.get("usados", []))
     usados = set(hist)
-    qs = queries(frases, tema, key, log)
-    segs = []
-    for k, (f, q) in enumerate(zip(frases, qs)):
+    try:
+        import galeria
+        gal = galeria.elegir(user, frases, key, log, origen_evitar=origen)
+    except Exception as e:  # noqa: BLE001
+        log(f"    ⚠ Galería no disponible: {str(e)[:100]}")
+        galeria, gal = None, [None] * len(frases)
+    falta = [f for f, g in zip(frases, gal) if not g]
+    qs_falta = iter(queries(falta, tema, key, log) if falta else [])
+    segs, de_gal = [], []
+    for k, f in enumerate(frases):
+        if gal[k]:
+            out = galeria.cortar(gal[k], Path(td) / f"s{k}.mp4", td)
+            segs.append({"clip": out, "t": f})
+            de_gal.append(gal[k])
+            log(f"    🗂 {k + 1}/{len(frases)} galería → {gal[k]['desc'][:60]}")
+            continue
+        q = next(qs_falta)
         v = None
         for qq in (q, " ".join(q.split()[:2]), "sim racing", "race car"):
             try:
@@ -139,6 +154,8 @@ def build(user, frases, tema, td, key, log=print):
         log(f"    🎞 {k + 1}/{len(frases)} «{q}» → {_slug(v)[:50] or v.get('id')}")
     led["usados"] = hist[-400:]
     lp.write_text(json.dumps(led), encoding="utf-8")
+    if de_gal:
+        galeria.marcar_usos(uid, de_gal)
     return segs
 
 
