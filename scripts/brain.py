@@ -514,6 +514,44 @@ def knowledge_topics(user):
     return out
 
 
+def best_hook(piece, user, key, log=print, saber=""):
+    """El gancho decide si alguien se queda a ver el vídeo: se escriben varios con fórmulas distintas, se juzgan
+    como lo haría un espectador del sector y se pone el mejor como primera frase (si mejora al actual)."""
+    beats = piece.get("beats") or []
+    if len(beats) < 3:
+        return False
+    try:
+        mem = json.loads((Path(__file__).resolve().parent.parent / "content" / "users" / str(user.get("id", "")) / "memoria.json").read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        mem = {}
+    guion = " ".join(str(b.get("t", "")) for b in beats)
+    prompt = f"""Este es el guion de un {'reel' if piece.get('tipo') != 'historia' else 'vídeo de historia'} de Instagram:
+«{guion[:1500]}»
+Primera frase actual (el gancho): «{beats[0].get('t', '')}»
+{best_examples(mem)}
+
+1) Escribe 6 ganchos ALTERNATIVOS para la primera frase, cada uno con una fórmula distinta: error común ("Si haces X, pierdes…"), pregunta directa, resultado concreto, mito que se rompe, "nadie te cuenta…", y uno que nombre el simulador si el consejo vale tal cual en él.
+2) Reglas para todos: de 6 a 13 palabras, español de España, tuteo, sin cifras inventadas, sin saludar, sin "¿Sabías que", y que enlace de forma natural con la SEGUNDA frase del guion: «{beats[1].get('t', '')}».
+3) Juzga los 6 y el actual como lo haría alguien del sector deslizando el dedo: ¿se queda a mirar? Elige el mejor (puede ser el actual).
+
+Responde SOLO con JSON: {{"ganchos":["…"],"mejor":"el texto exacto del mejor","es_el_actual":true|false,"por_que":"breve"}}"""
+    try:
+        j = writer_json(prompt, key, log)
+    except Exception as e:  # noqa: BLE001
+        log(f"    ⚠ Ganchos: {e}")
+        return False
+    best = de_voseo(str(j.get("mejor") or "").strip().strip('"«»'))
+    n = len(best.split())
+    nums = [x for x in re.findall(r"\d+(?:[.,]\d+)?", best) if x not in guion and x not in (saber or "")]
+    if j.get("es_el_actual") or not (5 <= n <= 14) or nums or best.lower() == str(beats[0].get("t", "")).lower():
+        log("    🪝 Gancho: se queda el actual")
+        return False
+    log(f"    🪝 Gancho nuevo: «{best}» (antes: «{beats[0].get('t', '')}») — {str(j.get('por_que', ''))[:80]}")
+    beats[0]["t"] = best
+    piece["gancho"] = best
+    return True
+
+
 def review_script(piece, negocio, key, log=print, saber=""):
     """Revisor experto: corrige o quita lo que sea falso, dudoso o inventado antes de grabar la voz."""
     fr = [b["t"] for b in piece.get("beats") or []]
@@ -648,6 +686,7 @@ Responde SOLO con JSON: {{"entrada":"la entrada del conocimiento que explicas (o
             if j.get("entrada"):
                 log(f"    📚 Basado en: {str(j['entrada'])[:90]}")
                 USED.setdefault(user.get("id"), []).append(str(j["entrada"]).split(":")[0][:60])
+            best_hook(piece, user, key, log, saber)
             review_script(piece, negocio, key, log, saber)
             return True
         extra = f"\n\nTu respuesta anterior tenía {len(fr)} frases y {words} palabras: NO cumple. Escribe entre {nmin} y {nmax} frases y al menos {wmin} palabras."
