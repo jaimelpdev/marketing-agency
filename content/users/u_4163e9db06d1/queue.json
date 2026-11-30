@@ -288,48 +288,16 @@
     "fijo": true
   },
   {
-    "id": "2026-11-30-01-reel",
+    "id": "2026-11-30-02-reel",
     "date": "2026-11-30",
     "source": "auto",
     "tipo": "reel",
     "tema": "",
-    "publishAt": "2026-11-30T19:30:00+01:00",
+    "publishAt": "2026-12-02T14:00:00+01:00",
     "caption": "",
     "media": [],
     "status": "hueco",
     "attempts": 0
-  },
-  {
-    "id": "2026-11-30-02-historia",
-    "date": "2026-11-30",
-    "source": "auto",
-    "tipo": "historia",
-    "tema": "",
-    "publishAt": "2026-12-01T09:00:00+01:00",
-    "caption": "",
-    "media": [],
-    "status": "hueco",
-    "attempts": 0
-  },
-  {
-    "id": "2026-11-28-r005308-carrusel",
-    "date": "2026-11-28",
-    "source": "redo",
-    "tipo": "carrusel",
-    "tema": "Setup avanzado de presión de neumáticos para lluvia",
-    "publishAt": "2026-12-01T13:00:00+01:00",
-    "caption": "Llueve en la pista y pierdes el control del coche virtual 🌧️\n\n→ Cada neumático tiene una ventana de presiones en caliente para dar el mejor agarre en mojado.\n→ Mide siempre tras dar vueltas completas, nunca en frío en el garaje.\n→ Modifica un solo parámetro del setup y comprueba si mejora el agarre.\n\n¿Sueles bajar la presión de los neumáticos cuando llueve?\n\n#simracing #simracingsetup #setup #consejossimracing #lapriq",
-    "media": [
-      "media/u_4163e9db06d1/2026-11-28/2026-11-28-r005308-carrusel/01.jpg",
-      "media/u_4163e9db06d1/2026-11-28/2026-11-28-r005308-carrusel/02.jpg",
-      "media/u_4163e9db06d1/2026-11-28/2026-11-28-r005308-carrusel/03.jpg",
-      "media/u_4163e9db06d1/2026-11-28/2026-11-28-r005308-carrusel/04.jpg",
-      "media/u_4163e9db06d1/2026-11-28/2026-11-28-r005308-carrusel/05.jpg",
-      "media/u_4163e9db06d1/2026-11-28/2026-11-28-r005308-carrusel/06.jpg"
-    ],
-    "status": "scheduled",
-    "attempts": 0,
-    "zernioPostId": "6b0a1a3e0c21d5e5d6f136d8"
   },
   {
     "id": "2026-11-30-03-reel",
@@ -337,31 +305,7 @@
     "source": "auto",
     "tipo": "reel",
     "tema": "",
-    "publishAt": "2026-12-02T19:45:00+01:00",
-    "caption": "",
-    "media": [],
-    "status": "hueco",
-    "attempts": 0
-  },
-  {
-    "id": "2026-11-30-04-reel",
-    "date": "2026-11-30",
-    "source": "auto",
-    "tipo": "reel",
-    "tema": "",
-    "publishAt": "2026-12-03T19:30:00+01:00",
-    "caption": "",
-    "media": [],
-    "status": "hueco",
-    "attempts": 0
-  },
-  {
-    "id": "2026-11-30-05-historia",
-    "date": "2026-11-30",
-    "source": "auto",
-    "tipo": "historia",
-    "tema": "",
-    "publishAt": "2026-12-04T09:30:00+01:00",
+    "publishAt": "2026-12-03T14:00:00+01:00",
     "caption": "",
     "media": [],
     "status": "hueco",
@@ -372,9 +316,9 @@
     "date": "2026-11-30",
     "source": "auto",
     "tipo": "carrusel",
-    "tema": "Guía paso a paso para configurar la presión de neumáticos",
-    "publishAt": "2026-12-05T13:00:00+01:00",
-    "caption": "¿Tus neumáticos pierden agarre y no sabes por qué?\n\n→ Revisa siempre la presión en caliente tras completar varias vueltas.\n→ Busca la ventana de rendimiento exacta de tu coche para evitar perder contacto con el asfalto.\n→ Ajusta poco a poco modificando un solo parámetro por tanda.\n\nGuarda esta guía para tu próxima sesión en pista 🏁\n\n#simracing #simracingsetup #setup #consejossimracing #lapriq",
+    "tema": "Setup lluvia vs seco – qué cambia",
+    "publishAt": "2026-12-04T13:30:00+01:00",
+    "caption": "Pasar de seco a mojado en el simulador arruina tus tiempos si no tocas esto\n\n→ Presión de neumáticos: busca la ventana en caliente adecuada para cada estado de la pista.\n→ Reparto de frenada: más delante da estabilidad y atrás ayuda a girar.\n→ Cambios: modifica un solo parámetro cada vez y pruébalo varias vueltas.\n→ Ayudas: mantén activo el control de tracción y el ABS para aprender sin frustraciones 🏎️\n\n¿Tú prefieres correr con pista seca o bajo la lluvia?\n\n#simracing #simracingsetup #setup #simracingespana #lapriq",
     "media": [
       "media/u_4163e9db06d1/2026-11-30/2026-11-30-01-carrusel/01.jpg",
       "media/u_4163e9db06d1/2026-11-30/2026-11-30-01-carrusel/02.jpg",
@@ -385,23 +329,19 @@
     ],
     "status": "scheduled",
     "attempts": 0,
-    "gancho": "El error con las presiones que te hace perder agarre",
-    "zernioPostId": "6b0d98ad6425fbde735d4c7f"
+    "gancho": "Lluvia vs seco: 5 ajustes que marcan la diferencia",
+    "zernioPostId": "6b0db2d5467180a445c50667"
   },
   {
-    "id": "2026-11-30-02-post",
+    "id": "2026-11-30-05-reel",
     "date": "2026-11-30",
     "source": "auto",
-    "tipo": "post",
-    "tema": "Checklist para la primera curva bajo lluvia",
-    "publishAt": "2026-12-06T19:15:00+01:00",
-    "caption": "Si bloqueas las ruedas al frenar con lluvia, esto es lo que estás haciendo mal.\n\n→ Haz el pico de frenada con el coche completamente recto.\n→ Aplica mucha presión desde el primer momento.\n\nRecuerda que con agua hay menos agarre y necesitas adaptar tu técnica. 🌧️\nGuárdalo para revisarlo antes de tu proxima sesion en mojado.\n\n#simracing #frenada #simracingespana #consejossimracing #lapriq",
-    "media": [
-      "media/u_4163e9db06d1/2026-11-30/2026-11-30-02-post/01.jpg"
-    ],
-    "status": "scheduled",
-    "attempts": 0,
-    "gancho": "El último consejo te salva en lluvia",
-    "zernioPostId": "6b0d98b06425fbde735d4c9a"
+    "tipo": "reel",
+    "tema": "",
+    "publishAt": "2026-12-06T14:00:00+01:00",
+    "caption": "",
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
   }
 ]

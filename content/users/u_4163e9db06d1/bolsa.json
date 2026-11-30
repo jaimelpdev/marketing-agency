@@ -413,7 +413,13 @@
       "ritmo": "+16%",
       "musica": "hiphop",
       "hashtags": "#simracing #tiprapido #firstcorner #racingtips #drivingskills"
-    }
+    },
+    "intentos": {
+      "3": 1
+    },
+    "rehacer": [
+      3
+    ]
   },
   {
     "id": "b-2026-11-25-03-historia",
@@ -488,7 +494,13 @@
       "ritmo": "+8%",
       "musica": "energetica",
       "hashtags": ""
-    }
+    },
+    "intentos": {
+      "2": 1
+    },
+    "rehacer": [
+      2
+    ]
   },
   {
     "id": "b-2026-11-27-02-reel",
@@ -598,6 +610,145 @@
       "captura": {
         "t": "La app de LAPRIQ analiza tu telemetría y te ayuda a mejorar. Descárgala gratis desde el enlace de la bio.",
         "url": "https://lapriq.pages.dev/assets/img/telemetria.jpg"
+      }
+    }
+  },
+  {
+    "id": "b-2026-11-30-01-reel",
+    "tipo": "reel",
+    "tema": "Trail braking en la primera curva en Assetto Corsa Competizione",
+    "gancho": "En Assetto Corsa, frenar demasiado pronto arruina tu salida de curva.",
+    "caption": "Subviraje en la primera curva de Assetto Corsa: el fallo al soltar el freno\n\n→ Frena fuerte en recta y ve soltando el pedal despacio al girar.\n→ Mantén algo de freno en la entrada para que el coche no pierda carga delante.\n→ Aplica esta frenada progresiva y nota cómo entra solo en la curva.\n\n¿Tú frenas en recto o ya girando?\n\n#assettocorsacompetizione #acc #trailbraking #simracing #lapriq",
+    "nota": 8.0,
+    "created": "2026-11-30",
+    "status": "pendiente",
+    "dir": 2,
+    "veo": {
+      "clips": [
+        {
+          "t": "En Assetto Corsa, soltar el freno de golpe arruina tu curva. El problema es que el coche pierde carga en el eje delantero.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, sharply releasing the brake pedal abruptly. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no real road. Shot 2 (4-8 s): medium shot of the man looking frustrated at the monitor, hands gripping the steering wheel. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no real road. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        },
+        {
+          "t": "Al girar sin freno, el morro se va recto por falta de agarre. Frena fuerte en recta y ve soltando el pedal despacio al girar.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, foot completely off the brake while turning. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no real road. Shot 2 (4-8 s): side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, pressing the brake firmly and easing off smoothly. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no real road. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no real road. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, slidi",
+          "dur": 8
+        },
+        {
+          "t": "Mantener algo de freno en la entrada ayuda a que el coche gire. Aplica esta frenada progresiva y nota cómo entra solo en la curva.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): top-down view, side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, maintaining slight pressure on the brake pedal. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no real road. Shot 2 (4-8 s): wide close-up, side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, applying progressive braking smoothly. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no real road. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no real road. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: n",
+          "dur": 8
+        }
+      ],
+      "voz": "es-ES-AlvaroNeural",
+      "ritmo": "+16%",
+      "musica": "energetica",
+      "hashtags": "#assettocorsacompetizione #acc #trailbraking #simracing #lapriq"
+    }
+  },
+  {
+    "id": "b-2026-11-30-02-reel",
+    "tipo": "reel",
+    "tema": "Telemetría en tiempo real",
+    "gancho": "Si frenas siempre en el mismo sitio, estás regalando décimas por vuelta.",
+    "caption": "Punto de frenada en simracing: clava el sitio exacto.\n\n→ Compara tu vuelta con una referencia para ver dónde pierdes velocidad.\n→ El análisis de telemetría desglosa tu frenada curva a curva.\n→ Identifica el punto exacto donde frenas tarde o aceleras mal.\n\nLAPRIQ lee tu telemetría en tiempo real como un ingeniero mientras conduces.\nDescárgala gratis desde el enlace de la bio.\n\n#simracing #telemetria #frenada #simracingespana #lapriq",
+    "nota": 9.0,
+    "created": "2026-11-30",
+    "status": "pendiente",
+    "dir": 2,
+    "veo": {
+      "clips": [
+        {
+          "t": "Si frenas siempre igual en cada curva, estás regalando décimas. Compara tu vuelta con una referencia para ver dónde pierdes velocidad.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers abruptly releasing the brake pedal. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no readable text, no blur. Shot 2 (4-8 s): medium shot of the driver of the 30-year-old male facing forward with a focused expression, looking intently at the monitor. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no readable text, no blur. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        },
+        {
+          "t": "El análisis de telemetría desglosa tu frenada curva a curva. Identifica el punto exacto donde frenas tarde o aceleras mal.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): over-the-shoulder view of the big monitor showing colourful telemetry graphs, no readable text, sharp curves on display. Shot 2 (4-8 s): side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers pressing the brake pedal too late. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no readable text, no blur. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no readable text, no blur. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        }
+      ],
+      "voz": "es-ES-AlvaroNeural",
+      "ritmo": "+16%",
+      "musica": "hiphop",
+      "hashtags": "#simracing #telemetria #frenada #simracingespana #lapriq",
+      "captura": {
+        "t": "LAPRIQ lee tu telemetría en tiempo real como un ingeniero. Descárgala gratis desde el enlace de la bio.",
+        "url": "https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/curvas.jpg"
+      }
+    }
+  },
+  {
+    "id": "b-2026-11-30-03-reel",
+    "tipo": "reel",
+    "tema": "Puntos de referencia en curvas",
+    "gancho": "Si frenas siempre en el mismo sitio en ACC, pierdes décimas",
+    "caption": "Puntos de referencia en ACC: deja de frenar siempre en el mismo sitio\n\n→ Fija tu vista en un cartel o marca clara en el asfalto para empezar a frenar con decisión.\n→ Busca otra referencia distinta para el momento exacto de girar el volante.\n→ Mueve la frenada metro a metro y vuelta a vuelta para ganar velocidad en la salida.\n\n¿Tú usas referencias visuales o frenas por instinto en la pista?\n\n#assettocorsacompetizione #acc #trazada #frenada #lapriq",
+    "nota": 8.0,
+    "created": "2026-11-30",
+    "status": "pendiente",
+    "dir": 2,
+    "veo": {
+      "clips": [
+        {
+          "t": "Si frenas siempre en el mismo sitio en ACC pierdes décimas y se arregla eligiendo bien tus puntos de referencia en la pista",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, pressing the brake pedal too abruptly in a bright home gaming room. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no text on screens. Shot 2 (4-8 s): medium shot of the man facing forward with a focused and analytical expression, sitting in front of a big monitor showing a racing track. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no dashboard, no text on screens. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        },
+        {
+          "t": "fija tu vista en un cartel o una marca clara en el asfalto usa esa misma señal fija para empezar a pisar el freno con decisión",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): over-the-shoulder view of the person looking closely at a clear braking marker sign on the virtual track displayed on the large monitor. Shot 2 (4-8 s): side view, side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, pressing the brake pedal smoothly and with steady force. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no text on screens. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no dashboard, no text on screens. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        },
+        {
+          "t": "busca otra referencia distinta para el momento exacto de girar el volante",
+          "prompt": "close-up of the driver's hands on a sim racing steering wheel with buttons, mounted on an aluminium rig, turning the wheel precisely at the turning point. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no text on screens. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no dashboard, no text on screens. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 6
+        },
+        {
+          "t": "mueve la frenada metro a metro vuelta a vuelta con constancia siente cómo el coche entra limpio y gana velocidad en la salida",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): low angle, side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, making small adjustments on the brake pedal. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no text on screens. Shot 2 (4-8 s): extreme close-up of the sim racing steering wheel and glowing digital dash showing green telemetry curves, clean exit from the corner. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no text on screens. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no dashboard, no text on screens. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward alon",
+          "dur": 8
+        }
+      ],
+      "voz": "es-ES-AlvaroNeural",
+      "ritmo": "+16%",
+      "musica": "energetica",
+      "hashtags": "#assettocorsacompetizione #acc #trazada #frenada #lapriq"
+    }
+  },
+  {
+    "id": "b-2026-11-30-04-reel",
+    "tipo": "reel",
+    "tema": "Telemetría para mejorar la primera curva",
+    "gancho": "En Assetto Corsa, si abusas del freno al entrar, pierdes toda la velocidad.",
+    "caption": "¿Perdón velocidad al frenar en Assetto Corsa?\n\n→ Aplica toda la presión al principio de la frenada en línea recta.\n→ Evita empezar frenando suave y aumentar tarde el toque.\n\nLAPRIQ analiza los datos de cada curva comparándolos con tu vuelta de referencia.\nDescárgala gratis desde el enlace de la bio.\n\n#simracing #assettocorsa #telemetria #frenada #lapriq",
+    "nota": 9.0,
+    "created": "2026-11-30",
+    "status": "pendiente",
+    "dir": 2,
+    "veo": {
+      "clips": [
+        {
+          "t": "En Assetto Corsa, si abusas del freno al entrar, pierdes toda la velocidad. El gráfico del pedal de freno revela por qué pierdes velocidad al entrar.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, pressing the brake pedal too hard and fast. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no readable text. Shot 2 (4-8 s): side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, tapping the brake pedal unevenly. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no readable text. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        },
+        {
+          "t": "La frenada en línea recta exige aplicar toda la presión al principio. Muchos pilotos empiezan frenando suave y aumentan tarde el toque.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, applying smooth and firm pressure on the brake pedal. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no readable text. Shot 2 (4-8 s): side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, hesitating slightly before pressing the brake pedal. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no readable text. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        }
+      ],
+      "voz": "es-ES-AlvaroNeural",
+      "ritmo": "+16%",
+      "musica": "divertida",
+      "hashtags": "#simracing #assettocorsa #telemetria #frenada #lapriq",
+      "captura": {
+        "t": "LAPRIQ analiza los datos de cada curva comparándolos con tu vuelta de referencia. Descárgala gratis desde el enlace de la bio.",
+        "url": "https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/curvas.jpg"
       }
     }
   }

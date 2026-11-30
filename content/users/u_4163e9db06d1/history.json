@@ -1,48 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-03",
-      "tipo": "reel",
-      "src": "red",
-      "tema": "[IG · ❤️67] Una relación final más corta no siempre es más rápida. Compara estas dos en Mugello y guarda el método para tu próxima sesión."
-    },
-    {
-      "date": "2026-11-05",
-      "tipo": "reel",
-      "src": "red",
-      "tema": "[IG · ❤️61] Si el rival ya apunta al interior, defender tarde en Monza suele acabar en contacto. Aprende cuándo cubrir y cómo frenar con margen."
-    },
-    {
-      "date": "2026-11-08",
-      "tipo": "reel",
-      "src": "red",
-      "tema": "[IG · ❤️8] En iRacing, una referencia fija evita que frenes tarde o demasiado pronto. Prueba este método en tu próxima sesión y guarda el dato."
-    },
-    {
-      "date": "2026-11-10",
-      "tipo": "reel",
-      "src": "red",
-      "tema": "[IG · ❤️55] En iRacing, una caída bien ajustada puede mejorar el apoyo en curva, pero el exceso castiga el neumático. Compara dos valores y mide tras ci"
-    },
-    {
-      "date": "2026-11-11",
-      "tipo": "carrusel",
-      "src": "red",
-      "tema": "[IG · ❤️4] ¿Te cuesta ganar esos décimos? 🕒 Aquí tienes 4 ajustes críticos que pueden salvarte tiempo. Ponlos a prueba y cuéntanos tu mejora. 👉 Descubr"
-    },
-    {
-      "date": "2026-11-12",
-      "tipo": "reel",
-      "src": "red",
-      "tema": "[IG · ❤️4] ¿Sabes cómo el freno motor puede recortar décimas? Te explico el truco que usan los pilotos top. ¿Lo aplicarías en tu próxima sesión? 👉 Desc"
-    },
-    {
-      "date": "2026-11-12",
-      "tipo": "reel",
-      "src": "red",
-      "tema": "[IG · ❤️75] En iRacing, un prototipo más rápido no te obliga a abandonar tu trazada. Practica esta regla durante cinco vueltas y conserva el control en "
-    },
-    {
       "date": "2026-11-13",
       "tipo": "reel",
       "src": "red",
@@ -1168,7 +1126,7 @@
       "date": "2026-11-29",
       "tipo": "post",
       "src": "red",
-      "tema": "[IG · ❤️2] ¿Por qué pierdes tiempo en las rectas? ⏱️ → Reduce la velocidad en la entrada de la curva. → Acelera antes para salir con más tracción. Guar"
+      "tema": "[IG · ❤️3] ¿Por qué pierdes tiempo en las rectas? ⏱️ → Reduce la velocidad en la entrada de la curva. → Acelera antes para salir con más tracción. Guar"
     },
     {
       "date": "2026-11-30",
@@ -1205,9 +1163,20 @@
     },
     {
       "date": "2026-11-30",
+      "tema": "Trail braking en la primera curva (ACC)",
+      "formato": "lista rápida",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1777,
+      "look": 112,
+      "serie": "Tip rápido del día",
+      "objetivo": "alcance"
+    },
+    {
+      "date": "2026-11-30",
       "tipo": "carrusel",
       "src": "red",
-      "tema": "[IG · ❤️1] ¿Perdiendo tiempo en pista? Evita estos fallos de setup. → Frenar antes de la recta corta la tracción. → Demasiada presión en los neumáticos"
+      "tema": "[IG · ❤️2] ¿Perdiendo tiempo en pista? Evita estos fallos de setup. → Frenar antes de la recta corta la tracción. → Demasiada presión en los neumáticos"
     },
     {
       "date": "2026-12-01",
@@ -1219,17 +1188,6 @@
       "look": 77,
       "serie": "",
       "objetivo": ""
-    },
-    {
-      "date": "2026-11-30",
-      "tema": "Trail braking en la primera curva (ACC)",
-      "formato": "lista rápida",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 1777,
-      "look": 112,
-      "serie": "Tip rápido del día",
-      "objetivo": "alcance"
     },
     {
       "date": "2026-12-01",
@@ -1296,6 +1254,61 @@
       "look": 163,
       "serie": "",
       "objetivo": "comunidad"
+    },
+    {
+      "date": "2026-11-30",
+      "tema": "Trail braking en la primera curva (ACC)",
+      "formato": "lista",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 472,
+      "look": 15,
+      "serie": "Tip rápido del día",
+      "objetivo": "alcance"
+    },
+    {
+      "date": "2026-12-02",
+      "tema": "Detrás de la app: telemetría en tiempo real",
+      "formato": "mini tutorial",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1743,
+      "look": 125,
+      "serie": "Detrás de la app",
+      "objetivo": "confianza"
+    },
+    {
+      "date": "2026-12-03",
+      "tema": "Puntos de referencia en curvas rápidas (ACC)",
+      "formato": "lista",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 710,
+      "look": 235,
+      "serie": "Tip rápido del día",
+      "objetivo": "alcance"
+    },
+    {
+      "date": "2026-12-04",
+      "tema": "Setup lluvia vs seco – qué cambia",
+      "formato": "comparativa",
+      "tipo": "carrusel",
+      "layout": "cine",
+      "plantilla": 1119,
+      "look": 89,
+      "serie": "",
+      "objetivo": ""
+    },
+    {
+      "date": "2026-12-06",
+      "tema": "Telemetría en tiempo real – cómo usarla para mejorar la primera curva",
+      "formato": "mini tutorial",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 948,
+      "look": 199,
+      "serie": "",
+      "objetivo": "conversion"
     }
   ]
 }
