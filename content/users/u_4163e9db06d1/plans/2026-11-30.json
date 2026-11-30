@@ -1,0 +1,790 @@
+{
+  "date": "2026-11-30",
+  "estrategia": "Publicamos lunes, miércoles y jueves reels para alcance, martes y viernes historias para interacción, sábado carrusel para conversión y domingo post para comunidad; descansamos los días sin feed para no saturar.",
+  "piezas": [
+    {
+      "id": "pmx3e8tzc_5",
+      "dia": 5,
+      "hora": "13:00",
+      "tipo": "carrusel",
+      "objetivo": "conversion",
+      "razon": "Cumplir promesa de carrusel setup Spa con enlaces a la app",
+      "tema": "Guía paso a paso para configurar la presión de neumáticos",
+      "formato": "guía paso a paso",
+      "gancho": "El error con las presiones que te hace perder agarre",
+      "visual": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, frustration expression of the man looking at the screen; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no text, no dashboard",
+      "escenas": [
+        {
+          "titulo": "Revisa siempre en caliente",
+          "texto": "La presión óptima del neumático se mide en caliente, tras completar varias vueltas en pista.",
+          "emoji": "",
+          "visual": "medium shot of the man facing front in his simulator rig, looking concerned and checking tire temperature data on a secondary tablet with colorful charts; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no text, no dashboard",
+          "visuales": [
+            "tires",
+            "screen"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "checklist",
+            "items": [
+              "tipo",
+              "presión",
+              "temperatura"
+            ]
+          }
+        },
+        {
+          "titulo": "Ventana de rendimiento",
+          "texto": "Cada coche y simulador exige una ventana de presiones concreta donde el agarre es máximo.",
+          "emoji": "",
+          "visual": "side view, over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, showing optimal racing line graphs. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no text, no dashboard",
+          "visuales": [
+            "knob",
+            "pressure"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "velocimetro",
+            "valor": 30,
+            "etiqueta": "psi"
+          }
+        },
+        {
+          "titulo": "Fuera de rango",
+          "texto": "Si la presión sube o baja de esa ventana, el neumático pierde contacto eficaz con el asfalto.",
+          "emoji": "",
+          "visual": "close-up of hands turning the steering wheel sharply while driving in the simulator, showing a tense grip outside the ideal racing line. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no text, no dashboard",
+          "visuales": [
+            "suspension",
+            "ui"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "comparacion",
+            "mal": "suave",
+            "bien": "rígida"
+          }
+        },
+        {
+          "titulo": "Ajusta poco a poco",
+          "texto": "Modifica un solo parámetro cada vez en tu setup y compruébalo en tandas de varias vueltas.",
+          "emoji": "",
+          "visual": "close-up of hands making precise small adjustments on the steering wheel button box, carefully tuning the car setup step by step. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no text, no dashboard",
+          "visuales": [
+            "slider",
+            "brake"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "checklist",
+            "items": [
+              "60%",
+              "40%"
+            ]
+          }
+        }
+      ],
+      "cta": "Descarga la app y usa este setup ahora",
+      "sticker": null,
+      "fondo": "ia",
+      "estilo": "racing",
+      "caption": "¿Tus neumáticos pierden agarre y no sabes por qué?\n\n→ Revisa siempre la presión en caliente tras completar varias vueltas.\n→ Busca la ventana de rendimiento exacta de tu coche para evitar perder contacto con el asfalto.\n→ Ajusta poco a poco modificando un solo parámetro por tanda.\n\nGuarda esta guía para tu próxima sesión en pista 🏁",
+      "hashtags": "#simracing #simracingsetup #setup #consejossimracing #lapriq",
+      "audio": "voz_y_musica",
+      "voz": "hombre",
+      "ritmo_voz": "normal",
+      "musica": "energetica",
+      "guion": [],
+      "beats": [],
+      "estilo_visual": "cinematic 35mm photo, bright natural light, vivid colors",
+      "visual_cierre": "close‑up of racing wheel with Spa track background",
+      "cierre_bio": "Más setups en el enlace de mi bio",
+      "foto": "",
+      "anim": "fade",
+      "serie": "",
+      "episodio": 0,
+      "look": 53,
+      "plantilla": 110,
+      "layout": "cine",
+      "stickers": [
+        "🏁",
+        "⚙️",
+        "📲"
+      ]
+    },
+    {
+      "id": "pmx3e8tzc_6",
+      "dia": 6,
+      "hora": "19:15",
+      "tipo": "post",
+      "objetivo": "comunidad",
+      "razon": "Proveer checklist rápido para primera curva bajo lluvia",
+      "tema": "Checklist para la primera curva bajo lluvia",
+      "formato": "checklist visual",
+      "gancho": "El último consejo te salva en lluvia",
+      "visual": "extreme close-up of a digital dashboard on a sim racing steering wheel glowing with shift lights, inside a bright home gaming room, not a real car. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no text",
+      "escenas": [
+        {
+          "titulo": "Frenada en recta bajo lluvia",
+          "texto": "Haz el pico de frenada con el coche recto y mucha presión; con agua hay menos agarre.",
+          "emoji": "",
+          "visual": "side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, pressing the brake firmly, inside a bright home gaming room. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no text",
+          "visuales": [
+            "paper",
+            "list"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "checklist",
+            "items": [
+              "presión -2 psi",
+              "línea interior",
+              "trail braking suave",
+              "mirada horizonte"
+            ]
+          }
+        }
+      ],
+      "cta": "Guarda y prueba en tu próxima sesión",
+      "sticker": null,
+      "fondo": "ia",
+      "estilo": "minimal",
+      "caption": "Si bloqueas las ruedas al frenar con lluvia, esto es lo que estás haciendo mal.\n\n→ Haz el pico de frenada con el coche completamente recto.\n→ Aplica mucha presión desde el primer momento.\n\nRecuerda que con agua hay menos agarre y necesitas adaptar tu técnica. 🌧️\nGuárdalo para revisarlo antes de tu proxima sesion en mojado.",
+      "hashtags": "#simracing #frenada #simracingespana #consejossimracing #lapriq",
+      "audio": "solo_musica",
+      "voz": "hombre",
+      "ritmo_voz": "normal",
+      "musica": "chill",
+      "guion": [],
+      "beats": [],
+      "estilo_visual": "cinematic 35mm photo, bright natural light, vivid colors",
+      "visual_cierre": "close‑up of wet track with tyre spray",
+      "cierre_bio": "Más consejos en el link de mi perfil",
+      "foto": "",
+      "anim": "pop",
+      "serie": "",
+      "episodio": 0,
+      "look": 163,
+      "plantilla": 1159,
+      "layout": "cine",
+      "stickers": [
+        "🌧️",
+        "🛞",
+        "⚡"
+      ]
+    },
+    {
+      "id": "pmx3e8tzb_0",
+      "dia": 0,
+      "hora": "19:30",
+      "tipo": "reel",
+      "objetivo": "alcance",
+      "razon": "Tip corto para captar nuevo público y generar shares",
+      "tema": "Trail braking en la primera curva en Assetto Corsa Competizione",
+      "formato": "lista rápida",
+      "gancho": "En Assetto Corsa Competizione, este fallo con el freno te arruina la vuelta.",
+      "visual": "ia",
+      "escenas": [
+        {
+          "titulo": "Freno tardío",
+          "texto": "Aceleras demasiado antes de la curva",
+          "emoji": "",
+          "visual": "close-up of racing wheel turning",
+          "visuales": [
+            "wheel",
+            "track"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "comparacion",
+            "mal": "freno pronto",
+            "bien": "freno tardío"
+          }
+        },
+        {
+          "titulo": "Punto de referencia",
+          "texto": "Usa el árbol a la derecha como guía",
+          "emoji": "",
+          "visual": "wide shot of corner with tree",
+          "visuales": [
+            "tree",
+            "corner"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "checklist",
+            "items": [
+              "mirar",
+              "frenar",
+              "girar"
+            ]
+          }
+        },
+        {
+          "titulo": "Acelerador progresivo",
+          "texto": "Suelta el gas poco a poco al salir",
+          "emoji": "",
+          "visual": "driver easing throttle",
+          "visuales": [
+            "throttle",
+            "exit"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "velocimetro",
+            "valor": 45,
+            "etiqueta": "aceleración"
+          }
+        },
+        {
+          "titulo": "Último truco",
+          "texto": "Mantén la mirada al vértice",
+          "emoji": "",
+          "visual": "driver eyes on apex",
+          "visuales": [
+            "eyes",
+            "apex"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "objetivo",
+            "etiqueta": "mirada"
+          }
+        }
+      ],
+      "cta": "Guarda este tip y mejora tu tiempo",
+      "sticker": null,
+      "fondo": "ia",
+      "estilo": "racing",
+      "caption": "¿Por qué pierdes velocidad en la primera curva de Assetto Corsa Competizione?\n\n→ No sueltes el freno de golpe al girar el volante.\n→ Aplica la frenada degresiva: suelta el pedal poco a poco mientras metes dirección.\n→ Así mantienes el agarre y el coche gira mejor.\n\nGuarda este reel para aplicarlo en tu próxima sesión.",
+      "hashtags": "#simracing #assettocorsacompetizione #acc #trailbraking #lapriq",
+      "audio": "voz_y_musica",
+      "voz": "hombre",
+      "ritmo_voz": "energetico",
+      "musica": "energetica",
+      "guion": [
+        "En Assetto Corsa Competizione, este fallo con el freno te arruina la vuelta.",
+        "Frenas muy fuerte al principio con el coche completamente recto en la pista.",
+        "Pero al girar el volante sueltas el pedal de golpe sin control.",
+        "Eso hace que el morro subvira y pierdas velocidad de salida.",
+        "La técnica correcta se llama frenada degresiva para mantener el agarre.",
+        "Vas soltando el freno poco a poco mientras metes el volante hacia dentro.",
+        "Cuanto más giras las ruedas, menos presión ejerces sobre el pedal.",
+        "Notarás que el coche gira mejor y aprovechas toda la adherencia.",
+        "Practica este movimiento suave y baja tus tiempos desde hoy mismo.",
+        "Sígueme para descubrir más trucos rápidos de pilotaje."
+      ],
+      "beats": [
+        {
+          "t": "En Assetto Corsa Competizione, este fallo con el freno te arruina la vuelta.",
+          "img": "side close-up of the driver's feet on a sim racing pedal set with three metal pedals on an aluminium frame, black trainers, showing a sudden heavy press. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry graphics, no text"
+        },
+        {
+          "t": "Frenas muy fuerte al principio con el coche completamente recto en la pista.",
+          "img": "side close-up of the driver's feet on a sim racing pedal set with three metal pedals on an aluminium frame, black trainers, pressing firmly with the car straight. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry graphics, no text"
+        },
+        {
+          "t": "Pero al girar el volante sueltas el pedal de golpe sin control.",
+          "img": "side close-up of the driver's feet on a sim racing pedal set with three metal pedals on an aluminium frame, black trainers, abruptly releasing the pedal. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry graphics, no text"
+        },
+        {
+          "t": "Eso hace que el morro subvira y pierdas velocidad de salida.",
+          "img": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no blurry graphics, no text"
+        },
+        {
+          "t": "La técnica correcta se llama frenada degresiva para mantener el agarre.",
+          "img": "side close-up of the driver's feet on a sim racing pedal set with three metal pedals on an aluminium frame, black trainers, starting progressive braking. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry graphics, no text"
+        },
+        {
+          "t": "Vas soltando el freno poco a poco mientras metes el volante hacia dentro.",
+          "img": "side close-up of the driver's feet on a sim racing pedal set with three metal pedals on an aluminium frame, black trainers, slowly easing off the pedal. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry graphics, no text"
+        },
+        {
+          "t": "Cuanto más giras las ruedas, menos presión ejerces sobre el pedal.",
+          "img": "side close-up of the driver's feet on a sim racing pedal set with three metal pedals on an aluminium frame, black trainers, maintaining light pressure. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry graphics, no text"
+        },
+        {
+          "t": "Notarás que el coche gira mejor y aprovechas toda la adherencia.",
+          "img": "medium shot of the man in the sim racing rig smiling with confidence while looking forward; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no blurry graphics, no text"
+        },
+        {
+          "t": "Practica este movimiento suave y baja tus tiempos desde hoy mismo.",
+          "img": "medium shot of the driver in the sim racing rig smiling and nodding at the camera; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no blurry graphics, no text"
+        },
+        {
+          "t": "Sígueme para descubrir más trucos rápidos de pilotaje.",
+          "img": "medium shot of the driver in the sim racing rig smiling and waving to the camera; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no blurry graphics, no text"
+        }
+      ],
+      "estilo_visual": "bright and sharp photography, vivid colors, realistic lighting",
+      "visual_cierre": "close-up of racing wheel with hands",
+      "cierre_bio": "Descubre cómo mejorar tu técnica en la pista con el enlace de la bio.",
+      "foto": "",
+      "anim": "pop",
+      "serie": "Tip rápido del día",
+      "episodio": 1,
+      "look": 112,
+      "plantilla": 1777,
+      "layout": "faceless",
+      "stickers": [
+        "🏎️",
+        "⚡",
+        "🛞"
+      ],
+      "nota": 8.0,
+      "persona": "a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt"
+    },
+    {
+      "id": "pmx3e8tzb_1",
+      "dia": 1,
+      "hora": "09:00",
+      "tipo": "historia",
+      "objetivo": "",
+      "razon": "Recoger feedback para el próximo tutorial",
+      "tema": "Cómo trazar la curva antes de una recta",
+      "formato": "pregunta abierta",
+      "gancho": "En ACC, retrasar el punto de giro cambia por completo tu velocidad en recta.",
+      "visual": "color",
+      "escenas": [
+        {
+          "titulo": "¿Qué te cuesta más en",
+          "texto": "la primera curva?",
+          "emoji": "",
+          "visual": "color",
+          "visuales": [],
+          "foto": "",
+          "grafico": null
+        },
+        {
+          "titulo": "Responde por DM y lo",
+          "texto": "analizamos",
+          "emoji": "",
+          "visual": "color",
+          "visuales": [],
+          "foto": "",
+          "grafico": null
+        }
+      ],
+      "cta": "",
+      "sticker": {
+        "tipo": "pregunta",
+        "texto": "¿Qué te cuesta más en la primera curva?",
+        "opciones": [],
+        "auto": true
+      },
+      "fondo": "color",
+      "estilo": "minimal",
+      "caption": "Retrasar el vértice en las curvas clave te permite pisar antes el acelerador hacia la recta. ¿En qué circuito te cuesta más calcular esta trazada?",
+      "hashtags": "",
+      "audio": "voz_y_musica",
+      "voz": "hombre",
+      "ritmo_voz": "normal",
+      "musica": "chill",
+      "guion": [
+        "Retrasar el punto de giro cambia tu velocidad en la recta.",
+        "Entra un poco más tarde para encarar antes la recta larga.",
+        "Acelera progresivamente con el volante recto para ganar velocidad.",
+        "Sigue esta cuenta para mejorar tu conducción en cada circuito."
+      ],
+      "beats": [
+        {
+          "t": "Retrasar el punto de giro cambia tu velocidad en la recta.",
+          "img": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, late braking point approach on track. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no text"
+        },
+        {
+          "t": "Entra un poco más tarde para encarar antes la recta larga.",
+          "img": "side view, over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, late turn-in apex for a long straight. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no text"
+        },
+        {
+          "t": "Acelera progresivamente con el volante recto para ganar velocidad.",
+          "img": "side close-up of the driver's feet on a sim racing pedal set, black trainers pressing smoothly on the accelerator pedal with straight steering wheel. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no text"
+        },
+        {
+          "t": "Sigue esta cuenta para mejorar tu conducción en cada circuito.",
+          "img": "close-up of the man smiling and pointing forward to the camera in the gaming room, no screens; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no text"
+        }
+      ],
+      "estilo_visual": "bright and sharp photography, vivid colors, realistic lighting, highly detailed",
+      "visual_cierre": "close-up of racing wheel",
+      "cierre_bio": "Descubre cómo mejorar tus tiempos con el enlace en el perfil.",
+      "foto": "",
+      "anim": "slide",
+      "serie": "",
+      "episodio": 0,
+      "look": 125,
+      "plantilla": 522,
+      "layout": "faceless",
+      "stickers": [
+        "🏁",
+        "❓",
+        "🗨️"
+      ],
+      "nota": 8.0,
+      "persona": "a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt"
+    },
+    {
+      "id": "pmx3e8tzb_2",
+      "dia": 2,
+      "hora": "19:45",
+      "tipo": "reel",
+      "objetivo": "confianza",
+      "razon": "Mostrar cómo la app ayuda a mejorar la zona de frenado",
+      "tema": "Frenada en línea recta en ACC",
+      "formato": "demostración en tiempo real",
+      "gancho": "En ACC, la telemetría revela tu zona ideal de frenada",
+      "visual": "ia",
+      "escenas": [
+        {
+          "titulo": "Datos en vivo",
+          "texto": "La app muestra la velocidad exacta al frenar",
+          "emoji": "",
+          "visual": "screen of app telemetry",
+          "visuales": [
+            "app",
+            "speed"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "velocimetro",
+            "valor": 70,
+            "etiqueta": "velocidad"
+          }
+        },
+        {
+          "titulo": "Punto óptimo",
+          "texto": "Marca el punto de frenado más tardío que mantiene tracción",
+          "emoji": "",
+          "visual": "graph highlighting brake point",
+          "visuales": [
+            "graph",
+            "brake"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "checklist",
+            "items": [
+              "mirar",
+              "frenar",
+              "mantener"
+            ]
+          }
+        },
+        {
+          "titulo": "Ajuste final",
+          "texto": "Aplica el ajuste y gana décimas",
+          "emoji": "",
+          "visual": "car exiting corner faster",
+          "visuales": [
+            "car",
+            "exit"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "objetivo",
+            "etiqueta": "ganancia"
+          }
+        }
+      ],
+      "cta": "Prueba la app y mejora tu línea",
+      "sticker": null,
+      "fondo": "ia",
+      "estilo": "racing",
+      "caption": "Si frenas suave al principio en ACC, estás perdiendo décimas vitales.\n\n→ Aplica el pico máximo de presión con el coche recto.\n→ Aprovecha el agarre delantero antes de girar.\n\nLAPRIQ analiza tu telemetría de frenada curva a curva.\nDescárgala gratis desde el enlace de la bio",
+      "hashtags": "#simracing #assettocorsacompetizione #acc #frenada #lapriq",
+      "audio": "voz_y_musica",
+      "voz": "hombre",
+      "ritmo_voz": "energetico",
+      "musica": "energetica",
+      "guion": [
+        "En ACC, la telemetría desvela tu auténtica zona de frenada.",
+        "El fallo más repetido es frenar suave y apretar al final.",
+        "Aplica el pico máximo de presión con el coche recto.",
+        "Ahí es donde las ruedas delanteras tienen mayor agarre.",
+        "Si frenas tarde y progresivo, pierdes metros vitales.",
+        "Coloca el pie con fuerza sobre el freno nada más ver la señal.",
+        "Siente cómo la carga se transfiere hacia el morro.",
+        "Nuestra app analiza la telemetría curva a curva con precisión.",
+        "Descárgala gratis desde el enlace de la bio hoy mismo."
+      ],
+      "beats": [
+        {
+          "t": "En ACC, la telemetría desvela tu auténtica zona de frenada.",
+          "img": "over-the-shoulder view of the big monitor showing colourful telemetry graphs, no readable text, in a bright home gaming room. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no readable text, no dashboard"
+        },
+        {
+          "t": "El fallo más repetido es frenar suave y apretar al final.",
+          "img": "side close-up of the driver's feet on a sim racing pedal set with three metal pedals on an aluminium frame, wearing black trainers, pressing softly then hard. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no readable text, no dashboard"
+        },
+        {
+          "t": "Aplica el pico máximo de presión con el coche recto.",
+          "img": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no readable text, no dashboard"
+        },
+        {
+          "t": "Ahí es donde las ruedas delanteras tienen mayor agarre.",
+          "img": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no readable text, no dashboard"
+        },
+        {
+          "t": "Si frenas tarde y progresivo, pierdes metros vitales.",
+          "img": "side view, side close-up of the driver's feet on a sim racing pedal set with three metal pedals on an aluminium frame, wearing black trainers, pressing too late. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no readable text, no dashboard"
+        },
+        {
+          "t": "Coloca el pie con fuerza sobre el freno nada más ver la señal.",
+          "img": "low angle, side close-up of the driver's feet on a sim racing pedal set with three metal pedals on an aluminium frame, wearing black trainers, slamming the brake pedal firmly. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no readable text, no dashboard"
+        },
+        {
+          "t": "Siente cómo la carga se transfiere hacia el morro.",
+          "img": "side view, over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no readable text, no dashboard"
+        },
+        {
+          "t": "Nuestra app analiza la telemetría curva a curva con precisión.",
+          "img": "side view, over-the-shoulder view of the big monitor showing colourful telemetry graphs, no readable text, in a bright home gaming room. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no readable text, no dashboard"
+        },
+        {
+          "t": "Descárgala gratis desde el enlace de la bio hoy mismo.",
+          "img": "medium shot of the driver in the sim racing rig smiling and nodding at the camera, inside a bright home gaming room; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no readable text, no dashboard"
+        }
+      ],
+      "estilo_visual": "bright and sharp photography, vivid colors, highly detailed, professional lighting",
+      "visual_cierre": "close-up of smartphone with app UI",
+      "cierre_bio": "Descárgala gratis desde el enlace de la bio.",
+      "foto": "",
+      "anim": "fade",
+      "serie": "Detrás de la app",
+      "episodio": 2,
+      "look": 235,
+      "plantilla": 1571,
+      "layout": "faceless",
+      "stickers": [
+        "📱",
+        "⚙️",
+        "🏎️"
+      ],
+      "producto": true,
+      "producto_nombre": "LAPRIQ",
+      "captura_url": "https://lapriq.pages.dev/assets/img/telemetria.jpg",
+      "nota": 8.0,
+      "persona": "a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt"
+    },
+    {
+      "id": "pmx3e8tzb_3",
+      "dia": 3,
+      "hora": "19:30",
+      "tipo": "reel",
+      "objetivo": "alcance",
+      "razon": "Nuevo tip rápido para mantener engagement semanal",
+      "tema": "Puntos de referencia en Assetto Corsa",
+      "formato": "lista rápida",
+      "gancho": "En Assetto Corsa, si calculas mal la referencia, pierdes toda la trazada.",
+      "visual": "ia",
+      "escenas": [
+        {
+          "titulo": "Busca referencia",
+          "texto": "Usa el faro o la marquesina como guía",
+          "emoji": "",
+          "visual": "corner with bright lamp post",
+          "visuales": [
+            "lamp",
+            "corner"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "comparacion",
+            "mal": "mirar suelo",
+            "bien": "mirar faro"
+          }
+        },
+        {
+          "titulo": "",
+          "texto": "",
+          "emoji": "",
+          "visual": "",
+          "visuales": [],
+          "foto": "",
+          "grafico": null
+        },
+        {
+          "titulo": "",
+          "texto": "",
+          "emoji": "",
+          "visual": "",
+          "visuales": [],
+          "foto": "",
+          "grafico": null
+        }
+      ],
+      "cta": "Guarda y prueba en tu próxima sesión",
+      "sticker": null,
+      "fondo": "color",
+      "estilo": "neon",
+      "caption": "Si calculas mal tu referencia de frenada en Assetto Corsa, pierdes toda la trazada.\n\n→ Busca un cartel, una marca en el suelo o el inicio del piano como guía exacta.\n→ Frena fuerte en línea recta antes de girar y anota mentalmente tu punto.\n→ Retrasa la frenada poco a poco solo cuando domines bien el sitio para ganar estabilidad 🏁",
+      "hashtags": "#simracing #assettocorsa #trazada #frenada #lapriq",
+      "audio": "voz_y_musica",
+      "voz": "hombre",
+      "ritmo_voz": "energetico",
+      "musica": "hiphop",
+      "guion": [
+        "En Assetto Corsa, si calculas mal la referencia, pierdes toda la trazada.",
+        "Busca un cartel, una marca en el suelo o el inicio del piano.",
+        "Ese objeto será tu guía exacta para empezar a frenar con decisión.",
+        "Frena fuerte en línea recta antes de girar el volante hacia la curva.",
+        "No inventes la frenada sobre la marcha sin mirar ningún punto fijo.",
+        "Anota mentalmente el punto de frenada antes de llegar con el coche.",
+        "Retrasa la frenada poco a poco solo cuando domines bien el sitio.",
+        "Notarás el coche más estable y constante en cada giro del circuito."
+      ],
+      "beats": [
+        {
+          "t": "En Assetto Corsa, si calculas mal la referencia, pierdes toda la trazada.",
+          "img": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, realistic sim racing setup. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no blurry graphics, no text"
+        },
+        {
+          "t": "Busca un cartel, una marca en el suelo o el inicio del piano.",
+          "img": "medium shot of a 30-year-old man looking focused and pointing forward, bright home gaming room background; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no blurry graphics, no text"
+        },
+        {
+          "t": "Ese objeto será tu guía exacta para empezar a frenar con decisión.",
+          "img": "side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, pressing the brake firmly. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry graphics, no text"
+        },
+        {
+          "t": "Frena fuerte en línea recta antes de girar el volante hacia la curva.",
+          "img": "side view, side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, stepping hard on the brake pedal in a straight line. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry graphics, no text"
+        },
+        {
+          "t": "No inventes la frenada sobre la marcha sin mirar ningún punto fijo.",
+          "img": "low angle, side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, hesitating and tapping the pedals incorrectly. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry graphics, no text"
+        },
+        {
+          "t": "Anota mentalmente el punto de frenada antes de llegar con el coche.",
+          "img": "top-down view, side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, resting calmly before the braking zone. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry graphics, no text"
+        },
+        {
+          "t": "Retrasa la frenada poco a poco solo cuando domines bien el sitio.",
+          "img": "wide close-up, side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, precisely delaying the brake application. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry graphics, no text"
+        },
+        {
+          "t": "Notarás el coche más estable y constante en cada giro del circuito.",
+          "img": "medium shot of a 30-year-old man smiling confidently and nodding at the camera, bright home gaming room background; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no blurry graphics, no text"
+        }
+      ],
+      "estilo_visual": "bright and sharp photography, vivid colors, realistic lighting, highly detailed",
+      "visual_cierre": "close-up of racing helmet visor",
+      "cierre_bio": "Prueba a mejorar tus referencias y descubre más trucos en el enlace de la bio.",
+      "foto": "",
+      "anim": "pop",
+      "serie": "Tip rápido del día",
+      "episodio": 2,
+      "look": 89,
+      "plantilla": 316,
+      "layout": "faceless",
+      "stickers": [
+        "🏎️",
+        "🔧",
+        "⚡"
+      ],
+      "nota": 8.0,
+      "persona": "a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt"
+    },
+    {
+      "id": "pmx3e8tzc_4",
+      "dia": 4,
+      "hora": "09:30",
+      "tipo": "historia",
+      "objetivo": "",
+      "razon": "Desmitificar creencia popular sobre pedal de freno",
+      "tema": "El mito del pedal de freno",
+      "formato": "mito vs realidad",
+      "gancho": "Gana décimas en tu simulador cambiando cómo interpretas la presión del freno.",
+      "visual": "color",
+      "escenas": [
+        {
+          "titulo": "¿El pedal de freno de",
+          "texto": "dos piezas siempre es mejor?",
+          "emoji": "",
+          "visual": "color",
+          "visuales": [],
+          "foto": "",
+          "grafico": null
+        },
+        {
+          "titulo": "Mucha gente lo cree, pero",
+          "texto": "la diferencia es mínima",
+          "emoji": "",
+          "visual": "color",
+          "visuales": [],
+          "foto": "",
+          "grafico": null
+        },
+        {
+          "titulo": "Lo importante es la sensación",
+          "texto": "y ajuste personal",
+          "emoji": "",
+          "visual": "color",
+          "visuales": [],
+          "foto": "",
+          "grafico": null
+        }
+      ],
+      "cta": "",
+      "sticker": {
+        "tipo": "pregunta",
+        "texto": "¿Crees que dos piezas son siempre mejores?",
+        "opciones": [],
+        "auto": true
+      },
+      "fondo": "ia",
+      "estilo": "minimal",
+      "caption": "No te obsesiones con el material si todavía no dominas la presión constante en la frenada. ¿Qué tipo de pedales usas tú en tu simulador?",
+      "hashtags": "",
+      "audio": "voz_y_musica",
+      "voz": "hombre",
+      "ritmo_voz": "normal",
+      "musica": "chill",
+      "guion": [
+        "Gana décimas en tu simulador cambiando cómo aplicas la presión al frenar.",
+        "Muchos creen que importa el recorrido, pero el secreto es la fuerza.",
+        "Los pilotos profesionales regulan la frenada por presión constante, no por distancia.",
+        "El pico de presión va al inicio con el coche recto.",
+        "Prueba esto hoy en tu simulador para clavar tus puntos de frenada."
+      ],
+      "beats": [
+        {
+          "t": "Gana décimas en tu simulador cambiando cómo aplicas la presión al frenar.",
+          "img": "side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, pressing the brake pedal firmly. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no text, no logos, no blurry background"
+        },
+        {
+          "t": "Muchos creen que importa el recorrido, pero el secreto es la fuerza.",
+          "img": "medium shot of the man facing the camera, furrowing his brow and looking frustrated while explaining braking force; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no text, no logos, no blurry background"
+        },
+        {
+          "t": "Los pilotos profesionales regulan la frenada por presión constante, no por distancia.",
+          "img": "side view, side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, applying steady pressure on the brake. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no text, no logos, no blurry background"
+        },
+        {
+          "t": "El pico de presión va al inicio con el coche recto.",
+          "img": "close-up of hands gripping a sim racing steering wheel firmly, knuckles slightly white, inside the gaming room. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no text, no logos, no blurry background"
+        },
+        {
+          "t": "Prueba esto hoy en tu simulador para clavar tus puntos de frenada.",
+          "img": "medium shot of the driver in the sim racing rig smiling and nodding at the camera, cockpit and monitor visible; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no text, no logos, no blurry background"
+        }
+      ],
+      "estilo_visual": "bright and sharp photography, vivid colors, highly detailed, photorealistic",
+      "visual_cierre": "close-up of brake pedal",
+      "cierre_bio": "Síguenos para más consejos de simracing o descubre el enlace en nuestra bio para mejorar sin prisa.",
+      "foto": "",
+      "anim": "slide",
+      "serie": "Mito o realidad",
+      "episodio": 1,
+      "look": 199,
+      "plantilla": 1365,
+      "layout": "faceless",
+      "stickers": [
+        "❓",
+        "🚗",
+        "🛞"
+      ],
+      "nota": 8.0,
+      "persona": "a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt"
+    }
+  ]
+}

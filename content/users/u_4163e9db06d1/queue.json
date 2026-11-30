@@ -238,7 +238,7 @@
     "media": [
       "media/u_4163e9db06d1/2026-11-28/2026-11-28-r003504-historia/video.mp4"
     ],
-    "status": "esperando_veo",
+    "status": "sin_veo",
     "attempts": 0,
     "cover": "media/u_4163e9db06d1/2026-11-28/2026-11-28-r003504-historia/cover.jpg",
     "veo": {
@@ -263,7 +263,8 @@
       "ritmo": "+16%",
       "musica": "energetica",
       "hashtags": ""
-    }
+    },
+    "error": "No llegaron los clips de Veo a tiempo; no se publica."
   },
   {
     "id": "2026-11-27-r230238-carrusel",
@@ -287,6 +288,30 @@
     "fijo": true
   },
   {
+    "id": "2026-11-30-01-reel",
+    "date": "2026-11-30",
+    "source": "auto",
+    "tipo": "reel",
+    "tema": "",
+    "publishAt": "2026-11-30T19:30:00+01:00",
+    "caption": "",
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
+  },
+  {
+    "id": "2026-11-30-02-historia",
+    "date": "2026-11-30",
+    "source": "auto",
+    "tipo": "historia",
+    "tema": "",
+    "publishAt": "2026-12-01T09:00:00+01:00",
+    "caption": "",
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
+  },
+  {
     "id": "2026-11-28-r005308-carrusel",
     "date": "2026-11-28",
     "source": "redo",
@@ -305,5 +330,78 @@
     "status": "scheduled",
     "attempts": 0,
     "zernioPostId": "6b0a1a3e0c21d5e5d6f136d8"
+  },
+  {
+    "id": "2026-11-30-03-reel",
+    "date": "2026-11-30",
+    "source": "auto",
+    "tipo": "reel",
+    "tema": "",
+    "publishAt": "2026-12-02T19:45:00+01:00",
+    "caption": "",
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
+  },
+  {
+    "id": "2026-11-30-04-reel",
+    "date": "2026-11-30",
+    "source": "auto",
+    "tipo": "reel",
+    "tema": "",
+    "publishAt": "2026-12-03T19:30:00+01:00",
+    "caption": "",
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
+  },
+  {
+    "id": "2026-11-30-05-historia",
+    "date": "2026-11-30",
+    "source": "auto",
+    "tipo": "historia",
+    "tema": "",
+    "publishAt": "2026-12-04T09:30:00+01:00",
+    "caption": "",
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
+  },
+  {
+    "id": "2026-11-30-01-carrusel",
+    "date": "2026-11-30",
+    "source": "auto",
+    "tipo": "carrusel",
+    "tema": "Guía paso a paso para configurar la presión de neumáticos",
+    "publishAt": "2026-12-05T13:00:00+01:00",
+    "caption": "¿Tus neumáticos pierden agarre y no sabes por qué?\n\n→ Revisa siempre la presión en caliente tras completar varias vueltas.\n→ Busca la ventana de rendimiento exacta de tu coche para evitar perder contacto con el asfalto.\n→ Ajusta poco a poco modificando un solo parámetro por tanda.\n\nGuarda esta guía para tu próxima sesión en pista 🏁\n\n#simracing #simracingsetup #setup #consejossimracing #lapriq",
+    "media": [
+      "media/u_4163e9db06d1/2026-11-30/2026-11-30-01-carrusel/01.jpg",
+      "media/u_4163e9db06d1/2026-11-30/2026-11-30-01-carrusel/02.jpg",
+      "media/u_4163e9db06d1/2026-11-30/2026-11-30-01-carrusel/03.jpg",
+      "media/u_4163e9db06d1/2026-11-30/2026-11-30-01-carrusel/04.jpg",
+      "media/u_4163e9db06d1/2026-11-30/2026-11-30-01-carrusel/05.jpg",
+      "media/u_4163e9db06d1/2026-11-30/2026-11-30-01-carrusel/06.jpg"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "El error con las presiones que te hace perder agarre",
+    "zernioPostId": "6b0d98ad6425fbde735d4c7f"
+  },
+  {
+    "id": "2026-11-30-02-post",
+    "date": "2026-11-30",
+    "source": "auto",
+    "tipo": "post",
+    "tema": "Checklist para la primera curva bajo lluvia",
+    "publishAt": "2026-12-06T19:15:00+01:00",
+    "caption": "Si bloqueas las ruedas al frenar con lluvia, esto es lo que estás haciendo mal.\n\n→ Haz el pico de frenada con el coche completamente recto.\n→ Aplica mucha presión desde el primer momento.\n\nRecuerda que con agua hay menos agarre y necesitas adaptar tu técnica. 🌧️\nGuárdalo para revisarlo antes de tu proxima sesion en mojado.\n\n#simracing #frenada #simracingespana #consejossimracing #lapriq",
+    "media": [
+      "media/u_4163e9db06d1/2026-11-30/2026-11-30-02-post/01.jpg"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "El último consejo te salva en lluvia",
+    "zernioPostId": "6b0d98b06425fbde735d4c9a"
   }
 ]
