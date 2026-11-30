@@ -377,6 +377,12 @@ def zernio_schedule(user, item, piece, tz):
     if floor and when < floor:  # última barrera: nunca se programa antes de lo que pidió el dueño
         when = floor
     item["publishAt"] = when.isoformat()
+    cover_url = None
+    if tipo != "historia" and item.get("cover") and any(str(m).endswith(".mp4") for m in item["media"]) and (DOCS / item["cover"]).exists():
+        try:  # portada diseñada (gancho en grande) para la cuadrícula del perfil; si falla, Instagram usa el primer fotograma
+            cover_url = zernio_upload(DOCS / item["cover"])
+        except Exception as e:  # noqa: BLE001
+            print("    ⚠ no pude subir la portada:", str(e)[:120])
     body = {
         "profileId": user.get("zernioProfileId"),
         "content": "" if tipo == "historia" else item.get("caption", ""),
@@ -385,6 +391,10 @@ def zernio_schedule(user, item, piece, tz):
         "scheduledFor": when.isoformat(),
         "timezone": str(tz),
     }
+    if cover_url:
+        for mi in body["mediaItems"]:
+            if mi["type"] == "video":
+                mi["instagram_thumbnail"] = cover_url
     if any(p["platform"] == "youtube" for p in platforms):
         body["title"] = (piece.get("tema") or piece.get("gancho") or "Nuevo vídeo")[:95]
         body["visibility"] = "public"
