@@ -50,6 +50,8 @@ def summarize(queue):
             v = q["veo"]
             item["veo"] = {"clips": [{"t": c.get("t", "")[:300], "prompt": c.get("prompt", "")[:1400], "dur": c.get("dur", 8)} for c in v.get("clips", [])[:6]],
                            **({"done": v["done"]} if v.get("done") else {})}
+            if q.get("rehacer"):
+                item["rehacer"] = q["rehacer"]
         if isinstance(q.get("cover"), str) and q["cover"].startswith("media/"):
             item["cover"] = q["cover"]
         out.append(item)

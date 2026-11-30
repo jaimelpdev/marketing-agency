@@ -703,6 +703,8 @@ def plan_user(browser, user, key, force=False, redo=None):
                     vp["producto"] = True
                     vp["producto_nombre"] = _prod["nombre"]
                     vp["captura_url"] = brain.captura_para(_prod, str(vp.get("tema", "")) + " " + str(vp.get("gancho", "")))
+                    page.evaluate("a=>{const p=S.today.videos[a[0]];Object.assign(p,a[1]);}",
+                                  [vids.index(vp), {k: vp[k] for k in ("producto", "producto_nombre", "captura_url")}])
                     log(f"    🛒 Pieza de producto: {vp['tipo']} «{vp.get('tema', '')}»")
         for vi, vp in enumerate(vids):
             if vp.get("layout") == "faceless" and TYPES_VIDEO(vp):
@@ -855,8 +857,9 @@ def plan_user(browser, user, key, force=False, redo=None):
                 try:
                     import veo
                     cl = veo.plan_clips(p)
+                    _cap = veo.split_producto(p)[1]
                     if cl:
-                        veo_plan = {"clips": cl, "voz": vname if info["video"] and p.get("audio") in ("voz_y_musica", "solo_voz") and vname else VOICES.get(p.get("voz") if p.get("voz") in ("mujer", "hombre") else "mujer"),
+                        veo_plan = {"clips": cl, **({"captura": _cap} if _cap else {}), "voz": vname if info["video"] and p.get("audio") in ("voz_y_musica", "solo_voz") and vname else VOICES.get(p.get("voz") if p.get("voz") in ("mujer", "hombre") else "mujer"),
                                     "ritmo": RATES.get(p.get("ritmo_voz") or "normal", "+8%"), "musica": p.get("musica") or "",
                                     "hashtags": p.get("hashtags", "")}
                         log(f"    🎬 {len(cl)} clips de Veo preparados (duraciones {', '.join(str(c['dur']) for c in cl)} s)")
@@ -1099,6 +1102,34 @@ def assemble_veo(user, iid):
             path = Path(td) / f"c{k}.mp4"
             fetch_clip(uid, iid, k, path)
             segs.append({"clip": path, "t": c["t"]})
+        # el mismo control de calidad que en la bolsa (si queda tiempo para repetir los clips malos)
+        import bolsa
+        aj = load_json(udir / "ajustes.json", {})
+        user["persona_veo"] = aj.get("persona_veo", "")
+        if datetime.fromisoformat(item["publishAt"]) > datetime.now(tz) + timedelta(hours=8):
+            malos = bolsa.review_clips(user, {"veo": v, "intentos": item.setdefault("intentos", {})}, segs, log)
+            if malos:
+                for k in malos:
+                    item["intentos"][str(k)] = int(item["intentos"].get(str(k), 0)) + 1
+                    try:
+                        api("DELETE", f"/admin/clips/{uid}/{iid}/{k}")
+                    except Exception as e:  # noqa: BLE001
+                        log(f"    ⚠ No se pudo borrar el clip {k + 1} ({str(e)[:80]}); lo hará la tarea de Flow")
+                item["rehacer"] = sorted(set(item.get("rehacer", [])) | set(malos))
+                save_json(queue_path, queue)
+                try:
+                    api("PUT", f"/admin/status/{uid}", {"queue": summarize(queue)})
+                except Exception:  # noqa: BLE001
+                    pass
+                log(f"    ↺ {len(malos)} clip(s) a repetir en Flow antes de montar «{item.get('tema', '')}»")
+                return False
+        if v.get("captura"):
+            try:
+                segs.append({"clip": veo.image_clip(v["captura"]["url"], Path(td) / "captura.mp4"), "t": v["captura"]["t"]})
+                log("    📸 Final con captura real de la app")
+            except Exception as e:  # noqa: BLE001
+                log(f"    ⚠ No se pudo usar la captura ({e})")
+        item.pop("rehacer", None)
         folder = DOCS / "media" / uid / item.get("date", datetime.now(tz).strftime("%Y-%m-%d")) / f"{iid}-veo"
         if folder.exists():
             shutil.rmtree(folder)
