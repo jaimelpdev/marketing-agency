@@ -17,7 +17,11 @@
     "avg_watch": 11.19,
     "retencion": 0.35
    },
-   "medido": "2026-11-30T14:58:45.914712+00:00"
+   "medido": "2026-11-30T14:58:45.914712+00:00",
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-11-20-07-reel/video.mp4"
+   ],
+   "reciclado": "2026-12-02T19:00:00+01:00"
   },
   "6b070221a72eef9e866e5630": {
    "fecha": "2026-11-27T09:00:00+01:00",
@@ -35,7 +39,10 @@
     "follows": 0,
     "avg_watch": 0
    },
-   "medido": "2026-11-30T14:58:45.914712+00:00"
+   "medido": "2026-11-30T14:58:45.914712+00:00",
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-11-20-03-historia/video.mp4"
+   ]
   },
   "6b099c3ba48f9636741dc515": {
    "fecha": "2026-11-27T21:02:00+01:00",
@@ -54,7 +61,10 @@
     "avg_watch": 10.54,
     "retencion": 0.38
    },
-   "medido": "2026-11-30T14:58:45.914712+00:00"
+   "medido": "2026-11-30T14:58:45.914712+00:00",
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-11-25-01-reel/video.mp4"
+   ]
   },
   "6b0b28584db21288ce0a624e": {
    "fecha": "2026-11-28T21:02:00+01:00",
@@ -73,7 +83,10 @@
     "avg_watch": 9.34,
     "retencion": 0.28
    },
-   "medido": "2026-11-30T14:58:45.914712+00:00"
+   "medido": "2026-11-30T14:58:45.914712+00:00",
+   "media": [
+    "media/u_4163e9db06d1/2026-11-28/2026-11-28-r001313-reel-veo/video.mp4"
+   ]
   },
   "6b0a138d2689ca9cc602553e": {
    "fecha": "2026-11-29T13:30:00+01:00",
@@ -91,20 +104,60 @@
     "follows": 0,
     "avg_watch": 0
    },
-   "medido": "2026-11-30T14:58:45.914712+00:00"
+   "medido": "2026-11-30T14:58:45.914712+00:00",
+   "media": [
+    "media/u_4163e9db06d1/2026-11-28/2026-11-28-r003214-post/01.jpg"
+   ]
   },
   "6b0a00c560cf341e024b1898": {
    "fecha": "2026-11-30T13:30:00+01:00",
    "tipo": "carrusel",
    "tema": "Errores comunes de setup que te hacen perder tiempo",
-   "formula": "error común"
+   "formula": "error común",
+   "media": [
+    "media/u_4163e9db06d1/2026-11-27/2026-11-27-r230238-carrusel/01.jpg"
+   ]
   },
   "6b0a1a3e0c21d5e5d6f136d8": {
    "fecha": "2026-12-01T13:00:00+01:00",
    "tipo": "carrusel",
    "tema": "Setup avanzado de presión de neumáticos para lluvia",
+   "formula": "directo",
+   "media": [
+    "media/u_4163e9db06d1/2026-11-28/2026-11-28-r005308-carrusel/01.jpg"
+   ]
+  },
+  "6b0d98ad6425fbde735d4c7f": {
+   "fecha": "2026-12-05T13:00:00+01:00",
+   "tipo": "carrusel",
+   "tema": "Guía paso a paso para configurar la presión de neumáticos",
+   "gancho": "El error con las presiones que te hace perder agarre",
+   "media": [
+    "media/u_4163e9db06d1/2026-11-30/2026-11-30-01-carrusel/01.jpg"
+   ],
+   "formula": "error común"
+  },
+  "6b0d98b06425fbde735d4c9a": {
+   "fecha": "2026-12-06T19:15:00+01:00",
+   "tipo": "post",
+   "tema": "Checklist para la primera curva bajo lluvia",
+   "gancho": "El último consejo te salva en lluvia",
+   "media": [
+    "media/u_4163e9db06d1/2026-11-30/2026-11-30-02-post/01.jpg"
+   ],
    "formula": "directo"
+  },
+  "6b0db2d5467180a445c50667": {
+   "fecha": "2026-12-04T13:30:00+01:00",
+   "tipo": "carrusel",
+   "tema": "Setup lluvia vs seco – qué cambia",
+   "gancho": "Lluvia vs seco: 5 ajustes que marcan la diferencia",
+   "media": [
+    "media/u_4163e9db06d1/2026-11-30/2026-11-30-01-carrusel/01.jpg"
+   ],
+   "formula": "resultado concreto"
   }
  },
- "actualizado": "2026-11-30T14:58:45.914712+00:00"
+ "actualizado": "2026-11-30T17:31:07.654071+00:00",
+ "ultimo_reciclado": "2026-11-30T17:36:15.795859+01:00"
 }

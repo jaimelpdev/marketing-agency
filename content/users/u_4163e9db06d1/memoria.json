@@ -1,19 +1,19 @@
 {
  "version": 1,
  "creada": "2026-11-18T17:28:47",
- "actualizada": "2026-11-27T22:25:45",
+ "actualizada": "2026-11-30T16:36:29",
  "semana": 2,
- "fase": "descubrimiento",
+ "fase": "confianza",
  "objetivo_mes": "Dar a conocer la academia con consejos útiles y verificados de simracing",
  "arco_semana": {
-  "tema": "Mejorar la primera curva y la trazada en distintas condiciones",
-  "porque": "Los reels con consejos concretos sobre la primera curva (ej. trail braking, referencia de frenado, lluvia) obtuvieron los mayores engagement (≥103) y generan valor inmediato para novatos e intermedios"
+  "tema": "Optimizar la primera curva bajo distintas condiciones (lluvia, seco, diferentes simuladores)",
+  "porque": "Los reels que enseñan ajustes concretos para la primera curva (p.ej. trail braking, referencia de frenado) obtuvieron el mayor engagement (≥104) y generan valor inmediato para novatos e intermedios"
  },
  "mezcla": {
   "alcance": 20,
-  "confianza": 25,
+  "confianza": 30,
   "comunidad": 45,
-  "conversion": 10
+  "conversion": 5
  },
  "series": [
   {
@@ -21,7 +21,7 @@
    "formato": "reel",
    "cuando": "lunes y jueves",
    "descripcion": "Consejo breve y práctico para mejorar en pista o ajustar el coche en segundos",
-   "episodios": 3
+   "episodios": 5
   },
   {
    "nombre": "Mito o realidad",
@@ -35,50 +35,51 @@
    "formato": "reel",
    "cuando": "lunes, miércoles y viernes",
    "descripcion": "Mostramos cómo la app ayuda a analizar telemetría, ajustar setups y mejorar tiempos en tiempo real",
-   "episodios": 2
+   "episodios": 3
   }
  ],
  "aprendizajes": [
-  "Los reels con gancho que empieza con \"En [simulador]...\" y un ajuste concreto generan >90 engagement",
-  "Los contenidos visuales y accionables (ej. trail braking, lluvia) superan a textos estáticos",
-  "Los carruseles con llamada a participación tienen bajo engagement, mientras que los reels de tips generan más likes y comentarios",
-  "Los stories \"Mito o realidad\" generan más comentarios que los reels tradicionales"
+  "Los reels que empiezan con \"En [simulador]...\" y presentan un ajuste concreto generan >90 engagement",
+  "Los contenidos visuales y accionables (trail braking, lluvia, referencia de frenado) superan a textos estáticos",
+  "Los reels de 15‑30 s con gancho rápido y demostración práctica obtienen más likes y comentarios que posts o carruseles",
+  "Los stories de \"Mito o realidad\" fomentan comentarios porque invitan a opinar"
  ],
  "que_evitar": [
   "Ventas directas en los primeros contenidos",
   "Jargon técnico sin explicación sencilla",
-  "Publicar posts estáticos o carruseles con bajo valor percibido",
+  "Publicar carruseles o posts estáticos con bajo valor percibido",
   "Exceso de llamadas a la acción sin aportar contenido de valor",
   "Polémicas sin valor añadido"
  ],
  "promesas_pendientes": [
-  "Lanzar una encuesta en historias para que la comunidad vote el próximo tema de tutorial",
-  "Publicar un carrusel paso a paso de setup para Spa con enlaces a la app"
+  "Lanzar encuesta en historias para que la comunidad vote el próximo tema de \"Tip rápido del día\""
  ],
  "ideas": [
-  "Crear encuesta en historias para elegir el próximo tema de \"Tip rápido del día\"",
-  "Publicar carrusel de setup Spa con enlaces directos a la app",
-  "Incluir mini tutorial de análisis de telemetría en reels de 15 s"
+  "Crear encuesta en historias para elegir el próximo tema de Tip rápido del día",
+  "Publicar un carrusel comparativo de setups bajo lluvia vs seco con enlaces a la app",
+  "Realizar reels de 15 s con mini‑tutorial de análisis de telemetría en tiempo real"
  ],
  "tono_comunidad": "Energético, motivador y cercano; habla como un compañero de pista que celebra cada progreso y anima a compartir experiencias",
  "hitos": [
-  "Alcanzar 1 000 seguidores en Instagram",
-  "Publicar 10 reels de \"Tip rápido del día\" con >100 likes cada uno",
-  "Obtener al menos 20 comentarios en stories \"Mito o realidad\" durante la semana"
+  "Alcanzar 1 200 seguidores en Instagram",
+  "Publicar 12 reels de \"Tip rápido del día\" con >100 likes cada uno",
+  "Obtener al menos 30 comentarios en stories \"Mito o realidad\" esta semana",
+  "Lanzar la encuesta en historias y publicar los resultados",
+  "Mantener la tasa de engagement de reels por encima de 80"
  ],
  "metricas": {
   "publicaciones_medidas": 25,
   "media_por_formato": {
-   "reel": 52.8,
+   "carrusel": 3.0,
    "post": 3.0,
-   "carrusel": 4.0
+   "reel": 53.6
   },
   "mejores": [
    {
     "tipo": "reel",
     "date": "2026-11-22",
-    "eng": 103,
-    "likes": 103,
+    "eng": 104,
+    "likes": 104,
     "com": 0,
     "tema": "En ACC, compara un clic de barra delantera en curvas medias: cambia solo ese ajuste y mide la salida. Guarda e"
    },
@@ -101,8 +102,8 @@
    {
     "tipo": "reel",
     "date": "2026-11-26",
-    "eng": 76,
-    "likes": 76,
+    "eng": 77,
+    "likes": 77,
     "com": 0,
     "tema": "En ACC y Spa, la lluvia vuelve resbaladiza la goma acumulada. Prueba una trazada alternativa, frena antes y co"
    },
@@ -116,6 +117,144 @@
    }
   ],
   "peores": [
+   {
+    "tipo": "post",
+    "date": "2026-11-29",
+    "eng": 3,
+    "likes": 3,
+    "com": 0,
+    "tema": "¿Por qué pierdes tiempo en las rectas? ⏱️ → Reduce la velocidad en la entrada de la curva. → Acelera antes par"
+   },
+   {
+    "tipo": "post",
+    "date": "2026-11-14",
+    "eng": 3,
+    "likes": 3,
+    "com": 0,
+    "tema": "🚦 La zona de frenado que más te cuesta puede robarte décimas. Descubre cómo identificarla y ajustarla. ¿Cuál e"
+   },
+   {
+    "tipo": "carrusel",
+    "date": "2026-11-30",
+    "eng": 2,
+    "likes": 2,
+    "com": 0,
+    "tema": "¿Perdiendo tiempo en pista? Evita estos fallos de setup. → Frenar antes de la recta corta la tracción. → Demas"
+   }
+  ],
+  "todas": [
+   {
+    "tipo": "carrusel",
+    "date": "2026-11-30",
+    "eng": 2,
+    "likes": 2,
+    "com": 0,
+    "tema": "¿Perdiendo tiempo en pista? Evita estos fallos de setup. → Frenar antes de la recta corta la tracción. → Demas"
+   },
+   {
+    "tipo": "post",
+    "date": "2026-11-29",
+    "eng": 3,
+    "likes": 3,
+    "com": 0,
+    "tema": "¿Por qué pierdes tiempo en las rectas? ⏱️ → Reduce la velocidad en la entrada de la curva. → Acelera antes par"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-11-28",
+    "eng": 43,
+    "likes": 37,
+    "com": 2,
+    "tema": "Si tus neumáticos se pasan de presión, pierdes agarre y el coche desliza. → No mires las presiones en frío por"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-11-27",
+    "eng": 26,
+    "likes": 26,
+    "com": 0,
+    "tema": "Frena con un punto de referencia y suelta suavemente al girar. La mirada al vértice te ayuda a trazar la línea"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-11-26",
+    "eng": 77,
+    "likes": 77,
+    "com": 0,
+    "tema": "En ACC y Spa, la lluvia vuelve resbaladiza la goma acumulada. Prueba una trazada alternativa, frena antes y co"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-11-26",
+    "eng": 34,
+    "likes": 34,
+    "com": 0,
+    "tema": "Aprende a dosificar el gas en la salida de las curvas para ganar velocidad sin perder el control. ¿En qué curv"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-11-24",
+    "eng": 53,
+    "likes": 53,
+    "com": 0,
+    "tema": "En iRacing, una salida lanzada limpia empieza antes de acelerar: conserva tu posición y una separación constan"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-11-22",
+    "eng": 104,
+    "likes": 104,
+    "com": 0,
+    "tema": "En ACC, compara un clic de barra delantera en curvas medias: cambia solo ese ajuste y mide la salida. Guarda e"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-11-19",
+    "eng": 12,
+    "likes": 12,
+    "com": 0,
+    "tema": "En ACC, el adelantamiento en Imola empieza antes de la recta: prepara una salida limpia y gana velocidad sin f"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-11-17",
+    "eng": 57,
+    "likes": 57,
+    "com": 0,
+    "tema": "Un coche que toca fondo pierde estabilidad justo cuando más necesitas apoyo. Comprueba el recorrido de suspens"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-11-15",
+    "eng": 68,
+    "likes": 68,
+    "com": 0,
+    "tema": "En iRacing, calcula el combustible para preparar y clasificar sin cargar peso de más. Guarda esta fórmula y pr"
+   },
+   {
+    "tipo": "post",
+    "date": "2026-11-14",
+    "eng": 3,
+    "likes": 3,
+    "com": 0,
+    "tema": "🚦 La zona de frenado que más te cuesta puede robarte décimas. Descubre cómo identificarla y ajustarla. ¿Cuál e"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-11-13",
+    "eng": 4,
+    "likes": 4,
+    "com": 0,
+    "tema": "Descarga la app para dejar de adivinar donde pierdes tiempo en cada vuelta/pasada!!"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-11-12",
+    "eng": 75,
+    "likes": 75,
+    "com": 0,
+    "tema": "En iRacing, un prototipo más rápido no te obliga a abandonar tu trazada. Practica esta regla durante cinco vue"
+   },
    {
     "tipo": "reel",
     "date": "2026-11-12",
@@ -133,14 +272,78 @@
     "tema": "¿Te cuesta ganar esos décimos? 🕒 Aquí tienes 4 ajustes críticos que pueden salvarte tiempo. Ponlos a prueba y "
    },
    {
-    "tipo": "post",
-    "date": "2026-11-14",
-    "eng": 3,
-    "likes": 3,
+    "tipo": "reel",
+    "date": "2026-11-10",
+    "eng": 55,
+    "likes": 55,
     "com": 0,
-    "tema": "🚦 La zona de frenado que más te cuesta puede robarte décimas. Descubre cómo identificarla y ajustarla. ¿Cuál e"
+    "tema": "En iRacing, una caída bien ajustada puede mejorar el apoyo en curva, pero el exceso castiga el neumático. Comp"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-11-08",
+    "eng": 8,
+    "likes": 8,
+    "com": 0,
+    "tema": "En iRacing, una referencia fija evita que frenes tarde o demasiado pronto. Prueba este método en tu próxima se"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-11-05",
+    "eng": 61,
+    "likes": 61,
+    "com": 0,
+    "tema": "Si el rival ya apunta al interior, defender tarde en Monza suele acabar en contacto. Aprende cuándo cubrir y c"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-11-03",
+    "eng": 67,
+    "likes": 67,
+    "com": 0,
+    "tema": "Una relación final más corta no siempre es más rápida. Compara estas dos en Mugello y guarda el método para tu"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-11-01",
+    "eng": 69,
+    "likes": 69,
+    "com": 0,
+    "tema": "El coche de delante cambia tu frenada, aunque la curva sea la misma. Prueba esta referencia en iRacing y gana "
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-10-29",
+    "eng": 87,
+    "likes": 87,
+    "com": 0,
+    "tema": "En Daytona, el rebufo puede darte la pasada o dejarte sin tracción. Aprende a elegir el momento y la línea par"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-10-27",
+    "eng": 60,
+    "likes": 60,
+    "com": 0,
+    "tema": "En Spa, una entrada limpia a boxes puede salvarte tiempo y evitar una penalización. Guarda este consejo para t"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-10-25",
+    "eng": 70,
+    "likes": 67,
+    "com": 1,
+    "tema": "¿La trasera se descoloca en las eses? Prueba este ajuste de barras en iRacing GT4 y gana estabilidad sin perde"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-10-22",
+    "eng": 92,
+    "likes": 92,
+    "com": 0,
+    "tema": "En Assetto Corsa, unos milímetros pueden evitar que la zaga golpee al atacar bordillos agresivos. Prueba el aj"
    }
   ]
  },
- "resumen_para_dueño": "Esta semana reforzamos el pilar de la primera curva con reels de tips muy concretos, que ya demostraron mayor engagement. Mantendremos las series que funcionan (Tip rápido, Mito o realidad y Detrás de la app) y cumpliremos las promesas pendientes de encuesta y carrusel para seguir construyendo confianza y comunidad."
+ "resumen_para_dueño": "Esta semana pasamos a la fase de confianza, reforzando el pilar de la primera curva con reels de ajustes concretos que ya han demostrado alto engagement. Mantendremos las series que funcionan, cumpliremos la encuesta pendiente y añadiremos carruseles comparativos para seguir construyendo autoridad y comunidad."
 }
