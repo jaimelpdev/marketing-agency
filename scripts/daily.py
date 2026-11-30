@@ -551,6 +551,11 @@ def plan_user(browser, user, key, force=False, redo=None):
     today = now.date().isoformat()
     queue = load_json(queue_path, [])
     modo = str(plan_conf.get("modo", "smart"))
+    try:  # 📈 cuántas visualizaciones tuvo cada pieza publicada (para aprender qué ganchos funcionan)
+        import rendimiento
+        rendimiento.update(user, queue, api, lambda *a: log(*a))
+    except Exception as e:  # noqa: BLE001
+        log("  ⚠ No se pudo medir el rendimiento:", str(e)[:150])
     if expire_veo(user, queue, udir, tz):
         try:
             api("PUT", f"/admin/status/{user['id']}", {"queue": summarize(queue)})
@@ -648,7 +653,7 @@ def plan_user(browser, user, key, force=False, redo=None):
                           {"tipo": redo["tipo"], "hora": hora, "tema": redo.get("tema", "")})
         temas_saber = brain.knowledge_topics(user)
         usados = brain.used_topics(udir)
-        page.evaluate("t=>{window.__memText=t;}", brain.memory_text(mem, notas) + brain.best_examples(mem) + brain.learned(user) + (
+        page.evaluate("t=>{window.__memText=t;}", brain.memory_text(mem, notas) + brain.best_examples(mem) + brain.learned(user) + brain._hooks(user) + (
             "\nTEMAS CON BASE VERIFICADA (los consejos de la semana deben salir de estos temas o de algo muy cercano; "
             "así no se inventa nada): " + "; ".join(temas_saber) if temas_saber else "") + (
             "\nTEMAS YA TRATADOS EN LAS ÚLTIMAS 3 SEMANAS (no repitas ninguno ni lo reformules; elige otros de la lista verificada): "

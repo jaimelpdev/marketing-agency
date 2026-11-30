@@ -285,7 +285,7 @@ MEMORIA ANTERIOR DE LA AGENCIA
 
 RESULTADOS REALES EN LAS REDES (engagement = me gusta + 3 × comentarios)
 {json.dumps({k: v for k, v in met.items() if k != 'todas'}, ensure_ascii=False)[:3000] or '(aún sin datos)'}
-{learned(user)}
+{learned(user)}{_hooks(user)}
 
 LO PUBLICADO Y PROGRAMADO (más reciente al final)
 {chr(10).join(past) or '(nada todavía)'}
@@ -384,6 +384,14 @@ MEMORIA Y ESTRATEGIA DE MARCA (decidida por el director de estrategia; síguela)
 {notes}
 - Promoción de la marca poco a poco: en piezas de alcance y confianza, la marca aparece de forma natural (un ejemplo, un detrás de las cámaras, una mención al final), nunca como anuncio. Solo las piezas de "conversion" llevan el producto al centro, y siempre aportando valor.
 - Comunidad: en cada semana debe haber al menos una pieza que haga sentir parte a la audiencia (responder a dudas típicas, "cuéntame cómo lo haces tú…", rituales de la serie), sin retos con premios ni promesas que haya que cumplir después."""
+
+
+def _hooks(user):
+    try:
+        import rendimiento
+        return rendimiento.hooks_text(user)
+    except Exception:  # noqa: BLE001
+        return ""
 
 
 def learned(user):
@@ -539,7 +547,7 @@ def best_hook(piece, user, key, log=print, saber=""):
     prompt = f"""Este es el guion de un {'reel' if piece.get('tipo') != 'historia' else 'vídeo de historia'} de Instagram:
 «{guion[:1500]}»
 Primera frase actual (el gancho): «{beats[0].get('t', '')}»
-{best_examples(mem)}
+{best_examples(mem)}{_hooks(user)}
 
 1) Escribe 6 ganchos ALTERNATIVOS para la primera frase, cada uno con una fórmula distinta: error común ("Si haces X, pierdes…"), pregunta directa, resultado concreto, mito que se rompe, "nadie te cuenta…", y uno que nombre el simulador si el consejo vale tal cual en él.
 2) Reglas para todos: de 6 a 13 palabras, español de España, tuteo, sin cifras inventadas, sin saludar, sin "¿Sabías que", y que enlace de forma natural con la SEGUNDA frase del guion: «{beats[1].get('t', '')}».
