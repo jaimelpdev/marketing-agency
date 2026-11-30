@@ -171,7 +171,7 @@ def assemble(user, bid, log=print):
 HORA = {"reel": "19:30", "historia": "09:00"}
 
 
-def add_slots(queue, bolsa, now, tz, log=print, days=3):
+def add_slots(queue, bolsa, now, tz, log=print, days=3, user=None):
     """Si hay vídeos montados esperando y en los próximos días no hay hueco de ese tipo, crea uno (un reel y una
     historia al día como mucho, a la hora habitual de la cuenta): así lo que genera Veo cada día no se queda parado."""
     from collections import Counter
@@ -192,7 +192,14 @@ def add_slots(queue, bolsa, now, tz, log=print, days=3):
             if any(q.get("tipo") in mismos and q.get("status") not in ("removed", "cancelled", "failed", "sin_veo")
                    and datetime.fromisoformat(q["publishAt"]).astimezone(tz).date() == day for q in queue):
                 continue
-            hh, mm = map(int, hora.split(":"))
+            h_slot = hora
+            if tipo == "reel":
+                try:  # prueba de horario de los reels (rendimiento.hora_reel)
+                    import rendimiento
+                    h_slot = rendimiento.hora_reel(user, tz, queue, now) if user else hora
+                except Exception:  # noqa: BLE001
+                    pass
+            hh, mm = map(int, h_slot.split(":"))
             when = datetime(day.year, day.month, day.day, hh, mm, tzinfo=tz)
             queue.append({"id": f"{day.isoformat()}-auto-{tipo}", "date": now.date().isoformat(), "source": "auto", "tipo": tipo, "tema": "",
                           "publishAt": when.isoformat(), "caption": "", "media": [], "status": "hueco", "attempts": 0})
@@ -266,7 +273,7 @@ def fill(user, queue, tz, log=print):
     uid = user["id"]
     bolsa = load(uid)
     now = datetime.now(tz)
-    changed = add_slots(queue, bolsa, now, tz, log)
+    changed = add_slots(queue, bolsa, now, tz, log, user=user)
     for h in sorted([q for q in queue if q.get("status") == "hueco"], key=lambda q: q["publishAt"]):
         when = datetime.fromisoformat(h["publishAt"])
         if when < now + timedelta(minutes=15):
