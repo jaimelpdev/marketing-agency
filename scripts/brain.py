@@ -63,6 +63,7 @@ def metrics(published):
         "publicaciones_medidas": len(rows),
         "media_por_formato": {k: round(sum(v) / len(v), 1) for k, v in by.items()},
         "mejores": rows[:5], "peores": rows[-3:] if len(rows) > 5 else [],
+        "todas": sorted(rows, key=lambda r: r.get("date") or "", reverse=True)[:60],  # para el análisis semanal
     }
 
 
@@ -283,7 +284,8 @@ MEMORIA ANTERIOR DE LA AGENCIA
 {json.dumps({k: v for k, v in mem.items() if k not in ('metricas',)}, ensure_ascii=False)[:5000]}
 
 RESULTADOS REALES EN LAS REDES (engagement = me gusta + 3 × comentarios)
-{json.dumps(met, ensure_ascii=False)[:3000] or '(aún sin datos)'}
+{json.dumps({k: v for k, v in met.items() if k != 'todas'}, ensure_ascii=False)[:3000] or '(aún sin datos)'}
+{learned(user)}
 
 LO PUBLICADO Y PROGRAMADO (más reciente al final)
 {chr(10).join(past) or '(nada todavía)'}
@@ -382,6 +384,15 @@ MEMORIA Y ESTRATEGIA DE MARCA (decidida por el director de estrategia; síguela)
 {notes}
 - Promoción de la marca poco a poco: en piezas de alcance y confianza, la marca aparece de forma natural (un ejemplo, un detrás de las cámaras, una mención al final), nunca como anuncio. Solo las piezas de "conversion" llevan el producto al centro, y siempre aportando valor.
 - Comunidad: en cada semana debe haber al menos una pieza que haga sentir parte a la audiencia (responder a dudas típicas, "cuéntame cómo lo haces tú…", rituales de la serie), sin retos con premios ni promesas que haya que cumplir después."""
+
+
+def learned(user):
+    """Lo que el análisis semanal ha aprendido con datos reales de esta cuenta (aprendizajes_agencia.md)."""
+    f = Path(__file__).resolve().parent.parent / "content" / "users" / str(user.get("id", "")) / "aprendizajes_agencia.md"
+    if not f.exists():
+        return ""
+    txt = re.sub(r"^---.*?---\s*", "", f.read_text(encoding="utf-8"), flags=re.S).strip()
+    return ("\n- LO QUE HA APRENDIDO LA AGENCIA CON LOS DATOS REALES DE ESTA CUENTA (síguelo):\n" + txt[:2500]) if txt else ""
 
 
 def best_examples(mem, n=4):
