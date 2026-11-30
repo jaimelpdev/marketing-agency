@@ -1304,6 +1304,9 @@ def process_requests(browser, users, key):
         except Exception as e:
             errors += 1
             log(f"  ✗ Error con {label}:", e)
+            if r.get("replan") and not done:  # que la app no se quede para siempre en «Rehaciendo la semana»: se queda lo que había
+                done = {"replan": r["replan"]}
+                log("  ↩ Se mantiene la semana que había; se puede volver a pedir desde la app.")
         try:
             api("POST", f"/admin/requests/{u['id']}/done", {k: v for k, v in done.items() if v})
         except Exception as e:
