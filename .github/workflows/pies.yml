@@ -1,0 +1,43 @@
+name: ✍️ Reescribir pies de foto programados
+
+on:
+  workflow_dispatch:
+    inputs:
+      only_user:
+        description: "Solo este usuario (id), opcional"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: agencia
+  cancel-in-progress: false
+
+jobs:
+  pies:
+    runs-on: ubuntu-latest
+    environment: github-pages  # ahí están las claves de la agencia
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+      - name: Reescribir
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          AGENCIA_API: ${{ vars.AGENCIA_API || 'https://agencia-marketing.lopezsimrace29.workers.dev' }}
+          AGENCIA_ADMIN_TOKEN: ${{ secrets.AGENCIA_ADMIN_TOKEN }}
+        run: python scripts/recaption.py "${{ github.event.inputs.only_user }}"
+      - name: Guardar
+        run: |
+          git config user.name "agencia-bot"
+          git config user.email "agencia-bot@users.noreply.github.com"
+          git add content || true
+          git diff --cached --quiet || git commit -m "✍️ Pies de foto reescritos"
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && break; sleep 8; done
