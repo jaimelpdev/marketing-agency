@@ -100,7 +100,7 @@ def _ledger(uid):
     return p, daily.load_json(p, {"usados": []})
 
 
-def build(user, frases, tema, td, key, log=print, origen=None):
+def build(user, frases, tema, td, key, log=print, origen=None, usar_galeria=True):
     """Un plano por frase: primero de la galería de Veo de la agencia (los más recientes, mejores y menos usados) y,
     si ninguno encaja, de Pexels. Devuelve [{"clip": ruta, "t": frase}] o lanza error."""
     uid = str(user.get("id", ""))
@@ -109,7 +109,7 @@ def build(user, frases, tema, td, key, log=print, origen=None):
     usados = set(hist)
     try:
         import galeria
-        gal = galeria.elegir(user, frases, key, log, origen_evitar=origen)
+        gal = galeria.elegir(user, frases, key, log, origen_evitar=origen) if usar_galeria else [None] * len(frases)
     except Exception as e:  # noqa: BLE001
         log(f"    ⚠ Galería no disponible: {str(e)[:100]}")
         galeria, gal = None, [None] * len(frases)
