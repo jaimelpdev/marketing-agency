@@ -389,6 +389,8 @@ def fill(user, queue, tz, log=print):
                  and abs((datetime.fromisoformat(q["publishAt"]) - when).total_seconds()) < 2 * 86400}
         cands = sorted([b for b in bolsa if b.get("status") == "lista" and b["tipo"] == h["tipo"]],
                        key=lambda b: (brain.familia(b.get("tema")) in cerca, -float(b.get("nota") or 0), b.get("listo", "")))
+        if cands and brain.familia(cands[0].get("tema")) in cerca and when > now + timedelta(hours=30):
+            continue  # solo hay vídeos del mismo tema que lo de alrededor: se espera a que haya otro (si no llega, sale este cerca de la hora)
         if not cands:
             continue
         b = cands[0]
