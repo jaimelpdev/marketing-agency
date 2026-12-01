@@ -4,6 +4,7 @@ La estrategia ya no ata cada vídeo a un día: escribe guiones de reels e histor
 Cada día se generan en Google Flow los clips que dé el cupo gratis (acumulando para los días siguientes).
 Cuando un guion tiene todos sus clips, la agencia lo monta. En cada hueco de vídeo del calendario se publica
 el mejor vídeo ya montado de ese tipo; si no hay ninguno listo, ese hueco no se publica."""
+import json
 import os
 import shutil
 import tempfile
@@ -104,6 +105,33 @@ def prune(bolsa, today):
     return [b for b in bolsa if b.get("status") == "lista" or b.get("created", today) >= lim]
 
 
+def _proximos(uid, dias=3):
+    """Familias de tema de lo que se publica en los próximos días (para no juntar dos piezas de lo mismo)."""
+    import brain
+    try:
+        q = json.loads((_paths(uid)[0] / "queue.json").read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        return []
+    hoy = datetime.now().date().isoformat()
+    lim = (datetime.now() + timedelta(days=dias)).date().isoformat()
+    return [brain.familia(x["tema"]) for x in sorted(q, key=lambda x: x.get("publishAt", ""))
+            if x.get("tema") and hoy <= str(x.get("publishAt", ""))[:10] <= lim and x.get("status") in ("pending", "scheduled", "prueba")]
+
+
+def _variar(uid, pend):
+    """Reordena sin descartar nada: cada guion va detrás de otro de una familia de tema distinta
+    (y distinta de lo que se publica en los próximos días); los que ya tienen clips o «rehacer» siguen delante."""
+    import brain
+    recientes = _proximos(uid)[-2:]
+    resto, out = list(pend), []
+    while resto:
+        k = next((i for i, b in enumerate(resto) if brain.familia(b.get("tema")) not in recientes), 0)
+        b = resto.pop(k)
+        out.append(b)
+        recientes = (recientes + [brain.familia(b.get("tema"))])[-2:]
+    return out
+
+
 def summary(uid, have=None):
     """Lo que ve la app y la tarea de Veo: guiones pendientes de clips (ordenados por prioridad) y vídeos listos."""
     bolsa = load(uid)
@@ -112,6 +140,7 @@ def summary(uid, have=None):
     # prioridad: primero el tipo del que hay menos vídeos listos, luego la mejor nota y luego el más antiguo
     stock = {t: sum(1 for b in lista if b["tipo"] == t) for t in ("reel", "historia")}
     pend.sort(key=lambda b: (stock.get(b["tipo"], 0), -float(b.get("nota") or 0), b.get("created", "")))
+    pend = _variar(uid, pend)
     out = [{"id": b["id"], "tipo": b["tipo"], "tema": b.get("tema", ""), "nota": b.get("nota"), "status": "pendiente",
             **({"rehacer": b["rehacer"]} if b.get("rehacer") else {}),
             "veo": {"clips": [{"t": c.get("t", "")[:300], "prompt": c.get("prompt", "")[:1400], "dur": c.get("dur", 8)} for c in b["veo"]["clips"]]}}
@@ -355,8 +384,11 @@ def fill(user, queue, tz, log=print):
             log(f"  ⏭ Hueco de {h['tipo']} del {when.strftime('%d/%m %H:%M')}: no había vídeo listo, no se publica nada")
             changed = True
             continue
+        import brain
+        cerca = {brain.familia(q.get("tema")) for q in queue if q is not h and q.get("tema") and q.get("status") in ("pending", "scheduled", "prueba", "published")
+                 and abs((datetime.fromisoformat(q["publishAt"]) - when).total_seconds()) < 2 * 86400}
         cands = sorted([b for b in bolsa if b.get("status") == "lista" and b["tipo"] == h["tipo"]],
-                       key=lambda b: (-float(b.get("nota") or 0), b.get("listo", "")))
+                       key=lambda b: (brain.familia(b.get("tema")) in cerca, -float(b.get("nota") or 0), b.get("listo", "")))
         if not cands:
             continue
         b = cands[0]

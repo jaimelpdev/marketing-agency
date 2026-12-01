@@ -272,6 +272,12 @@ def reflect(mem, user, history, published, key, log=print):
     met = metrics(published)
     past = [f"- {h.get('date', '')} · {h.get('tipo', '')}{' · ' + h['formato'] if h.get('formato') else ''}{' · serie ' + h['serie'] if h.get('serie') else ''} · {h.get('tema', '')}"
             for h in (history.get("items") or [])[-40:]]
+    _udir = Path(__file__).resolve().parent.parent / "content" / "users" / str(user.get("id", ""))
+    _prev_fam = familia((mem.get("arco_semana") or {}).get("tema", "")) or "-"
+    _cnt = {}
+    for _t in _recent_topics(_udir, days_back=21, days_fwd=14):
+        _cnt[familia(_t)] = _cnt.get(familia(_t), 0) + 1
+    _reparto = ", ".join(f"{k} {c}" for k, c in sorted(_cnt.items(), key=lambda x: -x[1])) or "nada aún"
     prompt = f"""Eres el DIRECTOR DE ESTRATEGIA de una agencia de marketing que lleva las redes (Instagram, TikTok, YouTube) de esta marca de forma automática. Piensas a largo plazo: construir una marca querida y una comunidad fiel, y promocionar los productos poco a poco y con naturalidad, nunca como un anuncio constante.
 
 MARCA
@@ -299,7 +305,8 @@ CÓMO PIENSAS
 6b. No propongas series que dependan de que los seguidores envíen cosas (setups, vídeos, preguntas) salvo que las notas del dueño digan que ya las envían.
 6. No inventes nada: ni seguidores, ni testimonios, ni ofertas, descuentos, precios o lanzamientos, ni funciones, apps, IA o servicios del negocio que no estén en la marca o en las notas del dueño. Las series que dependan de la comunidad empiezan pidiendo participación.
 4b. Si en RESULTADOS REALES pone "(aún sin datos)", NO hay nada publicado todavía: no escribas aprendizajes sobre resultados (alcance, comentarios, horas que funcionan…), ni hitos con cifras de seguidores o visualizaciones, ni retos o desafíos con participación de usuarios. "aprendizajes" debe ir vacío salvo lo que digan las notas del dueño.
-7. Define el arco de la semana: un PILAR amplio (por ejemplo "frenar mejor", "configurar el volante", "elegir y ajustar el equipo") que conecte piezas sobre temas DISTINTOS dentro de él; nunca una semana entera sobre un único detalle. El "porque" solo puede apoyarse en RESULTADOS REALES (cita qué publicación funcionó) o en las notas del dueño; si no hay datos, di que se elige por variedad. Nunca escribas "los datos muestran…" sin datos reales.
+7. Define el arco de la semana: un PILAR amplio (por ejemplo "frenar mejor", "configurar el volante", "elegir y ajustar el equipo") que conecte piezas sobre temas DISTINTOS dentro de él; nunca una semana entera sobre un único detalle. El pilar NO puede ser de la misma familia que el de la semana anterior ({_prev_fam}) y debe ser de una familia poco tratada; frenada y telemetría NO pueden ser pilar dos semanas seguidas aunque sean lo que mejor funciona: lo que se copia de las mejores publicaciones es el estilo, no el tema. Ninguna serie puede centrarse en una sola familia (por ejemplo, una serie de la app debe enseñar cosas distintas: setup, presiones, FFB, comparar vueltas…).
+REPARTO DE TEMAS RECIENTE (por familias): {_reparto} El "porque" solo puede apoyarse en RESULTADOS REALES (cita qué publicación funcionó) o en las notas del dueño; si no hay datos, di que se elige por variedad. Nunca escribas "los datos muestran…" sin datos reales.
 8. Copia lo que ya funciona: mira las MEJORES y PEORES publicaciones reales y di en "aprendizajes" qué tienen en común las mejores (tipo de consejo, si nombran el simulador o el equipo, si es un ajuste concreto, cómo empieza el gancho) y qué tienen las peores. La semana debe parecerse a las mejores.
 9. Ni retos con premios, ni colaboraciones, ni sorteos, ni encuestas con promesas que la agencia no puede cumplir sola.
 
@@ -412,9 +419,80 @@ def best_examples(mem, n=4):
     worst = [f"{b.get('tipo', '')} ({b.get('eng', 0)}): «{str(b.get('tema', ''))[:90]}»" for b in (met.get("peores") or [])[:3]]
     if not best:
         return ""
-    return ("\n- LO QUE MEJOR HA FUNCIONADO DE VERDAD en esta cuenta (haz piezas de este estilo: consejo concreto, a menudo un ajuste o una técnica en un simulador concreto):\n"
+    return ("\n- LO QUE MEJOR HA FUNCIONADO DE VERDAD en esta cuenta (imita su ESTILO —consejo concreto, gancho directo, a menudo un simulador concreto— pero NO su tema: el tema lo decide la rotación de familias):\n"
             + "\n".join("  · " + x for x in best)
             + ("\n- Lo que peor funcionó (no lo imites):\n" + "\n".join("  · " + x for x in worst) if worst else ""))
+
+
+# Familias de temas: sirven para que la cuenta no hable siempre de lo mismo (p. ej. frenada y telemetría).
+# El orden importa: gana la primera familia que encaje.
+FAMILIAS = [
+    ("neumáticos", "neumáticos y presiones", r"neum[aá]tic|presi[oó]n de (los )?neum|presiones"),
+    ("telemetría", "telemetría y análisis de vueltas", r"telemetr|compar\w* (tus |las )?vueltas|vuelta de referencia|repetici[oó]n"),
+    ("frenada", "frenada y trail braking", r"fren|trail|abs\b"),
+    ("acelerador", "acelerador, pesos y equilibrio del coche", r"aceler|transferencia|pesos?\b|subvir|sobrevir|marcha|suavidad|levantar el pie"),
+    ("trazada", "trazada, vértices y curvas", r"trazad|v[eé]rtice|curva|mira lejos|anticipaci[oó]n|pianos?\b|l[ií]nea de|referencia"),
+    ("equipo", "equipo y configuración (FFB, FOV, volante, postura)", r"ffb|force feedback|fov|campo de visi|pantalla|postura|rigidez|cockpit|volante|grados|c[eé]lula|pedales"),
+    ("setup", "setup del coche", r"setup|reglaje|ajustes? del coche|lluvia|seco"),
+    ("práctica", "práctica, constancia y mentalidad", r"constancia|consisten|pr[aá]ctic|reto|desaf[ií]o|ayudas|una cosa|empezar|carrera|errores comunes"),
+]
+
+
+def familia(tema):
+    t = str(tema or "").lower()
+    for k, _, rx in FAMILIAS:
+        if re.search(rx, t):
+            return k
+    return "otros"
+
+
+def _recent_topics(udir, days_back=7, days_fwd=14):
+    """Temas publicados, programados o en camino (bolsa) en la ventana dada."""
+    now = datetime.now()
+    lo, hi = (now - timedelta(days=days_back)).date().isoformat(), (now + timedelta(days=days_fwd)).date().isoformat()
+    out = []
+    try:
+        for x in json.loads((udir / "queue.json").read_text(encoding="utf-8")):
+            d = str(x.get("publishAt") or "")[:10]
+            if x.get("tema") and lo <= d <= hi and x.get("status") not in ("removed", "cancelled", "sin_veo", "failed"):
+                out.append(x["tema"])
+    except Exception:  # noqa: BLE001
+        pass
+    try:
+        for x in json.loads((udir / "bolsa.json").read_text(encoding="utf-8")):
+            if x.get("tema") and x.get("status") in ("pendiente", "lista"):
+                out.append(x["tema"])
+    except Exception:  # noqa: BLE001
+        pass
+    return out
+
+
+def rotation_text(udir, user):
+    """Reglas DURAS de variedad para el planificador: familias saturadas, familias olvidadas y temas sin tocar."""
+    recientes = _recent_topics(udir)
+    cuenta = {}
+    for t in recientes:
+        cuenta[familia(t)] = cuenta.get(familia(t), 0) + 1
+    nombre = {k: n for k, n, _ in FAMILIAS}
+    # saturada = claramente por encima de lo normal (al menos 3 y 1,5 veces la media de las familias)
+    media = sum(cuenta.values()) / max(1, len(FAMILIAS))
+    tope = max(3, round(media * 1.5))
+    sat = {k for k, c in cuenta.items() if k in nombre and c >= tope}
+    llenas = [nombre[k] for k, c in sorted(cuenta.items(), key=lambda x: -x[1]) if k in sat]
+    vacias = [nombre[k] for k, _, _ in FAMILIAS if cuenta.get(k, 0) == 0]
+    usados = " ".join(used_topics(udir)).lower()
+    sin_tocar = [t for t in knowledge_topics(user) if familia(t) not in sat
+                 and not any(w in usados for w in re.findall(r"\w{6,}", t.lower())[:2])]
+    txt = "\nROTACIÓN DE TEMAS (obligatorio, por encima del arco de la semana y de lo que mejor funcionó):"
+    txt += "\n- Reparto de lo publicado, programado y en la bolsa: " + (", ".join(f"{nombre.get(k, k)} {c}" for k, c in sorted(cuenta.items(), key=lambda x: -x[1])) or "nada aún") + "."
+    if llenas:
+        txt += "\n- PROHIBIDO en este plan (ya hay de sobra): " + "; ".join(llenas) + ". Ni como tema principal ni de refilón en el gancho."
+    if vacias:
+        txt += "\n- Familias olvidadas, dales prioridad: " + "; ".join(vacias) + "."
+    if sin_tocar:
+        txt += "\n- Temas verificados que aún no se han tratado (elige de aquí primero): " + "; ".join(sin_tocar[:14]) + "."
+    txt += "\n- Como mucho UNA pieza por familia en este plan; si hay más piezas que familias libres, repite la que menos se haya usado."
+    return txt
 
 
 def used_topics(udir, days=21):
