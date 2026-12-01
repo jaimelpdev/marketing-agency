@@ -2,6 +2,13 @@ name: 🎞 Vídeo de prueba sin Flow (galería + Pexels)
 
 on:
   workflow_dispatch:
+    inputs:
+      solo_pexels:
+        description: "Solo Pexels (sin galería)"
+        default: ""
+      guion:
+        description: "Número de guion de la bolsa (0 = el primero)"
+        default: "0"
 
 permissions:
   contents: read
@@ -30,6 +37,8 @@ jobs:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           AGENCIA_API: ${{ vars.AGENCIA_API || 'https://agencia-marketing.lopezsimrace29.workers.dev' }}
           AGENCIA_ADMIN_TOKEN: ${{ secrets.AGENCIA_ADMIN_TOKEN }}
+          SOLO_PEXELS: ${{ github.event.inputs.solo_pexels }}
+          GUION: ${{ github.event.inputs.guion }}
         run: python scripts/demo_stock.py
       - uses: actions/upload-artifact@v4
         with:

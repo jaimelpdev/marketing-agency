@@ -26,11 +26,11 @@ for user in api("GET", "/admin/users").get("users", []):
     if not pend:
         print("No hay guiones de reel pendientes")
         continue
-    b = next(x for x in bolsa.load(uid) if x["id"] == pend[0]["id"])
+    b = next(x for x in bolsa.load(uid) if x["id"] == pend[min(len(pend) - 1, int(os.environ.get("GUION", "0")))]["id"])
     frases = stock.frases_de(b)
     print(f"▶ «{b.get('tema')}» — {len(frases)} frases\n  Gancho: {b.get('gancho')}")
     td = tempfile.mkdtemp()
-    segs = stock.build(user, frases, b.get("tema", ""), td, os.environ.get("GROQ_API_KEY", ""), print, origen=b["id"])
+    segs = stock.build(user, frases, b.get("tema", ""), td, os.environ.get("GROQ_API_KEY", ""), print, origen=b["id"], usar_galeria=not os.environ.get("SOLO_PEXELS"))
     v = b["veo"]
     if v.get("captura"):
         segs.append({"clip": veo.image_clip(v["captura"]["url"], Path(td) / "captura.mp4"), "t": v["captura"]["t"]})
