@@ -590,6 +590,23 @@ def plan_user(browser, user, key, force=False, redo=None):
         if bolsa.redirect(user, key, lambda *a: log(*a)):
             log("  🎯 Bolsa: planos de Veo actualizados")
         fill_bolsa(user, queue)
+        if not (force or redo):  # guiones de la bolsa marcados como repetidos: se descartan y se escribe otro del mismo tipo
+            rehacer = [b for b in bolsa.load(uid) if b.get("status") == "rehacer_guion"]
+            if rehacer:
+                bl = bolsa.load(uid)
+                for b in bl:
+                    if b.get("status") == "rehacer_guion":
+                        b["status"], b["motivo"] = "descartada", "Tema repetido: se ha escrito otro guion en su lugar."
+                bolsa.save(uid, bl)
+                for k, b in enumerate(rehacer):
+                    if k:
+                        time.sleep(25)  # repartir las peticiones a la IA (límite por minuto de Groq)
+                    log(f"  🔁 Bolsa: guion repetido «{b.get('tema', '')}» ({b['tipo']}) → se escribe otro de un tema distinto")
+                    try:
+                        plan_user(browser, user, key, redo={"id": b["id"], "tipo": b["tipo"], "tema": b.get("tema", ""), "a_bolsa": True,
+                                                            "publishAt": (now + timedelta(days=2)).replace(hour=14, minute=0).isoformat()})
+                    except Exception as e:  # noqa: BLE001
+                        log(f"    ✗ No se pudo escribir el guion nuevo: {str(e)[:200]}")
     if not (force or redo or os.environ.get("FORCE")):
         backfill_veo(user, queue, udir, tz)
         if any(q.get("date") == today and q.get("source") == "auto" for q in queue) or (udir / "plans" / f"{today}.json").exists():
@@ -781,7 +798,8 @@ def plan_user(browser, user, key, force=False, redo=None):
                 page.evaluate("a=>{const p=S.today.videos[a[0]];p.caption=a[1];p.hashtags=a[2];}", [vi, vp["caption"], vp.get("hashtags", "")])
         # 🎥 modo «Veo obligatorio»: los vídeos no se renderizan con imágenes; van a la bolsa y el calendario guarda su hueco
         huecos, bolsa_pieces = [], []
-        if str(plan_conf.get("veo_modo", "si_hay")) == "obligatorio" and not redo:
+        a_bolsa = bool(redo and redo.get("a_bolsa"))
+        if a_bolsa or (str(plan_conf.get("veo_modo", "si_hay")) == "obligatorio" and not redo):
             import bolsa
             import veo
             keep = []
@@ -791,6 +809,16 @@ def plan_user(browser, user, key, force=False, redo=None):
                     bolsa_pieces.append(vp)
                 else:
                     keep.append(vi)
+            if a_bolsa:  # guion nuevo para la bolsa en lugar de uno repetido: no toca el calendario
+                if bolsa_pieces:
+                    bolsa.add(user, bolsa_pieces[:1], today, lambda *a: log(*a))
+                    try:
+                        api("PUT", f"/admin/status/{uid}", {"bolsa": bolsa.summary(uid)})
+                    except Exception as e:  # noqa: BLE001
+                        log("  ⚠ No se pudo avisar a la app:", e)
+                else:
+                    log("    ✗ La IA no devolvió un guion de vídeo válido")
+                return bool(bolsa_pieces)
             if bolsa_pieces:
                 bolsa.add(user, bolsa_pieces, today, lambda *a: log(*a))
                 page.evaluate("k=>{S.today.videos=k.map(i=>S.today.videos[i]);}", keep)
@@ -1036,7 +1064,11 @@ def remove_items(user, ids):
     save_json(qpath, queue)
     log(f"🗑 {user.get('name')}: {len(gone)} pieza(s) eliminada(s)")
     try:
-        api("PUT", f"/admin/status/{uid}", {"estrategia": "", "queue": summarize(queue)})
+        extra = {}
+        if (CONTENT / "users" / uid / "bolsa.json").exists():
+            import bolsa
+            extra["bolsa"] = bolsa.summary(uid)
+        api("PUT", f"/admin/status/{uid}", {"estrategia": "", "queue": summarize(queue), **extra})
     except Exception:
         pass
 
