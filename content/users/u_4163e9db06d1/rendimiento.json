@@ -119,7 +119,19 @@
    "formula": "error común",
    "media": [
     "media/u_4163e9db06d1/2026-11-27/2026-11-27-r230238-carrusel/01.jpg"
-   ]
+   ],
+   "m": {
+    "views": 462,
+    "reach": 194,
+    "impressions": 462,
+    "likes": 5,
+    "comments": 0,
+    "shares": 1,
+    "saves": 2,
+    "follows": 0,
+    "avg_watch": 0
+   },
+   "medido": "2026-12-01T19:15:07.477690+00:00"
   },
   "6b0a1a3e0c21d5e5d6f136d8": {
    "fecha": "2026-12-01T13:00:00+01:00",
@@ -200,8 +212,32 @@
     "media/u_4163e9db06d1/2026-12-01/2026-12-01-01-carrusel/01.jpg"
    ],
    "formula": "error común"
+  },
+  "6b0f1cb3325ca68566054daf": {
+   "fecha": "2026-12-02T14:00:00+01:00",
+   "tipo": "reel",
+   "tema": "Telemetría en tiempo real",
+   "gancho": "Si frenas siempre en el mismo sitio, estás regalando décimas por vuelta.",
+   "producto": true,
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-11-30-02-reel/video.mp4"
+   ],
+   "bolsa": "b-2026-11-30-02-reel",
+   "formula": "resultado concreto"
+  },
+  "6b0f1cb74ba4051b7d2bfeb7": {
+   "fecha": "2026-12-03T14:00:00+01:00",
+   "tipo": "reel",
+   "tema": "Telemetría para mejorar la primera curva",
+   "gancho": "En Assetto Corsa, si abusas del freno al entrar, pierdes toda la velocidad.",
+   "producto": true,
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-11-30-04-reel/video.mp4"
+   ],
+   "bolsa": "b-2026-11-30-04-reel",
+   "formula": "error común"
   }
  },
- "actualizado": "2026-12-01T10:06:53.984344+00:00",
+ "actualizado": "2026-12-01T19:15:07.477690+00:00",
  "ultimo_reciclado": "2026-11-30T17:36:15.795859+01:00"
 }

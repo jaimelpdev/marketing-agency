@@ -587,7 +587,7 @@
     "caption": "Punto de frenada en simracing: clava el sitio exacto.\n\n→ Compara tu vuelta con una referencia para ver dónde pierdes velocidad.\n→ El análisis de telemetría desglosa tu frenada curva a curva.\n→ Identifica el punto exacto donde frenas tarde o aceleras mal.\n\nLAPRIQ lee tu telemetría en tiempo real como un ingeniero mientras conduces.\nDescárgala gratis desde el enlace de la bio.\n\n#simracing #telemetria #frenada #simracingespana #lapriq",
     "nota": 9.0,
     "created": "2026-11-30",
-    "status": "pendiente",
+    "status": "usada",
     "dir": 2,
     "veo": {
       "clips": [
@@ -610,7 +610,14 @@
         "t": "LAPRIQ lee tu telemetría en tiempo real como un ingeniero. Descárgala gratis desde el enlace de la bio.",
         "url": "https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/curvas.jpg"
       }
-    }
+    },
+    "intentos": {},
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-11-30-02-reel/video.mp4"
+    ],
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-11-30-02-reel/cover.jpg",
+    "listo": "2026-12-01T19:14",
+    "usada": "2026-12-01-02-reel"
   },
   {
     "id": "b-2026-11-30-03-reel",
@@ -659,7 +666,7 @@
     "caption": "¿Perdón velocidad al frenar en Assetto Corsa?\n\n→ Aplica toda la presión al principio de la frenada en línea recta.\n→ Evita empezar frenando suave y aumentar tarde el toque.\n\nLAPRIQ analiza los datos de cada curva comparándolos con tu vuelta de referencia.\nDescárgala gratis desde el enlace de la bio.\n\n#simracing #assettocorsa #telemetria #frenada #lapriq",
     "nota": 9.0,
     "created": "2026-11-30",
-    "status": "pendiente",
+    "status": "usada",
     "dir": 2,
     "veo": {
       "clips": [
@@ -682,7 +689,14 @@
         "t": "LAPRIQ analiza los datos de cada curva comparándolos con tu vuelta de referencia. Descárgala gratis desde el enlace de la bio.",
         "url": "https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/curvas.jpg"
       }
-    }
+    },
+    "intentos": {},
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-11-30-04-reel/video.mp4"
+    ],
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-11-30-04-reel/cover.jpg",
+    "listo": "2026-12-01T19:14",
+    "usada": "2026-12-01-03-reel"
   },
   {
     "id": "b-2026-11-30-05-reel",

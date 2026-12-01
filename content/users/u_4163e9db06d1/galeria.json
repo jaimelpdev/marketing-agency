@@ -539,6 +539,102 @@
    "k": 3,
    "fecha": "2026-11-30",
    "usos": 0
+  },
+  {
+   "id": "b-2026-11-30-04-reel-0-0",
+   "url": "https://github.com/jaimelpdev/marketing-agency/releases/download/galeria/u_4163e9db06d1-b-2026-11-30-04-reel-0.mp4",
+   "ini": 0.0,
+   "fin": 4.0,
+   "desc": "side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, pressing the brake pedal too hard and fast. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no readable text",
+   "t": "En Assetto Corsa, si abusas del freno al entrar, pierdes toda la velocidad. El gráfico del pedal de freno revela por qué pierdes velocidad al entrar.",
+   "origen": "b-2026-11-30-04-reel",
+   "k": 0,
+   "fecha": "2026-12-01",
+   "usos": 0
+  },
+  {
+   "id": "b-2026-11-30-04-reel-0-1",
+   "url": "https://github.com/jaimelpdev/marketing-agency/releases/download/galeria/u_4163e9db06d1-b-2026-11-30-04-reel-0.mp4",
+   "ini": 4.0,
+   "fin": 8.0,
+   "desc": "side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, tapping the brake pedal unevenly. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no readable text",
+   "t": "En Assetto Corsa, si abusas del freno al entrar, pierdes toda la velocidad. El gráfico del pedal de freno revela por qué pierdes velocidad al entrar.",
+   "origen": "b-2026-11-30-04-reel",
+   "k": 0,
+   "fecha": "2026-12-01",
+   "usos": 0
+  },
+  {
+   "id": "b-2026-11-30-04-reel-1-0",
+   "url": "https://github.com/jaimelpdev/marketing-agency/releases/download/galeria/u_4163e9db06d1-b-2026-11-30-04-reel-1.mp4",
+   "ini": 0.0,
+   "fin": 4.0,
+   "desc": "side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, applying smooth and firm pressure on the brake pedal. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no read",
+   "t": "La frenada en línea recta exige aplicar toda la presión al principio. Muchos pilotos empiezan frenando suave y aumentan tarde el toque.",
+   "origen": "b-2026-11-30-04-reel",
+   "k": 1,
+   "fecha": "2026-12-01",
+   "usos": 0
+  },
+  {
+   "id": "b-2026-11-30-04-reel-1-1",
+   "url": "https://github.com/jaimelpdev/marketing-agency/releases/download/galeria/u_4163e9db06d1-b-2026-11-30-04-reel-1.mp4",
+   "ini": 4.0,
+   "fin": 8.0,
+   "desc": "side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, hesitating slightly before pressing the brake pedal. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no reada",
+   "t": "La frenada en línea recta exige aplicar toda la presión al principio. Muchos pilotos empiezan frenando suave y aumentan tarde el toque.",
+   "origen": "b-2026-11-30-04-reel",
+   "k": 1,
+   "fecha": "2026-12-01",
+   "usos": 0
+  },
+  {
+   "id": "b-2026-11-30-02-reel-0-0",
+   "url": "https://github.com/jaimelpdev/marketing-agency/releases/download/galeria/u_4163e9db06d1-b-2026-11-30-02-reel-0.mp4",
+   "ini": 0.0,
+   "fin": 4.0,
+   "desc": "side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers abruptly releasing the brake pedal. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no readable text, no blur",
+   "t": "Si frenas siempre igual en cada curva, estás regalando décimas. Compara tu vuelta con una referencia para ver dónde pierdes velocidad.",
+   "origen": "b-2026-11-30-02-reel",
+   "k": 0,
+   "fecha": "2026-12-01",
+   "usos": 0
+  },
+  {
+   "id": "b-2026-11-30-02-reel-0-1",
+   "url": "https://github.com/jaimelpdev/marketing-agency/releases/download/galeria/u_4163e9db06d1-b-2026-11-30-02-reel-0.mp4",
+   "ini": 4.0,
+   "fin": 8.0,
+   "desc": "medium shot of the driver of the 30-year-old male facing forward with a focused expression, looking intently at the monitor",
+   "t": "Si frenas siempre igual en cada curva, estás regalando décimas. Compara tu vuelta con una referencia para ver dónde pierdes velocidad.",
+   "origen": "b-2026-11-30-02-reel",
+   "k": 0,
+   "fecha": "2026-12-01",
+   "usos": 0
+  },
+  {
+   "id": "b-2026-11-30-02-reel-1-0",
+   "url": "https://github.com/jaimelpdev/marketing-agency/releases/download/galeria/u_4163e9db06d1-b-2026-11-30-02-reel-1.mp4",
+   "ini": 0.0,
+   "fin": 4.0,
+   "desc": "over-the-shoulder view of the big monitor showing colourful telemetry graphs, no readable text, sharp curves on display",
+   "t": "El análisis de telemetría desglosa tu frenada curva a curva. Identifica el punto exacto donde frenas tarde o aceleras mal.",
+   "origen": "b-2026-11-30-02-reel",
+   "k": 1,
+   "fecha": "2026-12-01",
+   "usos": 0
+  },
+  {
+   "id": "b-2026-11-30-02-reel-1-1",
+   "url": "https://github.com/jaimelpdev/marketing-agency/releases/download/galeria/u_4163e9db06d1-b-2026-11-30-02-reel-1.mp4",
+   "ini": 4.0,
+   "fin": 8.0,
+   "desc": "side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers pressing the brake pedal too late. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no readable text, no blur",
+   "t": "El análisis de telemetría desglosa tu frenada curva a curva. Identifica el punto exacto donde frenas tarde o aceleras mal.",
+   "origen": "b-2026-11-30-02-reel",
+   "k": 1,
+   "fecha": "2026-12-01",
+   "usos": 0
   }
  ]
 }
