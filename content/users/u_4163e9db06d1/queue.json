@@ -350,6 +350,18 @@
     "revisada": true
   },
   {
+    "id": "2026-12-03-auto-historia",
+    "date": "2026-12-01",
+    "source": "auto",
+    "tipo": "historia",
+    "tema": "",
+    "publishAt": "2026-12-03T09:00:00+01:00",
+    "caption": "",
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
+  },
+  {
     "id": "2026-12-01-03-reel",
     "date": "2026-12-01",
     "source": "auto",
@@ -382,39 +394,6 @@
     "attempts": 0
   },
   {
-    "id": "2026-12-01-01-carrusel",
-    "date": "2026-12-01",
-    "source": "auto",
-    "tipo": "carrusel",
-    "tema": "Setup lluvia vs seco",
-    "publishAt": "2026-12-05T13:30:00+01:00",
-    "caption": "Pasar de seco a mojado en el simulador destrozando tus tiempos 🏎️\n\n→ Mide siempre en caliente: la ventana ideal de presiones se comprueba tras rodar unas vueltas, nunca en frío.\n→ Reparto de frenada: desplazar peso atrás ayuda a girar, pero vigila el bloqueo de las ruedas traseras.\n→ Un cambio a la vez: modifica solo un parámetro y pruébalo varias vueltas antes de tocar nada más.\n\n¿Sueles cambiar las presiones a ojo o usas telemetría?\n\n#simracing #simracer #simracingsetup #setup #lapriq",
-    "media": [
-      "media/u_4163e9db06d1/2026-12-01/2026-12-01-01-carrusel/01.jpg",
-      "media/u_4163e9db06d1/2026-12-01/2026-12-01-01-carrusel/02.jpg",
-      "media/u_4163e9db06d1/2026-12-01/2026-12-01-01-carrusel/03.jpg",
-      "media/u_4163e9db06d1/2026-12-01/2026-12-01-01-carrusel/04.jpg",
-      "media/u_4163e9db06d1/2026-12-01/2026-12-01-01-carrusel/05.jpg",
-      "media/u_4163e9db06d1/2026-12-01/2026-12-01-01-carrusel/06.jpg"
-    ],
-    "status": "scheduled",
-    "attempts": 0,
-    "gancho": "Setup de lluvia: el error al cambiar presiones",
-    "zernioPostId": "6b0e9c3af38ccb0c14448e57"
-  },
-  {
-    "id": "2026-12-01-06-reel",
-    "date": "2026-12-01",
-    "source": "auto",
-    "tipo": "reel",
-    "tema": "",
-    "publishAt": "2026-12-07T20:30:00+01:00",
-    "caption": "",
-    "media": [],
-    "status": "hueco",
-    "attempts": 0
-  },
-  {
     "id": "2026-12-04-auto-reel",
     "date": "2026-12-01",
     "source": "auto",
@@ -427,12 +406,34 @@
     "attempts": 0
   },
   {
-    "id": "2026-12-03-auto-historia",
+    "id": "2026-12-01-r205824-carrusel",
+    "date": "2026-12-01",
+    "source": "redo",
+    "tipo": "carrusel",
+    "tema": "Force feedback: cómo ajustarlo para sentir la pista",
+    "publishAt": "2026-12-05T13:30:00+01:00",
+    "caption": "Configura bien tu force feedback y siente el agarre real 🏎️\n\n→ El force feedback sirve para notar el agarre, el peso y los baches del coche.\n→ Evita subir la fuerza al máximo porque satura y pierdes información vital.\n→ Ajusta la intensidad para que no se recorte en las curvas más cargadas.\n\nLAPRIQ analiza la telemetría del simulador y revisa el volante de cada curva.\nDescárgala gratis desde el enlace de la bio.\n\n#simracing #ffb #volante #simracingsetup #lapriq",
+    "media": [
+      "media/u_4163e9db06d1/2026-12-01/2026-12-01-r205824-carrusel/01.jpg",
+      "media/u_4163e9db06d1/2026-12-01/2026-12-01-r205824-carrusel/02.jpg",
+      "media/u_4163e9db06d1/2026-12-01/2026-12-01-r205824-carrusel/03.jpg",
+      "media/u_4163e9db06d1/2026-12-01/2026-12-01-r205824-carrusel/04.jpg",
+      "media/u_4163e9db06d1/2026-12-01/2026-12-01-r205824-carrusel/05.jpg",
+      "media/u_4163e9db06d1/2026-12-01/2026-12-01-r205824-carrusel/06.jpg"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "producto": true,
+    "gancho": "Por qué tu volante satura y te oculta el agarre real",
+    "zernioPostId": "6b0f29e6514a194a34594ffd"
+  },
+  {
+    "id": "2026-12-01-06-reel",
     "date": "2026-12-01",
     "source": "auto",
-    "tipo": "historia",
+    "tipo": "reel",
     "tema": "",
-    "publishAt": "2026-12-03T09:00:00+01:00",
+    "publishAt": "2026-12-07T20:30:00+01:00",
     "caption": "",
     "media": [],
     "status": "hueco",

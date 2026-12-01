@@ -75,18 +75,18 @@
    "tema": "Presión de neumáticos en caliente",
    "formula": "directo",
    "m": {
-    "views": 1283,
-    "reach": 1107,
-    "impressions": 1283,
+    "views": 1306,
+    "reach": 1115,
+    "impressions": 1306,
     "likes": 37,
     "comments": 2,
     "shares": 0,
     "saves": 1,
     "follows": 0,
-    "avg_watch": 9.34,
+    "avg_watch": 9.39,
     "retencion": 0.28
    },
-   "medido": "2026-11-30T14:58:45.914712+00:00",
+   "medido": "2026-12-01T20:11:22.054798+00:00",
    "media": [
     "media/u_4163e9db06d1/2026-11-28/2026-11-28-r001313-reel-veo/video.mp4"
    ]
@@ -236,8 +236,19 @@
    ],
    "bolsa": "b-2026-11-30-04-reel",
    "formula": "error común"
+  },
+  "6b0f29e6514a194a34594ffd": {
+   "fecha": "2026-12-05T13:30:00+01:00",
+   "tipo": "carrusel",
+   "tema": "Force feedback: cómo ajustarlo para sentir la pista",
+   "gancho": "Por qué tu volante satura y te oculta el agarre real",
+   "producto": true,
+   "media": [
+    "media/u_4163e9db06d1/2026-12-01/2026-12-01-r205824-carrusel/01.jpg"
+   ],
+   "formula": "directo"
   }
  },
- "actualizado": "2026-12-01T19:15:07.477690+00:00",
+ "actualizado": "2026-12-01T20:11:22.054798+00:00",
  "ultimo_reciclado": "2026-11-30T17:36:15.795859+01:00"
 }
