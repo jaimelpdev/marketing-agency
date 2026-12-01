@@ -156,7 +156,7 @@ Responde SOLO con JSON: {{"planos":[número o null, …]}} (exactamente {len(fra
     out, usados = [], set()
     for i in range(len(frases)):
         x = sel[i] if i < len(sel) else None
-        ok = isinstance(x, int) and 0 <= x < len(cands) and x not in usados
+        ok = isinstance(x, int) and 0 <= x < len(cands) and x not in usados and cands[x]["desc"] not in {cands[u]["desc"] for u in usados}
         out.append(cands[x] if ok else None)
         if ok:
             usados.add(x)

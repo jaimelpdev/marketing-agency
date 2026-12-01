@@ -77,7 +77,8 @@ def _slug(v):
     return (m.group(1) if m else "").replace("-", " ")
 
 
-MOTOR = re.compile(r"rac|car|driv|wheel|track|circuit|pedal|sim|motor|tire|tyre|pit|speed|game|gaming|cockpit|helmet|kart|formula|f1|rally", re.I)
+MOTOR = re.compile(r"rac(?:e|ing)|track|circuit|pedal|simulat|motorsport|tire|tyre|pit ?stop|speedway|gaming|video ?game|cockpit|helmet|kart|formula|\bf1\b|rally|steering|sports car|supercar", re.I)
+FUERA = re.compile(r"ambulance|taxi|\bbus\b|truck|delivery|uber|police|tractor|bicycle|bike|horse|running|runner|athlet|office|kitchen|baby|wedding", re.I)
 
 
 def pick(cands, q, usados):
@@ -88,7 +89,9 @@ def pick(cands, q, usados):
         if v.get("id") in usados or not _file(v):
             continue
         slug = _slug(v)
-        s = len(words & set(slug.split())) * 2 + (2 if MOTOR.search(slug) else 0) + (1 if 4 <= (v.get("duration") or 0) <= 30 else 0)
+        if FUERA.search(slug) or not MOTOR.search(slug):  # solo clips que se vean del mundo del motor
+            continue
+        s = len(words & set(slug.split())) * 2 + (1 if 4 <= (v.get("duration") or 0) <= 30 else 0)
         if s > score:
             best, score = v, s
     return best
