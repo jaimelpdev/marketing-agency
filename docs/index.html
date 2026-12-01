@@ -1825,8 +1825,10 @@ async function loadPexelsPhoto(q){
 async function loadAsset(it){
   if(it.q.startsWith("ia:")) return (await loadFlux(it.q.slice(3)))||await loadPollinations(it.q.slice(3));  // faceless: todo generado con IA
   if(it.q.startsWith("foto:")){ const f=brandPhoto(it.q.slice(5)); if(f&&f.src) return await imgFrom(f.src); }
-  const a=await loadPexelsPhoto(it.q).catch(()=>null); if(a) return a;
-  return (await loadFlux(it.q))||await loadPollinations(it.q);
+  // primero la imagen generada con el prompt COMPLETO (persona, escenario, simulador…); Pexels solo buscaba con las 7 primeras
+  // palabras («wide shot of a 30-year-old man…») y traía fotos que no tenían nada que ver. Ahora es el último recurso.
+  const ai=(await loadFlux(it.q))||await loadPollinations(it.q).catch(()=>null); if(ai) return ai;
+  return await loadPexelsPhoto(it.q);
 }
 // FLUX (Cloudflare Workers AI) a través del servidor de la agencia: mucha más calidad que el generador anónimo
 async function loadFlux(q){
