@@ -625,6 +625,9 @@ Responde SOLO con JSON: {{"frases":["…"],"caption":"…","cambios":["qué corr
 USED = {}  # entradas del conocimiento ya usadas en esta ejecución, para no repetir tema en la semana
 
 
+SEGUIR = re.compile(r"s[ií]gue(?:me|nos)\b|\bsigue (?:a |nuestra |la |mi )?(?:cuenta|perfil|canal|para m[aá]s)|\bseguir (?:la |nuestra |mi )?(?:cuenta|perfil)|dale a seguir|hazte seguidor", re.I)
+
+
 def write_script(piece, user, key, log=print):
     """Guionista: reescribe la narración de un vídeo faceless como una explicación útil y concreta,
     frase a frase, con la duración que toca. Una llamada dedicada por vídeo da mucho mejor guion
@@ -655,7 +658,7 @@ CÓMO TIENE QUE SER
 3. Primera frase: gancho que atrapa en un segundo (error común, pregunta directa o "nadie te cuenta esto"). Sin saludar ni presentarte.
 3b. RETENCIÓN (lo que más cuenta en Instagram es que lo vean entero): la segunda frase va directa al grano y promete lo que se va a ver ("y se arregla cambiando una sola cosa"), sin contexto ni introducción. Cada frase avanza: ninguna repite lo dicho con otras palabras. Deja la solución concreta para la segunda mitad, para que haya un motivo para quedarse.
 4. Habla de tú, como un amigo que sabe del tema. Lenguaje llano; si usas un término técnico, lo explicas en la misma frase. Nada de frases vacías ("es muy importante", "marca la diferencia") ni relleno.
-5. Nada de vender: ni precios, ni ofertas, ni "apúntate". La última frase cierra el círculo del gancho (vuelve a la idea del principio, ya resuelta) y en pocas palabras invita a seguir la cuenta para más consejos así.""" + (f"""
+5. Nada de vender: ni precios, ni ofertas, ni "apúntate". """ + ("""ES UNA HISTORIA: solo la ven quienes YA siguen la cuenta, así que la última frase NO pide seguir la cuenta. Termina invitando a responder a la historia con algo concreto y fácil ("respóndeme con la curva donde más te pasa") o a mirar el último reel del perfil si trata el mismo tema.""" if story else """La última frase cierra el círculo del gancho (vuelve a la idea del principio, ya resuelta) y en pocas palabras invita a seguir la cuenta para más consejos así.""") + (f"""
 5b. ESTE VÍDEO ES DE PRODUCTO: el consejo se enseña igual de bien, pero la PENÚLTIMA frase empieza por "{prod['nombre']}" y dice qué función CONCRETA de las que pone EL PRODUCTO te ayuda justo con este consejo (por ejemplo "{prod['nombre']} te dice en qué curva sueltas el freno de golpe"), sin exagerar ni prometer resultados. La ÚLTIMA frase es exactamente: "{prod['cta']}." (esto sustituye a la regla 5).""" if prod else "") + f"""
 6. NO inventes cifras, porcentajes, tiempos, estudios, testimonios ni nombres. Si no estás seguro de un número, explica la idea sin número ("un poco antes", "con menos fuerza").
 6b. NO inventes funciones, apps, herramientas, IA ni servicios del negocio: del negocio solo puedes decir lo que pone en NEGOCIO. Si el tema o el borrador hablan de algo que NEGOCIO no menciona, reconviértelo en un consejo práctico del oficio sobre ese mismo asunto (qué hacer tú, paso a paso) sin atribuírselo al negocio.
@@ -683,6 +686,9 @@ Responde SOLO con JSON: {{"entrada":"la entrada del conocimiento que explicas (o
         vos = [w for x in fr for w in VOSEO.findall(x)]
         if vos:
             extra = f"\n\nTu respuesta anterior usaba voseo ({', '.join(sorted(set(vos))[:6])}). Reescríbela en español de España, con tuteo."
+            continue
+        if story and fr and SEGUIR.search(" ".join(fr[-2:])):
+            extra = "\n\nTu respuesta anterior pedía seguir la cuenta, pero las historias solo las ven los seguidores. Cierra invitando a responder a la historia (regla 5)."
             continue
         if prod and not any(prod["nombre"].lower() in x.lower() for x in fr[-3:]):
             extra = f"\n\nTu respuesta anterior no mencionaba {prod['nombre']} en la penúltima frase (regla 5b). Corrígelo."
