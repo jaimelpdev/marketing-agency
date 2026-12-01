@@ -330,8 +330,8 @@
     "revisada": true
   },
   {
-    "id": "2026-11-30-02-reel",
-    "date": "2026-11-30",
+    "id": "2026-12-01-02-reel",
+    "date": "2026-12-01",
     "source": "auto",
     "tipo": "reel",
     "tema": "",
@@ -339,12 +339,11 @@
     "caption": "",
     "media": [],
     "status": "hueco",
-    "attempts": 0,
-    "gancho": "En ACC, si tu coche subvira al girar, estás soltando mal el freno"
+    "attempts": 0
   },
   {
-    "id": "2026-11-30-03-reel",
-    "date": "2026-11-30",
+    "id": "2026-12-01-03-reel",
+    "date": "2026-12-01",
     "source": "auto",
     "tipo": "reel",
     "tema": "",
@@ -355,8 +354,8 @@
     "attempts": 0
   },
   {
-    "id": "2026-11-30-04-historia",
-    "date": "2026-11-30",
+    "id": "2026-12-01-04-historia",
+    "date": "2026-12-01",
     "source": "auto",
     "tipo": "historia",
     "tema": "",
@@ -367,34 +366,33 @@
     "attempts": 0
   },
   {
-    "id": "2026-11-30-01-carrusel",
-    "date": "2026-11-30",
+    "id": "2026-12-01-01-carrusel",
+    "date": "2026-12-01",
     "source": "auto",
     "tipo": "carrusel",
-    "tema": "Desafío de la semana: comparte tu setup para la primera curva",
-    "publishAt": "2026-12-05T13:00:00+01:00",
-    "caption": "Bloqueas en la primera curva: el fallo está en la frenada\n\n→ Distribución de frenada hacia delante para ganar estabilidad en las frenadas fuertes.\n→ Abre el diferencial en entrada para ayudar a que el coche gire sin perder tracción.\n→ Revisa presiones y añade caída negativa para mejorar el agarre en el giro.\n\n¿Tú frenas en recto o ya girando?\n\n#simracing #simracingsetup #setup #pilotajevirtual #lapriq",
+    "tema": "Setup lluvia vs seco",
+    "publishAt": "2026-12-05T13:30:00+01:00",
+    "caption": "Pasar de seco a mojado en el simulador destrozando tus tiempos 🏎️\n\n→ Mide siempre en caliente: la ventana ideal de presiones se comprueba tras rodar unas vueltas, nunca en frío.\n→ Reparto de frenada: desplazar peso atrás ayuda a girar, pero vigila el bloqueo de las ruedas traseras.\n→ Un cambio a la vez: modifica solo un parámetro y pruébalo varias vueltas antes de tocar nada más.\n\n¿Sueles cambiar las presiones a ojo o usas telemetría?\n\n#simracing #simracer #simracingsetup #setup #lapriq",
     "media": [
-      "media/u_4163e9db06d1/2026-11-30/2026-11-30-01-carrusel/01.jpg",
-      "media/u_4163e9db06d1/2026-11-30/2026-11-30-01-carrusel/02.jpg",
-      "media/u_4163e9db06d1/2026-11-30/2026-11-30-01-carrusel/03.jpg",
-      "media/u_4163e9db06d1/2026-11-30/2026-11-30-01-carrusel/04.jpg",
-      "media/u_4163e9db06d1/2026-11-30/2026-11-30-01-carrusel/05.jpg",
-      "media/u_4163e9db06d1/2026-11-30/2026-11-30-01-carrusel/06.jpg",
-      "media/u_4163e9db06d1/2026-11-30/2026-11-30-01-carrusel/07.jpg"
+      "media/u_4163e9db06d1/2026-12-01/2026-12-01-01-carrusel/01.jpg",
+      "media/u_4163e9db06d1/2026-12-01/2026-12-01-01-carrusel/02.jpg",
+      "media/u_4163e9db06d1/2026-12-01/2026-12-01-01-carrusel/03.jpg",
+      "media/u_4163e9db06d1/2026-12-01/2026-12-01-01-carrusel/04.jpg",
+      "media/u_4163e9db06d1/2026-12-01/2026-12-01-01-carrusel/05.jpg",
+      "media/u_4163e9db06d1/2026-12-01/2026-12-01-01-carrusel/06.jpg"
     ],
     "status": "scheduled",
     "attempts": 0,
-    "gancho": "Comparte tu setup y recibe feedback",
-    "zernioPostId": "6b0dfee9c3044043d0c8f8e4"
+    "gancho": "Setup de lluvia: el error al cambiar presiones",
+    "zernioPostId": "6b0e9c3af38ccb0c14448e57"
   },
   {
-    "id": "2026-11-30-06-reel",
-    "date": "2026-11-30",
+    "id": "2026-12-01-06-reel",
+    "date": "2026-12-01",
     "source": "auto",
     "tipo": "reel",
     "tema": "",
-    "publishAt": "2026-12-06T20:30:00+01:00",
+    "publishAt": "2026-12-07T20:30:00+01:00",
     "caption": "",
     "media": [],
     "status": "hueco",

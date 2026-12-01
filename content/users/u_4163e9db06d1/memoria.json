@@ -21,21 +21,21 @@
    "formato": "reel",
    "cuando": "lunes y jueves",
    "descripcion": "Consejo breve y práctico para mejorar en pista o ajustar el coche en segundos",
-   "episodios": 6
+   "episodios": 7
   },
   {
    "nombre": "Mito o realidad",
    "formato": "historia",
    "cuando": "viernes",
    "descripcion": "Desmitificamos creencias comunes del simracing con datos y ejemplos claros",
-   "episodios": 4
+   "episodios": 5
   },
   {
    "nombre": "Detrás de la app",
    "formato": "reel",
    "cuando": "lunes, miércoles y viernes",
    "descripcion": "Mostramos cómo la app ayuda a analizar telemetría, ajustar setups y mejorar tiempos en tiempo real",
-   "episodios": 4
+   "episodios": 5
   }
  ],
  "aprendizajes": [
