@@ -1,72 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-18",
-      "tema": "Setup del seguidor – llamado a participar",
-      "formato": "call to action",
-      "tipo": "carrusel",
-      "layout": "cine",
-      "plantilla": 1417,
-      "look": 133,
-      "serie": "Setup del seguidor",
-      "objetivo": "comunidad"
-    },
-    {
-      "date": "2026-11-18",
-      "tema": "Aceleración lenta dentro, rápida fuera",
-      "formato": "post",
-      "tipo": "post",
-      "layout": "cine",
-      "plantilla": 1284,
-      "look": 133,
-      "serie": "",
-      "objetivo": "confianza"
-    },
-    {
-      "date": "2026-11-19",
-      "tema": "Frenado tardío",
-      "formato": "tutorial paso a paso",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 1689,
-      "look": 165,
-      "serie": "Tip rápido del día",
-      "objetivo": "alcance"
-    },
-    {
-      "date": "2026-11-19",
-      "tema": "Línea de salida",
-      "formato": "reel",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 648,
-      "look": 22,
-      "serie": "Tip rápido del día",
-      "objetivo": "alcance"
-    },
-    {
-      "date": "2026-11-19",
-      "tema": "Presión de neumáticos",
-      "formato": "Tip rápido del día",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 979,
-      "look": 133,
-      "serie": "Tip rápido del día",
-      "objetivo": "alcance"
-    },
-    {
-      "date": "2026-11-19",
-      "tema": "Control de derrape en curva rápida",
-      "formato": "tutorial paso a paso",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 1122,
-      "look": 243,
-      "serie": "Tip rápido del día",
-      "objetivo": "alcance"
-    },
-    {
       "date": "2026-11-19",
       "tema": "Trail braking en fases",
       "formato": "Tip rápido del día",
@@ -1150,9 +1084,20 @@
     },
     {
       "date": "2026-11-30",
+      "tema": "Transferencia de peso en curvas",
+      "formato": "Tip rápido del día",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1458,
+      "look": 112,
+      "serie": "Tip rápido del día",
+      "objetivo": "alcance"
+    },
+    {
+      "date": "2026-11-30",
       "tipo": "carrusel",
       "src": "red",
-      "tema": "[IG · ❤️4] ¿Perdiendo tiempo en pista? Evita estos fallos de setup. → Frenar antes de la recta corta la tracción. → Demasiada presión en los neumáticos"
+      "tema": "[IG · ❤️5] ¿Perdiendo tiempo en pista? Evita estos fallos de setup. → Frenar antes de la recta corta la tracción. → Demasiada presión en los neumáticos"
     },
     {
       "date": "2026-12-01",
@@ -1199,6 +1144,17 @@
       "objetivo": "confianza"
     },
     {
+      "date": "2026-12-02",
+      "tema": "Calibración de presión de neumáticos en tiempo real",
+      "formato": "Detrás de la app",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1632,
+      "look": 125,
+      "serie": "Detrás de la app",
+      "objetivo": "confianza"
+    },
+    {
       "date": "2026-12-03",
       "tema": "Puntos de referencia en curvas rápidas (Assetto Corsa)",
       "formato": "lista rápida",
@@ -1216,6 +1172,17 @@
       "tipo": "reel",
       "layout": "faceless",
       "plantilla": 710,
+      "look": 235,
+      "serie": "Tip rápido del día",
+      "objetivo": "alcance"
+    },
+    {
+      "date": "2026-12-03",
+      "tema": "Mira lejos: anticipación de la línea en curvas largas",
+      "formato": "Tip rápido del día",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1190,
       "look": 235,
       "serie": "Tip rápido del día",
       "objetivo": "alcance"
@@ -1243,6 +1210,17 @@
       "objetivo": ""
     },
     {
+      "date": "2026-12-04",
+      "tema": "Más presión de neumáticos siempre mejora la velocidad",
+      "formato": "Mito o realidad",
+      "tipo": "historia",
+      "layout": "faceless",
+      "plantilla": 1437,
+      "look": 89,
+      "serie": "Mito o realidad",
+      "objetivo": ""
+    },
+    {
       "date": "2026-12-05",
       "tema": "Guía paso a paso para configurar coche en Spa",
       "formato": "guía paso a paso",
@@ -1252,6 +1230,17 @@
       "look": 53,
       "serie": "",
       "objetivo": "conversion"
+    },
+    {
+      "date": "2026-12-05",
+      "tema": "Desafío de la semana: comparte tu setup para la primera curva",
+      "formato": "Desafío comunitario",
+      "tipo": "carrusel",
+      "layout": "cine",
+      "plantilla": 471,
+      "look": 199,
+      "serie": "",
+      "objetivo": "comunidad"
     },
     {
       "date": "2026-12-06",
@@ -1276,61 +1265,6 @@
       "objetivo": "conversion"
     },
     {
-      "date": "2026-11-30",
-      "tema": "Transferencia de peso en curvas",
-      "formato": "Tip rápido del día",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 1458,
-      "look": 112,
-      "serie": "Tip rápido del día",
-      "objetivo": "alcance"
-    },
-    {
-      "date": "2026-12-02",
-      "tema": "Calibración de presión de neumáticos en tiempo real",
-      "formato": "Detrás de la app",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 1632,
-      "look": 125,
-      "serie": "Detrás de la app",
-      "objetivo": "confianza"
-    },
-    {
-      "date": "2026-12-03",
-      "tema": "Mira lejos: anticipación de la línea en curvas largas",
-      "formato": "Tip rápido del día",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 1190,
-      "look": 235,
-      "serie": "Tip rápido del día",
-      "objetivo": "alcance"
-    },
-    {
-      "date": "2026-12-04",
-      "tema": "Más presión de neumáticos siempre mejora la velocidad",
-      "formato": "Mito o realidad",
-      "tipo": "historia",
-      "layout": "faceless",
-      "plantilla": 1437,
-      "look": 89,
-      "serie": "Mito o realidad",
-      "objetivo": ""
-    },
-    {
-      "date": "2026-12-05",
-      "tema": "Desafío de la semana: comparte tu setup para la primera curva",
-      "formato": "Desafío comunitario",
-      "tipo": "carrusel",
-      "layout": "cine",
-      "plantilla": 471,
-      "look": 199,
-      "serie": "",
-      "objetivo": "comunidad"
-    },
-    {
       "date": "2026-12-06",
       "tema": "Explora los retos semanales de la app",
       "formato": "Conversión suave",
@@ -1340,6 +1274,72 @@
       "look": 53,
       "serie": "",
       "objetivo": "conversion"
+    },
+    {
+      "date": "2026-12-01",
+      "tema": "Dificultad en la primera curva",
+      "formato": "pregunta abierta",
+      "tipo": "historia",
+      "layout": "faceless",
+      "plantilla": 446,
+      "look": 108,
+      "serie": "",
+      "objetivo": "comunidad"
+    },
+    {
+      "date": "2026-12-02",
+      "tema": "Telemetría en pista mojada",
+      "formato": "detrás de la app",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1495,
+      "look": 218,
+      "serie": "Detrás de la app",
+      "objetivo": "alcance"
+    },
+    {
+      "date": "2026-12-03",
+      "tema": "Trail braking en fase media",
+      "formato": "mini tutorial",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 977,
+      "look": 72,
+      "serie": "Tip rápido del día",
+      "objetivo": "confianza"
+    },
+    {
+      "date": "2026-12-04",
+      "tema": "Pedal de freno de dos piezas",
+      "formato": "mito vs realidad",
+      "tipo": "historia",
+      "layout": "faceless",
+      "plantilla": 1931,
+      "look": 182,
+      "serie": "Mito o realidad",
+      "objetivo": "comunidad"
+    },
+    {
+      "date": "2026-12-05",
+      "tema": "Setup lluvia vs seco",
+      "formato": "comparativa",
+      "tipo": "carrusel",
+      "layout": "cine",
+      "plantilla": 34,
+      "look": 36,
+      "serie": "",
+      "objetivo": ""
+    },
+    {
+      "date": "2026-12-07",
+      "tema": "Puntos de referencia en frenado",
+      "formato": "mini tutorial",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1083,
+      "look": 146,
+      "serie": "",
+      "objetivo": "confianza"
     }
   ]
 }

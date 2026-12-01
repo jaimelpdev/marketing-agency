@@ -190,8 +190,18 @@
     "media/u_4163e9db06d1/2026-11-30/2026-11-30-01-carrusel/01.jpg"
    ],
    "formula": "directo"
+  },
+  "6b0e9c3af38ccb0c14448e57": {
+   "fecha": "2026-12-05T13:30:00+01:00",
+   "tipo": "carrusel",
+   "tema": "Setup lluvia vs seco",
+   "gancho": "Setup de lluvia: el error al cambiar presiones",
+   "media": [
+    "media/u_4163e9db06d1/2026-12-01/2026-12-01-01-carrusel/01.jpg"
+   ],
+   "formula": "error común"
   }
  },
- "actualizado": "2026-12-01T04:24:00.036453+00:00",
+ "actualizado": "2026-12-01T10:06:53.984344+00:00",
  "ultimo_reciclado": "2026-11-30T17:36:15.795859+01:00"
 }
