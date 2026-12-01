@@ -2,72 +2,6 @@
   "items": [
     {
       "date": "2026-11-19",
-      "tema": "Trail braking en fases",
-      "formato": "Tip rápido del día",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 2177,
-      "look": 243,
-      "serie": "Tip rápido del día",
-      "objetivo": "alcance"
-    },
-    {
-      "date": "2026-11-19",
-      "tema": "Aceleración lenta dentro, rápida fuera",
-      "formato": "tip rápido del día",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 1162,
-      "look": 22,
-      "serie": "Tip rápido del día",
-      "objetivo": "alcance"
-    },
-    {
-      "date": "2026-11-19",
-      "tema": "Frenada tardía en Eau Roue",
-      "formato": "reel",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 1398,
-      "look": 164,
-      "serie": "Tip rápido del día",
-      "objetivo": "alcance"
-    },
-    {
-      "date": "2026-11-19",
-      "tema": "Mira lejos para anticipar frenada",
-      "formato": "reel",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 1827,
-      "look": 237,
-      "serie": "Tip rápido del día",
-      "objetivo": "alcance"
-    },
-    {
-      "date": "2026-11-19",
-      "tema": "Vértice tardío en Eau Roue",
-      "formato": "lista",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 407,
-      "look": 237,
-      "serie": "Tip rápido del día",
-      "objetivo": "alcance"
-    },
-    {
-      "date": "2026-11-19",
-      "tema": "Mira lejos",
-      "formato": "reel",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 564,
-      "look": 237,
-      "serie": "Tip rápido del día",
-      "objetivo": "alcance"
-    },
-    {
-      "date": "2026-11-19",
       "tema": "Vértice tardío en la chicane de Spa",
       "formato": "secreto",
       "tipo": "reel",
@@ -891,7 +825,7 @@
       "date": "2026-11-26",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️34] Aprende a dosificar el gas en la salida de las curvas para ganar velocidad sin perder el control. ¿En qué curva te cuesta más mantener la tr"
+      "tema": "[IG · ❤️35] Aprende a dosificar el gas en la salida de las curvas para ganar velocidad sin perder el control. ¿En qué curva te cuesta más mantener la tr"
     },
     {
       "date": "2026-11-26",
@@ -1122,6 +1056,17 @@
       "objetivo": ""
     },
     {
+      "date": "2026-12-01",
+      "tema": "Dificultad en la primera curva",
+      "formato": "pregunta abierta",
+      "tipo": "historia",
+      "layout": "faceless",
+      "plantilla": 446,
+      "look": 108,
+      "serie": "",
+      "objetivo": "comunidad"
+    },
+    {
       "date": "2026-12-02",
       "tema": "Telemetría en tiempo real para la primera curva (ACC)",
       "formato": "demostración en tiempo real",
@@ -1153,6 +1098,17 @@
       "look": 125,
       "serie": "Detrás de la app",
       "objetivo": "confianza"
+    },
+    {
+      "date": "2026-12-02",
+      "tema": "Telemetría en pista mojada",
+      "formato": "detrás de la app",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1495,
+      "look": 218,
+      "serie": "Detrás de la app",
+      "objetivo": "alcance"
     },
     {
       "date": "2026-12-03",
@@ -1188,6 +1144,17 @@
       "objetivo": "alcance"
     },
     {
+      "date": "2026-12-03",
+      "tema": "Trail braking en fase media",
+      "formato": "mini tutorial",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 977,
+      "look": 72,
+      "serie": "Tip rápido del día",
+      "objetivo": "confianza"
+    },
+    {
       "date": "2026-12-04",
       "tema": "Mito del pedal de freno de dos piezas",
       "formato": "mito vs realidad",
@@ -1221,6 +1188,17 @@
       "objetivo": ""
     },
     {
+      "date": "2026-12-04",
+      "tema": "Pedal de freno de dos piezas",
+      "formato": "mito vs realidad",
+      "tipo": "historia",
+      "layout": "faceless",
+      "plantilla": 1931,
+      "look": 182,
+      "serie": "Mito o realidad",
+      "objetivo": "comunidad"
+    },
+    {
       "date": "2026-12-05",
       "tema": "Guía paso a paso para configurar coche en Spa",
       "formato": "guía paso a paso",
@@ -1241,6 +1219,17 @@
       "look": 199,
       "serie": "",
       "objetivo": "comunidad"
+    },
+    {
+      "date": "2026-12-05",
+      "tema": "Setup lluvia vs seco",
+      "formato": "comparativa",
+      "tipo": "carrusel",
+      "layout": "cine",
+      "plantilla": 34,
+      "look": 36,
+      "serie": "",
+      "objetivo": ""
     },
     {
       "date": "2026-12-06",
@@ -1276,61 +1265,6 @@
       "objetivo": "conversion"
     },
     {
-      "date": "2026-12-01",
-      "tema": "Dificultad en la primera curva",
-      "formato": "pregunta abierta",
-      "tipo": "historia",
-      "layout": "faceless",
-      "plantilla": 446,
-      "look": 108,
-      "serie": "",
-      "objetivo": "comunidad"
-    },
-    {
-      "date": "2026-12-02",
-      "tema": "Telemetría en pista mojada",
-      "formato": "detrás de la app",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 1495,
-      "look": 218,
-      "serie": "Detrás de la app",
-      "objetivo": "alcance"
-    },
-    {
-      "date": "2026-12-03",
-      "tema": "Trail braking en fase media",
-      "formato": "mini tutorial",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 977,
-      "look": 72,
-      "serie": "Tip rápido del día",
-      "objetivo": "confianza"
-    },
-    {
-      "date": "2026-12-04",
-      "tema": "Pedal de freno de dos piezas",
-      "formato": "mito vs realidad",
-      "tipo": "historia",
-      "layout": "faceless",
-      "plantilla": 1931,
-      "look": 182,
-      "serie": "Mito o realidad",
-      "objetivo": "comunidad"
-    },
-    {
-      "date": "2026-12-05",
-      "tema": "Setup lluvia vs seco",
-      "formato": "comparativa",
-      "tipo": "carrusel",
-      "layout": "cine",
-      "plantilla": 34,
-      "look": 36,
-      "serie": "",
-      "objetivo": ""
-    },
-    {
       "date": "2026-12-07",
       "tema": "Puntos de referencia en frenado",
       "formato": "mini tutorial",
@@ -1338,6 +1272,17 @@
       "layout": "faceless",
       "plantilla": 1083,
       "look": 146,
+      "serie": "",
+      "objetivo": "confianza"
+    },
+    {
+      "date": "2026-12-01",
+      "tema": "Force feedback: cómo ajustarlo para sentir la pista",
+      "formato": "dato curioso",
+      "tipo": "carrusel",
+      "layout": "cine",
+      "plantilla": 1115,
+      "look": 108,
       "serie": "",
       "objetivo": "confianza"
     }
