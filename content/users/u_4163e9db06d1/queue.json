@@ -362,26 +362,6 @@
     "attempts": 0
   },
   {
-    "id": "2026-12-01-03-reel",
-    "date": "2026-12-01",
-    "source": "auto",
-    "tipo": "reel",
-    "tema": "Telemetría para mejorar la primera curva",
-    "publishAt": "2026-12-03T14:00:00+01:00",
-    "caption": "¿Perdón velocidad al frenar en Assetto Corsa?\n\n→ Aplica toda la presión al principio de la frenada en línea recta.\n→ Evita empezar frenando suave y aumentar tarde el toque.\n\nLAPRIQ analiza los datos de cada curva comparándolos con tu vuelta de referencia.\nDescárgala gratis desde el enlace de la bio.\n\n#simracing #assettocorsa #telemetria #frenada #lapriq",
-    "media": [
-      "media/u_4163e9db06d1/bolsa/b-2026-11-30-04-reel/video.mp4"
-    ],
-    "status": "scheduled",
-    "attempts": 0,
-    "gancho": "En Assetto Corsa, si abusas del freno al entrar, pierdes toda la velocidad.",
-    "producto": true,
-    "bolsa": "b-2026-11-30-04-reel",
-    "cover": "media/u_4163e9db06d1/bolsa/b-2026-11-30-04-reel/cover.jpg",
-    "zernioPostId": "6b0f1cb74ba4051b7d2bfeb7",
-    "revisada": true
-  },
-  {
     "id": "2026-12-01-04-historia",
     "date": "2026-12-01",
     "source": "auto",
@@ -434,6 +414,30 @@
     "tipo": "reel",
     "tema": "",
     "publishAt": "2026-12-07T20:30:00+01:00",
+    "caption": "",
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
+  },
+  {
+    "id": "2026-12-03-auto-reel",
+    "date": "2026-12-02",
+    "source": "auto",
+    "tipo": "reel",
+    "tema": "",
+    "publishAt": "2026-12-03T14:00:00+01:00",
+    "caption": "",
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
+  },
+  {
+    "id": "2026-12-05-auto-historia",
+    "date": "2026-12-02",
+    "source": "auto",
+    "tipo": "historia",
+    "tema": "",
+    "publishAt": "2026-12-05T09:00:00+01:00",
     "caption": "",
     "media": [],
     "status": "hueco",
