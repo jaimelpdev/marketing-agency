@@ -334,24 +334,40 @@
     "date": "2026-12-01",
     "source": "auto",
     "tipo": "reel",
-    "tema": "",
+    "tema": "Telemetría en tiempo real",
     "publishAt": "2026-12-02T14:00:00+01:00",
-    "caption": "",
-    "media": [],
-    "status": "hueco",
-    "attempts": 0
+    "caption": "Punto de frenada en simracing: clava el sitio exacto.\n\n→ Compara tu vuelta con una referencia para ver dónde pierdes velocidad.\n→ El análisis de telemetría desglosa tu frenada curva a curva.\n→ Identifica el punto exacto donde frenas tarde o aceleras mal.\n\nLAPRIQ lee tu telemetría en tiempo real como un ingeniero mientras conduces.\nDescárgala gratis desde el enlace de la bio.\n\n#simracing #telemetria #frenada #simracingespana #lapriq",
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-11-30-02-reel/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "Si frenas siempre en el mismo sitio, estás regalando décimas por vuelta.",
+    "producto": true,
+    "bolsa": "b-2026-11-30-02-reel",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-11-30-02-reel/cover.jpg",
+    "zernioPostId": "6b0f1cb3325ca68566054daf",
+    "revisada": true
   },
   {
     "id": "2026-12-01-03-reel",
     "date": "2026-12-01",
     "source": "auto",
     "tipo": "reel",
-    "tema": "",
+    "tema": "Telemetría para mejorar la primera curva",
     "publishAt": "2026-12-03T14:00:00+01:00",
-    "caption": "",
-    "media": [],
-    "status": "hueco",
-    "attempts": 0
+    "caption": "¿Perdón velocidad al frenar en Assetto Corsa?\n\n→ Aplica toda la presión al principio de la frenada en línea recta.\n→ Evita empezar frenando suave y aumentar tarde el toque.\n\nLAPRIQ analiza los datos de cada curva comparándolos con tu vuelta de referencia.\nDescárgala gratis desde el enlace de la bio.\n\n#simracing #assettocorsa #telemetria #frenada #lapriq",
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-11-30-04-reel/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "En Assetto Corsa, si abusas del freno al entrar, pierdes toda la velocidad.",
+    "producto": true,
+    "bolsa": "b-2026-11-30-04-reel",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-11-30-04-reel/cover.jpg",
+    "zernioPostId": "6b0f1cb74ba4051b7d2bfeb7",
+    "revisada": true
   },
   {
     "id": "2026-12-01-04-historia",
