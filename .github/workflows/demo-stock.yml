@@ -11,7 +11,7 @@ on:
         default: "0"
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   demo:
@@ -44,3 +44,15 @@ jobs:
         with:
           name: video-prueba
           path: demo_out/
+      - name: Dejarlo en la web para verlo
+        run: |
+          mkdir -p docs/demo
+          n="sin-flow-${{ github.run_number }}"
+          cp demo_out/video.mp4 "docs/demo/$n.mp4"
+          [ -f demo_out/cover.jpg ] && cp demo_out/cover.jpg "docs/demo/$n.jpg" || true
+          git config user.name "agencia-bot"
+          git config user.email "agencia-bot@users.noreply.github.com"
+          git add docs/demo
+          git commit -m "🎞 Vídeo de prueba sin Flow" || true
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && break; sleep 8; done
+          echo "VIDEO=demo/$n.mp4"
