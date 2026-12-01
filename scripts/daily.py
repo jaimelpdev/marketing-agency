@@ -680,9 +680,10 @@ def plan_user(browser, user, key, force=False, redo=None):
             "así no se inventa nada): " + "; ".join(temas_saber) if temas_saber else "") + (
             "\nTEMAS YA TRATADOS EN LAS ÚLTIMAS 3 SEMANAS (no repitas ninguno ni lo reformules; elige otros de la lista verificada): "
             + "; ".join(usados) if usados else "") +
-            "\nVARIEDAD: como mucho 2 piezas de la semana sobre el mismo subtema; mezcla técnica de pilotaje, configuración del volante y los pedales, ajustes del coche y equipo."
+            "\nVARIEDAD: como mucho 2 piezas de la semana sobre el mismo subtema; mezcla técnica de pilotaje, configuración del volante y los pedales, ajustes del coche y equipo." + brain.rotation_text(udir, user) +
             "\nESTRUCTURAS: varía cómo se cuenta cada pieza y no repitas la misma dos veces seguidas: error común y su arreglo, paso a paso, mito o realidad, "
             "antes y después, dos formas de hacerlo comparadas, lista para revisar antes de salir a pista.")
+        log("  🔀 Rotación de temas:" + brain.rotation_text(udir, user).replace(chr(10), " "))
         log("  Pidiendo el plan a la IA…")
         if os.environ.get("GEMINI_API_KEY"):
             # si Groq se queda sin cupo gratis, el plan se pide a Gemini (también gratis)
