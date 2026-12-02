@@ -1060,7 +1060,7 @@
     "caption": "Vértice tardío en ACC: el secreto para ganar velocidad en salida\n\n→ Retrasa la entrada a la curva buscando el punto clave más tarde.\n→ Endereza el volante antes de volver a acelerar a fondo.\n\nLapriq te avisa por radio de equipo antes de llegar a las curvas donde fallas 🏁\nDescárgala gratis desde el enlace de la bio.\n\n#assettocorsacompetizione #acc #simracing #trazada #lapriq",
     "nota": 9.0,
     "created": "2026-12-02",
-    "status": "pendiente",
+    "status": "usada",
     "dir": 2,
     "veo": {
       "clips": [
@@ -1083,7 +1083,14 @@
         "t": "Lapriq te avisa por radio de equipo antes de llegar a las curvas donde fallas. Descárgala gratis desde el enlace de la bio.",
         "url": "https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/curvas.jpg"
       }
-    }
+    },
+    "intentos": {},
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-02-01-reel/video.mp4"
+    ],
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-02-01-reel/cover.jpg",
+    "listo": "2026-12-02T19:16",
+    "usada": "2026-12-03-auto-reel"
   },
   {
     "id": "b-2026-12-02-02-historia",
@@ -1216,7 +1223,7 @@
     "caption": "",
     "nota": 8.0,
     "created": "2026-12-02",
-    "status": "usada",
+    "status": "descartada",
     "dir": 2,
     "veo": {
       "clips": [
@@ -1247,7 +1254,8 @@
     "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-02-05-historia/cover.jpg",
     "fuente": "galeria+pexels",
     "listo": "2026-12-02T04:26",
-    "usada": "2026-12-03-auto-historia"
+    "usada": "2026-12-03-auto-historia",
+    "motivo": "El fotograma 2 muestra a una persona con casco de karts que no coincide con el presentador descrito."
   },
   {
     "id": "b-2026-12-02-06-reel",
