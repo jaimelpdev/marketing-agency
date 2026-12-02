@@ -1,0 +1,40 @@
+{
+ "item": "2026-12-01-r205824-carrusel",
+ "pieza": {
+  "tipo": "carrusel",
+  "layout": "cine",
+  "fondo": "ia",
+  "tema": "Force feedback: cómo ajustarlo para sentir la pista",
+  "gancho": "Por qué tu volante satura y te oculta el agarre real",
+  "titulo": "Por qué tu volante satura y te oculta el agarre real",
+  "visual": "close-up of hands gripping the steering wheel of a sim racing rig while turning into a corner; Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel. not a real car interior, no text",
+  "escenas": [
+   {
+    "titulo": "Para qué sirve el force feedback",
+    "texto": "Sirve para sentir lo que hace el coche, como el agarre, el peso y los baches.",
+    "emoji": "",
+    "visual": "close-up of the driver's hands on the steering wheel of the sim racing rig, turning the wheel; Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel. not a real car interior, no text"
+   },
+   {
+    "titulo": "El error de subir la fuerza",
+    "texto": "Más fuerte no es mejor. Si el FFB llega al máximo, satura y pierdes información vital.",
+    "emoji": "",
+    "visual": "driver gripping the steering wheel hard in the sim racing rig, tense arms; Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel. not a real car interior, no text"
+   },
+   {
+    "titulo": "Cómo ajustar la fuerza idealmente",
+    "texto": "Ajusta la fuerza para que no se recorte en las curvas más cargadas de la pista.",
+    "emoji": "",
+    "visual": "over-the-shoulder view of the big monitor showing the car in a corner while the driver turns the steering wheel; Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel. not a real car interior, no text"
+   },
+   {
+    "titulo": "Con LAPRIQ lo ves",
+    "texto": "Lee la telemetría del simulador y analiza el volante de cada curva. Descárgala gratis desde el enlace de la bio.",
+    "emoji": "",
+    "visual": "CAPTURA https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/repeticion_cenital.jpg"
+   }
+  ],
+  "cta": "Guárdalo para tu próxima sesión",
+  "producto": true
+ }
+}
