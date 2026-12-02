@@ -10,7 +10,8 @@
    "origen": "b-2026-11-20-01-reel",
    "k": 0,
    "fecha": "2026-11-30",
-   "usos": 0
+   "usos": 0,
+   "revisado": true
   },
   {
    "id": "b-2026-11-20-01-reel-1-0",
@@ -22,7 +23,8 @@
    "origen": "b-2026-11-20-01-reel",
    "k": 1,
    "fecha": "2026-11-30",
-   "usos": 0
+   "usos": 0,
+   "revisado": true
   },
   {
    "id": "b-2026-11-20-01-reel-2-0",
@@ -34,7 +36,8 @@
    "origen": "b-2026-11-20-01-reel",
    "k": 2,
    "fecha": "2026-11-30",
-   "usos": 0
+   "usos": 0,
+   "revisado": true
   },
   {
    "id": "b-2026-11-20-01-reel-3-0",
@@ -47,7 +50,8 @@
    "k": 3,
    "fecha": "2026-11-30",
    "usos": 1,
-   "ultimo": "2026-12-02T04:25"
+   "ultimo": "2026-12-02T04:25",
+   "revisado": true
   },
   {
    "id": "b-2026-11-20-01-reel-4-0",
@@ -59,7 +63,8 @@
    "origen": "b-2026-11-20-01-reel",
    "k": 4,
    "fecha": "2026-11-30",
-   "usos": 0
+   "usos": 0,
+   "revisado": true
   },
   {
    "id": "b-2026-11-20-03-historia-0-0",
@@ -71,7 +76,8 @@
    "origen": "b-2026-11-20-03-historia",
    "k": 0,
    "fecha": "2026-11-30",
-   "usos": 0
+   "usos": 0,
+   "revisado": true
   },
   {
    "id": "b-2026-11-20-03-historia-1-0",
@@ -83,7 +89,8 @@
    "origen": "b-2026-11-20-03-historia",
    "k": 1,
    "fecha": "2026-11-30",
-   "usos": 0
+   "usos": 0,
+   "revisado": true
   },
   {
    "id": "b-2026-11-20-03-historia-2-0",
@@ -95,7 +102,8 @@
    "origen": "b-2026-11-20-03-historia",
    "k": 2,
    "fecha": "2026-11-30",
-   "usos": 0
+   "usos": 0,
+   "revisado": true
   },
   {
    "id": "b-2026-11-20-05-reel-0-0",
@@ -107,7 +115,9 @@
    "origen": "b-2026-11-20-05-reel",
    "k": 0,
    "fecha": "2026-11-30",
-   "usos": 0
+   "usos": 0,
+   "revisado": true,
+   "malo": "d) Manos, dedos, pies o caras deformes o con partes de más o de menos en la segunda imagen (la mano levantada tiene una forma extraña y deformada)."
   },
   {
    "id": "b-2026-11-20-05-reel-1-0",
@@ -120,7 +130,9 @@
    "k": 1,
    "fecha": "2026-11-30",
    "usos": 2,
-   "ultimo": "2026-12-02T10:10"
+   "ultimo": "2026-12-02T10:10",
+   "revisado": true,
+   "malo": "Logos de marcas reales grandes y visibles (Ferrari)"
   },
   {
    "id": "b-2026-11-20-05-reel-2-0",
@@ -132,7 +144,8 @@
    "origen": "b-2026-11-20-05-reel",
    "k": 2,
    "fecha": "2026-11-30",
-   "usos": 0
+   "usos": 0,
+   "revisado": true
   },
   {
    "id": "b-2026-11-20-05-reel-3-0",
@@ -144,7 +157,8 @@
    "origen": "b-2026-11-20-05-reel",
    "k": 3,
    "fecha": "2026-11-30",
-   "usos": 0
+   "usos": 0,
+   "revisado": true
   },
   {
    "id": "b-2026-11-20-05-reel-4-0",
@@ -156,7 +170,9 @@
    "origen": "b-2026-11-20-05-reel",
    "k": 4,
    "fecha": "2026-11-30",
-   "usos": 0
+   "usos": 0,
+   "revisado": true,
+   "malo": "En la segunda imagen, el hombre no está apuntando a la pantalla como se pedía (over-the-shoulder view of a man pointing at a gaming monitor)."
   },
   {
    "id": "b-2026-11-20-07-reel-0-0",
@@ -168,7 +184,8 @@
    "origen": "b-2026-11-20-07-reel",
    "k": 0,
    "fecha": "2026-11-30",
-   "usos": 0
+   "usos": 0,
+   "revisado": true
   },
   {
    "id": "b-2026-11-20-07-reel-1-0",
@@ -181,7 +198,9 @@
    "k": 1,
    "fecha": "2026-11-30",
    "usos": 1,
-   "ultimo": "2026-12-02T04:24"
+   "ultimo": "2026-12-02T04:24",
+   "revisado": true,
+   "malo": "Logos de marcas reales grandes y visibles (Ferrari en el centro del volante); Fallo en la descripción de la acción: se pidió 'pressing the throttle pedal' en el primer plano cerrado, pero se muestran "
   },
   {
    "id": "b-2026-11-20-07-reel-2-0",
@@ -193,7 +212,8 @@
    "origen": "b-2026-11-20-07-reel",
    "k": 2,
    "fecha": "2026-11-30",
-   "usos": 0
+   "usos": 0,
+   "revisado": true
   },
   {
    "id": "b-2026-11-20-07-reel-3-0",
@@ -205,7 +225,8 @@
    "origen": "b-2026-11-20-07-reel",
    "k": 3,
    "fecha": "2026-11-30",
-   "usos": 0
+   "usos": 0,
+   "revisado": true
   },
   {
    "id": "b-2026-11-20-07-reel-4-0",
@@ -218,7 +239,8 @@
    "k": 4,
    "fecha": "2026-11-30",
    "usos": 1,
-   "ultimo": "2026-12-02T04:25"
+   "ultimo": "2026-12-02T04:25",
+   "revisado": true
   },
   {
    "id": "b-2026-11-25-01-reel-0-0",
@@ -231,7 +253,9 @@
    "k": 0,
    "fecha": "2026-11-30",
    "usos": 1,
-   "ultimo": "2026-12-02T04:24"
+   "ultimo": "2026-12-02T04:24",
+   "revisado": true,
+   "malo": "Lo que se ve en la pantalla es una vista trasera (chase cam) del coche, no la vista desde la cabina (cockpit camera) como se pedía."
   },
   {
    "id": "b-2026-11-25-01-reel-0-1",
@@ -243,7 +267,8 @@
    "origen": "b-2026-11-25-01-reel",
    "k": 0,
    "fecha": "2026-11-30",
-   "usos": 0
+   "usos": 0,
+   "revisado": true
   },
   {
    "id": "b-2026-11-25-01-reel-1-0",
@@ -255,7 +280,8 @@
    "origen": "b-2026-11-25-01-reel",
    "k": 1,
    "fecha": "2026-11-30",
-   "usos": 0
+   "usos": 0,
+   "revisado": true
   },
   {
    "id": "b-2026-11-25-01-reel-1-1",
@@ -268,7 +294,9 @@
    "k": 1,
    "fecha": "2026-11-30",
    "usos": 1,
-   "ultimo": "2026-12-02T04:25"
+   "ultimo": "2026-12-02T04:25",
+   "revisado": true,
+   "malo": "Se pidió una vista desde la cabina (cockpit camera) sin que se vea el coche, pero en la pantalla se ve un coche azul desde una perspectiva de tercera persona (c"
   },
   {
    "id": "b-2026-11-25-01-reel-2-0",
@@ -280,7 +308,8 @@
    "origen": "b-2026-11-25-01-reel",
    "k": 2,
    "fecha": "2026-11-30",
-   "usos": 0
+   "usos": 0,
+   "revisado": true
   },
   {
    "id": "b-2026-11-25-01-reel-3-0",
@@ -293,7 +322,8 @@
    "k": 3,
    "fecha": "2026-11-30",
    "usos": 1,
-   "ultimo": "2026-12-02T04:24"
+   "ultimo": "2026-12-02T04:24",
+   "revisado": true
   },
   {
    "id": "b-2026-11-25-01-reel-3-1",
@@ -305,7 +335,9 @@
    "origen": "b-2026-11-25-01-reel",
    "k": 3,
    "fecha": "2026-11-30",
-   "usos": 0
+   "usos": 0,
+   "revisado": true,
+   "malo": "Se pidió una vista desde la cámara de cabina (cockpit view) en el monitor, pero se muestra una vista trasera de tercera persona del coche."
   },
   {
    "id": "b-2026-11-25-01-reel-4-0",
@@ -317,7 +349,9 @@
    "origen": "b-2026-11-25-01-reel",
    "k": 4,
    "fecha": "2026-11-30",
-   "usos": 0
+   "usos": 0,
+   "revisado": true,
+   "malo": "El juego en la pantalla muestra una vista trasera del coche (third-person view) en lugar de la vista desde la cabina (cockpit camera) solicitada, y se ve la car"
   },
   {
    "id": "b-2026-11-25-01-reel-4-1",
@@ -329,7 +363,8 @@
    "origen": "b-2026-11-25-01-reel",
    "k": 4,
    "fecha": "2026-11-30",
-   "usos": 0
+   "usos": 0,
+   "revisado": true
   },
   {
    "id": "b-2026-11-25-03-historia-0-0",
@@ -341,7 +376,8 @@
    "origen": "b-2026-11-25-03-historia",
    "k": 0,
    "fecha": "2026-11-30",
-   "usos": 0
+   "usos": 0,
+   "revisado": true
   },
   {
    "id": "b-2026-11-25-03-historia-0-1",
@@ -353,7 +389,8 @@
    "origen": "b-2026-11-25-03-historia",
    "k": 0,
    "fecha": "2026-11-30",
-   "usos": 0
+   "usos": 0,
+   "revisado": true
   },
   {
    "id": "b-2026-11-25-03-historia-1-0",
@@ -365,7 +402,9 @@
    "origen": "b-2026-11-25-03-historia",
    "k": 1,
    "fecha": "2026-11-30",
-   "usos": 0
+   "usos": 0,
+   "revisado": true,
+   "malo": "Logos de marcas reales grandes y visibles (Ferrari en el volante)."
   },
   {
    "id": "b-2026-11-25-03-historia-2-0",
@@ -378,7 +417,9 @@
    "k": 2,
    "fecha": "2026-11-30",
    "usos": 1,
-   "ultimo": "2026-12-02T04:24"
+   "ultimo": "2026-12-02T04:24",
+   "revisado": true,
+   "malo": "e) Texto legible inventado o logos de marcas reales grandes y visibles (Ferrari, Logitech…)."
   },
   {
    "id": "b-2026-11-25-03-historia-2-1",
@@ -390,7 +431,8 @@
    "origen": "b-2026-11-25-03-historia",
    "k": 2,
    "fecha": "2026-11-30",
-   "usos": 0
+   "usos": 0,
+   "revisado": true
   },
   {
    "id": "b-2026-11-27-01-historia-0-0",
@@ -402,7 +444,8 @@
    "origen": "b-2026-11-27-01-historia",
    "k": 0,
    "fecha": "2026-11-30",
-   "usos": 0
+   "usos": 0,
+   "revisado": true
   },
   {
    "id": "b-2026-11-27-01-historia-0-1",
@@ -414,7 +457,8 @@
    "origen": "b-2026-11-27-01-historia",
    "k": 0,
    "fecha": "2026-11-30",
-   "usos": 0
+   "usos": 0,
+   "revisado": true
   },
   {
    "id": "b-2026-11-27-01-historia-1-0",
@@ -426,7 +470,8 @@
    "origen": "b-2026-11-27-01-historia",
    "k": 1,
    "fecha": "2026-11-30",
-   "usos": 0
+   "usos": 0,
+   "revisado": true
   },
   {
    "id": "b-2026-11-27-01-historia-2-0",
@@ -438,7 +483,9 @@
    "origen": "b-2026-11-27-01-historia",
    "k": 2,
    "fecha": "2026-11-30",
-   "usos": 0
+   "usos": 0,
+   "revisado": true,
+   "malo": "Lo que se ve no tiene nada que ver con lo que se pidió: se solicitó un primer plano cerrado de los pies en los pedales sin cara ni monitor, y en la segunda imag"
   },
   {
    "id": "b-2026-11-27-01-historia-2-1",
@@ -450,7 +497,8 @@
    "origen": "b-2026-11-27-01-historia",
    "k": 2,
    "fecha": "2026-11-30",
-   "usos": 0
+   "usos": 0,
+   "revisado": true
   },
   {
    "id": "2026-11-28-r001313-reel-0-0",
@@ -462,7 +510,8 @@
    "origen": "2026-11-28-r001313-reel",
    "k": 0,
    "fecha": "2026-11-30",
-   "usos": 0
+   "usos": 0,
+   "revisado": true
   },
   {
    "id": "2026-11-28-r001313-reel-0-1",
@@ -474,7 +523,8 @@
    "origen": "2026-11-28-r001313-reel",
    "k": 0,
    "fecha": "2026-11-30",
-   "usos": 0
+   "usos": 0,
+   "revisado": true
   },
   {
    "id": "2026-11-28-r001313-reel-1-0",
@@ -486,7 +536,8 @@
    "origen": "2026-11-28-r001313-reel",
    "k": 1,
    "fecha": "2026-11-30",
-   "usos": 0
+   "usos": 0,
+   "revisado": true
   },
   {
    "id": "2026-11-28-r001313-reel-1-1",
@@ -499,7 +550,9 @@
    "k": 1,
    "fecha": "2026-11-30",
    "usos": 3,
-   "ultimo": "2026-12-02T10:08"
+   "ultimo": "2026-12-02T10:08",
+   "revisado": true,
+   "malo": "e) Texto legible inventado o logos de marcas reales grandes y visibles (Ferrari, Logitech…). El volante muestra claramente el logo de Ferrari."
   },
   {
    "id": "2026-11-28-r001313-reel-2-0",
@@ -511,7 +564,8 @@
    "origen": "2026-11-28-r001313-reel",
    "k": 2,
    "fecha": "2026-11-30",
-   "usos": 0
+   "usos": 0,
+   "revisado": true
   },
   {
    "id": "2026-11-28-r001313-reel-2-1",
@@ -523,7 +577,9 @@
    "origen": "2026-11-28-r001313-reel",
    "k": 2,
    "fecha": "2026-11-30",
-   "usos": 0
+   "usos": 0,
+   "revisado": true,
+   "malo": "Hay un monitor visible (se pedía sin monitor) y logos de marcas reales grandes y visibles (Ferrari en el centro del volante)."
   },
   {
    "id": "2026-11-28-r001313-reel-3-0",
@@ -535,7 +591,9 @@
    "origen": "2026-11-28-r001313-reel",
    "k": 3,
    "fecha": "2026-11-30",
-   "usos": 0
+   "usos": 0,
+   "revisado": true,
+   "malo": "No es un plano detalle (extreme close-up) de la pantalla del salpicadero, sino un plano general desde detrás del piloto.; Hay texto legible en la pantalla cuando se pidió sin texto legible."
   },
   {
    "id": "2026-11-28-r001313-reel-3-1",
@@ -547,7 +605,9 @@
    "origen": "2026-11-28-r001313-reel",
    "k": 3,
    "fecha": "2026-11-30",
-   "usos": 0
+   "usos": 0,
+   "revisado": true,
+   "malo": "e) Texto legible inventado o logos de marcas reales grandes y visibles (Ferrari, Logitech…)."
   },
   {
    "id": "b-2026-11-30-04-reel-0-0",
@@ -559,7 +619,8 @@
    "origen": "b-2026-11-30-04-reel",
    "k": 0,
    "fecha": "2026-12-01",
-   "usos": 0
+   "usos": 0,
+   "revisado": true
   },
   {
    "id": "b-2026-11-30-04-reel-0-1",
@@ -571,7 +632,8 @@
    "origen": "b-2026-11-30-04-reel",
    "k": 0,
    "fecha": "2026-12-01",
-   "usos": 0
+   "usos": 0,
+   "revisado": true
   },
   {
    "id": "b-2026-11-30-04-reel-1-0",
@@ -583,7 +645,8 @@
    "origen": "b-2026-11-30-04-reel",
    "k": 1,
    "fecha": "2026-12-01",
-   "usos": 0
+   "usos": 0,
+   "revisado": true
   },
   {
    "id": "b-2026-11-30-04-reel-1-1",
@@ -595,7 +658,8 @@
    "origen": "b-2026-11-30-04-reel",
    "k": 1,
    "fecha": "2026-12-01",
-   "usos": 0
+   "usos": 0,
+   "revisado": true
   },
   {
    "id": "b-2026-11-30-02-reel-0-0",
@@ -608,7 +672,8 @@
    "k": 0,
    "fecha": "2026-12-01",
    "usos": 1,
-   "ultimo": "2026-12-02T04:24"
+   "ultimo": "2026-12-02T04:24",
+   "revisado": true
   },
   {
    "id": "b-2026-11-30-02-reel-0-1",
@@ -621,7 +686,9 @@
    "k": 0,
    "fecha": "2026-12-01",
    "usos": 1,
-   "ultimo": "2026-12-02T04:25"
+   "ultimo": "2026-12-02T04:25",
+   "revisado": true,
+   "malo": "f) Una persona distinta de la descrita, si se describe una. Se pide que la persona esté facing forward (mirando hacia adelante), pero se le ve de espaldas o per"
   },
   {
    "id": "b-2026-11-30-02-reel-1-0",
@@ -633,7 +700,9 @@
    "origen": "b-2026-11-30-02-reel",
    "k": 1,
    "fecha": "2026-12-01",
-   "usos": 0
+   "usos": 0,
+   "revisado": true,
+   "malo": "e"
   },
   {
    "id": "b-2026-11-30-02-reel-1-1",
@@ -645,7 +714,8 @@
    "origen": "b-2026-11-30-02-reel",
    "k": 1,
    "fecha": "2026-12-01",
-   "usos": 0
+   "usos": 0,
+   "revisado": true
   }
  ]
 }
