@@ -24,4 +24,12 @@ jobs:
       - uses: actions/upload-pages-artifact@v4
         with:
           path: docs
-      - uses: actions/deploy-pages@v4
+      - id: deploy
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: Reintentar la publicación de la web (fallos puntuales de GitHub)
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 60
+      - id: deploy2
+        if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v4
