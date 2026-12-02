@@ -24,7 +24,9 @@
    "k": 1,
    "fecha": "2026-11-30",
    "usos": 1,
-   "ultimo": "2026-12-02T10:27"
+   "ultimo": "2026-12-02T10:27",
+   "revisado": true,
+   "malo": "d) Manos, dedos, pies o caras deformes o con partes de más o de menos (la mano izquierda en la primera imagen tiene una cantidad extra de dedos claramente visib"
   },
   {
    "id": "b-2026-11-20-01-reel-2-0",
@@ -130,7 +132,9 @@
    "k": 1,
    "fecha": "2026-11-30",
    "usos": 3,
-   "ultimo": "2026-12-02T10:26"
+   "ultimo": "2026-12-02T10:26",
+   "revisado": true,
+   "malo": "Logos de marcas reales grandes y visibles (Ferrari)"
   },
   {
    "id": "b-2026-11-20-05-reel-2-0",
@@ -156,7 +160,8 @@
    "k": 3,
    "fecha": "2026-11-30",
    "usos": 1,
-   "ultimo": "2026-12-02T10:27"
+   "ultimo": "2026-12-02T10:27",
+   "revisado": true
   },
   {
    "id": "b-2026-11-20-05-reel-4-0",
@@ -548,7 +553,9 @@
    "k": 1,
    "fecha": "2026-11-30",
    "usos": 4,
-   "ultimo": "2026-12-02T10:27"
+   "ultimo": "2026-12-02T10:27",
+   "revisado": true,
+   "malo": "e"
   },
   {
    "id": "2026-11-28-r001313-reel-2-0",
