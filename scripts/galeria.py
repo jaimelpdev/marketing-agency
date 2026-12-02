@@ -139,7 +139,7 @@ def elegir(user, frases, key, log=print, origen_evitar=None):
     prefiere los menos usados; nunca usa planos del propio guion que se está montando."""
     import brain
     g = load(user["id"])
-    cands = [p for p in g["planos"] if not p.get("malo") and p.get("origen") != origen_evitar and p["id"] not in EN_USO["ids"] and p["desc"] not in EN_USO["descs"]]
+    cands = [p for p in g["planos"] if p.get("revisado") and not p.get("malo") and p.get("origen") != origen_evitar and p["id"] not in EN_USO["ids"] and p["desc"] not in EN_USO["descs"]]
     if not cands or not frases:
         return [None] * len(frases)
     cands.sort(key=lambda p: -prioridad(p, calidad(user)))
