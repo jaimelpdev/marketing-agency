@@ -187,3 +187,33 @@ def cortar(plano, out, td):
                     "-t", f"{dur:.2f}", "-map", "0:v:0", "-map", "1:a:0", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
                     "-pix_fmt", "yuv420p", "-c:a", "aac", "-shortest", str(out)], check=True)
     return out
+
+
+def fotograma(user, prompt, key, log=print, minimo=10):
+    """Para las imágenes de carruseles y posts: un fotograma de un plano de la galería que muestre lo que pide
+    el prompt (data URI JPEG vertical), o "" si no hay ninguno que encaje. Así se ve el simulador de verdad
+    en vez de una imagen generada que puede no tener que ver."""
+    import base64
+    import tempfile
+    g = load(user["id"])
+    if len(g["planos"]) < minimo:
+        return ""
+    desc = re.split(r";\s*the person is|\.\s*Setting:|Setting:", str(prompt))[0][:300]
+    plano = elegir(user, [desc], key, log)[0]
+    if not plano:
+        return ""
+    with tempfile.TemporaryDirectory() as td:
+        src = Path(td) / "c.mp4"
+        with requests.get(plano["url"], stream=True, timeout=120) as r:
+            r.raise_for_status()
+            with open(src, "wb") as fh:
+                for ch in r.iter_content(1 << 16):
+                    fh.write(ch)
+        out = Path(td) / "f.jpg"
+        t = (float(plano["ini"]) + float(plano["fin"])) / 2
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{t:.2f}", "-i", str(src), "-frames:v", "1",
+                        "-vf", "scale=1080:-2:flags=lanczos,unsharp=5:5:0.6", "-q:v", "2", str(out)], check=True)
+        data = out.read_bytes()
+    marcar_usos(user["id"], [plano])
+    log(f"    🗂 Imagen de la galería: {plano['desc'][:70]}")
+    return "data:image/jpeg;base64," + base64.b64encode(data).decode()

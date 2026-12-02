@@ -705,6 +705,7 @@ def plan_user(browser, user, key, force=False, redo=None):
     faceless = str(((user.get("config") or {}).get("plan") or {}).get("estilo_video", "faceless")) != "clasico"
     init_js += f";window.__faceless={'true' if faceless else 'false'};"
 
+    CUR.update({"user": user, "key": key})
     page = browser.new_page(viewport={"width": 480, "height": 900})
     page.expose_function("__genImage", lambda prompt, seed=0: gen_image(prompt, seed, log))
     try:
@@ -1442,17 +1443,29 @@ def gen_captura(url):
     return "data:image/jpeg;base64," + base64.b64encode(vertical_captura(r.content)).decode()
 
 
-def vertical_captura(data, W=1080, H=1920):
+def vertical_captura(data, W=1080, H=1350):
     """Una captura apaisada, en vertical: entera y nítida arriba, sobre un fondo desenfocado de ella misma
     (abajo queda sitio para el texto de la diapositiva)."""
     with tempfile.TemporaryDirectory() as td:
         src, out = Path(td) / "c.img", Path(td) / "o.jpg"
         src.write_bytes(data)
+        fix = ""
+        try:  # capturas muy claras (cielo blanco, fondos blancos): se bajan de brillo para que no queden quemadas
+            from PIL import Image, ImageStat
+            import io
+            luma = ImageStat.Stat(Image.open(io.BytesIO(data)).convert("L")).mean[0]
+            if luma > 135:
+                fix = f",eq=brightness={-min(0.18, (luma - 135) / 400):.3f}:contrast=1.12:gamma=0.88:saturation=1.05"
+        except Exception:  # noqa: BLE001
+            pass
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-filter_complex",
                         f"[0]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=30:3,eq=brightness=-0.25[bg];"
-                        f"[0]scale={W - 60}:-2[fg];[bg][fg]overlay=(W-w)/2:H*0.14,format=yuvj420p",
+                        f"[0]scale='min({W - 60},iw*{int(H * 0.42)}/ih)':-2{fix}[fg];[bg][fg]overlay=(W-w)/2:H*0.05,format=yuvj420p",
                         "-frames:v", "1", "-q:v", "3", str(out)], check=True)
         return out.read_bytes()
+
+
+CUR = {}  # usuario que se está planificando (para que las imágenes puedan salir de su galería)
 
 
 def gen_image(prompt, seed, log=print):
@@ -1463,6 +1476,14 @@ def gen_image(prompt, seed, log=print):
         except Exception as e:  # noqa: BLE001
             log(f"    ⚠ No se pudo bajar la captura ({e}); uso una imagen generada")
             prompt = str(prompt).replace(m.group(0), "over-the-shoulder view of the big monitor showing a sim racing telemetry app")
+    if CUR.get("user") and re.search(r"sim racing|rig|steering wheel|pedal|monitor|cockpit|driver", str(prompt), re.I):
+        try:  # primero, un fotograma real de la galería de Veo (el escenario de verdad, ya revisado)
+            import galeria
+            d = galeria.fotograma(CUR["user"], prompt, CUR.get("key", ""), log)
+            if d:
+                return d
+        except Exception as e:  # noqa: BLE001
+            log(f"    ⚠ Galería: {str(e)[:100]}")
     d = gen_image_worker(prompt, seed, log) or gen_pollinations(prompt, seed, log)
     if not d:
         return d
