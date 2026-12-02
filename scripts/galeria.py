@@ -13,6 +13,7 @@ from pathlib import Path
 import requests
 
 TAG = "galeria"
+EN_USO = {"ids": set(), "descs": set()}  # planos ya usados en esta ejecución: no se repiten en la misma tanda
 REPO = os.environ.get("GITHUB_REPOSITORY", "jaimelpdev/marketing-agency")
 
 
@@ -94,6 +95,10 @@ def guardar(user, item_id, clips, segs, log=print):
     if nuevos:
         save(uid, g)
         log(f"    🗂 Galería: {nuevos} plano(s) nuevos ({len(g['planos'])} en total)")
+        try:
+            revisar(uid, log)
+        except Exception as e:  # noqa: BLE001
+            log(f"    ⚠ Galería: revisión no disponible ({str(e)[:80]})")
     return nuevos
 
 
@@ -134,7 +139,7 @@ def elegir(user, frases, key, log=print, origen_evitar=None):
     prefiere los menos usados; nunca usa planos del propio guion que se está montando."""
     import brain
     g = load(user["id"])
-    cands = [p for p in g["planos"] if p.get("origen") != origen_evitar]
+    cands = [p for p in g["planos"] if not p.get("malo") and p.get("origen") != origen_evitar and p["id"] not in EN_USO["ids"] and p["desc"] not in EN_USO["descs"]]
     if not cands or not frases:
         return [None] * len(frases)
     cands.sort(key=lambda p: -prioridad(p, calidad(user)))
@@ -215,5 +220,52 @@ def fotograma(user, prompt, key, log=print, minimo=10):
                         "-vf", "scale=1080:-2:flags=lanczos,unsharp=5:5:0.6", "-q:v", "2", str(out)], check=True)
         data = out.read_bytes()
     marcar_usos(user["id"], [plano])
+    EN_USO["ids"].add(plano["id"])
+    EN_USO["descs"].add(plano["desc"])
     log(f"    🗂 Imagen de la galería: {plano['desc'][:70]}")
     return "data:image/jpeg;base64," + base64.b64encode(data).decode()
+
+
+def _frame_uri(src, t):
+    import base64
+    import tempfile
+    with tempfile.TemporaryDirectory() as td:
+        out = Path(td) / "f.jpg"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{t:.2f}", "-i", str(src), "-frames:v", "1", "-vf", "scale=540:-2", "-q:v", "4", str(out)], check=True)
+        return "data:image/jpeg;base64," + base64.b64encode(out.read_bytes()).decode()
+
+
+def revisar(uid, log=print, todos=False):
+    """Revisión con visión de los planos de la galería que aún no se han revisado (logos de marcas, manos deformes,
+    coche en posición imposible…). Los que fallan se marcan como malos y no se vuelven a usar."""
+    import tempfile
+    import brain
+    g = load(uid)
+    pend = [p for p in g["planos"] if todos or "revisado" not in p]
+    if not pend:
+        return 0
+    malos = 0
+    with tempfile.TemporaryDirectory() as td:
+        for p in pend:
+            src = Path(td) / ("g_" + re.sub(r"\W", "_", p["url"].rsplit("/", 1)[-1]))
+            try:
+                if not src.exists():
+                    with requests.get(p["url"], stream=True, timeout=120) as r:
+                        r.raise_for_status()
+                        with open(src, "wb") as fh:
+                            for ch in r.iter_content(1 << 16):
+                                fh.write(ch)
+                a, b = float(p["ini"]), float(p["fin"])
+                frames = [_frame_uri(src, a + (b - a) * x) for x in (0.25, 0.75)]
+            except Exception as e:  # noqa: BLE001
+                log(f"    ⚠ Galería: no pude revisar {p['id']} ({str(e)[:80]})")
+                continue
+            ok, fallos = brain.vision_check(frames, "Plano de vídeo para Instagram. Debería mostrar: «" + p["desc"][:300] + "».\n\n" + brain.FALLOS_GRAVES, log, max_calls=400)
+            p["revisado"] = True
+            if not ok:
+                p["malo"] = "; ".join(fallos)[:200]
+                malos += 1
+                log(f"    ✗ Galería: plano descartado {p['id']}: {p['malo'][:120]}")
+    save(uid, g)
+    log(f"    🔍 Galería: {len(pend)} plano(s) revisados, {malos} descartados")
+    return malos

@@ -30,6 +30,7 @@ def main():
                         print(f"  · {iid} clip {k + 1}: ya no está en el servidor ({str(e)[:60]})")
                     segs.append({"clip": p})
                 galeria.guardar(user, iid, clips, segs, print)
+        galeria.revisar(uid, print)
         print(f"  Galería: {len(galeria.load(uid)['planos'])} planos")
 
 
