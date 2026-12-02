@@ -22,7 +22,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -348,6 +348,46 @@ def zernio_upload(path):
     raise RuntimeError(err)
 
 
+def prune_media(uid, queue, log=print, now=None, dias=21):
+    """La web (GitHub Pages) admite como mucho 1 GB: se borran los vídeos e imágenes que ya no hacen falta
+    (publicados hace más de `dias` días y no referenciados por nada pendiente). Zernio ya tiene su copia."""
+    import bolsa as _b
+    now = now or datetime.now(timezone.utc)
+    base = DOCS / "media" / uid
+    if not base.exists():
+        return 0
+    keep = set()
+    for q in queue:
+        try:
+            recent = datetime.fromisoformat(q["publishAt"]) >= now - timedelta(days=dias)
+        except Exception:  # noqa: BLE001
+            recent = True
+        if recent or q.get("status") in ("pending", "esperando_veo", "hueco"):
+            for m in list(q.get("media") or []) + [q.get("cover") or ""]:
+                if m:
+                    keep.add(str(Path(m).parent))
+    for b in (_b.load(uid) if (CONTENT / "users" / uid / "bolsa.json").exists() else []):
+        if b.get("status") in ("lista", "pendiente"):
+            for m in list(b.get("media") or []):
+                keep.add(str(Path(m).parent))
+    borrados = 0
+    for d in sorted(x for x in base.glob("*/*") if x.is_dir()):
+        rel = str(d.relative_to(DOCS))
+        m = re.search(r"(\d{4}-\d{2}-\d{2})", d.name)
+        if d.parent.name == "producto" or not m or rel in keep:
+            continue
+        if datetime.fromisoformat(m.group(1)).replace(tzinfo=timezone.utc) > now - timedelta(days=dias):
+            continue
+        shutil.rmtree(d)
+        borrados += 1
+    for d in base.iterdir():  # carpetas de fecha que se han quedado vacías
+        if d.is_dir() and not any(d.iterdir()):
+            d.rmdir()
+    if borrados:
+        log(f"  🧹 Web: {borrados} carpeta(s) de medios antiguos borradas")
+    return borrados
+
+
 def first_comment(user):
     """Primer comentario de cada publicación (lo escribe la cuenta al publicarse): qué es el producto y dónde está.
     Se cambia o se quita en ajustes.json → "primer_comentario" (texto, o "" para no poner ninguno)."""
@@ -567,6 +607,7 @@ def plan_user(browser, user, key, force=False, redo=None):
     try:  # 📈 cuántas visualizaciones tuvo cada pieza publicada (para aprender qué ganchos funcionan)
         import rendimiento
         rendimiento.update(user, queue, api, lambda *a: log(*a))
+        prune_media(user["id"], queue, lambda *a: log(*a))
         rc = rendimiento.reciclar(user, queue, tz, DOCS) if user.get("social") else None
         if rc:  # el mejor reel reciente, otra vez como historia
             rc_id = zernio_schedule(user, rc, {"tema": rc["tema"]}, tz)
