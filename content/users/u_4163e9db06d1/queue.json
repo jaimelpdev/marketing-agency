@@ -363,6 +363,26 @@
     "gancho": "En Assetto Corsa, mirar justo delante del morro te hace perder precisión."
   },
   {
+    "id": "2026-12-03-auto-reel",
+    "date": "2026-12-02",
+    "source": "auto",
+    "tipo": "reel",
+    "tema": "Vértice tardío",
+    "publishAt": "2026-12-03T14:00:00+01:00",
+    "caption": "Vértice tardío en ACC: el secreto para ganar velocidad en salida\n\n→ Retrasa la entrada a la curva buscando el punto clave más tarde.\n→ Endereza el volante antes de volver a acelerar a fondo.\n\nLapriq te avisa por radio de equipo antes de llegar a las curvas donde fallas 🏁\nDescárgala gratis desde el enlace de la bio.\n\n#assettocorsacompetizione #acc #simracing #trazada #lapriq",
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-02-01-reel/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "En ACC, si atacas el vértice temprano, pierdes velocidad en la salida.",
+    "producto": true,
+    "bolsa": "b-2026-12-02-01-reel",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-02-01-reel/cover.jpg",
+    "zernioPostId": "6b106ea4329d69449516f8e9",
+    "revisada": true
+  },
+  {
     "id": "2026-12-01-04-historia",
     "date": "2026-12-01",
     "source": "auto",
@@ -395,6 +415,18 @@
     "revisada": true
   },
   {
+    "id": "2026-12-05-auto-historia",
+    "date": "2026-12-02",
+    "source": "auto",
+    "tipo": "historia",
+    "tema": "",
+    "publishAt": "2026-12-05T09:00:00+01:00",
+    "caption": "",
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
+  },
+  {
     "id": "2026-12-01-r205824-carrusel",
     "date": "2026-12-01",
     "source": "redo",
@@ -417,6 +449,21 @@
     "zernioPostId": "6b0ff63796ead49b1f64db47"
   },
   {
+    "id": "rc-20261203-0a624e",
+    "date": "2026-12-03",
+    "source": "reciclado",
+    "tipo": "historia",
+    "tema": "De nuevo: Presión de neumáticos en caliente",
+    "publishAt": "2026-12-06T19:00:00+01:00",
+    "caption": "",
+    "media": [
+      "media/u_4163e9db06d1/2026-11-28/2026-11-28-r001313-reel-veo/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "zernioPostId": "6b10eef125172e2f141302b1"
+  },
+  {
     "id": "2026-12-01-06-reel",
     "date": "2026-12-01",
     "source": "auto",
@@ -429,32 +476,12 @@
     "attempts": 0
   },
   {
-    "id": "2026-12-03-auto-reel",
-    "date": "2026-12-02",
+    "id": "2026-12-06-auto-reel",
+    "date": "2026-12-03",
     "source": "auto",
     "tipo": "reel",
-    "tema": "Vértice tardío",
-    "publishAt": "2026-12-03T14:00:00+01:00",
-    "caption": "Vértice tardío en ACC: el secreto para ganar velocidad en salida\n\n→ Retrasa la entrada a la curva buscando el punto clave más tarde.\n→ Endereza el volante antes de volver a acelerar a fondo.\n\nLapriq te avisa por radio de equipo antes de llegar a las curvas donde fallas 🏁\nDescárgala gratis desde el enlace de la bio.\n\n#assettocorsacompetizione #acc #simracing #trazada #lapriq",
-    "media": [
-      "media/u_4163e9db06d1/bolsa/b-2026-12-02-01-reel/video.mp4"
-    ],
-    "status": "scheduled",
-    "attempts": 0,
-    "gancho": "En ACC, si atacas el vértice temprano, pierdes velocidad en la salida.",
-    "producto": true,
-    "bolsa": "b-2026-12-02-01-reel",
-    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-02-01-reel/cover.jpg",
-    "zernioPostId": "6b106ea4329d69449516f8e9",
-    "revisada": true
-  },
-  {
-    "id": "2026-12-05-auto-historia",
-    "date": "2026-12-02",
-    "source": "auto",
-    "tipo": "historia",
     "tema": "",
-    "publishAt": "2026-12-05T09:00:00+01:00",
+    "publishAt": "2026-12-06T14:00:00+01:00",
     "caption": "",
     "media": [],
     "status": "hueco",
