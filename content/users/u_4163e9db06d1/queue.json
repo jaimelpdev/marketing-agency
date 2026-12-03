@@ -358,9 +358,10 @@
     "publishAt": "2026-12-03T09:00:00+01:00",
     "caption": "",
     "media": [],
-    "status": "hueco",
+    "status": "sin_veo",
     "attempts": 0,
-    "gancho": "En Assetto Corsa, mirar justo delante del morro te hace perder precisión."
+    "gancho": "En Assetto Corsa, mirar justo delante del morro te hace perder precisión.",
+    "error": "No había ningún vídeo de Veo listo para este hueco."
   },
   {
     "id": "2026-12-03-auto-reel",
@@ -387,12 +388,19 @@
     "date": "2026-12-01",
     "source": "auto",
     "tipo": "historia",
-    "tema": "",
+    "tema": "Subviraje en curva",
     "publishAt": "2026-12-04T09:00:00+01:00",
     "caption": "",
-    "media": [],
-    "status": "hueco",
-    "attempts": 0
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-02-02-historia/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "En ACC, haz que el morro muerda el asfalto al entrar.",
+    "bolsa": "b-2026-12-02-02-historia",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-02-02-historia/cover.jpg",
+    "zernioPostId": "6b118f5d3ce1ae334cba76ef",
+    "revisada": true
   },
   {
     "id": "2026-12-04-auto-reel",
