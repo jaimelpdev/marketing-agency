@@ -650,7 +650,7 @@ def plan_user(browser, user, key, force=False, redo=None):
                         log(f"    ✗ No se pudo escribir el guion nuevo: {str(e)[:200]}")
     if not (force or redo or os.environ.get("FORCE")):
         backfill_veo(user, queue, udir, tz)
-        if any(q.get("date") == today and q.get("source") == "auto" for q in queue) or (udir / "plans" / f"{today}.json").exists():
+        if (udir / "plans" / f"{today}.json").exists() or any(q.get("date") == today and q.get("source") == "auto" and not str(q.get("id", "")).count("-auto-") for q in queue):
             log("  Ya se planificó hoy.")
             think_only(user, key, queue)
             return False

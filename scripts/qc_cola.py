@@ -30,7 +30,7 @@ def frames(path, every=3.0, limit=12):
     return out
 
 
-def review_video(path, texto, persona, log=print):
+def review_video(path, texto, persona, log=print, archivo=False):
     fs = frames(path)
     fallos = []
     for i in range(0, len(fs), 6):
@@ -38,10 +38,27 @@ def review_video(path, texto, persona, log=print):
             f"Son fotogramas (uno cada 3 segundos, del {i + 1} al {i + len(fs[i:i + 6])}) de un reel vertical de Instagram "
             "hecho con IA. Los subtítulos quemados en la imagen son correctos: no los cuentes como texto inventado.\n"
             f"El guion completo que dice la voz: «{texto[:900]}»\n"
-            + (f"El presentador debe ser siempre: {persona}.\n" if persona else "") + "\n" + brain.FALLOS_GRAVES), log)
+            + (f"El presentador debe ser siempre: {persona}.\n" if persona and not archivo else "")
+            + ("Este vídeo mezcla planos propios con vídeo de archivo de carreras: que salgan otras personas, cascos, karts o coches reales "
+               "NO es un fallo. Solo cuenta como fallo grave un logo de marca grande y visible, manos o caras deformes, o un plano que no tenga "
+               "nada que ver con el motor ni con el simracing.\n" if archivo else "")
+            + "\n" + brain.FALLOS_GRAVES), log)
         if not ok:
             fallos += f
     return fallos
+
+
+def _descartar(b, fallos):
+    """Un vídeo montado con galería + Pexels que falla se vuelve a montar con otros planos (hasta 2 veces);
+    uno de Veo se descarta."""
+    motivo = "; ".join(fallos)[:300]
+    if "pexels" in str(b.get("fuente", "")) and b.get("intentos_archivo", 0) < 2:
+        b["intentos_archivo"] = b.get("intentos_archivo", 0) + 1
+        b.update({"status": "pendiente", "motivo": motivo, "media": []})
+        for k in ("revisada", "fuente", "cover", "listo"):
+            b.pop(k, None)
+        return
+    b["status"], b["motivo"] = "descartada", motivo
 
 
 def main():
@@ -71,7 +88,8 @@ def main():
             path = daily.DOCS / (it.get("media") or [""])[0]
             if not path.exists():
                 continue
-            fallos = review_video(path, texto, persona)
+            archivo = "pexels" in str(b.get("fuente", ""))
+            fallos = review_video(path, texto, persona, archivo=archivo)
             it["revisada"] = True
             if not fallos:
                 print(f"  ✓ {it['publishAt'][:16]} «{it.get('tema', '')}»: sin fallos graves")
@@ -82,7 +100,7 @@ def main():
             for k in ("zernioPostId", "bolsa", "cover", "error", "revisada"):
                 it.pop(k, None)
             if b:
-                b["status"], b["motivo"] = "descartada", "; ".join(fallos)[:300]
+                _descartar(b, fallos)
         # 2) los listos en la bolsa, antes de que ocupen un hueco
         for b in bol:
             if b.get("status") != "lista" or b.get("revisada"):
@@ -91,10 +109,10 @@ def main():
             if not path.exists():
                 continue
             texto = " ".join(c.get("t", "") for c in b["veo"]["clips"])
-            fallos = review_video(path, texto, persona)
+            fallos = review_video(path, texto, persona, archivo="pexels" in str(b.get("fuente", "")))
             b["revisada"] = True
             if fallos:
-                b["status"], b["motivo"] = "descartada", "; ".join(fallos)[:300]
+                _descartar(b, fallos)
                 print(f"  ✗ listo «{b.get('tema', '')}» descartado: {b['motivo'][:200]}")
             else:
                 print(f"  ✓ listo «{b.get('tema', '')}»: sin fallos graves")

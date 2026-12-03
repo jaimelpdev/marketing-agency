@@ -284,7 +284,7 @@ def add_slots(queue, bolsa, now, tz, log=print, days=3, user=None):
                     pass
             hh, mm = map(int, h_slot.split(":"))
             when = datetime(day.year, day.month, day.day, hh, mm, tzinfo=tz)
-            queue.append({"id": f"{day.isoformat()}-auto-{tipo}", "date": now.date().isoformat(), "source": "auto", "tipo": tipo, "tema": "",
+            queue.append({"id": f"{day.isoformat()}-auto-{tipo}", "date": now.date().isoformat(), "source": "bolsa", "tipo": tipo, "tema": "",
                           "publishAt": when.isoformat(), "caption": "", "media": [], "status": "hueco", "attempts": 0})
             if de_archivo:
                 extra -= 1
