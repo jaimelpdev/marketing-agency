@@ -306,8 +306,17 @@
    ],
    "bolsa": "b-2026-12-02-01-reel",
    "formula": "error común"
+  },
+  "6b10eef125172e2f141302b1": {
+   "fecha": "2026-12-06T19:00:00+01:00",
+   "tipo": "historia",
+   "tema": "De nuevo: Presión de neumáticos en caliente",
+   "media": [
+    "media/u_4163e9db06d1/2026-11-28/2026-11-28-r001313-reel-veo/video.mp4"
+   ],
+   "formula": "directo"
   }
  },
- "actualizado": "2026-12-03T04:24:14.707958+00:00",
+ "actualizado": "2026-12-03T05:00:48.236733+00:00",
  "ultimo_reciclado": "2026-12-03T05:24:15.391166+01:00"
 }
