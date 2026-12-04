@@ -72,7 +72,10 @@ def generar(prompt, image, out, dur=5, log=print):
     tok = os.environ["HF_TOKEN"].strip()
     for sp in SPACES:
         try:
-            c = Client(sp, hf_token=tok, verbose=False)
+            try:
+                c = Client(sp, token=tok, verbose=False)  # gradio_client ≥ 1.x
+            except TypeError:
+                c = Client(sp, hf_token=tok, verbose=False)
             api = c.view_api(return_format="dict", print_info=False)
         except Exception as e:  # noqa: BLE001
             log(f"    · Hugging Face {sp}: no disponible ({str(e)[:90]})")

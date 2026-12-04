@@ -306,7 +306,7 @@ def assemble_sin_pc(user, bid, log=print):
         b["cover"] = str((folder / "cover.jpg").relative_to(daily.DOCS))
     if credit and b.get("caption"):
         b["caption"] = (b["caption"] + "\n\n" + credit)[:2200]
-    fuente = "ia-hf" + ("+galeria+pexels" if otros else "")
+    fuente = ("ia-hf" + ("+galeria+pexels" if otros else "")) if hechos else "galeria+pexels"
     b.update({"status": "lista", "fuente": fuente, "listo": datetime.now().isoformat(timespec="minutes")})
     save(uid, bolsa)
     log(f"    ✓ Listo sin Flow: {total:.1f}s ({hechos} clip(s) de IA, {otros} con galería/Pexels)")
