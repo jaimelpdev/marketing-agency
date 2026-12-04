@@ -459,6 +459,15 @@ def fill(user, queue, tz, log=print):
                     changed = True
                     break
             bolsa = load(uid)
+        # además, el cupo diario gratis de IA se aprovecha: si no hay ningún reel listo de reserva, se hace uno
+        import hf_video
+        if hf_video.disponible() and stock.fuente(user, now.date()) and not any(b.get("status") == "lista" and b["tipo"] == "reel" for b in bolsa):
+            for e in summary(uid):
+                if e.get("tipo") == "reel" and e.get("status") == "pendiente":
+                    if assemble_sin_pc(user, e["id"], log):
+                        changed = True
+                    break
+            bolsa = load(uid)
     except Exception as e:  # noqa: BLE001
         log(f"  ⚠ Vídeo de archivo no disponible: {str(e)[:150]}")
     for h in sorted([q for q in queue if q.get("status") == "hueco"], key=lambda q: q["publishAt"]):
