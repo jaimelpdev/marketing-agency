@@ -6,9 +6,9 @@
  "fuente_video": [
   {
    "desde": "2026-12-03",
-   "hasta": "2026-12-08",
+   "hasta": "2099-12-31",
    "fuente": "pexels",
-   "nota": "viaje de Jaime: sin PC para Flow"
+   "nota": "siempre: Flow (si el PC está encendido) + IA de Hugging Face + galería de Veo + Pexels"
   }
  ]
 }
