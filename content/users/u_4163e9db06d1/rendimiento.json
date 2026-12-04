@@ -6,23 +6,24 @@
    "tema": "Acelerador progresivo en curvas",
    "formula": "directo",
    "m": {
-    "views": 1504,
-    "reach": 1299,
-    "impressions": 1504,
-    "likes": 34,
+    "views": 1556,
+    "reach": 1326,
+    "impressions": 1556,
+    "likes": 35,
     "comments": 0,
     "shares": 1,
     "saves": 4,
     "follows": 0,
-    "avg_watch": 11.19,
+    "avg_watch": 11.24,
     "retencion": 0.35
    },
-   "medido": "2026-11-30T14:58:45.914712+00:00",
+   "medido": "2026-12-04T04:24:15.656168+00:00",
    "media": [
     "media/u_4163e9db06d1/bolsa/b-2026-11-20-07-reel/video.mp4"
    ],
    "reciclado": "2026-12-02T19:00:00+01:00",
-   "bolsa": "b-2026-11-20-07-reel"
+   "bolsa": "b-2026-11-20-07-reel",
+   "fija": true
   },
   "6b070221a72eef9e866e5630": {
    "fecha": "2026-11-27T09:00:00+01:00",
@@ -328,8 +329,19 @@
     "media/u_4163e9db06d1/2026-11-28/2026-11-28-r001313-reel-veo/video.mp4"
    ],
    "formula": "directo"
+  },
+  "6b118f5d3ce1ae334cba76ef": {
+   "fecha": "2026-12-04T09:00:00+01:00",
+   "tipo": "historia",
+   "tema": "Subviraje en curva",
+   "gancho": "En ACC, haz que el morro muerda el asfalto al entrar.",
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-02-02-historia/video.mp4"
+   ],
+   "bolsa": "b-2026-12-02-02-historia",
+   "formula": "nombra el simulador"
   }
  },
- "actualizado": "2026-12-03T15:48:02.733116+00:00",
+ "actualizado": "2026-12-04T04:24:15.656168+00:00",
  "ultimo_reciclado": "2026-12-03T05:24:15.391166+01:00"
 }
