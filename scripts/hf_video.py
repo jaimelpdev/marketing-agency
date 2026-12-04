@@ -12,8 +12,8 @@ from pathlib import Path
 SPACES = [s.strip() for s in os.environ.get("HF_VIDEO_SPACES", "zerogpu-aoti/wan2-2-fp8da-aoti-faster,"
                                                                    "multimodalart/wan-2-2-first-last-frame,"
                                                                    "Lightricks/ltx-video-distilled").split(",") if s.strip()]
-NEG = ("text, watermark, logo, brand, letters, deformed hands, extra fingers, blurry, low quality, distorted face, "
-       "car spinning, upside down")
+NEG = ("text, watermark, logo, brand, letters, numbers, garbled screen, flickering display, changing digits, glitch, "
+       "deformed hands, extra fingers, blurry, low quality, distorted face, car spinning, upside down, stutter")
 AGOTADO = {"v": False}  # cupo de GPU del día agotado: no seguir intentando en esta ejecución
 
 
@@ -106,9 +106,12 @@ def a_vertical(src, out, dur):
     """Al formato de los clips de Veo: 720x1280, la duración pedida (se ralentiza si el clip es corto) y audio mudo."""
     from daily import probe_duration
     d = probe_duration(src) or dur
-    f = max(1.0, min(1.8, dur / d))  # 5 s → hasta 9 s como mucho
+    f = max(1.0, min(1.15, dur / d))  # casi sin ralentizar: más lento se nota a saltos
+    dur = min(dur, d * f)
+    # los modelos abiertos sacan 16-24 fps: se interpolan a 30 para que no vaya «lagueado»
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo",
-                    "-filter_complex", f"[0:v]setpts={f:.3f}*PTS,scale=720:1280:force_original_aspect_ratio=increase,crop=720:1280,fps=30[v]",
+                    "-filter_complex", f"[0:v]setpts={f:.3f}*PTS,scale=720:1280:force_original_aspect_ratio=increase,crop=720:1280,"
+                                       f"minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1[v]",
                     "-map", "[v]", "-map", "1:a:0", "-t", f"{dur:.2f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19",
                     "-pix_fmt", "yuv420p", "-c:a", "aac", "-shortest", str(out)], check=True)
     return out

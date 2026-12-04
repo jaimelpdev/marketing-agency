@@ -270,6 +270,18 @@ def assemble_sin_pc(user, bid, log=print):
         segs = []
         try:
             for k, c in enumerate(v["clips"]):
+                frases_c = stock.frases_de({"veo": {"clips": [c]}})
+                # 1º la galería de Veo (planos reales ya revisados); la IA de Hugging Face solo si la galería no tiene con qué
+                gal = galeria.elegir(user, frases_c, key, log, origen_evitar=bid) if frases_c else []
+                if gal and all(gal):
+                    for f, pl in zip(frases_c, gal):
+                        segs.append({"clip": galeria.cortar(pl, Path(td) / f"g{k}_{len(segs)}.mp4", td), "t": f})
+                        galeria.EN_USO["ids"].add(pl["id"])
+                        galeria.EN_USO["descs"].add(pl["desc"])
+                    galeria.marcar_usos(uid, gal)
+                    log(f"    🗂 Clip {k + 1}: planos de la galería")
+                    otros += 1
+                    continue
                 desc = galeria.planos_de(c.get("prompt"), c.get("dur"))[0][2]
                 img = None
                 try:
@@ -279,7 +291,14 @@ def assemble_sin_pc(user, bid, log=print):
                 raw = hf_video.generar(str(c.get("prompt", ""))[:900], img, Path(td) / f"raw{k}.mp4", 5, log) if hf_video.disponible() else None
                 if raw:
                     seg = hf_video.a_vertical(raw, Path(td) / f"c{k}.mp4", float(c.get("dur") or 8))
-                    segs.append({"clip": seg, "t": c.get("t", "")})
+                    # el clip de IA (5-6 s) cubre la primera frase; el resto, con la galería o Pexels para no estirarlo
+                    if len(frases_c) > 1:
+                        segs.append({"clip": seg, "t": frases_c[0]})
+                        sub = Path(td) / f"r{k}"
+                        sub.mkdir()
+                        segs += stock.build(user, frases_c[1:], b.get("tema", ""), sub, key, log, origen=bid)
+                    else:
+                        segs.append({"clip": seg, "t": c.get("t", "")})
                     hechos += 1
                     continue
                 sub = Path(td) / f"s{k}"
