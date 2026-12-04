@@ -1224,7 +1224,7 @@
     "caption": "",
     "nota": 8.0,
     "created": "2026-12-02",
-    "status": "pendiente",
+    "status": "usada",
     "dir": 2,
     "veo": {
       "clips": [
@@ -1249,10 +1249,15 @@
       "musica": "chill",
       "hashtags": ""
     },
-    "media": [],
-    "usada": "2026-12-03-auto-historia",
-    "motivo": "El fotograma 2 muestra a una persona con casco de karts que no coincide con el presentador descrito.",
-    "intentos_archivo": 1
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-02-05-historia/video.mp4"
+    ],
+    "usada": "2026-12-05-auto-historia",
+    "motivo": "El fotograma 1 muestra el interior de un helicóptero con pilotos, lo cual no tiene nada que ver con el motor ni con el simracing.; El fotograma 2 muestra un juego de mundo abierto en una televisión (estilo GTA con una moto), nada que ver con simracing o Assetto Corsa.",
+    "intentos_archivo": 2,
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-02-05-historia/cover.jpg",
+    "fuente": "galeria+pexels",
+    "listo": "2026-12-04T04:29"
   },
   {
     "id": "b-2026-12-02-06-reel",
