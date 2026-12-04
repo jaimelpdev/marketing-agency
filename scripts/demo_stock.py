@@ -27,6 +27,15 @@ for user in api("GET", "/admin/users").get("users", []):
         print("No hay guiones de reel pendientes")
         continue
     b = next(x for x in bolsa.load(uid) if x["id"] == pend[min(len(pend) - 1, int(os.environ.get("GUION", "0")))]["id"])
+    if os.environ.get("IA"):
+        daily.DOCS = tmp / "docs"
+        (tmp / "docs").mkdir(exist_ok=True)
+        ok = bolsa.assemble_sin_pc(user, b["id"], print)
+        nb = next(x for x in bolsa.load(uid) if x["id"] == b["id"])
+        if ok and nb.get("media"):
+            shutil.copy(daily.DOCS / nb["media"][0], out / "video.mp4")
+            print("✓ fuente:", nb.get("fuente"))
+        break
     frases = stock.frases_de(b)
     print(f"▶ «{b.get('tema')}» — {len(frases)} frases\n  Gancho: {b.get('gancho')}")
     td = tempfile.mkdtemp()
