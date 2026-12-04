@@ -194,19 +194,16 @@ def cortar(plano, out, td):
     return out
 
 
-def fotograma(user, prompt, key, log=print, minimo=10):
-    """Para las imágenes de carruseles y posts: un fotograma de un plano de la galería que muestre lo que pide
-    el prompt (data URI JPEG vertical), o "" si no hay ninguno que encaje. Así se ve el simulador de verdad
-    en vez de una imagen generada que puede no tener que ver."""
-    import base64
+def fotograma_archivo(user, desc, key, log=print, out=None, minimo=10):
+    """Fotograma (JPEG vertical) de un plano de la galería que muestre `desc`; devuelve la ruta o None."""
     import tempfile
     g = load(user["id"])
     if len(g["planos"]) < minimo:
-        return ""
-    desc = re.split(r";\s*the person is|\.\s*Setting:|Setting:", str(prompt))[0][:300]
-    plano = elegir(user, [desc], key, log)[0]
+        return None
+    plano = elegir(user, [str(desc)[:300]], key, log)[0]
     if not plano:
-        return ""
+        return None
+    out = Path(out or Path(tempfile.mkdtemp()) / "f.jpg")
     with tempfile.TemporaryDirectory() as td:
         src = Path(td) / "c.mp4"
         with requests.get(plano["url"], stream=True, timeout=120) as r:
@@ -214,17 +211,23 @@ def fotograma(user, prompt, key, log=print, minimo=10):
             with open(src, "wb") as fh:
                 for ch in r.iter_content(1 << 16):
                     fh.write(ch)
-        out = Path(td) / "f.jpg"
         t = (float(plano["ini"]) + float(plano["fin"])) / 2
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{t:.2f}", "-i", str(src), "-frames:v", "1",
                         "-vf", "scale=1080:-2:flags=lanczos,unsharp=5:5:0.6", "-q:v", "2", str(out)], check=True)
-        data = out.read_bytes()
     marcar_usos(user["id"], [plano])
     EN_USO["ids"].add(plano["id"])
     EN_USO["descs"].add(plano["desc"])
-    log(f"    🗂 Imagen de la galería: {plano['desc'][:70]}")
-    return "data:image/jpeg;base64," + base64.b64encode(data).decode()
+    log(f"    🗂 Fotograma de la galería: {plano['desc'][:70]}")
+    return out
 
+
+def fotograma(user, prompt, key, log=print, minimo=10):
+    """Para las imágenes de carruseles y posts: un fotograma de un plano de la galería que muestre lo que pide
+    el prompt (data URI JPEG), o "" si no hay ninguno que encaje."""
+    import base64
+    desc = re.split(r";\s*the person is|\.\s*Setting:|Setting:", str(prompt))[0][:300]
+    f = fotograma_archivo(user, desc, key, log, minimo=minimo)
+    return ("data:image/jpeg;base64," + base64.b64encode(Path(f).read_bytes()).decode()) if f else ""
 
 def _frame_uri(src, t):
     import base64

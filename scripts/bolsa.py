@@ -247,6 +247,72 @@ def assemble_stock(user, bid, log=print):
     return True
 
 
+def assemble_sin_pc(user, bid, log=print):
+    """Días sin el PC del dueño: cada clip del guion se intenta hacer con un modelo de vídeo abierto en Hugging Face
+    (animando un fotograma de la galería); lo que no salga, con planos de la galería y Pexels."""
+    import daily
+    import galeria
+    import hf_video
+    import stock
+    import veo
+    if not hf_video.disponible():
+        return assemble_stock(user, bid, log)
+    uid = user["id"]
+    bolsa = load(uid)
+    b = next((x for x in bolsa if x["id"] == bid), None)
+    if not b or b.get("status") != "pendiente":
+        return False
+    v = b["veo"]
+    key = os.environ.get("GROQ_API_KEY", "")
+    log(f"🤖 Montando sin Flow (IA de Hugging Face + galería) «{b.get('tema', '')}»: {len(v['clips'])} clips")
+    hechos, otros = 0, 0
+    with tempfile.TemporaryDirectory() as td:
+        segs = []
+        try:
+            for k, c in enumerate(v["clips"]):
+                desc = galeria.planos_de(c.get("prompt"), c.get("dur"))[0][2]
+                img = None
+                try:
+                    img = galeria.fotograma_archivo(user, desc, key, log, Path(td) / f"f{k}.jpg")
+                except Exception as e:  # noqa: BLE001
+                    log(f"    ⚠ Sin fotograma de partida ({str(e)[:80]})")
+                raw = hf_video.generar(str(c.get("prompt", ""))[:900], img, Path(td) / f"raw{k}.mp4", 5, log) if hf_video.disponible() else None
+                if raw:
+                    seg = hf_video.a_vertical(raw, Path(td) / f"c{k}.mp4", float(c.get("dur") or 8))
+                    segs.append({"clip": seg, "t": c.get("t", "")})
+                    hechos += 1
+                    continue
+                sub = Path(td) / f"s{k}"
+                sub.mkdir()
+                segs += stock.build(user, stock.frases_de({"veo": {"clips": [c]}}), b.get("tema", ""), sub, key, log, origen=bid)
+                otros += 1
+        except Exception as e:  # noqa: BLE001
+            log(f"    ✗ Sin vídeo: {str(e)[:150]}")
+            return False
+        if v.get("captura"):
+            try:
+                segs.append({"clip": veo.image_clip(v["captura"]["url"], Path(td) / "captura.mp4"), "t": v["captura"]["t"]})
+            except Exception as e:  # noqa: BLE001
+                log(f"    ⚠ No se pudo usar la captura ({e})")
+        folder = daily.DOCS / "media" / uid / "bolsa" / bid
+        if folder.exists():
+            shutil.rmtree(folder)
+        total, meta = veo.compose(segs, v.get("voz") or daily.VOICES["hombre"], v.get("ritmo") or "+8%", v.get("musica") or "energetica",
+                                  folder / "video.mp4", log, music_free_only=b["tipo"] == "historia", hook=b.get("gancho", ""))
+    import music_lib
+    credit = music_lib.credit((meta or {}).get("track") if isinstance(meta, dict) else None) if b["tipo"] != "historia" else ""
+    b["media"] = [str((folder / "video.mp4").relative_to(daily.DOCS))]
+    if (folder / "cover.jpg").exists():
+        b["cover"] = str((folder / "cover.jpg").relative_to(daily.DOCS))
+    if credit and b.get("caption"):
+        b["caption"] = (b["caption"] + "\n\n" + credit)[:2200]
+    fuente = "ia-hf" + ("+galeria+pexels" if otros else "")
+    b.update({"status": "lista", "fuente": fuente, "listo": datetime.now().isoformat(timespec="minutes")})
+    save(uid, bolsa)
+    log(f"    ✓ Listo sin Flow: {total:.1f}s ({hechos} clip(s) de IA, {otros} con galería/Pexels)")
+    return True
+
+
 HORA = {"reel": "19:30", "historia": "09:00"}
 
 
@@ -370,7 +436,7 @@ def fill(user, queue, tz, log=print):
             if sum(1 for b in bolsa if b.get("status") == "lista" and b["tipo"] == h["tipo"]) > ocupados:
                 continue
             for e in summary(uid):
-                if e.get("tipo") == h["tipo"] and e.get("status") == "pendiente" and assemble_stock(user, e["id"], log):
+                if e.get("tipo") == h["tipo"] and e.get("status") == "pendiente" and assemble_sin_pc(user, e["id"], log):
                     changed = True
                     break
             bolsa = load(uid)

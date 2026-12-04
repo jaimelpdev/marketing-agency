@@ -52,7 +52,7 @@ def _descartar(b, fallos):
     """Un vídeo montado con galería + Pexels que falla se vuelve a montar con otros planos (hasta 2 veces);
     uno de Veo se descarta."""
     motivo = "; ".join(fallos)[:300]
-    if "pexels" in str(b.get("fuente", "")) and b.get("intentos_archivo", 0) < 2:
+    if any(x in str(b.get("fuente", "")) for x in ("pexels", "ia-hf")) and b.get("intentos_archivo", 0) < 2:
         b["intentos_archivo"] = b.get("intentos_archivo", 0) + 1
         b.update({"status": "pendiente", "motivo": motivo, "media": []})
         for k in ("revisada", "fuente", "cover", "listo"):
