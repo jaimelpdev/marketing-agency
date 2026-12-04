@@ -6,6 +6,7 @@ Cuando un guion tiene todos sus clips, la agencia lo monta. En cada hueco de ví
 el mejor vídeo ya montado de ese tipo; si no hay ninguno listo, ese hueco no se publica."""
 import json
 import os
+import re
 import shutil
 import tempfile
 from datetime import datetime, timedelta
@@ -288,7 +289,9 @@ def assemble_sin_pc(user, bid, log=print):
                     img = galeria.fotograma_archivo(user, desc, key, log, Path(td) / f"f{k}.jpg")
                 except Exception as e:  # noqa: BLE001
                     log(f"    ⚠ Sin fotograma de partida ({str(e)[:80]})")
-                raw = hf_video.generar(str(c.get("prompt", ""))[:900], img, Path(td) / f"raw{k}.mp4", 5, log) if hf_video.disponible() else None
+                ctx = re.search(r"(The person is.*|Setting:.*)$", str(c.get("prompt", "")), re.S)
+                prompt_ia = (desc.rstrip(".") + ". " + (ctx.group(1) if ctx else ""))[:900]  # un solo plano: el modelo no sabe hacer cortes
+                raw = hf_video.generar(prompt_ia, img, Path(td) / f"raw{k}.mp4", 5, log) if hf_video.disponible() else None
                 if raw:
                     seg = hf_video.a_vertical(raw, Path(td) / f"c{k}.mp4", float(c.get("dur") or 8))
                     # el clip de IA (5-6 s) cubre la primera frase; el resto, con la galería o Pexels para no estirarlo

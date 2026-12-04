@@ -1,0 +1,7 @@
+{
+  "clave": "PEGA AQUÍ LA CLAVE CON LA QUE ENTRAS EN LA APP DE LA AGENCIA",
+  "api": "https://agencia-marketing.lopezsimrace29.workers.dev",
+  "modelo": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
+  "pasos": 40,
+  "max_clips_por_pasada": 12
+}
