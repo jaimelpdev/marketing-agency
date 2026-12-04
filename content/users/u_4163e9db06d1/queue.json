@@ -427,18 +427,13 @@
     "date": "2026-12-02",
     "source": "auto",
     "tipo": "historia",
-    "tema": "Mira lejos",
+    "tema": "",
     "publishAt": "2026-12-05T09:00:00+01:00",
     "caption": "",
-    "media": [
-      "media/u_4163e9db06d1/bolsa/b-2026-12-02-05-historia/video.mp4"
-    ],
-    "status": "scheduled",
+    "media": [],
+    "status": "hueco",
     "attempts": 0,
-    "gancho": "En Assetto Corsa, mirar justo delante del morro te hace perder precisión.",
-    "bolsa": "b-2026-12-02-05-historia",
-    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-02-05-historia/cover.jpg",
-    "zernioPostId": "6b1241c2289b8f2e104caf48"
+    "gancho": "En Assetto Corsa, mirar justo delante del morro te hace perder precisión."
   },
   {
     "id": "2026-12-01-r205824-carrusel",
