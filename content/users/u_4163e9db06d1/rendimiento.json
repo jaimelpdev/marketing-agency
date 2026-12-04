@@ -340,8 +340,19 @@
    ],
    "bolsa": "b-2026-12-02-02-historia",
    "formula": "nombra el simulador"
+  },
+  "6b1241c2289b8f2e104caf48": {
+   "fecha": "2026-12-05T09:00:00+01:00",
+   "tipo": "historia",
+   "tema": "Mira lejos",
+   "gancho": "En Assetto Corsa, mirar justo delante del morro te hace perder precisión.",
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-02-05-historia/video.mp4"
+   ],
+   "bolsa": "b-2026-12-02-05-historia",
+   "formula": "error común"
   }
  },
- "actualizado": "2026-12-04T04:24:15.656168+00:00",
+ "actualizado": "2026-12-04T05:57:59.792510+00:00",
  "ultimo_reciclado": "2026-12-03T05:24:15.391166+01:00"
 }

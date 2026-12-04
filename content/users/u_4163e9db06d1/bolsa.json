@@ -1224,7 +1224,7 @@
     "caption": "",
     "nota": 8.0,
     "created": "2026-12-02",
-    "status": "usada",
+    "status": "descartada",
     "dir": 2,
     "veo": {
       "clips": [
@@ -1253,7 +1253,7 @@
       "media/u_4163e9db06d1/bolsa/b-2026-12-02-05-historia/video.mp4"
     ],
     "usada": "2026-12-05-auto-historia",
-    "motivo": "El fotograma 1 muestra el interior de un helicóptero con pilotos, lo cual no tiene nada que ver con el motor ni con el simracing.; El fotograma 2 muestra un juego de mundo abierto en una televisión (estilo GTA con una moto), nada que ver con simracing o Assetto Corsa.",
+    "motivo": "El primer fotograma muestra una cabina de avión, lo cual no tiene nada que ver con el motor ni con el simracing.",
     "intentos_archivo": 2,
     "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-02-05-historia/cover.jpg",
     "fuente": "galeria+pexels",
