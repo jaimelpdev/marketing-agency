@@ -241,18 +241,18 @@
    "bolsa": "b-2026-11-30-02-reel",
    "formula": "resultado concreto",
    "m": {
-    "views": 1532,
-    "reach": 1236,
-    "impressions": 1532,
-    "likes": 22,
+    "views": 1655,
+    "reach": 1337,
+    "impressions": 1655,
+    "likes": 23,
     "comments": 3,
     "shares": 1,
-    "saves": 5,
+    "saves": 6,
     "follows": 0,
-    "avg_watch": 8.15,
-    "retencion": 0.37
+    "avg_watch": 8.25,
+    "retencion": 0.38
    },
-   "medido": "2026-12-03T15:48:02.733116+00:00"
+   "medido": "2026-12-05T14:21:19.899902+00:00"
   },
   "6b0f1cb74ba4051b7d2bfeb7": {
    "fecha": "2026-12-03T14:00:00+01:00",
@@ -287,7 +287,20 @@
     "media/u_4163e9db06d1/bolsa/b-2026-11-30-04-reel/video.mp4"
    ],
    "bolsa": "b-2026-11-30-04-reel",
-   "formula": "error común"
+   "formula": "error común",
+   "m": {
+    "views": 5600,
+    "reach": 4674,
+    "impressions": 5600,
+    "likes": 64,
+    "comments": 3,
+    "shares": 7,
+    "saves": 18,
+    "follows": 0,
+    "avg_watch": 11.82,
+    "retencion": 0.56
+   },
+   "medido": "2026-12-05T14:21:19.899902+00:00"
   },
   "6b0f9de826af9ac990f2308e": {
    "fecha": "2026-12-03T09:00:00+01:00",
@@ -354,7 +367,19 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-02-02-historia/video.mp4"
    ],
    "bolsa": "b-2026-12-02-02-historia",
-   "formula": "nombra el simulador"
+   "formula": "nombra el simulador",
+   "m": {
+    "views": 416,
+    "reach": 329,
+    "impressions": 416,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0,
+    "avg_watch": 0
+   },
+   "medido": "2026-12-05T14:21:19.899902+00:00"
   },
   "6b1241c2289b8f2e104caf48": {
    "fecha": "2026-12-05T09:00:00+01:00",
@@ -366,8 +391,31 @@
    ],
    "bolsa": "b-2026-12-02-05-historia",
    "formula": "error común"
+  },
+  "6b139325e76989d0e7f13f94": {
+   "fecha": "2026-12-07T20:30:00+01:00",
+   "tipo": "reel",
+   "tema": "Puntos de referencia en curvas",
+   "gancho": "Si frenas siempre en el mismo sitio en ACC, pierdes décimas",
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-11-30-03-reel/video.mp4"
+   ],
+   "bolsa": "b-2026-11-30-03-reel",
+   "formula": "error común"
+  },
+  "6b1392d84ada875ed98bfc01": {
+   "fecha": "2026-12-06T14:00:00+01:00",
+   "tipo": "reel",
+   "tema": "Optimiza tu línea de salida y frenada con puntos fijos",
+   "gancho": "En iRacing, optimiza tu salida al instante con este truco",
+   "producto": true,
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-11-27-04-reel/video.mp4"
+   ],
+   "bolsa": "b-2026-11-27-04-reel",
+   "formula": "nombra el simulador"
   }
  },
- "actualizado": "2026-12-05T04:23:59.181132+00:00",
+ "actualizado": "2026-12-05T14:21:19.899902+00:00",
  "ultimo_reciclado": "2026-12-03T05:24:15.391166+01:00"
 }
