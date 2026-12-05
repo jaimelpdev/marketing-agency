@@ -91,6 +91,40 @@ def _silences(wav):
     return out
 
 
+def _cortes(sil, frases, total):
+    """Dónde acaba cada frase: no basta con las pausas más largas (una coma larga partiría una frase y los subtítulos
+    irían desfasados). Se calcula dónde debería caer cada final por la longitud del texto y se elige, en orden,
+    la pausa más cercana a cada uno, prefiriendo las pausas largas (programación dinámica)."""
+    n = len(frases)
+    peso = [len(re.sub(r"\W", "", f)) + 6 for f in frases]  # letras + algo por la pausa
+    tot = sum(peso)
+    esperado, acc = [], 0
+    for w in peso[:-1]:
+        acc += w
+        esperado.append(total * acc / tot)
+    mids = [((a + b) / 2, b - a) for a, b in sil]
+    m = len(mids)
+    INF = float("inf")
+    cost = [[INF] * m for _ in range(n - 1)]
+    back = [[-1] * m for _ in range(n - 1)]
+    for i in range(m):
+        cost[0][i] = abs(mids[i][0] - esperado[0]) - 1.5 * mids[i][1]
+    for j in range(1, n - 1):
+        best, bi = INF, -1
+        for i in range(m):
+            if i > 0 and cost[j - 1][i - 1] < best:
+                best, bi = cost[j - 1][i - 1], i - 1
+            if bi >= 0:
+                cost[j][i] = best + abs(mids[i][0] - esperado[j]) - 1.5 * mids[i][1]
+                back[j][i] = bi
+    i = min(range(m), key=lambda x: cost[n - 2][x])
+    sel = []
+    for j in range(n - 2, -1, -1):
+        sel.append(sil[i])
+        i = back[j][i]
+    return sorted(sel)
+
+
 def _dur(path):
     r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "default=nw=1:nk=1", str(path)],
                        capture_output=True, text=True, check=True)
@@ -145,9 +179,9 @@ def lines(texts, gender, ritmo, outdir, log=print):
         raise RuntimeError(f"la toma dura {total:.0f} s para {words_n} palabras")
     n = len(idx)
     sil = [s for s in _silences(wav) if s[0] > 0.2 and s[1] < total - 0.1]
-    cuts = sorted(sorted(sil, key=lambda s: s[1] - s[0], reverse=True)[:n - 1])
-    if len(cuts) < n - 1:
-        raise RuntimeError(f"no se pudieron separar las {n} frases ({len(cuts) + 1} trozos)")
+    if len(sil) < n - 1:
+        raise RuntimeError(f"no se pudieron separar las {n} frases ({len(sil) + 1} trozos)")
+    cuts = _cortes(sil, [texts[k] for k in idx], total)
     bounds = [0.0] + [(a + b) / 2 for a, b in cuts] + [total]
     tempo = _tempo({"tranquilo": "-4%", "normal": "+8%", "energico": "+16%"}.get(ritmo, "+8%"))
     res = [None] * len(texts)
