@@ -52,8 +52,8 @@
    "origen": "b-2026-11-20-01-reel",
    "k": 3,
    "fecha": "2026-11-30",
-   "usos": 4,
-   "ultimo": "2026-12-04T04:25",
+   "usos": 5,
+   "ultimo": "2026-12-05T04:28",
    "revisado": true
   },
   {
@@ -161,8 +161,8 @@
    "origen": "b-2026-11-20-05-reel",
    "k": 3,
    "fecha": "2026-11-30",
-   "usos": 2,
-   "ultimo": "2026-12-02T10:37",
+   "usos": 3,
+   "ultimo": "2026-12-05T04:28",
    "revisado": true
   },
   {
@@ -287,8 +287,9 @@
    "origen": "b-2026-11-25-01-reel",
    "k": 1,
    "fecha": "2026-11-30",
-   "usos": 0,
-   "revisado": true
+   "usos": 1,
+   "revisado": true,
+   "ultimo": "2026-12-05T04:28"
   },
   {
    "id": "b-2026-11-25-01-reel-1-1",
@@ -315,8 +316,9 @@
    "origen": "b-2026-11-25-01-reel",
    "k": 2,
    "fecha": "2026-11-30",
-   "usos": 0,
-   "revisado": true
+   "usos": 1,
+   "revisado": true,
+   "ultimo": "2026-12-05T04:28"
   },
   {
    "id": "b-2026-11-25-01-reel-3-0",
@@ -383,8 +385,9 @@
    "origen": "b-2026-11-25-03-historia",
    "k": 0,
    "fecha": "2026-11-30",
-   "usos": 0,
-   "revisado": true
+   "usos": 1,
+   "revisado": true,
+   "ultimo": "2026-12-05T04:28"
   },
   {
    "id": "b-2026-11-25-03-historia-0-1",
@@ -532,8 +535,9 @@
    "origen": "2026-11-28-r001313-reel",
    "k": 0,
    "fecha": "2026-11-30",
-   "usos": 0,
-   "revisado": true
+   "usos": 1,
+   "revisado": true,
+   "ultimo": "2026-12-05T04:27"
   },
   {
    "id": "2026-11-28-r001313-reel-1-0",
@@ -655,9 +659,9 @@
    "origen": "b-2026-11-30-04-reel",
    "k": 1,
    "fecha": "2026-12-01",
-   "usos": 1,
+   "usos": 2,
    "revisado": true,
-   "ultimo": "2026-12-03T15:48"
+   "ultimo": "2026-12-05T04:25"
   },
   {
    "id": "b-2026-11-30-04-reel-1-1",
@@ -725,8 +729,9 @@
    "origen": "b-2026-11-30-02-reel",
    "k": 1,
    "fecha": "2026-12-01",
-   "usos": 0,
-   "revisado": true
+   "usos": 1,
+   "revisado": true,
+   "ultimo": "2026-12-05T04:24"
   },
   {
    "id": "b-2026-12-02-01-reel-0-0",
@@ -766,8 +771,9 @@
    "origen": "b-2026-12-02-01-reel",
    "k": 1,
    "fecha": "2026-12-02",
-   "usos": 0,
-   "revisado": true
+   "usos": 2,
+   "revisado": true,
+   "ultimo": "2026-12-05T04:28"
   }
  ]
 }
