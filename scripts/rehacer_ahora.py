@@ -52,8 +52,13 @@ def main(ids):
                 continue
             if any(b["status"] == "lista" and b["tipo"] == h["tipo"] for b in bolsa.load(uid)):
                 continue
-            for e in bolsa.summary(uid):
-                if e.get("tipo") == h["tipo"] and e.get("status") == "pendiente" and bolsa.assemble_sin_pc(user, e["id"], print):
+            import brain
+            cerca = {brain.familia(q.get("tema")) for q in queue if q is not h and q.get("tema")
+                     and abs((datetime.fromisoformat(q["publishAt"]) - when).total_seconds()) < 2 * 86400}
+            pend = [e for e in bolsa.summary(uid) if e.get("tipo") == h["tipo"] and e.get("status") == "pendiente"]
+            pend.sort(key=lambda e: brain.familia(e.get("tema")) in cerca)  # primero temas distintos a lo de alrededor
+            for e in pend:
+                if bolsa.assemble_sin_pc(user, e["id"], print):
                     break
         bolsa.fill(user, queue, tz, print)
         daily.save_json(qp, queue)
