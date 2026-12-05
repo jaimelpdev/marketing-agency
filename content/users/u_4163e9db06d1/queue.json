@@ -500,16 +500,16 @@
     "publishAt": "2026-12-06T14:00:00+01:00",
     "status": "scheduled",
     "attempts": 0,
-    "tema": "Calibración de presión de neumáticos",
-    "caption": "Presión de neumáticos en Assetto Corsa: el agarre se arruina si miras los valores antes de rodar.\n\n→ Espera a salir a pista para medir la presión en caliente.\n→ Los neumáticos necesitan temperatura para alcanzar su ventana ideal.\n\nLAPRIQ te avisa por radio de la presión exacta mientras conduces.\nDescárgala gratis desde el enlace de la bio.\n\n#simracing #assettocorsa #simracingsetup #racingtips #lapriq",
+    "tema": "Campo de visión en simracing",
+    "caption": "FOV incorrecto en Assetto Corsa: frena siempre a tiempo\n\n→ Coloca la pantalla justo detrás de la base del volante\n→ Usa una calculadora online para clavar los grados exactos\n→ Un FOV realista te ayuda a juzgar mejor las distancias\n\nLAPRIQ desglosa la frenada de cada curva comparada con tu vuelta de referencia\nDescárgala gratis desde el enlace de la bio.\n\n#simracing #assettocorsa #frenada #simracingsetup #lapriq",
     "media": [
-      "media/u_4163e9db06d1/bolsa/b-2026-11-30-06-reel/video.mp4"
+      "media/u_4163e9db06d1/bolsa/b-2026-12-02-03-reel/video.mp4"
     ],
-    "gancho": "En Assetto Corsa, controla la presión de tus neumáticos desde el cockpit.",
+    "gancho": "En Assetto Corsa, tu campo de visión te hace frenar tarde.",
     "producto": true,
-    "bolsa": "b-2026-11-30-06-reel",
-    "cover": "media/u_4163e9db06d1/bolsa/b-2026-11-30-06-reel/cover.jpg",
-    "zernioPostId": "6b146479b56bc15d7434494c",
+    "bolsa": "b-2026-12-02-03-reel",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-02-03-reel/cover.jpg",
+    "zernioPostId": "6b1469e4e777c6f2598fc494",
     "revisada": true
   },
   {
@@ -539,6 +539,7 @@
     "producto": true,
     "bolsa": "b-2026-11-30-09-reel",
     "cover": "media/u_4163e9db06d1/bolsa/b-2026-11-30-09-reel/cover.jpg",
-    "zernioPostId": "6b1465d0cc84efc444bd8fec"
+    "zernioPostId": "6b1465d0cc84efc444bd8fec",
+    "revisada": true
   }
 ]
