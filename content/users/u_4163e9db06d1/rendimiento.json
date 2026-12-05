@@ -41,11 +41,12 @@
     "follows": 0,
     "avg_watch": 0
    },
-   "medido": "2026-11-30T14:58:45.914712+00:00",
+   "medido": "2026-12-05T04:23:59.181132+00:00",
    "media": [
     "media/u_4163e9db06d1/bolsa/b-2026-11-20-03-historia/video.mp4"
    ],
-   "bolsa": "b-2026-11-20-03-historia"
+   "bolsa": "b-2026-11-20-03-historia",
+   "fija": true
   },
   "6b099c3ba48f9636741dc515": {
    "fecha": "2026-11-27T21:02:00+01:00",
@@ -53,22 +54,23 @@
    "tema": "Primera curva: punto de referencia y trail braking",
    "formula": "directo",
    "m": {
-    "views": 1053,
-    "reach": 901,
-    "impressions": 1053,
-    "likes": 26,
+    "views": 1094,
+    "reach": 926,
+    "impressions": 1094,
+    "likes": 27,
     "comments": 0,
     "shares": 0,
     "saves": 6,
     "follows": 0,
-    "avg_watch": 10.5,
+    "avg_watch": 10.65,
     "retencion": 0.38
    },
-   "medido": "2026-11-30T22:28:13.549108+00:00",
+   "medido": "2026-12-05T04:23:59.181132+00:00",
    "media": [
     "media/u_4163e9db06d1/bolsa/b-2026-11-25-01-reel/video.mp4"
    ],
-   "bolsa": "b-2026-11-25-01-reel"
+   "bolsa": "b-2026-11-25-01-reel",
+   "fija": true
   },
   "6b0b28584db21288ce0a624e": {
    "fecha": "2026-11-28T21:02:00+01:00",
@@ -205,7 +207,7 @@
     "follows": 0,
     "avg_watch": 0
    },
-   "medido": "2026-12-02T19:16:56.452905+00:00"
+   "medido": "2026-12-05T04:23:59.181132+00:00"
   },
   "6b0dfee9c3044043d0c8f8e4": {
    "fecha": "2026-12-05T13:00:00+01:00",
@@ -319,7 +321,20 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-02-01-reel/video.mp4"
    ],
    "bolsa": "b-2026-12-02-01-reel",
-   "formula": "error común"
+   "formula": "error común",
+   "m": {
+    "views": 1447,
+    "reach": 1219,
+    "impressions": 1447,
+    "likes": 17,
+    "comments": 1,
+    "shares": 4,
+    "saves": 7,
+    "follows": 0,
+    "avg_watch": 7.79,
+    "retencion": 0.46
+   },
+   "medido": "2026-12-05T04:23:59.181132+00:00"
   },
   "6b10eef125172e2f141302b1": {
    "fecha": "2026-12-06T19:00:00+01:00",
@@ -353,6 +368,6 @@
    "formula": "error común"
   }
  },
- "actualizado": "2026-12-04T05:57:59.792510+00:00",
+ "actualizado": "2026-12-05T04:23:59.181132+00:00",
  "ultimo_reciclado": "2026-12-03T05:24:15.391166+01:00"
 }

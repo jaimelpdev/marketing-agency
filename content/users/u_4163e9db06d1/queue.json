@@ -477,24 +477,38 @@
     "date": "2026-12-01",
     "source": "auto",
     "tipo": "reel",
-    "tema": "",
+    "tema": "Puntos de referencia en curvas",
     "publishAt": "2026-12-07T20:30:00+01:00",
-    "caption": "",
-    "media": [],
-    "status": "hueco",
-    "attempts": 0
+    "caption": "Puntos de referencia en ACC: deja de frenar siempre en el mismo sitio\n\n→ Fija tu vista en un cartel o marca clara en el asfalto para empezar a frenar con decisión.\n→ Busca otra referencia distinta para el momento exacto de girar el volante.\n→ Mueve la frenada metro a metro y vuelta a vuelta para ganar velocidad en la salida.\n\n¿Tú usas referencias visuales o frenas por instinto en la pista?\n\n#assettocorsacompetizione #acc #trazada #frenada #lapriq",
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-11-30-03-reel/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "Si frenas siempre en el mismo sitio en ACC, pierdes décimas",
+    "bolsa": "b-2026-11-30-03-reel",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-11-30-03-reel/cover.jpg",
+    "zernioPostId": "6b139325e76989d0e7f13f94"
   },
   {
     "id": "2026-12-06-auto-reel",
     "date": "2026-12-03",
     "source": "auto",
     "tipo": "reel",
-    "tema": "",
+    "tema": "Optimiza tu línea de salida y frenada con puntos fijos",
     "publishAt": "2026-12-06T14:00:00+01:00",
-    "caption": "",
-    "media": [],
-    "status": "hueco",
-    "attempts": 0
+    "caption": "¿Pierdes décimas en iRacing por frenar a ojo en cada curva?\n\n→ Elige una referencia fija en la pista, como un cartel o una marca en el asfalto.\n→ Mueve tu punto de frenada poco a poco en cada vuelta para ganar precisión.\n→ Prioriza siempre la constancia antes de buscar la velocidad máxima 🏁\n\n¿Tú usas referencias visuales o frenas por instinto?\n\n#simracing #iracing #pilotajevirtual #frenada #lapriq",
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-11-27-04-reel/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "En iRacing, optimiza tu salida al instante con este truco",
+    "producto": true,
+    "bolsa": "b-2026-11-27-04-reel",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-11-27-04-reel/cover.jpg",
+    "zernioPostId": "6b1392d84ada875ed98bfc01",
+    "revisada": true
   },
   {
     "id": "2026-12-07-auto-historia",
@@ -503,6 +517,18 @@
     "tipo": "historia",
     "tema": "",
     "publishAt": "2026-12-07T09:00:00+01:00",
+    "caption": "",
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
+  },
+  {
+    "id": "2026-12-08-auto-reel",
+    "date": "2026-12-05",
+    "source": "bolsa",
+    "tipo": "reel",
+    "tema": "",
+    "publishAt": "2026-12-08T14:00:00+01:00",
     "caption": "",
     "media": [],
     "status": "hueco",
