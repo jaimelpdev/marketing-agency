@@ -655,7 +655,13 @@ def plan_user(browser, user, key, force=False, redo=None):
             think_only(user, key, queue)
             return False
         future = [q for q in queue if q.get("status") in ("pending", "scheduled", "esperando_veo", "hueco") and datetime.fromisoformat(q["publishAt"]) > now + timedelta(hours=24)]
-        if modo == "smart" and future:
+        try:  # la bolsa también tiene que tener guiones: si se queda corta, se planifica aunque el calendario esté cubierto
+            import bolsa as _bo
+            from collections import Counter as _C
+            stock_b = _C(b["tipo"] for b in _bo.load(user["id"]) if b.get("status") in ("pendiente", "lista"))
+        except Exception:  # noqa: BLE001
+            stock_b = {"reel": 9, "historia": 9}
+        if modo == "smart" and future and stock_b.get("historia", 0) >= 2 and stock_b.get("reel", 0) >= 3:
             log(f"  Plan en marcha ({len(future)} piezas más allá de mañana). Hoy no hace falta planificar.")
             think_only(user, key, queue)
             return False
