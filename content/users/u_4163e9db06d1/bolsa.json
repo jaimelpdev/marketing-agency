@@ -721,7 +721,7 @@
     "caption": "Subviraje en Assetto Corsa Competizione: el error está al soltar el freno\n\n→ Frena fuerte en línea recta para cargar todo el peso delante.\n→ Suelta el pedal poco a poco a medida que vas metiendo volante.\n→ Mantén el morro pegado al suelo para pisar antes el acelerador.\n\n¿Tú sueltas el freno de golpe al entrar en la curva?\n\n#assettocorsacompetizione #acc #simracing #simracingespana #lapriq",
     "nota": 8.0,
     "created": "2026-11-30",
-    "status": "pendiente",
+    "status": "usada",
     "dir": 2,
     "veo": {
       "clips": [
@@ -745,7 +745,14 @@
       "ritmo": "+16%",
       "musica": "energetica",
       "hashtags": "#assettocorsacompetizione #acc #simracing #simracingespana #lapriq"
-    }
+    },
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-11-30-05-reel/video.mp4"
+    ],
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-11-30-05-reel/cover.jpg",
+    "fuente": "galeria+pexels",
+    "listo": "2026-12-05T14:27",
+    "usada": "2026-12-08-auto-reel"
   },
   {
     "id": "b-2026-11-30-06-reel",
@@ -755,7 +762,7 @@
     "caption": "Presión de neumáticos en Assetto Corsa: el agarre se arruina si miras los valores antes de rodar.\n\n→ Espera a salir a pista para medir la presión en caliente.\n→ Los neumáticos necesitan temperatura para alcanzar su ventana ideal.\n\nLAPRIQ te avisa por radio de la presión exacta mientras conduces.\nDescárgala gratis desde el enlace de la bio.\n\n#simracing #assettocorsa #simracingsetup #racingtips #lapriq",
     "nota": 8.0,
     "created": "2026-11-30",
-    "status": "pendiente",
+    "status": "lista",
     "dir": 2,
     "veo": {
       "clips": [
@@ -778,7 +785,13 @@
         "t": "LAPRIQ te avisa por radio de la presión exacta mientras conduces. Descárgala gratis desde el enlace de la bio.",
         "url": "https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/curvas.jpg"
       }
-    }
+    },
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-11-30-06-reel/video.mp4"
+    ],
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-11-30-06-reel/cover.jpg",
+    "fuente": "galeria+pexels",
+    "listo": "2026-12-05T14:42"
   },
   {
     "id": "b-2026-11-30-07-reel",
