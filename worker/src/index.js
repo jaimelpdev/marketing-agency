@@ -310,7 +310,7 @@ async function handle(req, env) {
       const id = String(b.id || "");
       const item = ((u.status && u.status.queue) || []).find(q => q.id === id);
       if (!item) return err(404, "not_found", "No encuentro esa pieza.");
-      if (!["pending", "scheduled"].includes(item.status) || new Date(item.publishAt) < new Date()) return err(400, "bad_request", "Solo se pueden rehacer piezas que aún no se han publicado.");
+      if (!["pending", "scheduled", "hueco", "esperando_veo", "sin_veo", "failed", "prueba"].includes(item.status) || new Date(item.publishAt) < new Date()) return err(400, "bad_request", "Solo se pueden rehacer piezas que aún no se han publicado.");
       u.requests = u.requests || {};
       const redo = (u.requests.redo || []).filter(x => x !== id);
       if (redo.length >= 10) return err(429, "rate_limited", "Ya hay muchas piezas rehaciéndose. Espera a que terminen.");
