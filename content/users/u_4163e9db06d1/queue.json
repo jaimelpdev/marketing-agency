@@ -478,19 +478,10 @@
     "date": "2026-12-01",
     "source": "auto",
     "tipo": "reel",
-    "tema": "Puntos de referencia en curvas",
     "publishAt": "2026-12-07T20:30:00+01:00",
-    "caption": "Puntos de referencia en ACC: deja de frenar siempre en el mismo sitio\n\n→ Fija tu vista en un cartel o marca clara en el asfalto para empezar a frenar con decisión.\n→ Busca otra referencia distinta para el momento exacto de girar el volante.\n→ Mueve la frenada metro a metro y vuelta a vuelta para ganar velocidad en la salida.\n\n¿Tú usas referencias visuales o frenas por instinto en la pista?\n\n#assettocorsacompetizione #acc #trazada #frenada #lapriq",
-    "media": [
-      "media/u_4163e9db06d1/bolsa/b-2026-11-30-03-reel/video.mp4"
-    ],
-    "status": "scheduled",
+    "status": "hueco",
     "attempts": 0,
-    "gancho": "Si frenas siempre en el mismo sitio en ACC, pierdes décimas",
-    "bolsa": "b-2026-11-30-03-reel",
-    "cover": "media/u_4163e9db06d1/bolsa/b-2026-11-30-03-reel/cover.jpg",
-    "zernioPostId": "6b139325e76989d0e7f13f94",
-    "revisada": true
+    "tema": ""
   },
   {
     "id": "2026-12-06-auto-reel",
@@ -518,9 +509,18 @@
     "source": "bolsa",
     "tipo": "historia",
     "publishAt": "2026-12-07T09:00:00+01:00",
-    "status": "hueco",
+    "status": "scheduled",
     "attempts": 0,
-    "tema": ""
+    "tema": "Dificultad en la primera curva",
+    "caption": "",
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-01-01-historia/video.mp4"
+    ],
+    "gancho": "Si frenas progresivamente al entrar en la curva, estás perdiendo décimas.",
+    "bolsa": "b-2026-12-01-01-historia",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-01-01-historia/cover.jpg",
+    "zernioPostId": "6b146b9a559139491c0cacd2",
+    "revisada": true
   },
   {
     "id": "2026-12-08-auto-reel",
