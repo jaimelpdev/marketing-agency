@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-06",
+  "estrategia": "Publicamos 4 piezas en los próximos 7 días (domingo, martes, jueves y sábado), descansando los días intermedios para mantener alta la atención. El hilo conductor es dominar la técnica y el comportamiento del coche sin depender de reglajes complejos, enfocándonos en el pedal de freno, el subviraje y la suavidad en pista.",
+  "piezas": [
+    {
+      "id": "pmxbc82mg_2",
+      "dia": 4,
+      "hora": "19:30",
+      "tipo": "reel",
+      "objetivo": "comunidad",
+      "razon": "Mantener la serie recurrente de consejos rápidos semanales.",
+      "tema": "Suavidad en el volante",
+      "formato": "lista rápida",
+      "gancho": "Si das volantazos bruscos, pierdes velocidad en cada curva.",
+      "visual": "driver hands holding racing steering wheel with precise gentle movements",
+      "escenas": [
+        {
+          "titulo": "Movimientos bruscos",
+          "texto": "Girar el volante de golpe descoloca por completo la suspensión.",
+          "emoji": "",
+          "visual": "driver hands turning steering wheel too fast and aggressive",
+          "visuales": [
+            "driver hands turning steering wheel too fast and aggressive"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "checklist",
+            "items": [
+              "Evita tirones",
+              "Busca fluidez"
+            ]
+          }
+        },
+        {
+          "titulo": "Acompaña el giro",
+          "texto": "Mueve el aro con progresividad para mantener el agarre óptimo.",
+          "emoji": "",
+          "visual": "close-up of hands smoothly rotating steering wheel in simulator cockpit",
+          "visuales": [
+            "close-up of hands smoothly rotating steering wheel in simulator cockpit"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "progreso",
+            "valor": 90,
+            "etiqueta": "Fluidez"
+          }
+        }
+      ],
+      "cta": "Comenta abajo si te cuesta ser suave",
+      "sticker": null,
+      "fondo": "animado",
+      "estilo": "racing",
+      "caption": "Errores en el volante del simulador: por qué pierdes décimas en cada giro\n\n→ Acompaña el giro con total suavidad para no romper la adherencia.\n→ Deja trabajar al chasis y mantén la velocidad punta en cada curva.\n→ Consigue una trazada más limpia y gana constancia en pista.\n\n¿Tú también tiendes a dar volantazos cuando vas al límite?",
+      "hashtags": "#simracing #volante #simracingsetup #pilotajevirtual #lapriq",
+      "audio": "voz_y_musica",
+      "voz": "hombre",
+      "ritmo_voz": "energico",
+      "musica": "funk",
+      "guion": [
+        "Si das volantazos bruscos, pierdes velocidad en cada curva.",
+        "Los movimientos bruscos rompen la adherencia de los neumáticos.",
+        "Acompaña siempre el giro del volante con total suavidad.",
+        "Dejas así trabajar al chasis sin perder velocidad punta.",
+        "El coche fluye limpio y notas que ganas constancia en pista.",
+        "Sigue la cuenta para aprender más trucos de conducción."
+      ],
+      "beats": [
+        {
+          "t": "Si das volantazos bruscos, pierdes velocidad en cada curva.",
+          "img": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, sharp steering input causing the car to drift awkwardly. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car, no street outside, no blurry background"
+        },
+        {
+          "t": "Los movimientos bruscos rompen la adherencia de los neumáticos.",
+          "img": "medium shot of the man facing forward with a frustrated and tense expression on his face while sitting in the rig; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car, no street outside, no blurry background"
+        },
+        {
+          "t": "Acompaña siempre el giro del volante con total suavidad.",
+          "img": "close-up of the driver's hands on a sim racing steering wheel with buttons, mounted on an aluminium rig, making smooth and gradual turns. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car, no street outside, no blurry background"
+        },
+        {
+          "t": "Dejas así trabajar al chasis sin perder velocidad punta.",
+          "img": "close-up of the hands making precise and gentle steering corrections, keeping the wheel steady without jerky movements. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car, no street outside, no blurry background"
+        },
+        {
+          "t": "El coche fluye limpio y notas que ganas constancia en pista.",
+          "img": "close-up of the driver's feet on the pedals, smoothly releasing the brake and pressing the throttle progressively. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car, no street outside, no blurry background"
+        },
+        {
+          "t": "Sigue la cuenta para aprender más trucos de conducción.",
+          "img": "medium shot of the man smiling directly at the camera, sitting in the sim racing rig; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car, no street outside, no blurry background"
+        }
+      ],
+      "estilo_visual": "bright and crisp photography, vibrant colors, sharp focus, professional lighting",
+      "visual_cierre": "driver focused on triple monitor racing simulator setup",
+      "cierre_bio": "Descubre más consejos de pilotaje y mejora tus trazadas con el enlace de la bio.",
+      "foto": "",
+      "anim": "fade",
+      "serie": "Tip rápido del día",
+      "episodio": 8,
+      "look": 227,
+      "plantilla": 667,
+      "layout": "faceless",
+      "stickers": [
+        "🏎️",
+        "🧠",
+        "⚡"
+      ],
+      "nota": 9.0,
+      "persona": "a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt"
+    },
+    {
+      "id": "pmxbc82mh_3",
+      "dia": 6,
+      "hora": "12:00",
+      "tipo": "historia",
+      "objetivo": "",
+      "razon": "Interactuar con la comunidad sobre errores comunes de pilotaje.",
+      "tema": "Practica una cosa cada vez",
+      "formato": "mito vs realidad",
+      "gancho": "Si intentas cambiar toda tu trazada de golpe, acabas perdiendo décimas.",
+      "visual": "driver looking thoughtfully at telemetry data on single monitor screen",
+      "escenas": [
+        {
+          "titulo": "Un solo objetivo",
+          "texto": "Concéntrate en un solo punto de mejora por cada sesión de práctica.",
+          "emoji": "",
+          "visual": "driver focused on braking point marker on simulator screen",
+          "visuales": [
+            "driver focused on braking point marker on simulator screen"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "objetivo",
+            "etiqueta": "Foco único"
+          }
+        }
+      ],
+      "cta": "Responde por mensaje directo",
+      "sticker": {
+        "tipo": "pregunta",
+        "texto": "¿Qué es lo que más te cuesta mejorar en tus entrenamientos?",
+        "opciones": [],
+        "auto": true
+      },
+      "fondo": "ia",
+      "estilo": "pop",
+      "caption": "Querer arreglar frenada, trazada y setup al mismo tiempo solo genera frustración. Dedica cada sesión a una única cosa y nota cómo bajan tus tiempos. ¿Qué es lo que más te cuesta dominar ahora mismo?",
+      "hashtags": "",
+      "audio": "voz_y_musica",
+      "voz": "hombre",
+      "ritmo_voz": "tranquilo",
+      "musica": "ambiental",
+      "guion": [
+        "Si intentas cambiar toda tu trazada de golpe, acabas perdiendo décimas.",
+        "Dedica cada sesión de práctica a una sola técnica concreta.",
+        "Si cambias muchas cosas juntas no sabrás qué ha dado resultado.",
+        "Elige un solo detalle, domínalo y luego pasa al siguiente.",
+        "Cuéntame por mensaje directo qué técnica vas a practicar hoy."
+      ],
+      "beats": [
+        {
+          "t": "Si intentas cambiar toda tu trazada de golpe, acabas perdiendo décimas.",
+          "img": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, the driver looking frustrated with furrowed brow; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no blurry visuals, no text"
+        },
+        {
+          "t": "Dedica cada sesión de práctica a una sola técnica concreta.",
+          "img": "medium shot of the driver in the sim racing rig facing the camera, pointing one finger up with a focused and determined expression; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no blurry visuals, no text"
+        },
+        {
+          "t": "Si cambias muchas cosas juntas no sabrás qué ha dado resultado.",
+          "img": "over-the-shoulder view of the big monitor showing a chaotic racing line on screen, the driver shaking his head in realization; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no blurry visuals, no text"
+        },
+        {
+          "t": "Elige un solo detalle, domínalo y luego pasa al siguiente.",
+          "img": "close-up of hands gripping the steering wheel firmly and precisely, focusing on a single small steering input. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no blurry visuals, no text"
+        },
+        {
+          "t": "Cuéntame por mensaje directo qué técnica vas a practicar hoy.",
+          "img": "medium shot of the driver in the sim racing rig smiling and nodding at the camera; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no blurry visuals, no text"
+        }
+      ],
+      "estilo_visual": "bright and sharp photography, vivid colors, clean lighting, highly detailed",
+      "visual_cierre": "driver relaxing hands on steering wheel smiling at simulator setup",
+      "cierre_bio": "Descubre cómo mejorar cada curva descargando la app desde el enlace de la bio.",
+      "foto": "",
+      "anim": "pop",
+      "serie": "Mito o realidad",
+      "episodio": 6,
+      "look": 81,
+      "plantilla": 1716,
+      "layout": "faceless",
+      "stickers": [
+        "🧠",
+        "✅",
+        "🏁"
+      ],
+      "nota": 9.0,
+      "persona": "a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt"
+    }
+  ]
+}
