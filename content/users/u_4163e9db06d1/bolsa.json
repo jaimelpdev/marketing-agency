@@ -1239,7 +1239,7 @@
     "caption": "Postura en Assetto Corsa: evita sentarte demasiado lejos al volante\n\n→ Dobla ligeramente los codos y las piernas para tener control total\n→ Una postura correcta te aporta más consistencia y cero fatiga en pista\n→ Prepara tu ergonomía antes de salir a rodar\n\nLAPRIQ es una academia de simracing para PC que incluye preparación del piloto con ejercicios cortos de reflejos y coordinación\nDescárgala gratis desde el enlace de la bio\n\n#simracing #assettocorsa #simracingespana #racingtips #lapriq",
     "nota": 8.0,
     "created": "2026-12-02",
-    "status": "lista",
+    "status": "usada",
     "dir": 2,
     "veo": {
       "clips": [
@@ -1274,7 +1274,8 @@
     "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-02-04-reel/cover.jpg",
     "fuente": "galeria+pexels",
     "listo": "2026-12-05T19:50",
-    "revisada": true
+    "revisada": true,
+    "usada": "2026-12-09-auto-reel"
   },
   {
     "id": "b-2026-12-02-05-historia",
@@ -1360,6 +1361,115 @@
         "t": "Descárgala gratis desde el enlace de la bio para mejorar tu rendimiento.",
         "url": "https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/taller.jpg"
       }
+    }
+  },
+  {
+    "id": "b-2026-12-06-01-reel",
+    "tipo": "reel",
+    "tema": "Pedal de freno",
+    "gancho": "En Assetto Corsa, pisar de golpe el freno te arruina la trazada.",
+    "caption": "Bloqueas las ruedas al frenar en Assetto Corsa por un mal uso del pedal\n\n→ Presiona a fondo al inicio con el coche recto\n→ Suelta el pedal progresivamente hacia el vértice\n\n¿Tú frenas en seco o sueltas poco a poco?\n\n#simracing #assettocorsa #trazada #frenada #lapriq",
+    "nota": 8.0,
+    "created": "2026-12-06",
+    "status": "pendiente",
+    "dir": 2,
+    "veo": {
+      "clips": [
+        {
+          "t": "En Assetto Corsa, pisar de golpe el freno te arruina la trazada. Pisar de golpe bloquea las ruedas y te quita agarre.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, the right foot instantly slamming the brake pedal aggressively. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry graphics, no text on screen. Shot 2 (4-8 s): side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, the foot locked down hard causing stiff mechanics and slipping. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry graphics, no text on screen. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no blurry graphics, no text on screen. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything ",
+          "dur": 8
+        },
+        {
+          "t": "Empieza aplicando toda la presión al inicio con el coche recto.",
+          "prompt": "over-the-shoulder view looking at the monitor showing a virtual racing track from inside the car, the driver's hands holding the steering wheel firmly with the car straight. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no blurry graphics, no text on screen. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 6
+        },
+        {
+          "t": "Luego suelta suavemente el pedal mientras buscas el vértice de la curva. Guarda el vídeo para acordarte en tu próxima carrera y sígueme para más consejos.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): low angle, side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, the foot smoothly and progressively releasing the brake pedal. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry graphics, no text on screen. Shot 2 (4-8 s): medium shot of the driver in the sim racing rig smiling and nodding at the camera, wearing a black t-shirt, brightly lit room. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no blurry graphics, no text on screen. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        }
+      ],
+      "voz": "es-ES-AlvaroNeural",
+      "ritmo": "+16%",
+      "musica": "energetica",
+      "hashtags": "#simracing #assettocorsa #trazada #frenada #lapriq"
+    }
+  },
+  {
+    "id": "b-2026-12-06-02-reel",
+    "tipo": "reel",
+    "tema": "Suavidad en el volante",
+    "gancho": "Si das volantazos bruscos, pierdes velocidad en cada curva.",
+    "caption": "Errores en el volante del simulador: por qué pierdes décimas en cada giro\n\n→ Acompaña el giro con total suavidad para no romper la adherencia.\n→ Deja trabajar al chasis y mantén la velocidad punta en cada curva.\n→ Consigue una trazada más limpia y gana constancia en pista.\n\n¿Tú también tiendes a dar volantazos cuando vas al límite?\n\n#simracing #volante #simracingsetup #pilotajevirtual #lapriq",
+    "nota": 9.0,
+    "created": "2026-12-06",
+    "status": "usada",
+    "dir": 2,
+    "veo": {
+      "clips": [
+        {
+          "t": "Si das volantazos bruscos, pierdes velocidad en cada curva. Los movimientos bruscos rompen la adherencia de los neumáticos.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, sharp steering input causing the car to drift awkwardly. Shot 2 (4-8 s): medium shot of the man facing forward with a frustrated and tense expression on his face while sitting in the rig. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car, no street outside, no blurry background. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        },
+        {
+          "t": "Acompaña siempre el giro del volante con total suavidad. Dejas así trabajar al chasis sin perder velocidad punta.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): close-up of the driver's hands on a sim racing steering wheel with buttons, mounted on an aluminium rig, making smooth and gradual turns. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car, no street outside, no blurry background. Shot 2 (4-8 s): close-up of the hands making precise and gentle steering corrections, keeping the wheel steady without jerky movements. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car, no street outside, no blurry background. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car, no street outside, no blurry background. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or faci",
+          "dur": 8
+        },
+        {
+          "t": "El coche fluye limpio y notas que ganas constancia en pista. Sigue la cuenta para aprender más trucos de conducción.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): close-up of the driver's feet on the pedals, smoothly releasing the brake and pressing the throttle progressively. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car, no street outside, no blurry background. Shot 2 (4-8 s): medium shot of the man smiling directly at the camera, sitting in the sim racing rig. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car, no street outside, no blurry background. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        }
+      ],
+      "voz": "es-ES-AlvaroNeural",
+      "ritmo": "+16%",
+      "musica": "funk",
+      "hashtags": "#simracing #volante #simracingsetup #pilotajevirtual #lapriq"
+    },
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-06-02-reel/video.mp4"
+    ],
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-06-02-reel/cover.jpg",
+    "fuente": "galeria+pexels",
+    "listo": "2026-12-06T04:43",
+    "usada": "2026-12-01-06-reel"
+  },
+  {
+    "id": "b-2026-12-06-03-historia",
+    "tipo": "historia",
+    "tema": "Practica una cosa cada vez",
+    "gancho": "Si intentas cambiar toda tu trazada de golpe, acabas perdiendo décimas.",
+    "caption": "",
+    "nota": 9.0,
+    "created": "2026-12-06",
+    "status": "pendiente",
+    "dir": 2,
+    "veo": {
+      "clips": [
+        {
+          "t": "Si intentas cambiar toda tu trazada de golpe, acabas perdiendo décimas. Dedica cada sesión de práctica a una sola técnica concreta.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, the driver looking frustrated with furrowed brow. Shot 2 (4-8 s): medium shot of the driver in the sim racing rig facing the camera, pointing one finger up with a focused and determined expression. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no dashboard, no blurry visuals, no text. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        },
+        {
+          "t": "Si cambias muchas cosas juntas no sabrás qué ha dado resultado.",
+          "prompt": "over-the-shoulder view of the big monitor showing a chaotic racing line on screen, the driver shaking his head in realization. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no dashboard, no blurry visuals, no text. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 6
+        },
+        {
+          "t": "Elige un solo detalle, domínalo y luego pasa al siguiente. Cuéntame por mensaje directo qué técnica vas a practicar hoy.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): close-up of hands gripping the steering wheel firmly and precisely, focusing on a single small steering input. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no blurry visuals, no text. Shot 2 (4-8 s): medium shot of the driver in the sim racing rig smiling and nodding at the camera. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no dashboard, no blurry visuals, no text. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        }
+      ],
+      "voz": "es-ES-AlvaroNeural",
+      "ritmo": "-4%",
+      "musica": "ambiental",
+      "hashtags": ""
     }
   }
 ]

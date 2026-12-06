@@ -78,22 +78,23 @@
    "tema": "Presión de neumáticos en caliente",
    "formula": "directo",
    "m": {
-    "views": 1306,
-    "reach": 1115,
-    "impressions": 1306,
-    "likes": 37,
+    "views": 1358,
+    "reach": 1148,
+    "impressions": 1358,
+    "likes": 38,
     "comments": 2,
     "shares": 0,
     "saves": 1,
     "follows": 0,
-    "avg_watch": 9.39,
-    "retencion": 0.28
+    "avg_watch": 9.52,
+    "retencion": 0.29
    },
-   "medido": "2026-12-01T20:11:22.054798+00:00",
+   "medido": "2026-12-06T04:24:18.308083+00:00",
    "media": [
     "media/u_4163e9db06d1/2026-11-28/2026-11-28-r001313-reel-veo/video.mp4"
    ],
-   "reciclado": "2026-12-06T19:00:00+01:00"
+   "reciclado": "2026-12-06T19:00:00+01:00",
+   "fija": true
   },
   "6b0a138d2689ca9cc602553e": {
    "fecha": "2026-11-29T13:30:00+01:00",
@@ -252,7 +253,8 @@
     "avg_watch": 8.25,
     "retencion": 0.38
    },
-   "medido": "2026-12-05T14:21:19.899902+00:00"
+   "medido": "2026-12-05T14:21:19.899902+00:00",
+   "reciclado": "2026-12-08T19:00:00+01:00"
   },
   "6b0f1cb74ba4051b7d2bfeb7": {
    "fecha": "2026-12-03T14:00:00+01:00",
@@ -414,8 +416,43 @@
    ],
    "bolsa": "b-2026-11-27-04-reel",
    "formula": "nombra el simulador"
+  },
+  "6b1469e4e777c6f2598fc494": {
+   "fecha": "2026-12-06T14:00:00+01:00",
+   "tipo": "reel",
+   "tema": "Campo de visión en simracing",
+   "gancho": "En Assetto Corsa, tu campo de visión te hace frenar tarde.",
+   "producto": true,
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-02-03-reel/video.mp4"
+   ],
+   "bolsa": "b-2026-12-02-03-reel",
+   "formula": "nombra el simulador"
+  },
+  "6b146b9a559139491c0cacd2": {
+   "fecha": "2026-12-07T09:00:00+01:00",
+   "tipo": "historia",
+   "tema": "Dificultad en la primera curva",
+   "gancho": "Si frenas progresivamente al entrar en la curva, estás perdiendo décimas.",
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-01-01-historia/video.mp4"
+   ],
+   "bolsa": "b-2026-12-01-01-historia",
+   "formula": "resultado concreto"
+  },
+  "6b1465d0cc84efc444bd8fec": {
+   "fecha": "2026-12-08T14:00:00+01:00",
+   "tipo": "reel",
+   "tema": "Retos semanales para ganar consistencia",
+   "gancho": "En ACC, si buscas la vuelta perfecta sin salirte, aplica este simple truco.",
+   "producto": true,
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-11-30-09-reel/video.mp4"
+   ],
+   "bolsa": "b-2026-11-30-09-reel",
+   "formula": "nombra el simulador"
   }
  },
- "actualizado": "2026-12-05T14:21:19.899902+00:00",
- "ultimo_reciclado": "2026-12-03T05:24:15.391166+01:00"
+ "actualizado": "2026-12-06T04:24:18.308083+00:00",
+ "ultimo_reciclado": "2026-12-06T05:24:22.656446+01:00"
 }
