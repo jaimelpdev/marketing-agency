@@ -806,7 +806,7 @@
     "caption": "Mirar el morro en el simracing arruina tus tiempos por vuelta 🏁\n\n→ Busca siempre el vértice de la curva antes de llegar a ella.\n→ Levanta la vista hacia la salida para abrir gas con suavidad.\n→ Anticipa tu mirada para que tus manos sigan la trazada correcta.\n\n¿Tú miras lejos en las curvas o te fijas en el asfalto que tienes delante?\n\n#simracing #simracingespana #trazada #simracingsetup #lapriq",
     "nota": 8.0,
     "created": "2026-11-30",
-    "status": "pendiente",
+    "status": "usada",
     "dir": 2,
     "veo": {
       "clips": [
@@ -830,7 +830,14 @@
       "ritmo": "+16%",
       "musica": "energetica",
       "hashtags": "#simracing #simracingespana #trazada #simracingsetup #lapriq"
-    }
+    },
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-11-30-07-reel/video.mp4"
+    ],
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-11-30-07-reel/cover.jpg",
+    "fuente": "galeria+pexels",
+    "listo": "2026-12-06T14:30",
+    "usada": "2026-12-06-03-reel"
   },
   {
     "id": "b-2026-11-30-08-historia",
@@ -1328,7 +1335,7 @@
     "caption": "Presión de neumáticos en Assetto Corsa: el error clave\n\n→ Da unas vueltas a buen ritmo para que la goma se caliente.\n→ Entra a boxes y revisa la presión en caliente.\n→ Ajusta los valores para que queden dentro de la ventana ideal.\n\nLAPRIQ lee el setup de tu coche y te propone cambios para cada circuito.\nDescárgala gratis desde el enlace de la bio\n\n#simracing #assettocorsa #setup #simracingespana #lapriq",
     "nota": 8.0,
     "created": "2026-12-02",
-    "status": "pendiente",
+    "status": "lista",
     "dir": 2,
     "veo": {
       "clips": [
@@ -1361,7 +1368,13 @@
         "t": "Descárgala gratis desde el enlace de la bio para mejorar tu rendimiento.",
         "url": "https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/taller.jpg"
       }
-    }
+    },
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-02-06-reel/video.mp4"
+    ],
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-02-06-reel/cover.jpg",
+    "fuente": "galeria+pexels",
+    "listo": "2026-12-06T14:50"
   },
   {
     "id": "b-2026-12-06-01-reel",
