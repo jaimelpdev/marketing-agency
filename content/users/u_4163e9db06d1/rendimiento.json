@@ -580,8 +580,19 @@
    ],
    "bolsa": "b-2026-12-08-01-reel",
    "formula": "error común"
+  },
+  "6b1825976234a60a00d6d504": {
+   "fecha": "2026-12-12T14:00:00+01:00",
+   "tipo": "reel",
+   "tema": "Reparto de frenada",
+   "gancho": "Si abusas del freno delantero al entrar, pierdes el control.",
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-08-03-reel/video.mp4"
+   ],
+   "bolsa": "b-2026-12-08-03-reel",
+   "formula": "error común"
   }
  },
- "actualizado": "2026-12-08T15:41:32.997140+00:00",
+ "actualizado": "2026-12-08T16:43:36.310681+00:00",
  "ultimo_reciclado": "2026-12-06T05:24:22.656446+01:00"
 }
