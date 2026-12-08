@@ -513,7 +513,20 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-06-02-reel/video.mp4"
    ],
    "bolsa": "b-2026-12-06-02-reel",
-   "formula": "error común"
+   "formula": "error común",
+   "m": {
+    "views": 887,
+    "reach": 776,
+    "impressions": 887,
+    "likes": 15,
+    "comments": 1,
+    "shares": 1,
+    "saves": 3,
+    "follows": 0,
+    "avg_watch": 7.78,
+    "retencion": 0.35
+   },
+   "medido": "2026-12-08T20:51:26.423522+00:00"
   },
   "6b14e3790c6abd0eadf47c9e": {
    "fecha": "2026-12-08T19:00:00+01:00",
@@ -593,6 +606,6 @@
    "formula": "error común"
   }
  },
- "actualizado": "2026-12-08T16:43:36.310681+00:00",
+ "actualizado": "2026-12-08T20:51:26.423522+00:00",
  "ultimo_reciclado": "2026-12-06T05:24:22.656446+01:00"
 }
