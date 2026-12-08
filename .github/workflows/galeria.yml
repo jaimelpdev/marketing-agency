@@ -2,6 +2,9 @@ name: 🗂 Pasar a la galería los clips de Veo
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - "content/ingesta/**"
 
 permissions:
   contents: write
@@ -34,11 +37,13 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           AGENCIA_API: ${{ vars.AGENCIA_API || 'https://agencia-marketing.lopezsimrace29.workers.dev' }}
           AGENCIA_ADMIN_TOKEN: ${{ secrets.AGENCIA_ADMIN_TOKEN }}
-        run: python scripts/galeria_backfill.py
+        run: |
+          python scripts/galeria_ingesta.py
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then python scripts/galeria_backfill.py; fi
       - name: Guardar
         run: |
           git config user.name "agencia-bot"
           git config user.email "agencia-bot@users.noreply.github.com"
-          git add content || true
+          git add -A content || true
           git diff --cached --quiet || git commit -m "🗂 Galería de vídeo"
           for i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && break; sleep 8; done
