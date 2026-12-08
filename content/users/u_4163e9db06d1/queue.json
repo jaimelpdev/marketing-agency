@@ -613,6 +613,48 @@
     "zernioPostId": "6b14e3790c6abd0eadf47c9e"
   },
   {
+    "id": "2026-12-09-auto-historia",
+    "date": "2026-12-06",
+    "source": "bolsa",
+    "tipo": "historia",
+    "tema": "Practica una cosa cada vez",
+    "publishAt": "2026-12-09T09:00:00+01:00",
+    "caption": "",
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-06-03-historia/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "Si intentas cambiar toda tu trazada de golpe, acabas perdiendo décimas.",
+    "bolsa": "b-2026-12-06-03-historia",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-06-03-historia/cover.jpg",
+    "zernioPostId": "6b17878fc5882f4bfcb7b5d7",
+    "veo": {
+      "clips": [
+        {
+          "t": "Si intentas cambiar toda tu trazada de golpe, acabas perdiendo décimas. Dedica cada sesión de práctica a una sola técnica concreta.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, the driver looking frustrated with furrowed brow. Shot 2 (4-8 s): medium shot of the driver in the sim racing rig facing the camera, pointing one finger up with a focused and determined expression. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no dashboard, no blurry visuals, no text. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        },
+        {
+          "t": "Si cambias muchas cosas juntas no sabrás qué ha dado resultado.",
+          "prompt": "over-the-shoulder view of the big monitor showing a chaotic racing line on screen, the driver shaking his head in realization. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no dashboard, no blurry visuals, no text. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 6
+        },
+        {
+          "t": "Elige un solo detalle, domínalo y luego pasa al siguiente. Cuéntame por mensaje directo qué técnica vas a practicar hoy.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): close-up of hands gripping the steering wheel firmly and precisely, focusing on a single small steering input. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no blurry visuals, no text. Shot 2 (4-8 s): medium shot of the driver in the sim racing rig smiling and nodding at the camera. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no dashboard, no blurry visuals, no text. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        }
+      ],
+      "voz": "es-ES-AlvaroNeural",
+      "ritmo": "-4%",
+      "musica": "ambiental",
+      "hashtags": ""
+    },
+    "revisada": true
+  },
+  {
     "id": "2026-12-09-auto-reel",
     "date": "2026-12-06",
     "source": "bolsa",
@@ -631,6 +673,18 @@
     "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-02-04-reel/cover.jpg",
     "zernioPostId": "6b14e37d0c6abd0eadf47ca7",
     "revisada": true
+  },
+  {
+    "id": "2026-12-10-auto-historia",
+    "date": "2026-12-08",
+    "source": "bolsa",
+    "tipo": "historia",
+    "tema": "",
+    "publishAt": "2026-12-10T09:00:00+01:00",
+    "caption": "",
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
   },
   {
     "id": "2026-12-06-03-reel",
@@ -675,6 +729,25 @@
     "revisada": true
   },
   {
+    "id": "2026-12-11-auto-reel",
+    "date": "2026-12-08",
+    "source": "bolsa",
+    "tipo": "reel",
+    "tema": "Setup del coche",
+    "publishAt": "2026-12-11T14:00:00+01:00",
+    "caption": "Configurar la suspensión a ciegas arruina tus mejores vueltas\n\n→ Domina una base estable antes de cambiar nada en tu coche\n→ Modifica un solo parámetro cada vez durante tus entrenamientos\n→ Pruébalo durante varias vueltas para notar la diferencia real\n\nLAPRIQ lee el setup de tu coche del juego y te propone cambios para cada circuito\nDescárgala gratis desde el enlace de la bio\n\n#simracing #simracingsetup #setup #simracingespana #lapriq",
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-08-02-reel/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "Si tocas la suspensión a ciegas, estás tirando tus mejores vueltas.",
+    "producto": true,
+    "bolsa": "b-2026-12-08-02-reel",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-08-02-reel/cover.jpg",
+    "zernioPostId": "6b1793c6b4c8965c6ab9db4b"
+  },
+  {
     "id": "2026-12-06-04-historia",
     "date": "2026-12-06",
     "source": "auto",
@@ -687,12 +760,24 @@
     "attempts": 0
   },
   {
-    "id": "2026-12-09-auto-historia",
-    "date": "2026-12-06",
-    "source": "bolsa",
-    "tipo": "historia",
+    "id": "2026-12-08-03-reel",
+    "date": "2026-12-08",
+    "source": "auto",
+    "tipo": "reel",
     "tema": "",
-    "publishAt": "2026-12-09T09:00:00+01:00",
+    "publishAt": "2026-12-12T14:00:00+01:00",
+    "caption": "",
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
+  },
+  {
+    "id": "2026-12-08-04-reel",
+    "date": "2026-12-08",
+    "source": "auto",
+    "tipo": "reel",
+    "tema": "",
+    "publishAt": "2026-12-14T14:00:00+01:00",
     "caption": "",
     "media": [],
     "status": "hueco",
