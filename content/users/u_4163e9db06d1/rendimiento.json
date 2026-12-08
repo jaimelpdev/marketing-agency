@@ -210,7 +210,8 @@
     "follows": 0,
     "avg_watch": 0
    },
-   "medido": "2026-12-05T04:23:59.181132+00:00"
+   "medido": "2026-12-08T15:41:32.997140+00:00",
+   "fija": true
   },
   "6b0dfee9c3044043d0c8f8e4": {
    "fecha": "2026-12-05T13:00:00+01:00",
@@ -328,17 +329,17 @@
    ],
    "formula": "directo",
    "m": {
-    "views": 1005,
-    "reach": 463,
-    "impressions": 1005,
-    "likes": 12,
+    "views": 1294,
+    "reach": 608,
+    "impressions": 1294,
+    "likes": 13,
     "comments": 1,
     "shares": 1,
-    "saves": 7,
+    "saves": 12,
     "follows": 1,
     "avg_watch": 0
    },
-   "medido": "2026-12-06T14:25:26.600472+00:00"
+   "medido": "2026-12-08T15:41:32.997140+00:00"
   },
   "6b106ea4329d69449516f8e9": {
    "fecha": "2026-12-03T14:00:00+01:00",
@@ -477,7 +478,19 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-01-01-historia/video.mp4"
    ],
    "bolsa": "b-2026-12-01-01-historia",
-   "formula": "resultado concreto"
+   "formula": "resultado concreto",
+   "m": {
+    "views": 316,
+    "reach": 264,
+    "impressions": 316,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0,
+    "avg_watch": 0
+   },
+   "medido": "2026-12-08T15:41:32.997140+00:00"
   },
   "6b1465d0cc84efc444bd8fec": {
    "fecha": "2026-12-08T14:00:00+01:00",
@@ -533,8 +546,42 @@
    ],
    "bolsa": "b-2026-11-30-07-reel",
    "formula": "resultado concreto"
+  },
+  "6b17878fc5882f4bfcb7b5d7": {
+   "fecha": "2026-12-09T09:00:00+01:00",
+   "tipo": "historia",
+   "tema": "Practica una cosa cada vez",
+   "gancho": "Si intentas cambiar toda tu trazada de golpe, acabas perdiendo décimas.",
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-06-03-historia/video.mp4"
+   ],
+   "bolsa": "b-2026-12-06-03-historia",
+   "formula": "resultado concreto"
+  },
+  "6b1793c6b4c8965c6ab9db4b": {
+   "fecha": "2026-12-11T14:00:00+01:00",
+   "tipo": "reel",
+   "tema": "Setup del coche",
+   "gancho": "Si tocas la suspensión a ciegas, estás tirando tus mejores vueltas.",
+   "producto": true,
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-08-02-reel/video.mp4"
+   ],
+   "bolsa": "b-2026-12-08-02-reel",
+   "formula": "resultado concreto"
+  },
+  "6b18252934d0dc574d26d18c": {
+   "fecha": "2026-12-14T14:00:00+01:00",
+   "tipo": "reel",
+   "tema": "Setup del coche",
+   "gancho": "El error de setup que arruina tu trazada es tocar la suspensión sin orden.",
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-08-01-reel/video.mp4"
+   ],
+   "bolsa": "b-2026-12-08-01-reel",
+   "formula": "error común"
   }
  },
- "actualizado": "2026-12-08T04:24:26.250809+00:00",
+ "actualizado": "2026-12-08T15:41:32.997140+00:00",
  "ultimo_reciclado": "2026-12-06T05:24:22.656446+01:00"
 }
