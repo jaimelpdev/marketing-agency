@@ -55,7 +55,7 @@ def main(ids):
             import brain
             cerca = {brain.familia(q.get("tema")) for q in queue if q is not h and q.get("tema")
                      and abs((datetime.fromisoformat(q["publishAt"]) - when).total_seconds()) < 2 * 86400}
-            pend = [e for e in bolsa.summary(uid) if e.get("tipo") == h["tipo"] and e.get("status") == "pendiente"]
+            pend = [e for e in bolsa.summary(uid) if e.get("tipo") == h["tipo"] and e.get("status") == "pendiente" and not bolsa.en_marcha(user, e["id"])]
             pend.sort(key=lambda e: brain.familia(e.get("tema")) in cerca)  # primero temas distintos a lo de alrededor
             for e in pend:
                 if bolsa.assemble_sin_pc(user, e["id"], print):

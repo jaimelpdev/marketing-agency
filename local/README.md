@@ -10,6 +10,7 @@ Los sube a la agencia igual que Google Flow: la agencia los revisa, los monta co
 3. Abre `config.json` y pega en `"clave"` la clave con la que entras en la app de la agencia.
 
 ## Usar
+- `probar.bat` → prueba rápida: un clip de baja calidad en `prueba.mp4`, sin subir nada (hazla primero).
 - `generar.bat` → hace los clips que falten y termina.
 - `vigilar.bat` → se queda haciéndolos cada 20 minutos mientras el PC esté encendido.
 
