@@ -2,72 +2,6 @@
   "items": [
     {
       "date": "2026-11-20",
-      "tema": "ABS mejora tiempos",
-      "formato": "Mito o realidad",
-      "tipo": "historia",
-      "layout": "faceless",
-      "plantilla": 1932,
-      "look": 243,
-      "serie": "Mito o realidad",
-      "objetivo": "comunidad"
-    },
-    {
-      "date": "2026-11-20",
-      "tema": "Neumáticos fríos no influyen en los tiempos",
-      "formato": "mito vs realidad",
-      "tipo": "historia",
-      "layout": "faceless",
-      "plantilla": 1532,
-      "look": 97,
-      "serie": "Mito o realidad",
-      "objetivo": ""
-    },
-    {
-      "date": "2026-11-20",
-      "tema": "Uso del freno de mano en curvas",
-      "formato": "Mito o realidad",
-      "tipo": "historia",
-      "layout": "faceless",
-      "plantilla": 1138,
-      "look": 97,
-      "serie": "",
-      "objetivo": ""
-    },
-    {
-      "date": "2026-11-20",
-      "tema": "Setup del seguidor",
-      "formato": "Setup del seguidor",
-      "tipo": "carrusel",
-      "layout": "cine",
-      "plantilla": 1347,
-      "look": 243,
-      "serie": "Setup del seguidor",
-      "objetivo": "comunidad"
-    },
-    {
-      "date": "2026-11-20",
-      "tema": "Force feedback alto no siempre mejora tiempos",
-      "formato": "pregunta",
-      "tipo": "historia",
-      "layout": "faceless",
-      "plantilla": 2101,
-      "look": 22,
-      "serie": "",
-      "objetivo": ""
-    },
-    {
-      "date": "2026-11-20",
-      "tema": "Force feedback",
-      "formato": "historia",
-      "tipo": "historia",
-      "layout": "faceless",
-      "plantilla": 143,
-      "look": 18,
-      "serie": "",
-      "objetivo": ""
-    },
-    {
-      "date": "2026-11-20",
       "tema": "Los neumáticos duros siempre son más rápidos",
       "formato": "historia",
       "tipo": "historia",
@@ -920,7 +854,7 @@
       "date": "2026-11-29",
       "tipo": "post",
       "src": "red",
-      "tema": "[IG · ❤️4] ¿Por qué pierdes tiempo en las rectas? ⏱️ → Reduce la velocidad en la entrada de la curva. → Acelera antes para salir con más tracción. Guar"
+      "tema": "[IG · ❤️5] ¿Por qué pierdes tiempo en las rectas? ⏱️ → Reduce la velocidad en la entrada de la curva. → Acelera antes para salir con más tracción. Guar"
     },
     {
       "date": "2026-11-30",
@@ -1086,7 +1020,7 @@
       "date": "2026-12-02",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️23 💬3] Punto de frenada en simracing: clava el sitio exacto. → Compara tu vuelta con una referencia para ver dónde pierdes velocidad. → El análisis"
+      "tema": "[IG · ❤️24 💬3] Punto de frenada en simracing: clava el sitio exacto. → Compara tu vuelta con una referencia para ver dónde pierdes velocidad. → El análisis"
     },
     {
       "date": "2026-12-03",
@@ -1136,7 +1070,7 @@
       "date": "2026-12-03",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️18 💬1] Vértice tardío en ACC: el secreto para ganar velocidad en salida → Retrasa la entrada a la curva buscando el punto clave más tarde. → Endere"
+      "tema": "[IG · ❤️20 💬1] Vértice tardío en ACC: el secreto para ganar velocidad en salida → Retrasa la entrada a la curva buscando el punto clave más tarde. → Endere"
     },
     {
       "date": "2026-12-04",
@@ -1186,7 +1120,7 @@
       "date": "2026-12-04",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️67 💬3] ¿Perdón velocidad al frenar en Assetto Corsa? → Aplica toda la presión al principio de la frenada en línea recta. → Evita empezar frenando s"
+      "tema": "[IG · ❤️73 💬3] ¿Perdón velocidad al frenar en Assetto Corsa? → Aplica toda la presión al principio de la frenada en línea recta. → Evita empezar frenando s"
     },
     {
       "date": "2026-12-05",
@@ -1255,6 +1189,23 @@
       "objetivo": "conversion"
     },
     {
+      "date": "2026-12-06",
+      "tema": "Pedal de freno",
+      "formato": "el error que todos cometen",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 873,
+      "look": 40,
+      "serie": "",
+      "objetivo": "alcance"
+    },
+    {
+      "date": "2026-12-06",
+      "tipo": "reel",
+      "src": "red",
+      "tema": "[IG · ❤️26 💬1] FOV incorrecto en Assetto Corsa: frena siempre a tiempo → Coloca la pantalla justo detrás de la base del volante → Usa una calculadora onlin"
+    },
+    {
       "date": "2026-12-07",
       "tema": "Puntos de referencia en frenado",
       "formato": "mini tutorial",
@@ -1266,15 +1217,10 @@
       "objetivo": "confianza"
     },
     {
-      "date": "2026-12-06",
-      "tema": "Pedal de freno",
-      "formato": "el error que todos cometen",
+      "date": "2026-12-07",
       "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 873,
-      "look": 40,
-      "serie": "",
-      "objetivo": "alcance"
+      "src": "red",
+      "tema": "[IG · ❤️7 💬1] Errores en el volante del simulador: por qué pierdes décimas en cada giro → Acompaña el giro con total suavidad para no romper la adherencia"
     },
     {
       "date": "2026-12-08",
@@ -1308,6 +1254,50 @@
       "look": 81,
       "serie": "Mito o realidad",
       "objetivo": ""
+    },
+    {
+      "date": "2026-12-08",
+      "tema": "Setup del coche",
+      "formato": "el error que todos cometen",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 583,
+      "look": 69,
+      "serie": "",
+      "objetivo": "alcance"
+    },
+    {
+      "date": "2026-12-10",
+      "tema": "Setup del coche",
+      "formato": "tutorial paso a paso",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 65,
+      "look": 179,
+      "serie": "",
+      "objetivo": ""
+    },
+    {
+      "date": "2026-12-12",
+      "tema": "Setup del coche",
+      "formato": "detrás de las cámaras",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 2000,
+      "look": 33,
+      "serie": "Detrás de la app",
+      "objetivo": "confianza"
+    },
+    {
+      "date": "2026-12-14",
+      "tema": "Setup del coche",
+      "formato": "lista rápida",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 967,
+      "look": 143,
+      "serie": "Tip rápido del día",
+      "objetivo": "comunidad"
     }
   ]
 }

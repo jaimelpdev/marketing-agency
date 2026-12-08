@@ -127,9 +127,9 @@
     "media/u_4163e9db06d1/2026-11-27/2026-11-27-r230238-carrusel/01.jpg"
    ],
    "m": {
-    "views": 595,
-    "reach": 257,
-    "impressions": 595,
+    "views": 675,
+    "reach": 305,
+    "impressions": 675,
     "likes": 6,
     "comments": 0,
     "shares": 1,
@@ -137,7 +137,8 @@
     "follows": 0,
     "avg_watch": 0
    },
-   "medido": "2026-12-03T15:48:02.733116+00:00"
+   "medido": "2026-12-08T04:24:26.250809+00:00",
+   "fija": true
   },
   "6b0a1a3e0c21d5e5d6f136d8": {
    "fecha": "2026-12-01T13:00:00+01:00",
@@ -292,18 +293,18 @@
    "bolsa": "b-2026-11-30-04-reel",
    "formula": "error común",
    "m": {
-    "views": 5600,
-    "reach": 4674,
-    "impressions": 5600,
-    "likes": 64,
+    "views": 6248,
+    "reach": 5265,
+    "impressions": 6248,
+    "likes": 71,
     "comments": 3,
-    "shares": 7,
-    "saves": 18,
+    "shares": 8,
+    "saves": 20,
     "follows": 0,
-    "avg_watch": 11.82,
+    "avg_watch": 11.71,
     "retencion": 0.56
    },
-   "medido": "2026-12-05T14:21:19.899902+00:00"
+   "medido": "2026-12-08T04:24:26.250809+00:00"
   },
   "6b0f9de826af9ac990f2308e": {
    "fecha": "2026-12-03T09:00:00+01:00",
@@ -371,7 +372,19 @@
    "media": [
     "media/u_4163e9db06d1/2026-11-28/2026-11-28-r001313-reel-veo/video.mp4"
    ],
-   "formula": "directo"
+   "formula": "directo",
+   "m": {
+    "views": 474,
+    "reach": 365,
+    "impressions": 474,
+    "likes": 0,
+    "comments": 1,
+    "shares": 1,
+    "saves": 0,
+    "follows": 0,
+    "avg_watch": 0
+   },
+   "medido": "2026-12-08T04:24:26.250809+00:00"
   },
   "6b118f5d3ce1ae334cba76ef": {
    "fecha": "2026-12-04T09:00:00+01:00",
@@ -394,7 +407,7 @@
     "follows": 0,
     "avg_watch": 0
    },
-   "medido": "2026-12-05T14:21:19.899902+00:00"
+   "medido": "2026-12-08T04:24:26.250809+00:00"
   },
   "6b1241c2289b8f2e104caf48": {
    "fecha": "2026-12-05T09:00:00+01:00",
@@ -440,7 +453,20 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-02-03-reel/video.mp4"
    ],
    "bolsa": "b-2026-12-02-03-reel",
-   "formula": "nombra el simulador"
+   "formula": "nombra el simulador",
+   "m": {
+    "views": 1427,
+    "reach": 1306,
+    "impressions": 1427,
+    "likes": 26,
+    "comments": 1,
+    "shares": 1,
+    "saves": 5,
+    "follows": 0,
+    "avg_watch": 9.71,
+    "retencion": 0.26
+   },
+   "medido": "2026-12-08T04:24:26.250809+00:00"
   },
   "6b146b9a559139491c0cacd2": {
    "fecha": "2026-12-07T09:00:00+01:00",
@@ -496,8 +522,19 @@
    ],
    "bolsa": "b-2026-12-02-04-reel",
    "formula": "nombra el simulador"
+  },
+  "6b15718a90fa26717121daf0": {
+   "fecha": "2026-12-10T20:30:00+01:00",
+   "tipo": "reel",
+   "tema": "Anticipación visual en curvas",
+   "gancho": "Gana medio segundo por vuelta cambiando solo hacia dónde miras en pista.",
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-11-30-07-reel/video.mp4"
+   ],
+   "bolsa": "b-2026-11-30-07-reel",
+   "formula": "resultado concreto"
   }
  },
- "actualizado": "2026-12-06T14:25:26.600472+00:00",
+ "actualizado": "2026-12-08T04:24:26.250809+00:00",
  "ultimo_reciclado": "2026-12-06T05:24:22.656446+01:00"
 }
