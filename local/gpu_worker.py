@@ -106,18 +106,27 @@ PIPE = {}
 
 
 def modelo(con_imagen):
+    """WanPipeline para texto→vídeo (ejemplo oficial de la ficha del modelo). Para imagen→vídeo se prueba
+    WanImageToVideoPipeline; si esta versión de diffusers no lo admite con este modelo, se usa texto→vídeo."""
     import torch
     from diffusers import AutoencoderKLWan
-    clave = "i2v" if con_imagen else "t2v"
+    clave = "i2v" if con_imagen and not PIPE.get("sin_i2v") else "t2v"
     if clave in PIPE:
-        return PIPE[clave]
-    PIPE.clear()
-    if con_imagen:
-        from diffusers import WanImageToVideoPipeline as P
-    else:
-        from diffusers import WanPipeline as P
+        return PIPE[clave], clave
+    for k in ("i2v", "t2v"):
+        PIPE.pop(k, None)
     vae = AutoencoderKLWan.from_pretrained(MODELO, subfolder="vae", torch_dtype=torch.float32)
-    pipe = P.from_pretrained(MODELO, vae=vae, torch_dtype=torch.bfloat16)
+    if clave == "i2v":
+        try:
+            from diffusers import WanImageToVideoPipeline
+            pipe = WanImageToVideoPipeline.from_pretrained(MODELO, vae=vae, torch_dtype=torch.bfloat16)
+        except Exception as e:  # noqa: BLE001
+            log("   imagen→vídeo no disponible con este modelo/diffusers; uso texto→vídeo:", repr(e)[:200])
+            PIPE["sin_i2v"] = True
+            clave = "t2v"
+    if clave == "t2v":
+        from diffusers import WanPipeline
+        pipe = WanPipeline.from_pretrained(MODELO, vae=vae, torch_dtype=torch.bfloat16)
     vram = torch.cuda.get_device_properties(0).total_memory / 2**30 if torch.cuda.is_available() else 0
     if vram >= 30:
         pipe.to("cuda")
@@ -127,7 +136,7 @@ def modelo(con_imagen):
         pipe.enable_sequential_cpu_offload()  # muy lento, pero funciona con poca memoria
     log(f"   modelo {MODELO.split('/')[-1]} ({clave}) cargado · GPU {vram:.0f} GB")
     PIPE[clave] = pipe
-    return pipe
+    return pipe, clave
 
 
 def generar(prompt, imagen, out):
@@ -144,7 +153,18 @@ def generar(prompt, imagen, out):
         img = img.resize((round(img.width * r), round(img.height * r)), Image.LANCZOS)
         left, top = (img.width - w) // 2, (img.height - h) // 2
         args["image"] = img.crop((left, top, left + w, top + h))
-    frames = modelo(bool(imagen))(**args).frames[0]
+    pipe, clave = modelo(bool(imagen))
+    if clave != "i2v":
+        args.pop("image", None)
+    try:
+        frames = pipe(**args).frames[0]
+    except TypeError as e:  # el pipeline no acepta algún argumento: se prueba sin imagen
+        if "image" not in args:
+            raise
+        log("   imagen→vídeo falló, uso texto→vídeo:", repr(e)[:150])
+        PIPE["sin_i2v"] = True
+        args.pop("image", None)
+        frames = modelo(False)[0](**args).frames[0]
     export_to_video(frames, str(out), fps=24)
     return out
 
@@ -217,7 +237,19 @@ def pasada():
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--bucle", action="store_true", help="vigilar cada 20 minutos")
+    ap.add_argument("--prueba", action="store_true", help="un clip rápido (pocos pasos) a prueba.mp4, sin subir nada")
     a = ap.parse_args()
+    if a.prueba:
+        PASOS = 4
+        uid, trabajo = pendientes()
+        prompt = (trabajo[0][2].get("prompt") if trabajo else "close-up of hands on the steering wheel of a sim racing rig, turning into a corner")
+        desc, ctx, d = planos(trabajo[0][2])[0] if trabajo else (prompt, "", 5)
+        with tempfile.TemporaryDirectory() as td:
+            img = fotograma(uid, desc, td, set()) if uid else None
+            raw = generar(f"{desc}. {ctx}".strip(), img, Path(td) / "raw.mp4")
+            mejorar(raw, AQUI / "prueba.mp4", 5)
+        log("✓ Prueba hecha: abre prueba.mp4 (con 4 pasos la calidad es baja; es solo para ver que todo funciona)")
+        sys.exit(0)
     while True:
         try:
             pasada()

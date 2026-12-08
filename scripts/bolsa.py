@@ -248,6 +248,11 @@ def assemble_stock(user, bid, log=print):
     return True
 
 
+def en_marcha(user, bid):
+    """True si ese guion ya tiene clips subidos (de Flow o de la gráfica del PC): no se monta sin PC, se espera."""
+    return bool((user.get("veo") or {}).get(bid))
+
+
 def assemble_sin_pc(user, bid, log=print):
     """Días sin el PC del dueño: cada clip del guion se intenta hacer con un modelo de vídeo abierto en Hugging Face
     (animando un fotograma de la galería); lo que no salga, con planos de la galería y Pexels."""
@@ -457,8 +462,10 @@ def fill(user, queue, tz, log=print):
             ocupados = sum(1 for q in queue if q.get("status") == "hueco" and q["tipo"] == h["tipo"] and q["publishAt"] < h["publishAt"])
             if sum(1 for b in bolsa if b.get("status") == "lista" and b["tipo"] == h["tipo"]) > ocupados:
                 continue
-            for e in summary(uid):
-                if e.get("tipo") == h["tipo"] and e.get("status") == "pendiente" and assemble_sin_pc(user, e["id"], log):
+            pend_h = [e for e in summary(uid) if e.get("tipo") == h["tipo"] and e.get("status") == "pendiente"]
+            pend_h.sort(key=lambda e: en_marcha(user, e["id"]))  # los que Flow/la gráfica ya están haciendo, solo si no hay otro
+            for e in pend_h:
+                if assemble_sin_pc(user, e["id"], log):
                     changed = True
                     break
             bolsa = load(uid)
@@ -466,7 +473,7 @@ def fill(user, queue, tz, log=print):
         import hf_video
         if hf_video.disponible() and stock.fuente(user, now.date()) and not any(b.get("status") == "lista" and b["tipo"] == "reel" for b in bolsa):
             for e in summary(uid):
-                if e.get("tipo") == "reel" and e.get("status") == "pendiente":
+                if e.get("tipo") == "reel" and e.get("status") == "pendiente" and not en_marcha(user, e["id"]):
                     if assemble_sin_pc(user, e["id"], log):
                         changed = True
                     break
