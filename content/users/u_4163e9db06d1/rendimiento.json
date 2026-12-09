@@ -245,19 +245,20 @@
    "bolsa": "b-2026-11-30-02-reel",
    "formula": "resultado concreto",
    "m": {
-    "views": 1655,
-    "reach": 1337,
-    "impressions": 1655,
+    "views": 1704,
+    "reach": 1378,
+    "impressions": 1704,
     "likes": 23,
     "comments": 3,
     "shares": 1,
     "saves": 6,
     "follows": 0,
-    "avg_watch": 8.25,
-    "retencion": 0.38
+    "avg_watch": 8.21,
+    "retencion": 0.37
    },
-   "medido": "2026-12-05T14:21:19.899902+00:00",
-   "reciclado": "2026-12-08T19:00:00+01:00"
+   "medido": "2026-12-09T18:58:26.376985+00:00",
+   "reciclado": "2026-12-08T19:00:00+01:00",
+   "fija": true
   },
   "6b0f1cb74ba4051b7d2bfeb7": {
    "fecha": "2026-12-03T14:00:00+01:00",
@@ -386,7 +387,7 @@
     "follows": 0,
     "avg_watch": 0
    },
-   "medido": "2026-12-08T04:24:26.250809+00:00"
+   "medido": "2026-12-09T18:58:26.376985+00:00"
   },
   "6b118f5d3ce1ae334cba76ef": {
    "fecha": "2026-12-04T09:00:00+01:00",
@@ -457,18 +458,18 @@
    "bolsa": "b-2026-12-02-03-reel",
    "formula": "nombra el simulador",
    "m": {
-    "views": 1427,
-    "reach": 1306,
-    "impressions": 1427,
+    "views": 1469,
+    "reach": 1337,
+    "impressions": 1469,
     "likes": 26,
     "comments": 1,
     "shares": 1,
-    "saves": 5,
+    "saves": 6,
     "follows": 0,
-    "avg_watch": 9.71,
+    "avg_watch": 9.73,
     "retencion": 0.26
    },
-   "medido": "2026-12-08T04:24:26.250809+00:00"
+   "medido": "2026-12-09T18:58:26.376985+00:00"
   },
   "6b146b9a559139491c0cacd2": {
    "fecha": "2026-12-07T09:00:00+01:00",
@@ -503,7 +504,20 @@
     "media/u_4163e9db06d1/bolsa/b-2026-11-30-09-reel/video.mp4"
    ],
    "bolsa": "b-2026-11-30-09-reel",
-   "formula": "nombra el simulador"
+   "formula": "nombra el simulador",
+   "m": {
+    "views": 1314,
+    "reach": 1133,
+    "impressions": 1314,
+    "likes": 26,
+    "comments": 1,
+    "shares": 0,
+    "saves": 3,
+    "follows": 0,
+    "avg_watch": 10.24,
+    "retencion": 0.33
+   },
+   "medido": "2026-12-09T18:58:26.376985+00:00"
   },
   "6b14e81281ccaad4cf23bc20": {
    "fecha": "2026-12-07T20:30:00+01:00",
@@ -536,7 +550,19 @@
    "media": [
     "media/u_4163e9db06d1/bolsa/b-2026-11-30-02-reel/video.mp4"
    ],
-   "formula": "directo"
+   "formula": "directo",
+   "m": {
+    "views": 292,
+    "reach": 243,
+    "impressions": 292,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0,
+    "avg_watch": 0
+   },
+   "medido": "2026-12-09T18:58:26.376985+00:00"
   },
   "6b14e37d0c6abd0eadf47ca7": {
    "fecha": "2026-12-09T14:00:00+01:00",
@@ -605,8 +631,39 @@
    ],
    "bolsa": "b-2026-12-08-03-reel",
    "formula": "error común"
+  },
+  "6b18e23aeed8752ef878a373": {
+   "fecha": "2026-12-10T09:00:00+01:00",
+   "tipo": "historia",
+   "tema": "Presión del freno",
+   "gancho": "Si abusas del freno al entrar, bloqueas ruedas sin piedad.",
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-09-03-historia/video.mp4"
+   ],
+   "bolsa": "b-2026-12-09-03-historia",
+   "formula": "directo"
+  },
+  "6b18d80a4796716c77446542": {
+   "fecha": "2026-12-11T19:00:00+01:00",
+   "tipo": "historia",
+   "tema": "De nuevo: Telemetría para mejorar la primera curva",
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-11-30-04-reel/video.mp4"
+   ],
+   "formula": "resultado concreto"
+  },
+  "6b18e23ed4fc2d4aa9fbff69": {
+   "fecha": "2026-12-15T20:30:00+01:00",
+   "tipo": "reel",
+   "tema": "Reparto de frenada",
+   "gancho": "En Assetto Corsa, si la trasera te adelanta al frenar, estás fallando aquí.",
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-08-04-reel/video.mp4"
+   ],
+   "bolsa": "b-2026-12-08-04-reel",
+   "formula": "nombra el simulador"
   }
  },
- "actualizado": "2026-12-09T04:24:32.123460+00:00",
+ "actualizado": "2026-12-09T18:58:26.376985+00:00",
  "ultimo_reciclado": "2026-12-09T05:24:40.296775+01:00"
 }
