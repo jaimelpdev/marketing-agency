@@ -679,12 +679,18 @@
     "date": "2026-12-08",
     "source": "bolsa",
     "tipo": "historia",
-    "tema": "",
+    "tema": "Presión del freno",
     "publishAt": "2026-12-10T09:00:00+01:00",
     "caption": "",
-    "media": [],
-    "status": "hueco",
-    "attempts": 0
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-09-03-historia/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "Si abusas del freno al entrar, bloqueas ruedas sin piedad.",
+    "bolsa": "b-2026-12-09-03-historia",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-09-03-historia/cover.jpg",
+    "zernioPostId": "6b18e23aeed8752ef878a373"
   },
   {
     "id": "2026-12-06-03-reel",
@@ -747,6 +753,21 @@
     "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-08-02-reel/cover.jpg",
     "zernioPostId": "6b1793c6b4c8965c6ab9db4b",
     "revisada": true
+  },
+  {
+    "id": "rc-20261209-337f2d",
+    "date": "2026-12-09",
+    "source": "reciclado",
+    "tipo": "historia",
+    "tema": "De nuevo: Telemetría para mejorar la primera curva",
+    "publishAt": "2026-12-11T19:00:00+01:00",
+    "caption": "",
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-11-30-04-reel/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "zernioPostId": "6b18d80a4796716c77446542"
   },
   {
     "id": "2026-12-06-04-historia",
@@ -820,5 +841,35 @@
     "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-08-01-reel/cover.jpg",
     "zernioPostId": "6b18252934d0dc574d26d18c",
     "revisada": true
+  },
+  {
+    "id": "2026-12-09-04-historia",
+    "date": "2026-12-09",
+    "source": "auto",
+    "tipo": "historia",
+    "tema": "",
+    "publishAt": "2026-12-14T14:00:00+01:00",
+    "caption": "",
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
+  },
+  {
+    "id": "2026-12-09-05-reel",
+    "date": "2026-12-09",
+    "source": "auto",
+    "tipo": "reel",
+    "tema": "Reparto de frenada",
+    "publishAt": "2026-12-15T20:30:00+01:00",
+    "caption": "¿El coche te hace un trompo al frenar en Assetto Corsa?\n\n→ Desplaza el reparto de frenada hacia el eje delantero.\n→ Evita que las ruedas traseras pierdan adherencia al frenar.\n→ Gana estabilidad al instante para entrar con seguridad en el giro.\n\n¿Tú cuántos clics sueles mover en el reparto de frenada?\n\n#assettocorsa #simracing #simracingespana #frenada #lapriq",
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-08-04-reel/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "En Assetto Corsa, si la trasera te adelanta al frenar, estás fallando aquí.",
+    "bolsa": "b-2026-12-08-04-reel",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-08-04-reel/cover.jpg",
+    "zernioPostId": "6b18e23ed4fc2d4aa9fbff69"
   }
 ]
