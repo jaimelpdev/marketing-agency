@@ -28,7 +28,27 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  jarvis:
+    # Si Jarvis lleva la agencia (ha dado señales de vida en la última hora y media),
+    # GitHub no hace nada para no trabajar dos veces. Si Jarvis se apaga, GitHub
+    # vuelve a encargarse solo. Jarvis actualiza la variable JARVIS_LATIDO.
+    runs-on: ubuntu-latest
+    outputs:
+      manda: ${{ steps.l.outputs.manda }}
+    steps:
+      - id: l
+        run: |
+          l="${{ vars.JARVIS_LATIDO }}"
+          case "$l" in ''|*[!0-9]*) l="";; esac
+          if [ -n "$l" ] && [ $(( $(date +%s) - l )) -lt 5400 ]; then
+            echo "manda=true" >> "$GITHUB_OUTPUT"; echo "🤖 Jarvis está al mando: GitHub no hace nada esta vez."
+          else
+            echo "manda=false" >> "$GITHUB_OUTPUT"; echo "Jarvis no está activo: trabaja GitHub."
+          fi
+
   crear:
+    needs: jarvis
+    if: needs.jarvis.outputs.manda != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 120
     environment:
