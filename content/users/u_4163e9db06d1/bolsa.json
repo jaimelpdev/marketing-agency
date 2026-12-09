@@ -1417,7 +1417,7 @@
       "hashtags": "#simracing #assettocorsa #trazada #frenada #lapriq"
     },
     "intentos": {
-      "2": 1
+      "2": 2
     },
     "rehacer": [
       2
@@ -1687,7 +1687,7 @@
     "caption": "Subviraje en curvas: por qué tu coche se va de morro\n\n→ No sueltes el freno de golpe al entrar en la curva para evitar descargar el eje delantero.\n→ Gira el volante sin forzar de más para no agravar el subviraje.\n→ Mantén una ligera presión en el pedal mientras giras para apoyar el peso delante.\n\n¿Tú sueltas el freno de golpe o mantienes presión al girar?\n\n#simracing #simracingespana #trazada #frenada #lapriq",
     "nota": 9.0,
     "created": "2026-12-09",
-    "status": "pendiente",
+    "status": "lista",
     "dir": 2,
     "veo": {
       "clips": [
@@ -1711,7 +1711,14 @@
       "ritmo": "+16%",
       "musica": "energetica",
       "hashtags": "#simracing #simracingespana #trazada #frenada #lapriq"
-    }
+    },
+    "intentos": {},
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-09-01-reel/video.mp4"
+    ],
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-09-01-reel/cover.jpg",
+    "listo": "2026-12-09T20:35",
+    "revisada": true
   },
   {
     "id": "b-2026-12-09-02-reel",

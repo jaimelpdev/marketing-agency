@@ -1110,6 +1110,86 @@
    "fecha": "2026-12-08",
    "usos": 0,
    "revisado": true
+  },
+  {
+   "id": "b-2026-12-09-01-reel-0-0",
+   "url": "https://github.com/jaimelpdev/marketing-agency/releases/download/galeria/u_4163e9db06d1-b-2026-12-09-01-reel-0.mp4",
+   "ini": 0.0,
+   "fin": 4.0,
+   "desc": "side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, pressing the brake pedal abruptly with frustration. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry graphics, no ",
+   "t": "Si cometes este error al frenar, tu coche se irá de morro. Soltar el freno de golpe antes de girar descarga el eje delantero.",
+   "origen": "b-2026-12-09-01-reel",
+   "k": 0,
+   "fecha": "2026-12-09",
+   "usos": 0,
+   "revisado": true
+  },
+  {
+   "id": "b-2026-12-09-01-reel-0-1",
+   "url": "https://github.com/jaimelpdev/marketing-agency/releases/download/galeria/u_4163e9db06d1-b-2026-12-09-01-reel-0.mp4",
+   "ini": 4.0,
+   "fin": 8.0,
+   "desc": "side view, side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, lifting the foot off the brake pedal too quickly. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry grap",
+   "t": "Si cometes este error al frenar, tu coche se irá de morro. Soltar el freno de golpe antes de girar descarga el eje delantero.",
+   "origen": "b-2026-12-09-01-reel",
+   "k": 0,
+   "fecha": "2026-12-09",
+   "usos": 0,
+   "revisado": true
+  },
+  {
+   "id": "b-2026-12-09-01-reel-1-0",
+   "url": "https://github.com/jaimelpdev/marketing-agency/releases/download/galeria/u_4163e9db06d1-b-2026-12-09-01-reel-1.mp4",
+   "ini": 0.0,
+   "fin": 4.0,
+   "desc": "close-up of the driver's hands on a sim racing steering wheel with buttons, mounted on an aluminium rig, turning the wheel aggressively and too far. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry graphics, no text",
+   "t": "Girar más el volante solo empeora las cosas y aumenta el subviraje. Mantén algo de presión en el freno mientras metes las manos.",
+   "origen": "b-2026-12-09-01-reel",
+   "k": 1,
+   "fecha": "2026-12-09",
+   "usos": 0,
+   "revisado": true,
+   "malo": "Lo que se muestra es el interior de un coche real en lugar de un simulador de carreras (sim racing rig con estructura de aluminio)."
+  },
+  {
+   "id": "b-2026-12-09-01-reel-1-1",
+   "url": "https://github.com/jaimelpdev/marketing-agency/releases/download/galeria/u_4163e9db06d1-b-2026-12-09-01-reel-1.mp4",
+   "ini": 4.0,
+   "fin": 8.0,
+   "desc": "low angle, side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, maintaining smooth and controlled pressure on the brake pedal. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, n",
+   "t": "Girar más el volante solo empeora las cosas y aumenta el subviraje. Mantén algo de presión en el freno mientras metes las manos.",
+   "origen": "b-2026-12-09-01-reel",
+   "k": 1,
+   "fecha": "2026-12-09",
+   "usos": 0,
+   "revisado": true
+  },
+  {
+   "id": "b-2026-12-09-01-reel-2-0",
+   "url": "https://github.com/jaimelpdev/marketing-agency/releases/download/galeria/u_4163e9db06d1-b-2026-12-09-01-reel-2.mp4",
+   "ini": 0.0,
+   "fin": 4.0,
+   "desc": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible",
+   "t": "Así mantienes peso delante y el morro entra directo a la trazada. Prueba esto hoy mismo y entra en la app para seguir mejorando.",
+   "origen": "b-2026-12-09-01-reel",
+   "k": 2,
+   "fecha": "2026-12-09",
+   "usos": 0,
+   "revisado": true,
+   "malo": "car body visible on the screen (the prompt states 'no car body visible')"
+  },
+  {
+   "id": "b-2026-12-09-01-reel-2-1",
+   "url": "https://github.com/jaimelpdev/marketing-agency/releases/download/galeria/u_4163e9db06d1-b-2026-12-09-01-reel-2.mp4",
+   "ini": 4.0,
+   "fin": 8.0,
+   "desc": "medium shot of the driver in the sim racing rig smiling and nodding at the camera, wearing a black t-shirt",
+   "t": "Así mantienes peso delante y el morro entra directo a la trazada. Prueba esto hoy mismo y entra en la app para seguir mejorando.",
+   "origen": "b-2026-12-09-01-reel",
+   "k": 2,
+   "fecha": "2026-12-09",
+   "usos": 0,
+   "revisado": true
   }
  ]
 }
