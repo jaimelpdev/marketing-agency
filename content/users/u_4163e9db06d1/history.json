@@ -2,72 +2,6 @@
   "items": [
     {
       "date": "2026-11-20",
-      "tema": "Los neumáticos duros siempre son más rápidos",
-      "formato": "historia",
-      "tipo": "historia",
-      "layout": "faceless",
-      "plantilla": 794,
-      "look": 18,
-      "serie": "Mito o realidad",
-      "objetivo": ""
-    },
-    {
-      "date": "2026-11-20",
-      "tema": "Force feedback y tiempos de vuelta",
-      "formato": "mito vs realidad",
-      "tipo": "historia",
-      "layout": "faceless",
-      "plantilla": 587,
-      "look": 18,
-      "serie": "Mito o realidad",
-      "objetivo": "comunidad"
-    },
-    {
-      "date": "2026-11-20",
-      "tema": "Mito o realidad: El uso del pedal de freno en curvas rápidas",
-      "formato": "historia",
-      "tipo": "historia",
-      "layout": "faceless",
-      "plantilla": 914,
-      "look": 18,
-      "serie": "",
-      "objetivo": ""
-    },
-    {
-      "date": "2026-11-20",
-      "tema": "¿El force feedback siempre ayuda en la chicane de Spa?",
-      "formato": "mito vs realidad",
-      "tipo": "historia",
-      "layout": "faceless",
-      "plantilla": 1937,
-      "look": 18,
-      "serie": "Mito o realidad",
-      "objetivo": ""
-    },
-    {
-      "date": "2026-11-20",
-      "tema": "Mito del ABS en simracing",
-      "formato": "mito vs realidad",
-      "tipo": "historia",
-      "layout": "faceless",
-      "plantilla": 1936,
-      "look": 18,
-      "serie": "Mito o realidad",
-      "objetivo": "comunidad"
-    },
-    {
-      "date": "2026-11-20",
-      "tema": "Force feedback siempre ayuda",
-      "formato": "mito o realidad",
-      "tipo": "historia",
-      "layout": "faceless",
-      "plantilla": 512,
-      "look": 78,
-      "serie": "",
-      "objetivo": ""
-    },
-    {
-      "date": "2026-11-20",
       "tema": "Tutoriales de conducción",
       "formato": "top o lista",
       "tipo": "reel",
@@ -1020,7 +954,7 @@
       "date": "2026-12-02",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️24 💬3] Punto de frenada en simracing: clava el sitio exacto. → Compara tu vuelta con una referencia para ver dónde pierdes velocidad. → El análisis"
+      "tema": "[IG · ❤️23 💬3] Punto de frenada en simracing: clava el sitio exacto. → Compara tu vuelta con una referencia para ver dónde pierdes velocidad. → El análisis"
     },
     {
       "date": "2026-12-03",
@@ -1120,7 +1054,7 @@
       "date": "2026-12-04",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️73 💬3] ¿Perdón velocidad al frenar en Assetto Corsa? → Aplica toda la presión al principio de la frenada en línea recta. → Evita empezar frenando s"
+      "tema": "[IG · ❤️74 💬3] ¿Perdón velocidad al frenar en Assetto Corsa? → Aplica toda la presión al principio de la frenada en línea recta. → Evita empezar frenando s"
     },
     {
       "date": "2026-12-05",
@@ -1154,6 +1088,12 @@
       "look": 36,
       "serie": "",
       "objetivo": ""
+    },
+    {
+      "date": "2026-12-05",
+      "tipo": "carrusel",
+      "src": "red",
+      "tema": "[IG · ❤️13 💬1] Configura bien tu force feedback y siente el agarre real 🏎️ → El force feedback sirve para notar el agarre, el peso y los baches del coche. "
     },
     {
       "date": "2026-12-06",
@@ -1220,7 +1160,7 @@
       "date": "2026-12-07",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️7 💬1] Errores en el volante del simulador: por qué pierdes décimas en cada giro → Acompaña el giro con total suavidad para no romper la adherencia"
+      "tema": "[IG · ❤️15 💬1] Errores en el volante del simulador: por qué pierdes décimas en cada giro → Acompaña el giro con total suavidad para no romper la adherencia"
     },
     {
       "date": "2026-12-08",
@@ -1231,28 +1171,6 @@
       "plantilla": 1922,
       "look": 134,
       "serie": "",
-      "objetivo": ""
-    },
-    {
-      "date": "2026-12-10",
-      "tema": "Suavidad",
-      "formato": "lista rápida",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 667,
-      "look": 227,
-      "serie": "Tip rápido del día",
-      "objetivo": "comunidad"
-    },
-    {
-      "date": "2026-12-12",
-      "tema": "Practica una cosa cada vez",
-      "formato": "mito vs realidad",
-      "tipo": "historia",
-      "layout": "faceless",
-      "plantilla": 1716,
-      "look": 81,
-      "serie": "Mito o realidad",
       "objetivo": ""
     },
     {
@@ -1267,6 +1185,23 @@
       "objetivo": "alcance"
     },
     {
+      "date": "2026-12-08",
+      "tipo": "reel",
+      "src": "red",
+      "tema": "[IG · ❤️23 💬1] Bajar tus tiempos en ACC o iRacing exige frenar siempre en el mismo sitio exacto. → Frena siempre en el mismo punto exacto y sin salirte. → "
+    },
+    {
+      "date": "2026-12-10",
+      "tema": "Suavidad",
+      "formato": "lista rápida",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 667,
+      "look": 227,
+      "serie": "Tip rápido del día",
+      "objetivo": "comunidad"
+    },
+    {
       "date": "2026-12-10",
       "tema": "Setup del coche",
       "formato": "tutorial paso a paso",
@@ -1275,6 +1210,17 @@
       "plantilla": 65,
       "look": 179,
       "serie": "",
+      "objetivo": ""
+    },
+    {
+      "date": "2026-12-12",
+      "tema": "Practica una cosa cada vez",
+      "formato": "mito vs realidad",
+      "tipo": "historia",
+      "layout": "faceless",
+      "plantilla": 1716,
+      "look": 81,
+      "serie": "Mito o realidad",
       "objetivo": ""
     },
     {
@@ -1298,6 +1244,61 @@
       "look": 143,
       "serie": "Tip rápido del día",
       "objetivo": "comunidad"
+    },
+    {
+      "date": "2026-12-09",
+      "tema": "Subviraje (el morro no gira)",
+      "formato": "el error que todos cometen",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1590,
+      "look": 100,
+      "serie": "",
+      "objetivo": "alcance"
+    },
+    {
+      "date": "2026-12-10",
+      "tema": "Trazada y vértice tardío",
+      "formato": "guía paso a paso",
+      "tipo": "carrusel",
+      "layout": "cine",
+      "plantilla": 335,
+      "look": 210,
+      "serie": "",
+      "objetivo": ""
+    },
+    {
+      "date": "2026-12-12",
+      "tema": "Suavidad",
+      "formato": "lista rápida",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1353,
+      "look": 64,
+      "serie": "Tip rápido del día",
+      "objetivo": "comunidad"
+    },
+    {
+      "date": "2026-12-14",
+      "tema": "Pedal de freno",
+      "formato": "mito o realidad",
+      "tipo": "historia",
+      "layout": "faceless",
+      "plantilla": 72,
+      "look": 174,
+      "serie": "Mito o realidad",
+      "objetivo": "comunidad"
+    },
+    {
+      "date": "2026-12-15",
+      "tema": "Pedal de freno",
+      "formato": "tutorial paso a paso",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1343,
+      "look": 28,
+      "serie": "",
+      "objetivo": "confianza"
     }
   ]
 }

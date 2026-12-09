@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-09",
+  "estrategia": "Planificamos 5 piezas para los próximos 7 días, intercalando días de publicación con días de descanso para optimizar el alcance y la interacción sin saturar. Publicaremos el día 0, 1, 3, 5 y 6, descansando los días 2 y 4. Nos centramos en temas técnicos y de control del coche evitando la telemetría, manteniendo el foco en la comunidad y el valor práctico.",
+  "piezas": [
+    {
+      "id": "pmxfmjwla_3",
+      "dia": 5,
+      "hora": "14:00",
+      "tipo": "historia",
+      "objetivo": "comunidad",
+      "razon": "Historia interactiva con pregunta abierta para conocer las dificultades de la comunidad.",
+      "tema": "Presión del freno",
+      "formato": "mito o realidad",
+      "gancho": "Si abusas del freno al entrar, bloqueas ruedas sin piedad.",
+      "visual": "driver foot pressing hard on sim racing brake pedal",
+      "escenas": [
+        {
+          "titulo": "Frenar de golpe",
+          "texto": "¿Bloqueas ruedas al pisar el freno con demasiada fuerza de golpe?",
+          "emoji": "",
+          "visual": "virtual racing car locking front tires under heavy braking",
+          "visuales": [
+            "virtual racing car locking front tires under heavy braking"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "velocimetro",
+            "valor": 100,
+            "etiqueta": "bloqueo"
+          }
+        }
+      ],
+      "cta": "Cuéntanos por mensaje directo",
+      "sticker": {
+        "tipo": "pregunta",
+        "texto": "¿Qué es lo que más te cuesta al frenar?",
+        "opciones": [],
+        "auto": true
+      },
+      "fondo": "ia",
+      "estilo": "pop",
+      "caption": "El secreto para no bloquear ruedas está en aplicar toda la fuerza con el coche recto al inicio. ¿En qué curva te cuesta más frenar?",
+      "hashtags": "",
+      "audio": "voz_y_musica",
+      "voz": "hombre",
+      "ritmo_voz": "normal",
+      "musica": "ambiental",
+      "guion": [
+        "Si abusas del freno al girar, bloqueas ruedas sin piedad.",
+        "Y se arregla aplicando la fuerza correcta en tu pedal.",
+        "El pico de presión debe ir siempre al principio con el coche recto.",
+        "Es cuando las ruedas soportan más carga y ofrecen mayor agarre.",
+        "Comenta abajo cuál es la curva donde más te cuesta frenar."
+      ],
+      "beats": [
+        {
+          "t": "Si abusas del freno al girar, bloqueas ruedas sin piedad.",
+          "img": "side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, the right foot is slamming down too hard on the brake pedal. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no text, no logos"
+        },
+        {
+          "t": "Y se arregla aplicando la fuerza correcta en tu pedal.",
+          "img": "side close-up of the driver's feet on a sim racing pedal set (three metal trainers on an aluminium frame), black trainers, the right foot applying smooth and progressive pressure on the brake pedal. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no text, no logos"
+        },
+        {
+          "t": "El pico de presión debe ir siempre al principio con el coche recto.",
+          "img": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly, a colorful braking pressure bar graphic overlaying the screen. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no text, no logos"
+        },
+        {
+          "t": "Es cuando las ruedas soportan más carga y ofrecen mayor agarre.",
+          "img": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no text, no logos"
+        },
+        {
+          "t": "Comenta abajo cuál es la curva donde más te cuesta frenar.",
+          "img": "medium shot of the driver in the sim racing rig smiling and nodding at the camera, pointing down towards the floor; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no text, no logos"
+        }
+      ],
+      "estilo_visual": "bright and sharp photography, vivid colors, realistic lighting, highly detailed",
+      "visual_cierre": "sim racing pedal set illuminated in cockpit",
+      "cierre_bio": "Analiza tu frenada curva a curva descargando nuestra app desde el enlace de la bio.",
+      "foto": "",
+      "anim": "fade",
+      "serie": "Mito o realidad",
+      "episodio": 7,
+      "look": 174,
+      "plantilla": 72,
+      "layout": "faceless",
+      "stickers": [
+        "🧠",
+        "💬",
+        "🏁"
+      ],
+      "nota": 8.0,
+      "persona": "a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt"
+    },
+    {
+      "id": "pmxfmjwla_4",
+      "dia": 6,
+      "hora": "11:00",
+      "tipo": "reel",
+      "objetivo": "confianza",
+      "razon": "Reel matutino de fin de semana sobre técnica de pedales para aportar gran valor práctico.",
+      "tema": "Trail braking",
+      "formato": "tutorial paso a paso",
+      "gancho": "Si abusas del freno al girar, estás destruyendo tu velocidad.",
+      "visual": "pedals in high end sim racing setup with metal plates",
+      "escenas": [
+        {
+          "titulo": "Presión inicial",
+          "texto": "Aplica toda la fuerza al principio cuando el coche va recto.",
+          "emoji": "",
+          "visual": "driver foot applying maximum pressure on simulator brake pedal",
+          "visuales": [
+            "driver foot applying maximum pressure on simulator brake pedal"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "velocimetro",
+            "valor": 100,
+            "etiqueta": "presion"
+          }
+        },
+        {
+          "titulo": "Soltar progresivo",
+          "texto": "Libera el pedal poco a poco mientras giras hacia el vértice.",
+          "emoji": "",
+          "visual": "driver foot slowly releasing pressure on brake pedal",
+          "visuales": [
+            "driver foot slowly releasing pressure on brake pedal"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "progreso",
+            "valor": 50,
+            "etiqueta": "liberacion"
+          }
+        }
+      ],
+      "cta": "Comenta FRENO y mejora tus tiempos",
+      "sticker": null,
+      "fondo": "ia",
+      "estilo": "racing",
+      "caption": "Trail braking en simracing: domina la frenada para volar en cada curva\n\n→ Frena fuerte en recta al inicio aprovechando el mayor agarre.\n→ Suelta el pedal poco a poco a la vez que giras el volante.\n→ Deja que el peso en el morro ayude al coche a girar sin esfuerzo.\n\n¿Tú sueltas el freno de golpe o haces trail braking?",
+      "hashtags": "#simracing #trailbraking #pilotajevirtual #simracingespana #lapriq",
+      "audio": "voz_y_musica",
+      "voz": "hombre",
+      "ritmo_voz": "energico",
+      "musica": "rock",
+      "guion": [
+        "Si abusas del freno al girar, estás destruyendo tu velocidad.",
+        "Y se arregla cambiando una sola cosa al girar el volante.",
+        "Frena fuerte en recta al principio aprovechando el mayor agarre.",
+        "Empieza a soltar el pedal poco a poco mientras metes dirección.",
+        "Ese peso en el morro hace que el coche gire sin esfuerzo.",
+        "Notarás el paso por curva mucho más rápido y estable.",
+        "Sigue la cuenta para dominar todas las técnicas de pilotaje."
+      ],
+      "beats": [
+        {
+          "t": "Si abusas del freno al girar, estás destruyendo tu velocidad.",
+          "img": "side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, stepping down aggressively and too hard on the brake pedal. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no text, no logos, no blurry visuals"
+        },
+        {
+          "t": "Y se arregla cambiando una sola cosa al girar el volante.",
+          "img": "close-up of the driver's hands on a sim racing steering wheel with buttons, mounted on an aluminium rig, making a sharp and sudden steering correction. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no text, no logos, no blurry visuals"
+        },
+        {
+          "t": "Frena fuerte en recta al principio aprovechando el mayor agarre.",
+          "img": "side view, side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, pressing firmly and smoothly on the brake pedal. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no text, no logos, no blurry visuals"
+        },
+        {
+          "t": "Empieza a soltar el pedal poco a poco mientras metes dirección.",
+          "img": "low angle, side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, slowly releasing pressure from the brake pedal. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no text, no logos, no blurry visuals"
+        },
+        {
+          "t": "Ese peso en el morro hace que el coche gire sin esfuerzo.",
+          "img": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no text, no logos, no blurry visuals"
+        },
+        {
+          "t": "Notarás el paso por curva mucho más rápido y estable.",
+          "img": "side view, over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no text, no logos, no blurry visuals"
+        },
+        {
+          "t": "Sigue la cuenta para dominar todas las técnicas de pilotaje.",
+          "img": "medium shot of the man sitting in the sim racing rig, smiling and pointing forward towards the monitor, looking confident; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no text, no logos, no blurry visuals"
+        }
+      ],
+      "estilo_visual": "bright and sharp photography, vivid colors, clean professional lighting",
+      "visual_cierre": "racing car braking efficiently into tight turn apex",
+      "cierre_bio": "Descubre cómo mejorar tu frenada con el enlace de la bio.",
+      "foto": "",
+      "anim": "pop",
+      "serie": "",
+      "episodio": 0,
+      "look": 28,
+      "plantilla": 1343,
+      "layout": "faceless",
+      "stickers": [
+        "🏎️",
+        "🛞",
+        "⚡"
+      ],
+      "nota": 8.0,
+      "persona": "a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt"
+    }
+  ]
+}
