@@ -1,72 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-20",
-      "tema": "Tutoriales de conducción",
-      "formato": "top o lista",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 569,
-      "look": 103,
-      "serie": "Tip rápido del día",
-      "objetivo": "alcance"
-    },
-    {
-      "date": "2026-11-20",
-      "tema": "Mito o realidad sobre pedal de gas sensible",
-      "formato": "pregunta",
-      "tipo": "historia",
-      "layout": "faceless",
-      "plantilla": 2017,
-      "look": 78,
-      "serie": "",
-      "objetivo": "conversion"
-    },
-    {
-      "date": "2026-11-21",
-      "tema": "Antes y después: mejora de 1,8 s en el circuito de Brands Hatch",
-      "formato": "antes y después",
-      "tipo": "carrusel",
-      "layout": "cine",
-      "plantilla": 1440,
-      "look": 217,
-      "serie": "",
-      "objetivo": ""
-    },
-    {
-      "date": "2026-11-21",
-      "tema": "Setup del seguidor",
-      "formato": "carrusel",
-      "tipo": "carrusel",
-      "layout": "cine",
-      "plantilla": 1002,
-      "look": 243,
-      "serie": "Setup del seguidor",
-      "objetivo": "comunidad"
-    },
-    {
-      "date": "2026-11-21",
-      "tema": "Setup del seguidor #2",
-      "formato": "Setup del seguidor",
-      "tipo": "carrusel",
-      "layout": "tarjeta",
-      "plantilla": 1025,
-      "look": 97,
-      "serie": "Setup del seguidor",
-      "objetivo": "comunidad"
-    },
-    {
-      "date": "2026-11-21",
-      "tema": "Detrás de la app",
-      "formato": "Detrás de la app",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 1981,
-      "look": 97,
-      "serie": "Detrás de la app",
-      "objetivo": "confianza"
-    },
-    {
       "date": "2026-11-21",
       "tema": "Transferencia de peso al cambiar de marcha",
       "formato": "tip rápido del día",
@@ -1188,7 +1122,24 @@
       "date": "2026-12-08",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️23 💬1] Bajar tus tiempos en ACC o iRacing exige frenar siempre en el mismo sitio exacto. → Frena siempre en el mismo punto exacto y sin salirte. → "
+      "tema": "[IG · ❤️26 💬1] Bajar tus tiempos en ACC o iRacing exige frenar siempre en el mismo sitio exacto. → Frena siempre en el mismo punto exacto y sin salirte. → "
+    },
+    {
+      "date": "2026-12-09",
+      "tema": "Subviraje (el morro no gira)",
+      "formato": "el error que todos cometen",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1590,
+      "look": 100,
+      "serie": "",
+      "objetivo": "alcance"
+    },
+    {
+      "date": "2026-12-09",
+      "tipo": "reel",
+      "src": "red",
+      "tema": "[IG · ❤️12 💬1] Postura en Assetto Corsa: evita sentarte demasiado lejos al volante → Dobla ligeramente los codos y las piernas para tener control total → U"
     },
     {
       "date": "2026-12-10",
@@ -1209,6 +1160,17 @@
       "layout": "faceless",
       "plantilla": 65,
       "look": 179,
+      "serie": "",
+      "objetivo": ""
+    },
+    {
+      "date": "2026-12-10",
+      "tema": "Trazada y vértice tardío",
+      "formato": "guía paso a paso",
+      "tipo": "carrusel",
+      "layout": "cine",
+      "plantilla": 335,
+      "look": 210,
       "serie": "",
       "objetivo": ""
     },
@@ -1235,39 +1197,6 @@
       "objetivo": "confianza"
     },
     {
-      "date": "2026-12-14",
-      "tema": "Setup del coche",
-      "formato": "lista rápida",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 967,
-      "look": 143,
-      "serie": "Tip rápido del día",
-      "objetivo": "comunidad"
-    },
-    {
-      "date": "2026-12-09",
-      "tema": "Subviraje (el morro no gira)",
-      "formato": "el error que todos cometen",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 1590,
-      "look": 100,
-      "serie": "",
-      "objetivo": "alcance"
-    },
-    {
-      "date": "2026-12-10",
-      "tema": "Trazada y vértice tardío",
-      "formato": "guía paso a paso",
-      "tipo": "carrusel",
-      "layout": "cine",
-      "plantilla": 335,
-      "look": 210,
-      "serie": "",
-      "objetivo": ""
-    },
-    {
       "date": "2026-12-12",
       "tema": "Suavidad",
       "formato": "lista rápida",
@@ -1275,6 +1204,17 @@
       "layout": "faceless",
       "plantilla": 1353,
       "look": 64,
+      "serie": "Tip rápido del día",
+      "objetivo": "comunidad"
+    },
+    {
+      "date": "2026-12-14",
+      "tema": "Setup del coche",
+      "formato": "lista rápida",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 967,
+      "look": 143,
       "serie": "Tip rápido del día",
       "objetivo": "comunidad"
     },
@@ -1299,6 +1239,50 @@
       "look": 28,
       "serie": "",
       "objetivo": "confianza"
+    },
+    {
+      "date": "2026-12-10",
+      "tema": "Mira lejos",
+      "formato": "el error que todos cometen",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 704,
+      "look": 14,
+      "serie": "",
+      "objetivo": "comunidad"
+    },
+    {
+      "date": "2026-12-12",
+      "tema": "Vértice tardío",
+      "formato": "top o lista",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1753,
+      "look": 124,
+      "serie": "Tip rápido del día",
+      "objetivo": ""
+    },
+    {
+      "date": "2026-12-14",
+      "tema": "Pianos",
+      "formato": "tutorial paso a paso",
+      "tipo": "carrusel",
+      "layout": "tarjeta",
+      "plantilla": 498,
+      "look": 234,
+      "serie": "",
+      "objetivo": "confianza"
+    },
+    {
+      "date": "2026-12-16",
+      "tema": "Practica una cosa cada vez",
+      "formato": "opinión polémica",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1547,
+      "look": 88,
+      "serie": "",
+      "objetivo": "comunidad"
     }
   ]
 }

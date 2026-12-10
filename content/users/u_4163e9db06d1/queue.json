@@ -848,6 +848,25 @@
     "revisada": true
   },
   {
+    "id": "2026-12-13-auto-reel",
+    "date": "2026-12-10",
+    "source": "bolsa",
+    "tipo": "reel",
+    "tema": "Subviraje en curvas",
+    "publishAt": "2026-12-13T14:00:00+01:00",
+    "caption": "Subviraje en curvas: por qué tu coche se va de morro\n\n→ No sueltes el freno de golpe al entrar en la curva para evitar descargar el eje delantero.\n→ Gira el volante sin forzar de más para no agravar el subviraje.\n→ Mantén una ligera presión en el pedal mientras giras para apoyar el peso delante.\n\n¿Tú sueltas el freno de golpe o mantienes presión al girar?\n\n#simracing #simracingespana #trazada #frenada #lapriq",
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-09-01-reel/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "Si cometes este error al frenar, pierdes todo el agarre delantero.",
+    "bolsa": "b-2026-12-09-01-reel",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-09-01-reel/cover.jpg",
+    "zernioPostId": "6b1a2993d49021d0eb7a77f6",
+    "revisada": true
+  },
+  {
     "id": "2026-12-08-04-reel",
     "date": "2026-12-08",
     "source": "auto",
@@ -919,5 +938,24 @@
       "hashtags": "#assettocorsa #simracing #simracingespana #frenada #lapriq"
     },
     "revisada": true
+  },
+  {
+    "id": "2026-12-10-04-reel",
+    "date": "2026-12-10",
+    "source": "auto",
+    "tipo": "reel",
+    "tema": "Presión de neumáticos",
+    "publishAt": "2026-12-16T14:00:00+01:00",
+    "caption": "Presión de neumáticos en Assetto Corsa: el error clave\n\n→ Da unas vueltas a buen ritmo para que la goma se caliente.\n→ Entra a boxes y revisa la presión en caliente.\n→ Ajusta los valores para que queden dentro de la ventana ideal.\n\nLAPRIQ lee el setup de tu coche y te propone cambios para cada circuito.\nDescárgala gratis desde el enlace de la bio\n\n#simracing #assettocorsa #setup #simracingespana #lapriq",
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-02-06-reel/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "En Assetto Corsa, ajustar las presiones en frío te arruina la carrera.",
+    "producto": true,
+    "bolsa": "b-2026-12-02-06-reel",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-02-06-reel/cover.jpg",
+    "zernioPostId": "6b1a2df1367be8a3a831e066"
   }
 ]
