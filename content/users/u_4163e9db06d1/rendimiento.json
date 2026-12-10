@@ -355,18 +355,19 @@
    "bolsa": "b-2026-12-02-01-reel",
    "formula": "error común",
    "m": {
-    "views": 1506,
-    "reach": 1271,
-    "impressions": 1506,
-    "likes": 18,
+    "views": 1557,
+    "reach": 1311,
+    "impressions": 1557,
+    "likes": 20,
     "comments": 1,
     "shares": 5,
     "saves": 7,
     "follows": 0,
-    "avg_watch": 7.77,
+    "avg_watch": 7.74,
     "retencion": 0.46
    },
-   "medido": "2026-12-06T14:25:26.600472+00:00"
+   "medido": "2026-12-10T20:20:51.376040+00:00",
+   "fija": true
   },
   "6b10eef125172e2f141302b1": {
    "fecha": "2026-12-06T19:00:00+01:00",
@@ -492,7 +493,7 @@
     "follows": 0,
     "avg_watch": 0
    },
-   "medido": "2026-12-08T15:41:32.997140+00:00"
+   "medido": "2026-12-10T20:20:51.376040+00:00"
   },
   "6b1465d0cc84efc444bd8fec": {
    "fecha": "2026-12-08T14:00:00+01:00",
@@ -530,18 +531,18 @@
    "bolsa": "b-2026-12-06-02-reel",
    "formula": "error común",
    "m": {
-    "views": 887,
-    "reach": 776,
-    "impressions": 887,
+    "views": 915,
+    "reach": 798,
+    "impressions": 915,
     "likes": 15,
     "comments": 1,
     "shares": 1,
     "saves": 3,
     "follows": 0,
-    "avg_watch": 7.78,
+    "avg_watch": 7.74,
     "retencion": 0.35
    },
-   "medido": "2026-12-08T20:51:26.423522+00:00"
+   "medido": "2026-12-10T20:20:51.376040+00:00"
   },
   "6b14e3790c6abd0eadf47c9e": {
    "fecha": "2026-12-08T19:00:00+01:00",
@@ -574,7 +575,20 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-02-04-reel/video.mp4"
    ],
    "bolsa": "b-2026-12-02-04-reel",
-   "formula": "nombra el simulador"
+   "formula": "nombra el simulador",
+   "m": {
+    "views": 1010,
+    "reach": 886,
+    "impressions": 1010,
+    "likes": 15,
+    "comments": 1,
+    "shares": 0,
+    "saves": 2,
+    "follows": 0,
+    "avg_watch": 8.31,
+    "retencion": 0.28
+   },
+   "medido": "2026-12-10T20:20:51.376040+00:00"
   },
   "6b15718a90fa26717121daf0": {
    "fecha": "2026-12-10T20:30:00+01:00",
@@ -596,7 +610,19 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-06-03-historia/video.mp4"
    ],
    "bolsa": "b-2026-12-06-03-historia",
-   "formula": "resultado concreto"
+   "formula": "resultado concreto",
+   "m": {
+    "views": 234,
+    "reach": 202,
+    "impressions": 234,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0,
+    "avg_watch": 0
+   },
+   "medido": "2026-12-10T20:20:51.376040+00:00"
   },
   "6b1793c6b4c8965c6ab9db4b": {
    "fecha": "2026-12-11T14:00:00+01:00",
@@ -662,8 +688,31 @@
    ],
    "bolsa": "b-2026-12-08-04-reel",
    "formula": "nombra el simulador"
+  },
+  "6b1a2993d49021d0eb7a77f6": {
+   "fecha": "2026-12-13T14:00:00+01:00",
+   "tipo": "reel",
+   "tema": "Subviraje en curvas",
+   "gancho": "Si cometes este error al frenar, pierdes todo el agarre delantero.",
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-09-01-reel/video.mp4"
+   ],
+   "bolsa": "b-2026-12-09-01-reel",
+   "formula": "error común"
+  },
+  "6b1a2df1367be8a3a831e066": {
+   "fecha": "2026-12-16T14:00:00+01:00",
+   "tipo": "reel",
+   "tema": "Presión de neumáticos",
+   "gancho": "En Assetto Corsa, ajustar las presiones en frío te arruina la carrera.",
+   "producto": true,
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-02-06-reel/video.mp4"
+   ],
+   "bolsa": "b-2026-12-02-06-reel",
+   "formula": "nombra el simulador"
   }
  },
- "actualizado": "2026-12-10T04:24:41.092709+00:00",
+ "actualizado": "2026-12-10T20:20:51.376040+00:00",
  "ultimo_reciclado": "2026-12-09T05:24:40.296775+01:00"
 }
