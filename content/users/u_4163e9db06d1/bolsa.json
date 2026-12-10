@@ -1335,7 +1335,7 @@
     "caption": "Presión de neumáticos en Assetto Corsa: el error clave\n\n→ Da unas vueltas a buen ritmo para que la goma se caliente.\n→ Entra a boxes y revisa la presión en caliente.\n→ Ajusta los valores para que queden dentro de la ventana ideal.\n\nLAPRIQ lee el setup de tu coche y te propone cambios para cada circuito.\nDescárgala gratis desde el enlace de la bio\n\n#simracing #assettocorsa #setup #simracingespana #lapriq",
     "nota": 8.0,
     "created": "2026-12-02",
-    "status": "lista",
+    "status": "usada",
     "dir": 2,
     "veo": {
       "clips": [
@@ -1372,7 +1372,7 @@
     "media": [
       "media/u_4163e9db06d1/bolsa/b-2026-12-02-06-reel/video.mp4"
     ],
-    "usada": "2026-12-11-auto-reel",
+    "usada": "2026-12-10-04-reel",
     "intentos_archivo": 1,
     "motivo": "Logos de marcas reales grandes y visibles (Ferrari en el último fotograma).",
     "intentos": {
@@ -1687,7 +1687,7 @@
     "caption": "Subviraje en curvas: por qué tu coche se va de morro\n\n→ No sueltes el freno de golpe al entrar en la curva para evitar descargar el eje delantero.\n→ Gira el volante sin forzar de más para no agravar el subviraje.\n→ Mantén una ligera presión en el pedal mientras giras para apoyar el peso delante.\n\n¿Tú sueltas el freno de golpe o mantienes presión al girar?\n\n#simracing #simracingespana #trazada #frenada #lapriq",
     "nota": 9.0,
     "created": "2026-12-09",
-    "status": "lista",
+    "status": "usada",
     "dir": 2,
     "veo": {
       "clips": [
@@ -1718,7 +1718,8 @@
     ],
     "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-09-01-reel/cover.jpg",
     "listo": "2026-12-09T20:35",
-    "revisada": true
+    "revisada": true,
+    "usada": "2026-12-13-auto-reel"
   },
   {
     "id": "b-2026-12-09-02-reel",
@@ -1832,6 +1833,107 @@
       "ritmo": "+16%",
       "musica": "rock",
       "hashtags": "#simracing #trailbraking #pilotajevirtual #simracingespana #lapriq"
+    }
+  },
+  {
+    "id": "b-2026-12-10-01-reel",
+    "tipo": "reel",
+    "tema": "Mira lejos para girar antes",
+    "gancho": "En Assetto Corsa, si miras al suelo en la curva, giras tarde.",
+    "caption": "Trazada lenta en Assetto Corsa: el truco está en la mirada\n\n→ Levanta la vista y busca el vértice antes de llegar a la curva.\n→ Tus manos siguen de forma natural hacia donde apuntas con los ojos.\n→ Anticipar la trazada te aporta suavidad y te ahorra décimas.\n\n¿A qué distancia miras el asfalto cuando pilotas?\n\n#simracing #assettocorsa #trazada #simracingespana #lapriq",
+    "nota": 8.0,
+    "created": "2026-12-10",
+    "status": "pendiente",
+    "dir": 2,
+    "veo": {
+      "clips": [
+        {
+          "t": "Si miras al asfalto justo delante del morro, giras tarde. Mirar demasiado cerca hace que tus manos reaccionen siempre con retraso.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): close-up of the driver's hands on a sim racing steering wheel with buttons, mounted on an aluminium rig, tense grip, looking down. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no text, no logos, no blurry background. Shot 2 (4-8 s): medium shot of the man of front, frowning and looking frustrated at the screen, inside a bright home gaming room. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no text, no logos, no blurry background. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        },
+        {
+          "t": "Levanta la vista y busca el vértice antes de llegar a la curva. Tus manos siguen de forma natural hacia donde apuntas con los ojos.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible. Shot 2 (4-8 s): close-up of the hands guiding the steering wheel smoothly towards the corner apex, inside a bright home gaming room. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no text, no logos, no blurry background. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no text, no logos, no blurry background. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        },
+        {
+          "t": "Anticipar la trazada te aporta suavidad y te ahorra décimas en vuelta. Entrena la mirada lejos y sígueme para ganar consistencia en la pista.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): side view, over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible. Shot 2 (4-8 s): medium shot of the driver in the sim racing rig smiling and nodding at the camera, inside a bright home gaming room. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no text, no logos, no blurry background. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        }
+      ],
+      "voz": "es-ES-AlvaroNeural",
+      "ritmo": "+16%",
+      "musica": "energetica",
+      "hashtags": "#simracing #assettocorsa #trazada #simracingespana #lapriq"
+    }
+  },
+  {
+    "id": "b-2026-12-10-02-reel",
+    "tipo": "reel",
+    "tema": "Vértice tardío",
+    "gancho": "Si te tiras pronto al vértice, estás arruinando toda tu tracción.",
+    "caption": "Vértice tardío en simracing: por qué arruina tu tracción\n\n→ Retrasa la entrada para apuntar al vértice viendo clara la salida.\n→ Endereza antes el volante para acelerar a fondo mucho antes.\n\nLAPRIQ analiza la velocidad en curva, el acelerador y el volante de cada curva, comparados con tu vuelta de referencia.\nDescárgala gratis desde el enlace de la bio.\n\n#simracing #simracer #trazada #racingtips #lapriq",
+    "nota": 9.0,
+    "created": "2026-12-10",
+    "status": "pendiente",
+    "dir": 2,
+    "veo": {
+      "clips": [
+        {
+          "t": "Si te tiras pronto al vértice, arruinas tu tracción de salida. Buscar el interior antes de tiempo te dejará sin pista al salir.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, showing the driver turning the steering wheel too early and abruptly. Shot 2 (4-8 s): medium shot of the driver of a 30-year-old male with short dark hair, looking at the camera with a frustrated expression, sitting in the sim rig. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no readable text, no dashboard. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        },
+        {
+          "t": "Retrasa la entrada para apuntar al vértice viendo clara la salida. Así enderezas antes el volante para acelerar a fondo mucho antes.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): side view, over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, showing smooth and delayed steering input towards the apex. Shot 2 (4-8 s): side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, slowly and smoothly releasing the brake pedal. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no readable text, no dashboard. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no readable text, no dashboard. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turni",
+          "dur": 8
+        }
+      ],
+      "voz": "es-ES-AlvaroNeural",
+      "ritmo": "+8%",
+      "musica": "hiphop",
+      "hashtags": "#simracing #simracer #trazada #racingtips #lapriq",
+      "captura": {
+        "t": "LAPRIQ analiza tu telemetría y desglosa cómo usas el volante. Descárgala gratis en PC desde el enlace de la bio.",
+        "url": "https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/curvas.jpg"
+      }
+    }
+  },
+  {
+    "id": "b-2026-12-10-03-reel",
+    "tipo": "reel",
+    "tema": "Practica una cosa cada vez",
+    "gancho": "En Assetto Corsa, buscar la vuelta rápida arruina por completo tu ritmo.",
+    "caption": "Vuelta rápida en Assetto Corsa: obsesionarse con el crono destruye tu ritmo 🏎️\n\n→ Elige una sola técnica por sesión para evitar el colapso mental\n→ Domina ese único detalle antes de pasar al siguiente paso\n→ Construye consistencia sólida para que la velocidad llegue sola\n\n¿Tú practicas un solo detalle o intentas arreglar todo a la vez?\n\n#simracing #assettocorsa #simracingespana #racingtips #lapriq",
+    "nota": 8.0,
+    "created": "2026-12-10",
+    "status": "pendiente",
+    "dir": 2,
+    "veo": {
+      "clips": [
+        {
+          "t": "En Assetto Corsa, buscar la vuelta rápida arruina tu ritmo. Intentar corregir todo a la vez hace que tu cerebro colapse.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): wide shot of a young man in his late twenties with short brown hair wearing a casual grey t-shirt sitting in an aluminium sim racing rig inside a bright home gaming room, big monitor showing a racing game, not a real car interior. Shot 2 (4-8 s): medium shot of a young man in his late twenties with short brown hair wearing a casual grey t-shirt sitting in front of a monitor showing a racing game, looking at the screen with an overwhelmed and stressed expression, hand touching his forehead, inside a bright home gaming room. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no blurry details, no text on screens. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the cam",
+          "dur": 8
+        },
+        {
+          "t": "Elige una sola técnica por cada sesión de práctica. Domina ese único detalle antes de pasar al siguiente.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): over-the-shoulder view of a young man sitting in a sim racing rig looking at a monitor displaying a single clear corner apex on screen, inside a bright home gaming room, not a real car. Shot 2 (4-8 s): close-up of hands of a young man firmly gripping a sim racing steering wheel with precise movements, inside a bright home gaming room, not a real car interior. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry details, no text on screens. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no blurry details, no text on screens. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        },
+        {
+          "t": "La verdadera velocidad llega sola al construir consistencia sólida. Sigue esta regla simple y mejora tus tiempos sin frustrarte.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): close-up of feet of a young man pressing the brake pedal smoothly on a sim racing pedal set, inside a bright home gaming room, not a real car. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry details, no text on screens. Shot 2 (4-8 s): top-down shot of an aluminium sim racing rig with bucket seat, steering wheel and pedals inside a bright home gaming room, monitor showing a clean racing track, not a real car interior. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no blurry details, no text on screens. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        }
+      ],
+      "voz": "es-ES-AlvaroNeural",
+      "ritmo": "+16%",
+      "musica": "energetica",
+      "hashtags": "#simracing #assettocorsa #simracingespana #racingtips #lapriq"
     }
   }
 ]

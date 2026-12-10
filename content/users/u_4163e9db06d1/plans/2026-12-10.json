@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-10",
+  "estrategia": "Planificamos 4 piezas en los próximos 7 días (jueves 10 a miércoles 16 de diciembre de 2026), alternando días de publicación con días de descanso. Nos centramos en temas de trazada, visión y manejo con la serie Tip rápido del día, fomentando la comunidad y la autoridad sin ventas directas.",
+  "piezas": [
+    {
+      "id": "pmxh1zxzw_3",
+      "dia": 6,
+      "hora": "14:00",
+      "tipo": "reel",
+      "objetivo": "comunidad",
+      "razon": "Tratar la constancia frente a la velocidad pura para mejorar resultados.",
+      "tema": "Practica una cosa cada vez",
+      "formato": "opinión polémica",
+      "gancho": "En Assetto Corsa, buscar la vuelta rápida arruina por completo tu ritmo.",
+      "visual": "driver concentrating intensely on dual monitor simulator",
+      "escenas": [
+        {
+          "titulo": "Un objetivo",
+          "texto": "Céntrate en *una sola cosa* en cada tanda de entrenamientos.",
+          "emoji": "",
+          "visual": "driver focused on single corner telemetry data",
+          "visuales": [
+            "driver focused",
+            "telemetry data"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "objetivo",
+            "etiqueta": "Enfoque único"
+          }
+        },
+        {
+          "titulo": "Constancia",
+          "texto": "La velocidad llega sola cuando ganas *consistencia* en pista.",
+          "emoji": "",
+          "visual": "lap times improving steadily on simulator screen display",
+          "visuales": [
+            "lap times improving",
+            "simulator screen"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "progreso",
+            "valor": 90,
+            "etiqueta": "Consistencia"
+          }
+        }
+      ],
+      "cta": "Comenta CONSTANCIA si entrenas así",
+      "sticker": null,
+      "fondo": "ia",
+      "estilo": "pop",
+      "caption": "Vuelta rápida en Assetto Corsa: obsesionarse con el crono destruye tu ritmo 🏎️\n\n→ Elige una sola técnica por sesión para evitar el colapso mental\n→ Domina ese único detalle antes de pasar al siguiente paso\n→ Construye consistencia sólida para que la velocidad llegue sola\n\n¿Tú practicas un solo detalle o intentas arreglar todo a la vez?",
+      "hashtags": "#simracing #assettocorsa #simracingespana #racingtips #lapriq",
+      "audio": "voz_y_musica",
+      "voz": "hombre",
+      "ritmo_voz": "energico",
+      "musica": "energetica",
+      "guion": [
+        "En Assetto Corsa, buscar la vuelta rápida arruina tu ritmo.",
+        "Intentar corregir todo a la vez hace que tu cerebro colapse.",
+        "Elige una sola técnica por cada sesión de práctica.",
+        "Domina ese único detalle antes de pasar al siguiente.",
+        "La verdadera velocidad llega sola al construir consistencia sólida.",
+        "Sigue esta regla simple y mejora tus tiempos sin frustrarte."
+      ],
+      "beats": [
+        {
+          "t": "En Assetto Corsa, buscar la vuelta rápida arruina tu ritmo.",
+          "img": "wide shot of a young man in his late twenties with short brown hair wearing a casual grey t-shirt sitting in an aluminium sim racing rig inside a bright home gaming room, big monitor showing a racing game, not a real car interior; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no blurry details, no text on screens"
+        },
+        {
+          "t": "Intentar corregir todo a la vez hace que tu cerebro colapse.",
+          "img": "medium shot of a young man in his late twenties with short brown hair wearing a casual grey t-shirt sitting in front of a monitor showing a racing game, looking at the screen with an overwhelmed and stressed expression, hand touching his forehead, inside a bright home gaming room; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no blurry details, no text on screens"
+        },
+        {
+          "t": "Elige una sola técnica por cada sesión de práctica.",
+          "img": "over-the-shoulder view of a young man sitting in a sim racing rig looking at a monitor displaying a single clear corner apex on screen, inside a bright home gaming room, not a real car; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no blurry details, no text on screens"
+        },
+        {
+          "t": "Domina ese único detalle antes de pasar al siguiente.",
+          "img": "close-up of hands of a young man firmly gripping a sim racing steering wheel with precise movements, inside a bright home gaming room, not a real car interior. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry details, no text on screens"
+        },
+        {
+          "t": "La verdadera velocidad llega sola al construir consistencia sólida.",
+          "img": "close-up of feet of a young man pressing the brake pedal smoothly on a sim racing pedal set, inside a bright home gaming room, not a real car. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry details, no text on screens"
+        },
+        {
+          "t": "Sigue esta regla simple y mejora tus tiempos sin frustrarte.",
+          "img": "top-down shot of an aluminium sim racing rig with bucket seat, steering wheel and pedals inside a bright home gaming room, monitor showing a clean racing track, not a real car interior. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no blurry details, no text on screens"
+        }
+      ],
+      "estilo_visual": "bright and sharp photography, vivid colors, high contrast, clean studio lighting",
+      "visual_cierre": "happy driver smiling in simulator setup",
+      "cierre_bio": "Practica con cabeza y descubre más consejos técnicos en el enlace del perfil.",
+      "foto": "",
+      "anim": "pop",
+      "serie": "",
+      "episodio": 0,
+      "look": 88,
+      "plantilla": 1547,
+      "layout": "faceless",
+      "stickers": [
+        "🧠",
+        "📈",
+        "🏁",
+        "⚡"
+      ],
+      "nota": 8.0,
+      "persona": "a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt"
+    }
+  ]
+}
