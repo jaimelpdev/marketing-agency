@@ -798,12 +798,36 @@
     "date": "2026-12-06",
     "source": "auto",
     "tipo": "historia",
-    "tema": "",
+    "tema": "practicar una sola cosa a la vez",
     "publishAt": "2026-12-12T12:00:00+01:00",
     "caption": "",
-    "media": [],
-    "status": "hueco",
-    "attempts": 0
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-11-02-historia/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "Si cambias diez cosas a la vez en pista, nunca sabrás qué funciona.",
+    "veo": {
+      "clips": [
+        {
+          "t": "Si cambias diez cosas a la vez en pista, nunca sabrás qué funciona. Modificar demasiados parámetros a la vez impide aislar el verdadero error.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): wide shot of a 30-year-old man with short brown hair wearing a black t-shirt sitting in a sim racing rig in a bright gaming room, looking overwhelmed with multiple controllers on the desk. Shot 2 (4-8 s): medium shot of a 30-year-old man with short brown hair looking at the monitor with a frustrated expression, hands gripping the steering wheel too tightly. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no dashboard, no text. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        },
+        {
+          "t": "Dedica toda una sesión de práctica a dominar una sola curva. Cuando notes que el coche va por el sitio exacto, habrás dado con la clave.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-3 s): over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible. Shot 2 (3-8 s): close-up of hands of a 30-year-old man gently turning the steering wheel with precise and smooth movements inside the sim racing rig. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no text. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no dashboard, no text. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        }
+      ],
+      "voz": "es-ES-AlvaroNeural",
+      "ritmo": "-4%",
+      "musica": "chill",
+      "hashtags": ""
+    },
+    "bolsa": "b-2026-12-11-02-historia",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-11-02-historia/cover.jpg",
+    "zernioPostId": "6b1c7290e079e4abab5cba9e"
   },
   {
     "id": "2026-12-08-03-reel",
