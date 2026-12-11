@@ -848,6 +848,18 @@
     "revisada": true
   },
   {
+    "id": "2026-12-11-02-historia",
+    "date": "2026-12-11",
+    "source": "auto",
+    "tipo": "historia",
+    "tema": "",
+    "publishAt": "2026-12-13T13:30:00+01:00",
+    "caption": "",
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
+  },
+  {
     "id": "2026-12-13-auto-reel",
     "date": "2026-12-10",
     "source": "bolsa",
@@ -958,5 +970,26 @@
     "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-02-06-reel/cover.jpg",
     "zernioPostId": "6b1a2df1367be8a3a831e066",
     "revisada": true
+  },
+  {
+    "id": "2026-12-11-01-carrusel",
+    "date": "2026-12-11",
+    "source": "auto",
+    "tipo": "carrusel",
+    "tema": "Postura",
+    "publishAt": "2026-12-17T13:30:00+01:00",
+    "caption": "¿Dolor de brazos al terminar la carrera? El fallo está en tu postura 🏁\n\n→ Piernas flexionadas: llega a los pedales con holgura para mantener el control total.\n→ Codos doblados: dales una ligera curva al agarrar el volante para ganar precisión y evitar tensión.\n→ Ojos alineados: sitúalos en el tercio superior de la pantalla para clavar las referencias de frenada.\n\n¿Ya tenías bien ajustada la distancia al volante?\n\n#simracing #simracer #simracingsetup #simracingespana #lapriq",
+    "media": [
+      "media/u_4163e9db06d1/2026-12-11/2026-12-11-01-carrusel/01.jpg",
+      "media/u_4163e9db06d1/2026-12-11/2026-12-11-01-carrusel/02.jpg",
+      "media/u_4163e9db06d1/2026-12-11/2026-12-11-01-carrusel/03.jpg",
+      "media/u_4163e9db06d1/2026-12-11/2026-12-11-01-carrusel/04.jpg",
+      "media/u_4163e9db06d1/2026-12-11/2026-12-11-01-carrusel/05.jpg",
+      "media/u_4163e9db06d1/2026-12-11/2026-12-11-01-carrusel/06.jpg"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "Guía rápida para ajustar tu postura al volante",
+    "zernioPostId": "6b1b7ecca230194455d85a54"
   }
 ]

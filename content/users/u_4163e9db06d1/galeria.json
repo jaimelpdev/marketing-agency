@@ -10,9 +10,9 @@
    "origen": "b-2026-11-20-01-reel",
    "k": 0,
    "fecha": "2026-11-30",
-   "usos": 3,
+   "usos": 4,
    "revisado": true,
-   "ultimo": "2026-12-08T15:40"
+   "ultimo": "2026-12-11T04:36"
   },
   {
    "id": "b-2026-11-20-01-reel-1-0",
@@ -53,8 +53,8 @@
    "origen": "b-2026-11-20-01-reel",
    "k": 3,
    "fecha": "2026-11-30",
-   "usos": 11,
-   "ultimo": "2026-12-10T04:26",
+   "usos": 12,
+   "ultimo": "2026-12-11T04:31",
    "revisado": true
   },
   {
@@ -548,9 +548,9 @@
    "origen": "2026-11-28-r001313-reel",
    "k": 0,
    "fecha": "2026-11-30",
-   "usos": 5,
+   "usos": 6,
    "revisado": true,
-   "ultimo": "2026-12-10T04:43"
+   "ultimo": "2026-12-11T04:25"
   },
   {
    "id": "2026-11-28-r001313-reel-1-0",
@@ -802,9 +802,9 @@
    "origen": "b-2026-12-02-06-reel",
    "k": 0,
    "fecha": "2026-12-08",
-   "usos": 1,
+   "usos": 2,
    "revisado": true,
-   "ultimo": "2026-12-10T04:37"
+   "ultimo": "2026-12-11T04:31"
   },
   {
    "id": "b-2026-12-02-06-reel-0-1",
@@ -900,8 +900,9 @@
    "origen": "lapriq-app",
    "k": "lapriq-vista",
    "fecha": "2026-12-08",
-   "usos": 0,
-   "revisado": true
+   "usos": 1,
+   "revisado": true,
+   "ultimo": "2026-12-11T04:36"
   },
   {
    "id": "lapriq-muro-panel-0",
@@ -1135,8 +1136,9 @@
    "origen": "b-2026-12-09-01-reel",
    "k": 0,
    "fecha": "2026-12-09",
-   "usos": 0,
-   "revisado": true
+   "usos": 1,
+   "revisado": true,
+   "ultimo": "2026-12-11T04:39"
   },
   {
    "id": "b-2026-12-09-01-reel-1-0",
@@ -1229,8 +1231,9 @@
    "origen": "b-2026-12-10-02-reel",
    "k": 1,
    "fecha": "2026-12-10",
-   "usos": 0,
-   "revisado": true
+   "usos": 1,
+   "revisado": true,
+   "ultimo": "2026-12-11T04:27"
   },
   {
    "id": "b-2026-12-10-02-reel-1-1",
@@ -1242,8 +1245,9 @@
    "origen": "b-2026-12-10-02-reel",
    "k": 1,
    "fecha": "2026-12-10",
-   "usos": 0,
-   "revisado": true
+   "usos": 1,
+   "revisado": true,
+   "ultimo": "2026-12-11T04:38"
   },
   {
    "id": "b-2026-12-06-01-reel-0-0",
@@ -1281,8 +1285,9 @@
    "origen": "b-2026-12-06-01-reel",
    "k": 1,
    "fecha": "2026-12-10",
-   "usos": 0,
-   "revisado": true
+   "usos": 1,
+   "revisado": true,
+   "ultimo": "2026-12-11T04:36"
   },
   {
    "id": "b-2026-12-06-01-reel-2-0",
@@ -1294,8 +1299,9 @@
    "origen": "b-2026-12-06-01-reel",
    "k": 2,
    "fecha": "2026-12-10",
-   "usos": 0,
-   "revisado": true
+   "usos": 1,
+   "revisado": true,
+   "ultimo": "2026-12-11T04:40"
   },
   {
    "id": "b-2026-12-06-01-reel-2-1",
@@ -1307,8 +1313,9 @@
    "origen": "b-2026-12-06-01-reel",
    "k": 2,
    "fecha": "2026-12-10",
-   "usos": 0,
-   "revisado": true
+   "usos": 1,
+   "revisado": true,
+   "ultimo": "2026-12-11T04:36"
   }
  ]
 }

@@ -2,50 +2,6 @@
   "items": [
     {
       "date": "2026-11-21",
-      "tema": "Transferencia de peso al cambiar de marcha",
-      "formato": "tip rápido del día",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 59,
-      "look": 243,
-      "serie": "Tip rápido del día",
-      "objetivo": "alcance"
-    },
-    {
-      "date": "2026-11-21",
-      "tema": "Subir de marcha suavemente",
-      "formato": "post",
-      "tipo": "post",
-      "layout": "clasico",
-      "plantilla": 1161,
-      "look": 128,
-      "serie": "",
-      "objetivo": ""
-    },
-    {
-      "date": "2026-11-21",
-      "tema": "Telemetría en tiempo real para la chicane de Spa",
-      "formato": "detalles detrás de cámaras",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 610,
-      "look": 128,
-      "serie": "Detrás de la app",
-      "objetivo": "confianza"
-    },
-    {
-      "date": "2026-11-21",
-      "tema": "IA ajusta tu setup al vuelo",
-      "formato": "secreto",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 1642,
-      "look": 128,
-      "serie": "Detrás de la app",
-      "objetivo": "confianza"
-    },
-    {
-      "date": "2026-11-21",
       "tema": "Telemetría en la app",
       "formato": "mini tutorial",
       "tipo": "reel",
@@ -935,12 +891,6 @@
       "objetivo": "confianza"
     },
     {
-      "date": "2026-12-03",
-      "tipo": "reel",
-      "src": "red",
-      "tema": "[IG · ❤️20 💬1] Vértice tardío en ACC: el secreto para ganar velocidad en salida → Retrasa la entrada a la curva buscando el punto clave más tarde. → Endere"
-    },
-    {
       "date": "2026-12-04",
       "tema": "Mito del pedal de freno de dos piezas",
       "formato": "mito vs realidad",
@@ -1027,7 +977,7 @@
       "date": "2026-12-05",
       "tipo": "carrusel",
       "src": "red",
-      "tema": "[IG · ❤️13 💬1] Configura bien tu force feedback y siente el agarre real 🏎️ → El force feedback sirve para notar el agarre, el peso y los baches del coche. "
+      "tema": "[IG · ❤️14 💬1] Configura bien tu force feedback y siente el agarre real 🏎️ → El force feedback sirve para notar el agarre, el peso y los baches del coche. "
     },
     {
       "date": "2026-12-06",
@@ -1139,7 +1089,7 @@
       "date": "2026-12-09",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️12 💬1] Postura en Assetto Corsa: evita sentarte demasiado lejos al volante → Dobla ligeramente los codos y las piernas para tener control total → U"
+      "tema": "[IG · ❤️15 💬1] Postura en Assetto Corsa: evita sentarte demasiado lejos al volante → Dobla ligeramente los codos y las piernas para tener control total → U"
     },
     {
       "date": "2026-12-10",
@@ -1175,6 +1125,23 @@
       "objetivo": ""
     },
     {
+      "date": "2026-12-10",
+      "tema": "Mira lejos",
+      "formato": "el error que todos cometen",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 704,
+      "look": 14,
+      "serie": "",
+      "objetivo": "comunidad"
+    },
+    {
+      "date": "2026-12-10",
+      "tipo": "reel",
+      "src": "red",
+      "tema": "[IG · ❤️22 💬1] Mirar el morro en el simracing arruina tus tiempos por vuelta 🏁 → Busca siempre el vértice de la curva antes de llegar a ella. → Levanta la "
+    },
+    {
       "date": "2026-12-12",
       "tema": "Practica una cosa cada vez",
       "formato": "mito vs realidad",
@@ -1208,6 +1175,17 @@
       "objetivo": "comunidad"
     },
     {
+      "date": "2026-12-12",
+      "tema": "Vértice tardío",
+      "formato": "top o lista",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1753,
+      "look": 124,
+      "serie": "Tip rápido del día",
+      "objetivo": ""
+    },
+    {
       "date": "2026-12-14",
       "tema": "Setup del coche",
       "formato": "lista rápida",
@@ -1230,39 +1208,6 @@
       "objetivo": "comunidad"
     },
     {
-      "date": "2026-12-15",
-      "tema": "Pedal de freno",
-      "formato": "tutorial paso a paso",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 1343,
-      "look": 28,
-      "serie": "",
-      "objetivo": "confianza"
-    },
-    {
-      "date": "2026-12-10",
-      "tema": "Mira lejos",
-      "formato": "el error que todos cometen",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 704,
-      "look": 14,
-      "serie": "",
-      "objetivo": "comunidad"
-    },
-    {
-      "date": "2026-12-12",
-      "tema": "Vértice tardío",
-      "formato": "top o lista",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 1753,
-      "look": 124,
-      "serie": "Tip rápido del día",
-      "objetivo": ""
-    },
-    {
       "date": "2026-12-14",
       "tema": "Pianos",
       "formato": "tutorial paso a paso",
@@ -1270,6 +1215,17 @@
       "layout": "tarjeta",
       "plantilla": 498,
       "look": 234,
+      "serie": "",
+      "objetivo": "confianza"
+    },
+    {
+      "date": "2026-12-15",
+      "tema": "Pedal de freno",
+      "formato": "tutorial paso a paso",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1343,
+      "look": 28,
       "serie": "",
       "objetivo": "confianza"
     },
@@ -1283,6 +1239,50 @@
       "look": 88,
       "serie": "",
       "objetivo": "comunidad"
+    },
+    {
+      "date": "2026-12-11",
+      "tema": "Mira lejos",
+      "formato": "el error que todos cometen",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1711,
+      "look": 45,
+      "serie": "Tip rápido del día",
+      "objetivo": "alcance"
+    },
+    {
+      "date": "2026-12-13",
+      "tema": "Practica una cosa cada vez",
+      "formato": "mito vs realidad",
+      "tipo": "historia",
+      "layout": "faceless",
+      "plantilla": 2289,
+      "look": 155,
+      "serie": "Mito o realidad",
+      "objetivo": "comunidad"
+    },
+    {
+      "date": "2026-12-15",
+      "tema": "Telemetría",
+      "formato": "detrás de las cámaras",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1256,
+      "look": 9,
+      "serie": "Detrás de la app",
+      "objetivo": "confianza"
+    },
+    {
+      "date": "2026-12-17",
+      "tema": "Postura",
+      "formato": "guía paso a paso",
+      "tipo": "carrusel",
+      "layout": "cine",
+      "plantilla": 223,
+      "look": 119,
+      "serie": "",
+      "objetivo": ""
     }
   ]
 }
