@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-11",
+  "estrategia": "Planificamos 4 piezas en los próximos 7 días (Viernes 11, Domingo 13, Martes 15 y Jueves 17), descansando el resto para mantener la frecuencia ideal y evitar saturación. El hilo conductor es la aceleración progresiva, la postura y la técnica de trazada para mejorar tiempos, combinando reels de alto alcance con una historia interactiva y un carrusel de valor.",
+  "piezas": [
+    {
+      "id": "pmxihfpgp_3",
+      "dia": 6,
+      "hora": "13:30",
+      "tipo": "carrusel",
+      "objetivo": "",
+      "razon": "Carrusel educativo paso a paso para guardados y autoridad técnica.",
+      "tema": "Postura",
+      "formato": "guía paso a paso",
+      "gancho": "Guía rápida para ajustar tu postura al volante",
+      "visual": "close-up of the driver's hands on a sim racing steering wheel with buttons, mounted on an aluminium rig, adjusting seating position. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry graphics, no text on screen",
+      "escenas": [
+        {
+          "titulo": "Postura correcta al volante",
+          "texto": "Siéntate de forma que llegues a los pedales con las piernas ligeramente flexionadas para tener control.",
+          "emoji": "",
+          "visual": "side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, legs slightly bent for proper control. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry graphics, no text on screen",
+          "visuales": [
+            "driver hands properly positioned on steering wheel"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "checklist",
+            "items": [
+              "codos flexionados",
+              "rodillas flexionadas"
+            ]
+          }
+        },
+        {
+          "titulo": "Distancia ideal con los codos",
+          "texto": "Dobla ligeramente los codos al agarrar el volante para permitir precisión y evitar tensiones innecesarias.",
+          "emoji": "",
+          "visual": "side view, close-up of the driver's hands on a sim racing steering wheel with buttons, mounted on an aluminium rig, elbows slightly bent for precision. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry graphics, no text on screen",
+          "visuales": [
+            "driver view from cockpit simulator setup"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "objetivo",
+            "etiqueta": "alineación"
+          }
+        },
+        {
+          "emoji": "",
+          "visual": "side view, side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, eyes aligned with the upper third of the screen. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry graphics, no text on screen",
+          "visuales": [],
+          "foto": "",
+          "grafico": null,
+          "titulo": "Altura y visión de la pantalla",
+          "texto": "Alinea tus ojos con el tercio superior de la pantalla para calcular bien las referencias de frenada."
+        },
+        {
+          "emoji": "",
+          "visual": "low angle, side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, sturdy cockpit base ensuring stability. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry graphics, no text on screen",
+          "visuales": [],
+          "foto": "",
+          "grafico": null,
+          "titulo": "Rigidez en el soporte",
+          "texto": "Un cockpit o soporte rígido evita que el volante o los pedales se muevan y mejora la precisión."
+        }
+      ],
+      "cta": "Guarda esta guía para revisar tu postura",
+      "sticker": null,
+      "fondo": "ia",
+      "estilo": "pop",
+      "caption": "¿Dolor de brazos al terminar la carrera? El fallo está en tu postura 🏁\n\n→ Piernas flexionadas: llega a los pedales con holgura para mantener el control total.\n→ Codos doblados: dales una ligera curva al agarrar el volante para ganar precisión y evitar tensión.\n→ Ojos alineados: sitúalos en el tercio superior de la pantalla para clavar las referencias de frenada.\n\n¿Ya tenías bien ajustada la distancia al volante?",
+      "hashtags": "#simracing #simracer #simracingsetup #simracingespana #lapriq",
+      "audio": "solo_musica",
+      "voz": "",
+      "ritmo_voz": "normal",
+      "musica": "chill",
+      "guion": [],
+      "beats": [],
+      "estilo_visual": "cinematic 35mm photo, bright natural light, vivid colors",
+      "visual_cierre": "clean professional racing simulator cockpit",
+      "cierre_bio": "",
+      "foto": "",
+      "anim": "slide",
+      "serie": "",
+      "episodio": 0,
+      "look": 119,
+      "plantilla": 223,
+      "layout": "cine",
+      "stickers": [
+        "🛞",
+        "📏",
+        "✅"
+      ]
+    },
+    {
+      "id": "pmxihfpgp_1",
+      "dia": 2,
+      "hora": "13:30",
+      "tipo": "historia",
+      "objetivo": "comunidad",
+      "razon": "Historia interactiva para conectar con la base de seguidores mediante pregunta abierta.",
+      "tema": "practicar una sola cosa a la vez",
+      "formato": "mito vs realidad",
+      "gancho": "Si cambias diez cosas a la vez en pista, nunca sabrás qué funciona.",
+      "visual": "sim racer practicing hard in room",
+      "escenas": [
+        {
+          "titulo": "Práctica",
+          "texto": "Intentar corregir todo en pista a la vez *suele fallar*.",
+          "emoji": "",
+          "visual": "sim racing steering wheel close up",
+          "visuales": [
+            "sim racing steering wheel close up"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "objetivo",
+            "etiqueta": "enfoque"
+          }
+        }
+      ],
+      "cta": "Cuéntanos por mensaje",
+      "sticker": {
+        "tipo": "pregunta",
+        "texto": "¿Qué es lo que más te cuesta entrenar hoy en pista?",
+        "opciones": [],
+        "auto": true
+      },
+      "fondo": "color",
+      "estilo": "neon",
+      "caption": "Intentar cambiar todo a la vez solo sirve para frustrarse en cada vuelta. Dedica tiempo a una sola cosa y nota la diferencia. ¿Qué curva se te resiste más hoy?",
+      "hashtags": "",
+      "audio": "voz_y_musica",
+      "voz": "hombre",
+      "ritmo_voz": "tranquilo",
+      "musica": "chill",
+      "guion": [
+        "Si cambias diez cosas a la vez en pista, nunca sabrás qué funciona.",
+        "Modificar demasiados parámetros a la vez impide aislar el verdadero error.",
+        "Dedica toda una sesión de práctica a dominar una sola curva.",
+        "Cuando notes que el coche va por el sitio exacto, habrás dado con la clave."
+      ],
+      "beats": [
+        {
+          "t": "Si cambias diez cosas a la vez en pista, nunca sabrás qué funciona.",
+          "img": "wide shot of a 30-year-old man with short brown hair wearing a black t-shirt sitting in a sim racing rig in a bright gaming room, looking overwhelmed with multiple controllers on the desk; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no text"
+        },
+        {
+          "t": "Modificar demasiados parámetros a la vez impide aislar el verdadero error.",
+          "img": "medium shot of a 30-year-old man with short brown hair looking at the monitor with a frustrated expression, hands gripping the steering wheel too tightly; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no text"
+        },
+        {
+          "t": "Dedica toda una sesión de práctica a dominar una sola curva.",
+          "img": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no text"
+        },
+        {
+          "t": "Cuando notes que el coche va por el sitio exacto, habrás dado con la clave.",
+          "img": "close-up of hands of a 30-year-old man gently turning the steering wheel with precise and smooth movements inside the sim racing rig. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no text"
+        }
+      ],
+      "estilo_visual": "bright and sharp photography, vivid colors, no blur, high quality",
+      "visual_cierre": "sim racing setup at home",
+      "cierre_bio": "si quieres mejorar tus trazadas curva a curva, echa un vistazo al enlace de la bio.",
+      "foto": "",
+      "anim": "fade",
+      "serie": "Mito o realidad",
+      "episodio": 8,
+      "look": 155,
+      "plantilla": 2289,
+      "layout": "faceless",
+      "stickers": [
+        "🧠",
+        "💬",
+        "✅"
+      ],
+      "nota": 8.0,
+      "persona": "a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt"
+    }
+  ]
+}
