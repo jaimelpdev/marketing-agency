@@ -827,7 +827,8 @@
     },
     "bolsa": "b-2026-12-11-02-historia",
     "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-11-02-historia/cover.jpg",
-    "zernioPostId": "6b1c7290e079e4abab5cba9e"
+    "zernioPostId": "6b1c7290e079e4abab5cba9e",
+    "revisada": true
   },
   {
     "id": "2026-12-08-03-reel",
@@ -934,6 +935,33 @@
     "attempts": 0
   },
   {
+    "id": "rc-20261212-16f8e9",
+    "date": "2026-12-12",
+    "source": "reciclado",
+    "tipo": "historia",
+    "tema": "De nuevo: Vértice tardío",
+    "publishAt": "2026-12-15T19:00:00+01:00",
+    "caption": "",
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-02-01-reel/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "zernioPostId": "6b1ccc974ba9da2e3c3bb6ec"
+  },
+  {
+    "id": "2026-12-12-03-historia",
+    "date": "2026-12-12",
+    "source": "auto",
+    "tipo": "historia",
+    "tema": "",
+    "publishAt": "2026-12-15T20:00:00+01:00",
+    "caption": "",
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
+  },
+  {
     "id": "2026-12-09-05-reel",
     "date": "2026-12-09",
     "source": "auto",
@@ -1015,5 +1043,35 @@
     "attempts": 0,
     "gancho": "Guía rápida para ajustar tu postura al volante",
     "zernioPostId": "6b1b7ecca230194455d85a54"
+  },
+  {
+    "id": "2026-12-12-04-reel",
+    "date": "2026-12-12",
+    "source": "auto",
+    "tipo": "reel",
+    "tema": "",
+    "publishAt": "2026-12-17T14:00:00+01:00",
+    "caption": "",
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
+  },
+  {
+    "id": "2026-12-12-05-reel",
+    "date": "2026-12-12",
+    "source": "auto",
+    "tipo": "reel",
+    "tema": "Pedal de freno",
+    "publishAt": "2026-12-18T14:00:00+01:00",
+    "caption": "Bloqueas las ruedas al frenar en Assetto Corsa por un mal uso del pedal\n\n→ Presiona a fondo al inicio con el coche recto\n→ Suelta el pedal progresivamente hacia el vértice\n\n¿Tú frenas en seco o sueltas poco a poco?\n\n#simracing #assettocorsa #trazada #frenada #lapriq",
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-06-01-reel/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "En Assetto Corsa, pisar de golpe el freno te arruina la trazada.",
+    "bolsa": "b-2026-12-06-01-reel",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-06-01-reel/cover.jpg",
+    "zernioPostId": "6b1cd29472f914202279fad8"
   }
 ]

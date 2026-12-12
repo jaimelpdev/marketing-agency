@@ -368,7 +368,8 @@
     "retencion": 0.46
    },
    "medido": "2026-12-10T20:20:51.376040+00:00",
-   "fija": true
+   "fija": true,
+   "reciclado": "2026-12-15T19:00:00+01:00"
   },
   "6b10eef125172e2f141302b1": {
    "fecha": "2026-12-06T19:00:00+01:00",
@@ -748,8 +749,19 @@
     "media/u_4163e9db06d1/2026-12-11/2026-12-11-01-carrusel/01.jpg"
    ],
    "formula": "directo"
+  },
+  "6b1c7290e079e4abab5cba9e": {
+   "fecha": "2026-12-12T12:00:00+01:00",
+   "tipo": "historia",
+   "tema": "practicar una sola cosa a la vez",
+   "gancho": "Si cambias diez cosas a la vez en pista, nunca sabrás qué funciona.",
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-11-02-historia/video.mp4"
+   ],
+   "bolsa": "b-2026-12-11-02-historia",
+   "formula": "directo"
   }
  },
- "actualizado": "2026-12-11T21:58:48.963445+00:00",
- "ultimo_reciclado": "2026-12-09T05:24:40.296775+01:00"
+ "actualizado": "2026-12-12T04:24:47.001040+00:00",
+ "ultimo_reciclado": "2026-12-12T05:24:54.328378+01:00"
 }

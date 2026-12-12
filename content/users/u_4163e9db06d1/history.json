@@ -1,50 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-21",
-      "tema": "Telemetría en la app",
-      "formato": "mini tutorial",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 1561,
-      "look": 188,
-      "serie": "Detrás de la app",
-      "objetivo": "confianza"
-    },
-    {
-      "date": "2026-11-22",
-      "tema": "Presión de neumáticos",
-      "formato": "tutorial paso a paso",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 656,
-      "look": 19,
-      "serie": "Tip rápido del día",
-      "objetivo": "alcance"
-    },
-    {
-      "date": "2026-11-22",
-      "tema": "Motivación antes de la carrera",
-      "formato": "post",
-      "tipo": "post",
-      "layout": "tarjeta",
-      "plantilla": 827,
-      "look": 97,
-      "serie": "",
-      "objetivo": ""
-    },
-    {
-      "date": "2026-11-22",
-      "tema": "Trail braking en fases",
-      "formato": "tip rápido del día",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 342,
-      "look": 207,
-      "serie": "Tip rápido del día",
-      "objetivo": "alcance"
-    },
-    {
       "date": "2026-11-22",
       "tema": "Setup del seguidor – llamado a participación",
       "formato": "carrusel",
@@ -938,7 +894,7 @@
       "date": "2026-12-04",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️74 💬3] ¿Perdón velocidad al frenar en Assetto Corsa? → Aplica toda la presión al principio de la frenada en línea recta. → Evita empezar frenando s"
+      "tema": "[IG · ❤️75 💬3] ¿Perdón velocidad al frenar en Assetto Corsa? → Aplica toda la presión al principio de la frenada en línea recta. → Evita empezar frenando s"
     },
     {
       "date": "2026-12-05",
@@ -1086,12 +1042,6 @@
       "objetivo": "alcance"
     },
     {
-      "date": "2026-12-09",
-      "tipo": "reel",
-      "src": "red",
-      "tema": "[IG · ❤️15 💬1] Postura en Assetto Corsa: evita sentarte demasiado lejos al volante → Dobla ligeramente los codos y las piernas para tener control total → U"
-    },
-    {
       "date": "2026-12-10",
       "tema": "Suavidad",
       "formato": "lista rápida",
@@ -1139,7 +1089,24 @@
       "date": "2026-12-10",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️22 💬1] Mirar el morro en el simracing arruina tus tiempos por vuelta 🏁 → Busca siempre el vértice de la curva antes de llegar a ella. → Levanta la "
+      "tema": "[IG · ❤️26 💬1] Mirar el morro en el simracing arruina tus tiempos por vuelta 🏁 → Busca siempre el vértice de la curva antes de llegar a ella. → Levanta la "
+    },
+    {
+      "date": "2026-12-11",
+      "tema": "Mira lejos",
+      "formato": "el error que todos cometen",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1711,
+      "look": 45,
+      "serie": "Tip rápido del día",
+      "objetivo": "alcance"
+    },
+    {
+      "date": "2026-12-11",
+      "tipo": "reel",
+      "src": "red",
+      "tema": "[IG · ❤️31 💬2] Configurar la suspensión a ciegas arruina tus mejores vueltas → Domina una base estable antes de cambiar nada en tu coche → Modifica un solo"
     },
     {
       "date": "2026-12-12",
@@ -1186,6 +1153,17 @@
       "objetivo": ""
     },
     {
+      "date": "2026-12-13",
+      "tema": "Practica una cosa cada vez",
+      "formato": "mito vs realidad",
+      "tipo": "historia",
+      "layout": "faceless",
+      "plantilla": 2289,
+      "look": 155,
+      "serie": "Mito o realidad",
+      "objetivo": "comunidad"
+    },
+    {
       "date": "2026-12-14",
       "tema": "Setup del coche",
       "formato": "lista rápida",
@@ -1230,39 +1208,6 @@
       "objetivo": "confianza"
     },
     {
-      "date": "2026-12-16",
-      "tema": "Practica una cosa cada vez",
-      "formato": "opinión polémica",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 1547,
-      "look": 88,
-      "serie": "",
-      "objetivo": "comunidad"
-    },
-    {
-      "date": "2026-12-11",
-      "tema": "Mira lejos",
-      "formato": "el error que todos cometen",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 1711,
-      "look": 45,
-      "serie": "Tip rápido del día",
-      "objetivo": "alcance"
-    },
-    {
-      "date": "2026-12-13",
-      "tema": "Practica una cosa cada vez",
-      "formato": "mito vs realidad",
-      "tipo": "historia",
-      "layout": "faceless",
-      "plantilla": 2289,
-      "look": 155,
-      "serie": "Mito o realidad",
-      "objetivo": "comunidad"
-    },
-    {
       "date": "2026-12-15",
       "tema": "Telemetría",
       "formato": "detrás de las cámaras",
@@ -1274,6 +1219,17 @@
       "objetivo": "confianza"
     },
     {
+      "date": "2026-12-16",
+      "tema": "Practica una cosa cada vez",
+      "formato": "opinión polémica",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1547,
+      "look": 88,
+      "serie": "",
+      "objetivo": "comunidad"
+    },
+    {
       "date": "2026-12-17",
       "tema": "Postura",
       "formato": "guía paso a paso",
@@ -1283,6 +1239,61 @@
       "look": 119,
       "serie": "",
       "objetivo": ""
+    },
+    {
+      "date": "2026-12-12",
+      "tema": "Acelerador progresivo",
+      "formato": "el error que todos cometen",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 414,
+      "look": 76,
+      "serie": "Tip rápido del día",
+      "objetivo": "alcance"
+    },
+    {
+      "date": "2026-12-13",
+      "tema": "Postura",
+      "formato": "guía paso a paso",
+      "tipo": "carrusel",
+      "layout": "cine",
+      "plantilla": 1463,
+      "look": 186,
+      "serie": "",
+      "objetivo": ""
+    },
+    {
+      "date": "2026-12-15",
+      "tema": "Suavidad",
+      "formato": "mito vs realidad",
+      "tipo": "historia",
+      "layout": "faceless",
+      "plantilla": 361,
+      "look": 40,
+      "serie": "Mito o realidad",
+      "objetivo": "comunidad"
+    },
+    {
+      "date": "2026-12-17",
+      "tema": "Telemetría",
+      "formato": "detrás de las cámaras",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 578,
+      "look": 150,
+      "serie": "Detrás de la app",
+      "objetivo": "confianza"
+    },
+    {
+      "date": "2026-12-18",
+      "tema": "Constancia antes que vuelta rápida",
+      "formato": "opinión polémica",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 931,
+      "look": 4,
+      "serie": "",
+      "objetivo": "comunidad"
     }
   ]
 }
