@@ -1438,7 +1438,7 @@
       "hashtags": "#simracing #simracer #volante #simracingespana #lapriq"
     },
     "intentos": {
-      "1": 1
+      "1": 2
     },
     "rehacer": [
       1
@@ -1493,7 +1493,7 @@
     "caption": "Trail braking en simracing: domina la frenada para volar en cada curva\n\n→ Frena fuerte en recta al inicio aprovechando el mayor agarre.\n→ Suelta el pedal poco a poco a la vez que giras el volante.\n→ Deja que el peso en el morro ayude al coche a girar sin esfuerzo.\n\n¿Tú sueltas el freno de golpe o haces trail braking?\n\n#simracing #trailbraking #pilotajevirtual #simracingespana #lapriq",
     "nota": 8.0,
     "created": "2026-12-09",
-    "status": "pendiente",
+    "status": "lista",
     "dir": 2,
     "veo": {
       "clips": [
@@ -1522,7 +1522,14 @@
       "ritmo": "+16%",
       "musica": "rock",
       "hashtags": "#simracing #trailbraking #pilotajevirtual #simracingespana #lapriq"
-    }
+    },
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-09-04-reel/video.mp4"
+    ],
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-09-04-reel/cover.jpg",
+    "fuente": "galeria+pexels",
+    "listo": "2026-12-12T09:18",
+    "revisada": true
   },
   {
     "id": "b-2026-12-10-01-reel",
@@ -1736,7 +1743,13 @@
         "t": "LAPRIQ desglosa tus frenadas y velocidad en curva comparadas con la referencia. Descárgala desde el enlace de la bio.",
         "url": "https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/curvas.jpg"
       }
-    }
+    },
+    "intentos": {
+      "1": 1
+    },
+    "rehacer": [
+      1
+    ]
   },
   {
     "id": "b-2026-12-12-01-reel",
@@ -1780,7 +1793,7 @@
     "caption": "",
     "nota": 8.0,
     "created": "2026-12-12",
-    "status": "pendiente",
+    "status": "usada",
     "dir": 2,
     "veo": {
       "clips": [
@@ -1804,7 +1817,14 @@
       "ritmo": "-4%",
       "musica": "ambiental",
       "hashtags": ""
-    }
+    },
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-12-02-historia/video.mp4"
+    ],
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-12-02-historia/cover.jpg",
+    "fuente": "galeria+pexels",
+    "listo": "2026-12-12T09:17",
+    "usada": "2026-12-11-02-historia"
   },
   {
     "id": "b-2026-12-12-03-reel",
