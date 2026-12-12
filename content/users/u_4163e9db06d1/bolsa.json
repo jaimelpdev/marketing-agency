@@ -1412,7 +1412,7 @@
     "caption": "Pérdida de agarre en simulador: el peligro de girar a tirones\n\n→ Evita los volantazos para no romper la adherencia en pleno giro.\n→ Acompaña la dirección con total fluidez de principio a fin.\n→ Mantén el coche en la trazada para arañar décimas al crono.\n\n¿Tú también tiendes a dar tirones al corregir la trazada?\n\n#simracing #simracer #volante #simracingespana #lapriq",
     "nota": 8.0,
     "created": "2026-12-09",
-    "status": "pendiente",
+    "status": "lista",
     "dir": 2,
     "veo": {
       "clips": [
@@ -1440,9 +1440,12 @@
     "intentos": {
       "1": 2
     },
-    "rehacer": [
-      1
-    ]
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-09-02-reel/video.mp4"
+    ],
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-09-02-reel/cover.jpg",
+    "listo": "2026-12-12T20:10",
+    "revisada": true
   },
   {
     "id": "b-2026-12-09-03-historia",
@@ -1720,7 +1723,7 @@
     "caption": "Frenar tarde arruina tu salida de curva 🏎️\n\n→ Compara tus datos en directo con la vuelta de referencia.\n→ Revisa exactamente dónde frenas tarde para corregirlo.\n\nLAPRIQ desglosa tus frenadas y velocidad en curva comparadas con la referencia.\nDescárgala gratis desde el enlace de la bio.\n\n#simracing #telemetria #frenada #simracingespana #lapriq",
     "nota": 9.0,
     "created": "2026-12-11",
-    "status": "pendiente",
+    "status": "usada",
     "dir": 2,
     "veo": {
       "clips": [
@@ -1747,9 +1750,12 @@
     "intentos": {
       "1": 1
     },
-    "rehacer": [
-      1
-    ]
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-11-03-reel/video.mp4"
+    ],
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-11-03-reel/cover.jpg",
+    "listo": "2026-12-12T20:10",
+    "usada": "2026-12-12-04-reel"
   },
   {
     "id": "b-2026-12-12-01-reel",
@@ -1783,7 +1789,15 @@
       "ritmo": "+16%",
       "musica": "energetica",
       "hashtags": "#simracing #simracingespana #pedales #consejossimracing #lapriq"
-    }
+    },
+    "intentos": {
+      "1": 1,
+      "2": 1
+    },
+    "rehacer": [
+      1,
+      2
+    ]
   },
   {
     "id": "b-2026-12-12-02-historia",

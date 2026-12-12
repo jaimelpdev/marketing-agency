@@ -1079,12 +1079,20 @@
     "date": "2026-12-12",
     "source": "auto",
     "tipo": "reel",
-    "tema": "",
+    "tema": "Telemetría",
     "publishAt": "2026-12-17T14:00:00+01:00",
-    "caption": "",
-    "media": [],
-    "status": "hueco",
-    "attempts": 0
+    "caption": "Frenar tarde arruina tu salida de curva 🏎️\n\n→ Compara tus datos en directo con la vuelta de referencia.\n→ Revisa exactamente dónde frenas tarde para corregirlo.\n\nLAPRIQ desglosa tus frenadas y velocidad en curva comparadas con la referencia.\nDescárgala gratis desde el enlace de la bio.\n\n#simracing #telemetria #frenada #simracingespana #lapriq",
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-11-03-reel/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "Si abusas del freno al entrar, pierdes toda la velocidad.",
+    "producto": true,
+    "bolsa": "b-2026-12-11-03-reel",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-11-03-reel/cover.jpg",
+    "zernioPostId": "6b1daaa61496e568a8bec9ed",
+    "revisada": true
   },
   {
     "id": "2026-12-12-05-reel",
