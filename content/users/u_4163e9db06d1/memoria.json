@@ -28,14 +28,14 @@
    "formato": "historia",
    "cuando": "viernes",
    "descripcion": "Desmitificamos creencias comunes del simracing con datos y ejemplos claros",
-   "episodios": 8
+   "episodios": 9
   },
   {
    "nombre": "Detrás de la app",
    "formato": "reel",
    "cuando": "lunes, miércoles y viernes",
    "descripcion": "Mostramos cómo la app ayuda a analizar telemetría, ajustar setups y mejorar tiempos en tiempo real",
-   "episodios": 6
+   "episodios": 7
   },
   {
    "nombre": "Desafío de la semana",

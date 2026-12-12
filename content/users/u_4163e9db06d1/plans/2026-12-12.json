@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-12",
+  "estrategia": "Planificamos 5 piezas para los próximos 7 días, descansando el martes y el jueves. Alternamos reels de alcance y comunidad con un carrusel de valor y una historia interactiva, cumpliendo con la rotación de temas permitidos sin repetir subtemas anteriores.",
+  "piezas": [
+    {
+      "id": "pmxjwvvbe_2",
+      "dia": 3,
+      "hora": "20:00",
+      "tipo": "historia",
+      "objetivo": "comunidad",
+      "razon": "Historia interactiva con pregunta abierta para conectar con la comunidad.",
+      "tema": "Suavidad",
+      "formato": "mito vs realidad",
+      "gancho": "Si das volantazos bruscos en la curva, estás tirando décimas.",
+      "visual": "driver hands turning racing wheel smoothly in simulator",
+      "escenas": [
+        {
+          "titulo": "Movimientos bruscos",
+          "texto": "Girar rápido no significa girar mejor en pista",
+          "emoji": "",
+          "visual": "close-up of hands on steering wheel turning gently",
+          "visuales": [
+            "close-up of hands on steering wheel turning gently"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "objetivo",
+            "etiqueta": "Fluidez"
+          }
+        }
+      ],
+      "cta": "Responde por mensaje directo",
+      "sticker": {
+        "tipo": "pregunta",
+        "texto": "¿Qué curva te cuesta más trazar con suavidad?",
+        "opciones": [],
+        "auto": true
+      },
+      "fondo": "ia",
+      "estilo": "racing",
+      "caption": "La suavidad al volante es clave para ser constante y rápido. ¿Qué curva te cuesta más trazar con fluidez?",
+      "hashtags": "",
+      "audio": "voz_y_musica",
+      "voz": "hombre",
+      "ritmo_voz": "tranquilo",
+      "musica": "ambiental",
+      "guion": [
+        "Si das volantazos bruscos en la curva, estás tirando décimas.",
+        "La realidad es que la suavidad manda para ir más rápido.",
+        "Los movimientos bruscos desestabilizan el coche y gastan neumático.",
+        "Gira de forma progresiva buscando siempre una trazada fluida.",
+        "Notarás el coche mucho más estable en cada curva."
+      ],
+      "beats": [
+        {
+          "t": "Si das volantazos bruscos en la curva, estás tirando décimas.",
+          "img": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, close-up of hands turning the steering wheel abruptly with an annoyed facial expression. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no text, no logos, no blur"
+        },
+        {
+          "t": "La realidad es que la suavidad manda para ir más rápido.",
+          "img": "medium shot of the 30-year-old man facing forward with a confident and focused expression, hands resting on his lap inside the bright home gaming room; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no text, no logos, no blur"
+        },
+        {
+          "t": "Los movimientos bruscos desestabilizan el coche y gastan neumático.",
+          "img": "over-the-shoulder view towards the big monitor showing a racing game, close-up of hands gripping the steering wheel too tightly with tense knuckles. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no text, no logos, no blur"
+        },
+        {
+          "t": "Gira de forma progresiva buscando siempre una trazada fluida.",
+          "img": "side view, over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, close-up of hands turning the steering wheel progressively and smoothly. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no text, no logos, no blur"
+        },
+        {
+          "t": "Notarás el coche mucho más estable en cada curva.",
+          "img": "low angle, over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, close-up of smooth steering inputs with the car line perfectly centered. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no text, no logos, no blur"
+        }
+      ],
+      "estilo_visual": "bright and sharp photography, vivid colors, highly detailed, clean lighting",
+      "visual_cierre": "steering wheel motion blur in simulation",
+      "cierre_bio": "Mejora tu técnica descargando la app desde el enlace de la bio.",
+      "foto": "",
+      "anim": "slide",
+      "serie": "Mito o realidad",
+      "episodio": 9,
+      "look": 40,
+      "plantilla": 361,
+      "layout": "faceless",
+      "stickers": [
+        "🧠",
+        "⚡",
+        "🏎️"
+      ],
+      "nota": 8.0,
+      "persona": "a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt"
+    },
+    {
+      "id": "pmxjwvvbe_3",
+      "dia": 5,
+      "hora": "14:00",
+      "tipo": "reel",
+      "objetivo": "confianza",
+      "razon": "Reel de la serie Detrás de la app mostrando análisis útil y práctico.",
+      "tema": "Frenada en curva",
+      "formato": "detrás de las cámaras",
+      "gancho": "Si cometes este fallo al frenar, el coche no girará en la entrada.",
+      "visual": "smartphone screen showing telemetry data charts on desk",
+      "escenas": [
+        {
+          "titulo": "Análisis real",
+          "texto": "Revisa tus gráficas de acelerador para ver dónde dudas",
+          "emoji": "",
+          "visual": "close-up of mobile app showing racing graphs",
+          "visuales": [
+            "close-up of mobile app showing racing graphs"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "progreso",
+            "valor": 85,
+            "etiqueta": "Análisis"
+          }
+        }
+      ],
+      "cta": "Explora los retos semanales en la app",
+      "sticker": null,
+      "fondo": "ia",
+      "estilo": "pop",
+      "caption": "Subviraje en la entrada: por qué tu coche no gira al frenar\n\n→ Frena fuerte en línea recta antes de girar el volante.\n→ Suelta el pedal poco a poco mientras buscas el vértice.\n→ La presión decreciente carga el eje delantero de agarre.\n\n¿Tú frenas en recto o ya girando?",
+      "hashtags": "#simracing #simracingespana #trailbraking #consejossimracing #lapriq",
+      "audio": "voz_y_musica",
+      "voz": "hombre",
+      "ritmo_voz": "normal",
+      "musica": "electronica",
+      "guion": [
+        "Si cometes este fallo al frenar, el coche no girará.",
+        "Si el morro no gira al entrar, tu frenada es la clave.",
+        "Frena fuerte en línea recta antes de girar el volante.",
+        "Suelta el pedal poco a poco mientras buscas el vértice.",
+        "Esa presión decreciente carga el eje delantero de agarre.",
+        "Prueba esta técnica hoy y nota cómo el coche entra solo."
+      ],
+      "beats": [
+        {
+          "t": "Si cometes este fallo al frenar, el coche no girará.",
+          "img": "side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, rapidly releasing the brake pedal with a jerky foot movement, showing a mistake. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry footage, no text"
+        },
+        {
+          "t": "Si el morro no gira al entrar, tu frenada es la clave.",
+          "img": "side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, pressing the brake pedal too late while approaching a virtual corner. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry footage, no text"
+        },
+        {
+          "t": "Frena fuerte en línea recta antes de girar el volante.",
+          "img": "low angle, side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, pressing the brake pedal firmly and steadily in a straight line. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry footage, no text"
+        },
+        {
+          "t": "Suelta el pedal poco a poco mientras buscas el vértice.",
+          "img": "top-down view, side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, smoothly easing off the brake pedal gradually. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry footage, no text"
+        },
+        {
+          "t": "Esa presión decreciente carga el eje delantero de agarre.",
+          "img": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no blurry footage, no text"
+        },
+        {
+          "t": "Prueba esta técnica hoy y nota cómo el coche entra solo.",
+          "img": "medium shot of the driver in the sim racing rig smiling and nodding at the camera, wearing a black t-shirt; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no blurry footage, no text"
+        }
+      ],
+      "estilo_visual": "bright and sharp photography, vivid colors, clean and professional lighting",
+      "visual_cierre": "smartphone displaying lap times inside modern app",
+      "cierre_bio": "Descubre más secretos de pilotaje en el enlace del perfil.",
+      "foto": "",
+      "anim": "fade",
+      "serie": "Detrás de la app",
+      "episodio": 7,
+      "look": 150,
+      "plantilla": 578,
+      "layout": "faceless",
+      "stickers": [
+        "📊",
+        "📱",
+        "⚡",
+        "🏁"
+      ],
+      "nota": 8.0,
+      "persona": "a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt"
+    },
+    {
+      "id": "pmxjwvvbe_4",
+      "dia": 6,
+      "hora": "11:00",
+      "tipo": "reel",
+      "objetivo": "comunidad",
+      "razon": "Reel corto de fin de semana sobre constancia para inspirar a la comunidad.",
+      "tema": "Constancia antes que vuelta rápida",
+      "formato": "opinión polémica",
+      "gancho": "En Assetto Corsa, obsesionarte con la vuelta rápida arruina tu carrera.",
+      "visual": "driver focused on multi-monitor racing simulator setup",
+      "escenas": [
+        {
+          "titulo": "Ritmo constante",
+          "texto": "Es mejor hacer diez vueltas iguales que una sola perfecta",
+          "emoji": "",
+          "visual": "racing car dashboard lights glowing in simulator",
+          "visuales": [
+            "racing car dashboard lights glowing in simulator"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "velocimetro",
+            "valor": 60,
+            "etiqueta": "Ritmo"
+          }
+        }
+      ],
+      "cta": "Comenta si prefieres consistencia o velocidad",
+      "sticker": null,
+      "fondo": "ia",
+      "estilo": "racing",
+      "caption": "Vuelta rápida en Assetto Corsa: el error que te deja fuera del podio 🏁\n\n→ Olvídate del récord y busca hacer diez giros seguidos sin salirte.\n→ Mantén el ritmo constante en lugar de arriesgar en cada curva.\n→ La consistencia en pista evita errores y te asegura posiciones.\n\n¿Prefieres buscar récord a una vuelta o asegurar ritmo de carrera?",
+      "hashtags": "#simracing #assettocorsa #simracingespana #simracinglife #lapriq",
+      "audio": "voz_y_musica",
+      "voz": "hombre",
+      "ritmo_voz": "energico",
+      "musica": "rock",
+      "guion": [
+        "En Assetto Corsa, obsesionarte con la vuelta rápida arruina tu carrera.",
+        "Un piloto rápido que choca no gana ninguna copa.",
+        "Intenta hacer diez vueltas seguidas sin salirte de pista.",
+        "Fíjate en mantener el ritmo y repetir el mismo tiempo.",
+        "La constancia te da podios y evita errores en pista.",
+        "Practica la constancia antes de buscar récords imposibles.",
+        "Sigue la cuenta para mejorar tus tiempos de verdad."
+      ],
+      "beats": [
+        {
+          "t": "En Assetto Corsa, obsesionarte con la vuelta rápida arruina tu carrera.",
+          "img": "wide shot of a 30-year-old male sim racer with short brown hair sitting in an aluminium sim racing rig with bucket seat inside a bright home gaming room, a big monitor showing a racing game, not a real car interior; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no blurred background, no text"
+        },
+        {
+          "t": "Un piloto rápido que choca no gana ninguna copa.",
+          "img": "medium shot of the driver of the front looking stressed and frustrated while looking at the monitor, hands gripping the steering wheel tightly inside a bright home gaming room; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no blurred background, no text"
+        },
+        {
+          "t": "Intenta hacer diez vueltas seguidas sin salirte de pista.",
+          "img": "over-the-shoulder view of the sim racer looking at the large monitor showing a racing game track, focused and tense inside a bright home gaming room; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no blurred background, no text"
+        },
+        {
+          "t": "Fíjate en mantener el ritmo y repetir el mismo tiempo.",
+          "img": "close-up of hands firmly gripping the steering wheel smoothly, making precise steering adjustments inside a bright home gaming room. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no blurred background, no text"
+        },
+        {
+          "t": "La constancia te da podios y evita errores en pista.",
+          "img": "close-up of feet pressing the brake and throttle pedals smoothly and progressively inside a bright home gaming room. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no blurred background, no text"
+        },
+        {
+          "t": "Practica la constancia antes de buscar récords imposibles.",
+          "img": "medium shot of the driver in the sim racing rig smiling and nodding at the camera inside a bright home gaming room; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no blurred background, no text"
+        },
+        {
+          "t": "Sigue la cuenta para mejorar tus tiempos de verdad.",
+          "img": "extreme close-up of the steering wheel center and buttons with no text, highly detailed, inside a bright home gaming room. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no blurred background, no text"
+        }
+      ],
+      "estilo_visual": "bright and sharp photography, vivid colors, clean lighting, highly detailed, photorealistic",
+      "visual_cierre": "hands resting on steering wheel after clean race lap",
+      "cierre_bio": "Practica tu constancia en pista con el enlace de la bio.",
+      "foto": "",
+      "anim": "pop",
+      "serie": "",
+      "episodio": 0,
+      "look": 4,
+      "plantilla": 931,
+      "layout": "faceless",
+      "stickers": [
+        "⏱️",
+        "🏆",
+        "🧠",
+        "🏁"
+      ],
+      "nota": 8.0,
+      "persona": "a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt"
+    }
+  ]
+}
