@@ -638,7 +638,7 @@
     "follows": 0,
     "avg_watch": 0
    },
-   "medido": "2026-12-10T20:20:51.376040+00:00"
+   "medido": "2026-12-12T09:18:25.555700+00:00"
   },
   "6b1793c6b4c8965c6ab9db4b": {
    "fecha": "2026-12-11T14:00:00+01:00",
@@ -760,8 +760,39 @@
    ],
    "bolsa": "b-2026-12-11-02-historia",
    "formula": "directo"
+  },
+  "6b1d115e0a160045aa84019e": {
+   "fecha": "2026-12-13T13:30:00+01:00",
+   "tipo": "historia",
+   "tema": "Suavidad",
+   "gancho": "Si das volantazos bruscos en la curva, estás tirando décimas.",
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-12-02-historia/video.mp4"
+   ],
+   "bolsa": "b-2026-12-12-02-historia",
+   "formula": "resultado concreto"
+  },
+  "6b1ccc974ba9da2e3c3bb6ec": {
+   "fecha": "2026-12-15T19:00:00+01:00",
+   "tipo": "historia",
+   "tema": "De nuevo: Vértice tardío",
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-02-01-reel/video.mp4"
+   ],
+   "formula": "directo"
+  },
+  "6b1cd29472f914202279fad8": {
+   "fecha": "2026-12-18T14:00:00+01:00",
+   "tipo": "reel",
+   "tema": "Pedal de freno",
+   "gancho": "En Assetto Corsa, pisar de golpe el freno te arruina la trazada.",
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-06-01-reel/video.mp4"
+   ],
+   "bolsa": "b-2026-12-06-01-reel",
+   "formula": "nombra el simulador"
   }
  },
- "actualizado": "2026-12-12T04:24:47.001040+00:00",
+ "actualizado": "2026-12-12T09:18:25.555700+00:00",
  "ultimo_reciclado": "2026-12-12T05:24:54.328378+01:00"
 }

@@ -877,12 +877,42 @@
     "date": "2026-12-11",
     "source": "auto",
     "tipo": "historia",
-    "tema": "",
+    "tema": "Suavidad",
     "publishAt": "2026-12-13T13:30:00+01:00",
     "caption": "",
-    "media": [],
-    "status": "hueco",
-    "attempts": 0
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-12-02-historia/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "Si das volantazos bruscos en la curva, estás tirando décimas.",
+    "bolsa": "b-2026-12-12-02-historia",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-12-02-historia/cover.jpg",
+    "zernioPostId": "6b1d115e0a160045aa84019e",
+    "veo": {
+      "clips": [
+        {
+          "t": "Si das volantazos bruscos en la curva, estás tirando décimas. La realidad es que la suavidad manda para ir más rápido.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, close-up of hands turning the steering wheel abruptly with an annoyed facial expression. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no text, no logos, no blur. Shot 2 (4-8 s): medium shot of the 30-year-old man facing forward with a confident and focused expression, hands resting on his lap inside the bright home gaming room. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no text, no logos, no blur. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning aro",
+          "dur": 8
+        },
+        {
+          "t": "Los movimientos bruscos desestabilizan el coche y gastan neumático.",
+          "prompt": "over-the-shoulder view towards the big monitor showing a racing game, close-up of hands gripping the steering wheel too tightly with tense knuckles. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no text, no logos, no blur. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no text, no logos, no blur. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 4
+        },
+        {
+          "t": "Gira de forma progresiva buscando siempre una trazada fluida. Notarás el coche mucho más estable en cada curva.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): side view, over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, close-up of hands turning the steering wheel progressively and smoothly. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no text, no logos, no blur. Shot 2 (4-8 s): low angle, over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, close-up of smooth steering inputs with the car line perfectly centered. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no text, no logos, no blur. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen fro",
+          "dur": 8
+        }
+      ],
+      "voz": "es-ES-AlvaroNeural",
+      "ritmo": "-4%",
+      "musica": "ambiental",
+      "hashtags": ""
+    },
+    "revisada": true
   },
   {
     "id": "2026-12-13-auto-reel",
@@ -1072,6 +1102,7 @@
     "gancho": "En Assetto Corsa, pisar de golpe el freno te arruina la trazada.",
     "bolsa": "b-2026-12-06-01-reel",
     "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-06-01-reel/cover.jpg",
-    "zernioPostId": "6b1cd29472f914202279fad8"
+    "zernioPostId": "6b1cd29472f914202279fad8",
+    "revisada": true
   }
 ]
