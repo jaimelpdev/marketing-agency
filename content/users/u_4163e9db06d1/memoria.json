@@ -28,7 +28,7 @@
    "formato": "historia",
    "cuando": "viernes",
    "descripcion": "Desmitificamos creencias comunes del simracing con datos y ejemplos claros",
-   "episodios": 9
+   "episodios": 10
   },
   {
    "nombre": "Detrás de la app",
@@ -42,7 +42,7 @@
    "formato": "carrusel",
    "cuando": "sábado",
    "descripcion": "Retamos a la comunidad a compartir su mejor setup o estrategia para un tema concreto; recopilamos respuestas y premiamos la creatividad",
-   "episodios": 0
+   "episodios": 1
   }
  ],
  "aprendizajes": [

@@ -1095,6 +1095,18 @@
     "revisada": true
   },
   {
+    "id": "2026-12-13-03-historia",
+    "date": "2026-12-13",
+    "source": "auto",
+    "tipo": "historia",
+    "tema": "",
+    "publishAt": "2026-12-17T14:00:00+01:00",
+    "caption": "",
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
+  },
+  {
     "id": "2026-12-12-05-reel",
     "date": "2026-12-12",
     "source": "auto",
@@ -1112,5 +1124,38 @@
     "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-06-01-reel/cover.jpg",
     "zernioPostId": "6b1cd29472f914202279fad8",
     "revisada": true
+  },
+  {
+    "id": "2026-12-13-01-carrusel",
+    "date": "2026-12-13",
+    "source": "auto",
+    "tipo": "carrusel",
+    "tema": "Trazada",
+    "publishAt": "2026-12-19T13:30:00+01:00",
+    "caption": "Perder décimas en las curvas: el secreto está en dominar la trazada ideal.\n\n→ Entra por el exterior, toca el vértice en el interior y sal aprovechando todo el ancho de pista.\n→ Busca un vértice tardío en curvas hacia rectas largas para acelerar antes.\n→ Sacrifica velocidad de entrada con la regla de lento dentro, rápido fuera.\n→ Mantén la constancia clavando la misma línea vuelta tras vuelta.\n\n¿Cuál es el circuito que peor se te da en la salida de las curvas?\n\n#simracing #simracingespana #trazada #pilotajevirtual #lapriq",
+    "media": [
+      "media/u_4163e9db06d1/2026-12-13/2026-12-13-01-carrusel/01.jpg",
+      "media/u_4163e9db06d1/2026-12-13/2026-12-13-01-carrusel/02.jpg",
+      "media/u_4163e9db06d1/2026-12-13/2026-12-13-01-carrusel/03.jpg",
+      "media/u_4163e9db06d1/2026-12-13/2026-12-13-01-carrusel/04.jpg",
+      "media/u_4163e9db06d1/2026-12-13/2026-12-13-01-carrusel/05.jpg",
+      "media/u_4163e9db06d1/2026-12-13/2026-12-13-01-carrusel/06.jpg"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "Comparte tu trazada ideal",
+    "zernioPostId": "6b1e21842ebca3e737a60f88"
+  },
+  {
+    "id": "2026-12-16-auto-historia",
+    "date": "2026-12-13",
+    "source": "bolsa",
+    "tipo": "historia",
+    "tema": "",
+    "publishAt": "2026-12-16T09:00:00+01:00",
+    "caption": "",
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
   }
 ]
