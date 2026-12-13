@@ -600,7 +600,7 @@ def knowledge_for(user):
     prod = producto(user)
     if prod:
         parts.insert(0, f"# El producto del negocio ({prod['nombre']}): lo ÚNICO que se puede decir de él\n" + prod["texto"][:2500])
-    return "\n\n".join(parts)[:11000]
+    return "\n\n".join(parts)[:24000]
 
 
 def knowledge_topics(user):
@@ -703,6 +703,39 @@ Responde SOLO con JSON: {{"frases":["…"],"caption":"…","cambios":["qué corr
 USED = {}  # entradas del conocimiento ya usadas en esta ejecución, para no repetir tema en la semana
 
 
+def _entradas_file(user):
+    return Path(__file__).resolve().parent.parent / "content" / "users" / str(user.get("id", "")) / "entradas.json"
+
+
+def entradas_recientes(user, days=21):
+    """Entradas del conocimiento en las que se basaron los guiones de las últimas semanas (se guardan entre días)."""
+    lim = (datetime.now() - timedelta(days=days)).date().isoformat()
+    try:
+        xs = json.loads(_entradas_file(user).read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        xs = []
+    return [x["e"] for x in xs if str(x.get("d", "")) >= lim and x.get("e")]
+
+
+def _clave_entrada(e):
+    return re.sub(r"[^a-záéíóúñü ]", "", str(e).split(":")[0].lower()).strip()[:40]
+
+
+def guardar_entrada(user, entrada):
+    f = _entradas_file(user)
+    try:
+        xs = json.loads(f.read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        xs = []
+    lim = (datetime.now() - timedelta(days=60)).date().isoformat()
+    xs = [x for x in xs if str(x.get("d", "")) >= lim]
+    xs.append({"d": datetime.now().date().isoformat(), "e": str(entrada).split(":")[0].strip()[:60]})
+    try:
+        f.write_text(json.dumps(xs, ensure_ascii=False, indent=1), encoding="utf-8")
+    except Exception:  # noqa: BLE001
+        pass
+
+
 SEGUIR = re.compile(r"s[ií]gue(?:me|nos)\b|\bsigue (?:a |nuestra |la |mi )?(?:cuenta|perfil|canal|para m[aá]s)|\bseguir (?:la |nuestra |mi )?(?:cuenta|perfil)|dale a seguir|hazte seguidor", re.I)
 
 
@@ -729,7 +762,7 @@ CONOCIMIENTO VERIFICADO DEL SECTOR (tu base técnica: el consejo tiene que salir
 """ if saber else "") + f"""
 CÓMO TIENE QUE SER
 0a. No menciones circuitos, curvas, coches ni pilotos concretos (nada de "en Eau Rouge"): el consejo vale para cualquier pista. SÍ puedes nombrar el simulador (iRacing, ACC, Assetto Corsa, Le Mans Ultimate, Gran Turismo, F1) en el gancho si el consejo vale tal cual en él: es lo que mejor funciona en esta cuenta.
-0b. Esta semana ya hay vídeos sobre: {', '.join(USED.get(user.get('id'), [])) or 'nada todavía'}. Elige una entrada DISTINTA.
+0b. PROHIBIDO basarte en estas entradas, porque ya se han usado en las últimas tres semanas: {', '.join(dict.fromkeys(USED.get(user.get('id'), []) + entradas_recientes(user))) or 'ninguna todavía'}. Elige una entrada DISTINTA de todas ellas (si el tema solo tiene esas, explica un ángulo de otra entrada cercana que no esté en la lista).\n0c. Habla SOLO del tema: no metas la frenada si el tema no es de frenada (por ejemplo, un vídeo de telemetría puede hablar del acelerador, del volante o de los sectores, no siempre de dónde frenas).
 0. Si hay CONOCIMIENTO VERIFICADO: elige UNA entrada concreta que corresponda al TEMA. Si el tema no está cubierto o contradice el conocimiento, elige la entrada más cercana y cambia el tema y el gancho para que encajen. Todo lo técnico del vídeo sale de esa entrada (puedes explicarla con tus palabras y con ejemplos, nunca añadir afirmaciones técnicas nuevas).
 1. UNA sola idea por vídeo, explicada de principio a fin: gancho → por qué pasa → qué hacer exactamente (pasos concretos que el espectador puede aplicar hoy) → qué nota cuando lo hace bien → cierre.
 2. Entre {nmin} y {nmax} frases y entre {wmin} y {wmax} palabras en total. Cada frase de 6 a 14 palabras, una idea y UNA imagen posible por frase (algo que se pueda ver: una acción, un objeto, un lugar).
@@ -768,6 +801,10 @@ Responde SOLO con JSON: {{"entrada":"la entrada del conocimiento que explicas (o
         if story and fr and SEGUIR.search(" ".join(fr[-2:])):
             extra = "\n\nTu respuesta anterior pedía seguir la cuenta, pero las historias solo las ven los seguidores. Cierra invitando a responder a la historia (regla 5)."
             continue
+        _usadas = {_clave_entrada(e) for e in USED.get(user.get("id"), []) + entradas_recientes(user)}
+        if j.get("entrada") and _clave_entrada(j["entrada"]) in _usadas and not extra.startswith("\n\nLa entrada"):
+            extra = f"\n\nLa entrada «{str(j['entrada'])[:60]}» ya se usó hace poco (regla 0b). Elige otra entrada del conocimiento y reescribe el guion sobre ella."
+            continue
         if prod and not any(prod["nombre"].lower() in x.lower() for x in fr[-3:]):
             extra = f"\n\nTu respuesta anterior no mencionaba {prod['nombre']} en la penúltima frase (regla 5b). Corrígelo."
             continue
@@ -792,6 +829,7 @@ Responde SOLO con JSON: {{"entrada":"la entrada del conocimiento que explicas (o
             if j.get("entrada"):
                 log(f"    📚 Basado en: {str(j['entrada'])[:90]}")
                 USED.setdefault(user.get("id"), []).append(str(j["entrada"]).split(":")[0][:60])
+                guardar_entrada(user, j["entrada"])
             best_hook(piece, user, key, log, saber)
             review_script(piece, negocio, key, log, saber)
             return True
