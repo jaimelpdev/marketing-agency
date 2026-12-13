@@ -2,61 +2,6 @@
   "items": [
     {
       "date": "2026-11-22",
-      "tema": "Setup del seguidor – llamado a participación",
-      "formato": "carrusel",
-      "tipo": "carrusel",
-      "layout": "lista",
-      "plantilla": 1364,
-      "look": 97,
-      "serie": "Setup del seguidor",
-      "objetivo": "comunidad"
-    },
-    {
-      "date": "2026-11-22",
-      "tema": "Checklist de configuración Eau Roue",
-      "formato": "post",
-      "tipo": "post",
-      "layout": "tarjeta",
-      "plantilla": 2065,
-      "look": 128,
-      "serie": "",
-      "objetivo": ""
-    },
-    {
-      "date": "2026-11-22",
-      "tema": "Desafío Eau Roue – comparación de setups",
-      "formato": "comparativa A vs B",
-      "tipo": "carrusel",
-      "layout": "cine",
-      "plantilla": 2139,
-      "look": 238,
-      "serie": "Setup del seguidor",
-      "objetivo": "comunidad"
-    },
-    {
-      "date": "2026-11-22",
-      "tema": "Llamada a envío de setup para Eau Roue",
-      "formato": "call to action",
-      "tipo": "carrusel",
-      "layout": "tarjeta",
-      "plantilla": 306,
-      "look": 42,
-      "serie": "Setup del seguidor",
-      "objetivo": "comunidad"
-    },
-    {
-      "date": "2026-11-22",
-      "tema": "Guías de setup de coches",
-      "formato": "tutorial paso a paso",
-      "tipo": "carrusel",
-      "layout": "cine",
-      "plantilla": 1840,
-      "look": 188,
-      "serie": "Setup del seguidor",
-      "objetivo": "comunidad"
-    },
-    {
-      "date": "2026-11-22",
       "tipo": "reel",
       "src": "red",
       "tema": "[IG · ❤️103] En ACC, compara un clic de barra delantera en curvas medias: cambia solo ese ajuste y mide la salida. Guarda el método para tu próxima sesió"
@@ -894,7 +839,7 @@
       "date": "2026-12-04",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️75 💬3] ¿Perdón velocidad al frenar en Assetto Corsa? → Aplica toda la presión al principio de la frenada en línea recta. → Evita empezar frenando s"
+      "tema": "[IG · ❤️76 💬3] ¿Perdón velocidad al frenar en Assetto Corsa? → Aplica toda la presión al principio de la frenada en línea recta. → Evita empezar frenando s"
     },
     {
       "date": "2026-12-05",
@@ -1089,7 +1034,7 @@
       "date": "2026-12-10",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️26 💬1] Mirar el morro en el simracing arruina tus tiempos por vuelta 🏁 → Busca siempre el vértice de la curva antes de llegar a ella. → Levanta la "
+      "tema": "[IG · ❤️27 💬1] Mirar el morro en el simracing arruina tus tiempos por vuelta 🏁 → Busca siempre el vértice de la curva antes de llegar a ella. → Levanta la "
     },
     {
       "date": "2026-12-11",
@@ -1106,7 +1051,7 @@
       "date": "2026-12-11",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️31 💬2] Configurar la suspensión a ciegas arruina tus mejores vueltas → Domina una base estable antes de cambiar nada en tu coche → Modifica un solo"
+      "tema": "[IG · ❤️31 💬4] Configurar la suspensión a ciegas arruina tus mejores vueltas → Domina una base estable antes de cambiar nada en tu coche → Modifica un solo"
     },
     {
       "date": "2026-12-12",
@@ -1153,6 +1098,17 @@
       "objetivo": ""
     },
     {
+      "date": "2026-12-12",
+      "tema": "Acelerador progresivo",
+      "formato": "el error que todos cometen",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 414,
+      "look": 76,
+      "serie": "Tip rápido del día",
+      "objetivo": "alcance"
+    },
+    {
       "date": "2026-12-13",
       "tema": "Practica una cosa cada vez",
       "formato": "mito vs realidad",
@@ -1162,6 +1118,17 @@
       "look": 155,
       "serie": "Mito o realidad",
       "objetivo": "comunidad"
+    },
+    {
+      "date": "2026-12-13",
+      "tema": "Postura",
+      "formato": "guía paso a paso",
+      "tipo": "carrusel",
+      "layout": "cine",
+      "plantilla": 1463,
+      "look": 186,
+      "serie": "",
+      "objetivo": ""
     },
     {
       "date": "2026-12-14",
@@ -1219,6 +1186,17 @@
       "objetivo": "confianza"
     },
     {
+      "date": "2026-12-15",
+      "tema": "Suavidad",
+      "formato": "mito vs realidad",
+      "tipo": "historia",
+      "layout": "faceless",
+      "plantilla": 361,
+      "look": 40,
+      "serie": "Mito o realidad",
+      "objetivo": "comunidad"
+    },
+    {
       "date": "2026-12-16",
       "tema": "Practica una cosa cada vez",
       "formato": "opinión polémica",
@@ -1241,39 +1219,6 @@
       "objetivo": ""
     },
     {
-      "date": "2026-12-12",
-      "tema": "Acelerador progresivo",
-      "formato": "el error que todos cometen",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 414,
-      "look": 76,
-      "serie": "Tip rápido del día",
-      "objetivo": "alcance"
-    },
-    {
-      "date": "2026-12-13",
-      "tema": "Postura",
-      "formato": "guía paso a paso",
-      "tipo": "carrusel",
-      "layout": "cine",
-      "plantilla": 1463,
-      "look": 186,
-      "serie": "",
-      "objetivo": ""
-    },
-    {
-      "date": "2026-12-15",
-      "tema": "Suavidad",
-      "formato": "mito vs realidad",
-      "tipo": "historia",
-      "layout": "faceless",
-      "plantilla": 361,
-      "look": 40,
-      "serie": "Mito o realidad",
-      "objetivo": "comunidad"
-    },
-    {
       "date": "2026-12-17",
       "tema": "Telemetría",
       "formato": "detrás de las cámaras",
@@ -1293,6 +1238,50 @@
       "plantilla": 931,
       "look": 4,
       "serie": "",
+      "objetivo": "comunidad"
+    },
+    {
+      "date": "2026-12-13",
+      "tema": "Mira lejos",
+      "formato": "el error que todos cometen",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1421,
+      "look": 107,
+      "serie": "",
+      "objetivo": "comunidad"
+    },
+    {
+      "date": "2026-12-15",
+      "tema": "Postura",
+      "formato": "Tip rápido del día",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 166,
+      "look": 217,
+      "serie": "Tip rápido del día",
+      "objetivo": "confianza"
+    },
+    {
+      "date": "2026-12-17",
+      "tema": "Pianos",
+      "formato": "mito vs realidad",
+      "tipo": "historia",
+      "layout": "faceless",
+      "plantilla": 1215,
+      "look": 71,
+      "serie": "Mito o realidad",
+      "objetivo": "comunidad"
+    },
+    {
+      "date": "2026-12-19",
+      "tema": "Trazada",
+      "formato": "Desafío comunitario",
+      "tipo": "carrusel",
+      "layout": "cine",
+      "plantilla": 737,
+      "look": 181,
+      "serie": "Desafío de la semana",
       "objetivo": "comunidad"
     }
   ]

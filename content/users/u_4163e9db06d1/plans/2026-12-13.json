@@ -1,0 +1,173 @@
+{
+  "date": "2026-12-13",
+  "estrategia": "Publicamos 4 piezas en los próximos 7 días (domingo, martes, jueves y sábado), descansando los demás días para mantener la frecuencia ideal sin saturar. El hilo conductor es la optimización del pilotaje y la técnica pura sin tocar la frenada.",
+  "piezas": [
+    {
+      "id": "pmxlcbcv6_3",
+      "dia": 6,
+      "hora": "13:30",
+      "tipo": "carrusel",
+      "objetivo": "comunidad",
+      "razon": "Fomentar la participación y crear el primer desafío comunitario de la serie.",
+      "tema": "Trazada",
+      "formato": "Desafío comunitario",
+      "gancho": "Comparte tu trazada ideal",
+      "visual": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, young man driving; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no text, no logos",
+      "escenas": [
+        {
+          "titulo": "La trazada perfecta",
+          "texto": "Entra por el exterior, toca el vértice en el interior y sal aprovechando todo el ancho de pista.",
+          "emoji": "",
+          "visual": "side view, over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, steering wheel turning smoothly. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no text, no logos",
+          "visuales": [
+            "telemetry data graph showing cornering speed comparison"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "progreso",
+            "valor": 100,
+            "etiqueta": "Desafío"
+          }
+        },
+        {
+          "emoji": "",
+          "visual": "side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, right foot pressing the accelerator smoothly. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no text, no logos",
+          "visuales": [],
+          "foto": "",
+          "grafico": null,
+          "titulo": "Vértice tardío",
+          "texto": "En curvas que dan a una recta larga, busca un vértice tardío para acelerar antes y más recto."
+        },
+        {
+          "emoji": "",
+          "visual": "side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, right foot transitioning quickly from brake to throttle. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no text, no logos",
+          "visuales": [],
+          "foto": "",
+          "grafico": null,
+          "titulo": "Lento dentro, rápido fuera",
+          "texto": "Sacrifica algo de velocidad en la entrada para salir acelerando antes y ganar tiempo en recta."
+        },
+        {
+          "emoji": "",
+          "visual": "low angle, over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, precise racing line. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no text, no logos",
+          "visuales": [],
+          "foto": "",
+          "grafico": null,
+          "titulo": "Constancia en la línea",
+          "texto": "Clavar la misma trazada vuelta tras vuelta es lo que te da un ritmo sólido en carrera."
+        }
+      ],
+      "cta": "Comenta tu trazada favorita",
+      "sticker": null,
+      "fondo": "ia",
+      "estilo": "pop",
+      "caption": "Perder décimas en las curvas: el secreto está en dominar la trazada ideal.\n\n→ Entra por el exterior, toca el vértice en el interior y sal aprovechando todo el ancho de pista.\n→ Busca un vértice tardío en curvas hacia rectas largas para acelerar antes.\n→ Sacrifica velocidad de entrada con la regla de lento dentro, rápido fuera.\n→ Mantén la constancia clavando la misma línea vuelta tras vuelta.\n\n¿Cuál es el circuito que peor se te da en la salida de las curvas?",
+      "hashtags": "#simracing #simracingespana #trazada #pilotajevirtual #lapriq",
+      "audio": "solo_musica",
+      "voz": "hombre",
+      "ritmo_voz": "normal",
+      "musica": "energetica",
+      "guion": [],
+      "beats": [],
+      "estilo_visual": "cinematic 35mm photo, bright natural light, vivid colors",
+      "visual_cierre": "simracer analyzing telemetry on mobile phone",
+      "cierre_bio": "Descubre más retos en el enlace del perfil",
+      "foto": "",
+      "anim": "pop",
+      "serie": "Desafío de la semana",
+      "episodio": 1,
+      "look": 181,
+      "plantilla": 737,
+      "layout": "cine",
+      "stickers": [
+        "🏆",
+        "📈",
+        "🏎️"
+      ]
+    },
+    {
+      "id": "pmxlcbcv6_2",
+      "dia": 4,
+      "hora": "14:00",
+      "tipo": "historia",
+      "objetivo": "comunidad",
+      "razon": "Interactuar con la comunidad usando la serie de mitos del simracing.",
+      "tema": "Pianos",
+      "formato": "mito vs realidad",
+      "gancho": "Si atacas todos los pianos, desestabilizas el coche y pierdes tiempo.",
+      "visual": "racing car wheel hitting bright red and white kerb",
+      "escenas": [
+        {
+          "titulo": "Mito o realidad",
+          "texto": "¿Atacar todos los pianos siempre te hace más rápido?",
+          "emoji": "",
+          "visual": "sports car suspension compressing over track kerb",
+          "visuales": [
+            "sports car suspension compressing over track kerb"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "objetivo",
+            "etiqueta": "Pianos"
+          }
+        }
+      ],
+      "cta": "Responde por mensaje",
+      "sticker": {
+        "tipo": "pregunta",
+        "texto": "¿Sueles subirte a todos los pianos o los evitas?",
+        "opciones": [],
+        "auto": true
+      },
+      "fondo": "ia",
+      "estilo": "racing",
+      "caption": "No todos los pianos sirven para ir más rápido. Pruébalos antes en práctica para ver cuáles desestabilizan tu coche. ¿Cuál es el piano que peor se te da?",
+      "hashtags": "",
+      "audio": "voz_y_musica",
+      "voz": "hombre",
+      "ritmo_voz": "normal",
+      "musica": "divertida",
+      "guion": [
+        "Si atacas todos los pianos, desestabilizas el coche y pierdes tiempo.",
+        "La clave es probarlos en práctica para ver cuáles puedes pisar.",
+        "Pruébalos primero en modo práctica antes de usarlos en carrera.",
+        "Cuando encuentres los seguros, ganarás constancia sin salidas de pista."
+      ],
+      "beats": [
+        {
+          "t": "Si atacas todos los pianos, desestabilizas el coche y pierdes tiempo.",
+          "img": "wide shot of a young man in his 20s with short brown hair wearing a black t-shirt sitting in an aluminium sim racing rig in a bright home gaming room, looking focused at a large monitor showing a racing game; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no real road"
+        },
+        {
+          "t": "La clave es probarlos en práctica para ver cuáles puedes pisar.",
+          "img": "side close-up of the driver's feet on a sim racing pedal set with three metal pedals on an aluminium frame, wearing black trainers, pressing the brake pedal too hard. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no real road"
+        },
+        {
+          "t": "Pruébalos primero en modo práctica antes de usarlos en carrera.",
+          "img": "medium shot of the driver in the sim racing rig smiling and nodding at the camera, wearing a black t-shirt; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no real road"
+        },
+        {
+          "t": "Cuando encuentres los seguros, ganarás constancia sin salidas de pista.",
+          "img": "close-up of hands wearing driving gloves gently turning a steering wheel attached to a sim racing base in a home gaming room, monitor showing a clean racing line. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no real road"
+        }
+      ],
+      "estilo_visual": "bright and sharp photography, vivid colors, realistic, no blur",
+      "visual_cierre": "racing car exiting corner smoothly",
+      "cierre_bio": "Descubre cómo mejorar tus trazadas con el enlace de la bio.",
+      "foto": "",
+      "anim": "fade",
+      "serie": "Mito o realidad",
+      "episodio": 10,
+      "look": 71,
+      "plantilla": 1215,
+      "layout": "faceless",
+      "stickers": [
+        "❓",
+        "🏁",
+        "🧠"
+      ],
+      "nota": 8.0,
+      "persona": "a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt"
+    }
+  ]
+}
