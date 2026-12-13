@@ -1,6 +1,10 @@
 name: 🧠 Planificar y crear contenido
 
 on:
+  push:  # pedir "rehacer la semana entera" desde el repo: "rehacer_todo": true en ajustes.json
+    branches: [main]
+    paths:
+      - "content/users/*/ajustes.json"
   schedule:
     - cron: "17 5 * * *"   # cada día a las 05:17 UTC (06:17/07:17 en España). Si ya hay plan en marcha, no hace nada.
   workflow_dispatch:
@@ -101,7 +105,7 @@ jobs:
         run: |
           git config user.name "agencia-bot"
           git config user.email "agencia-bot@users.noreply.github.com"
-          git add -A content docs
+          git add -A content docs knowledge
           git diff --cached --quiet || git commit -m "🧠 Plan y contenido $(date -u +%F)"
           for i in 1 2 3 4 5; do git pull --rebase && git push && break; sleep 8; done
 

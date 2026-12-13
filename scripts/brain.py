@@ -492,6 +492,7 @@ def rotation_text(udir, user):
     if sin_tocar:
         txt += "\n- Temas verificados que aún no se han tratado (elige de aquí primero): " + "; ".join(sin_tocar[:14]) + "."
     txt += "\n- Como mucho UNA pieza por familia en este plan; si hay más piezas que familias libres, repite la que menos se haya usado."
+    txt += "\n- NIVELES: la cuenta es para pilotos de TODOS los niveles. Reparte las piezas de la semana entre principiante, intermedio y avanzado (mira el «Nivel:» de cada consejo del conocimiento; si no lo pone, deduce el nivel), y que el gancho deje claro a quién va dirigido cuando ayude («si ya vas rápido…», «si acabas de empezar…»)."
     return txt
 
 
@@ -707,9 +708,9 @@ def _entradas_file(user):
     return Path(__file__).resolve().parent.parent / "content" / "users" / str(user.get("id", "")) / "entradas.json"
 
 
-def entradas_recientes(user, days=21):
-    """Entradas del conocimiento en las que se basaron los guiones de las últimas semanas (se guardan entre días)."""
-    lim = (datetime.now() - timedelta(days=days)).date().isoformat()
+def entradas_recientes(user, days=None):
+    """Entradas del conocimiento en las que ya se basó algún guion (por defecto, todas: un consejo no se repite nunca)."""
+    lim = (datetime.now() - timedelta(days=days)).date().isoformat() if days else ""
     try:
         xs = json.loads(_entradas_file(user).read_text(encoding="utf-8"))
     except Exception:  # noqa: BLE001
@@ -727,8 +728,6 @@ def guardar_entrada(user, entrada):
         xs = json.loads(f.read_text(encoding="utf-8"))
     except Exception:  # noqa: BLE001
         xs = []
-    lim = (datetime.now() - timedelta(days=60)).date().isoformat()
-    xs = [x for x in xs if str(x.get("d", "")) >= lim]
     xs.append({"d": datetime.now().date().isoformat(), "e": str(entrada).split(":")[0].strip()[:60]})
     try:
         f.write_text(json.dumps(xs, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -762,7 +761,7 @@ CONOCIMIENTO VERIFICADO DEL SECTOR (tu base técnica: el consejo tiene que salir
 """ if saber else "") + f"""
 CÓMO TIENE QUE SER
 0a. No menciones circuitos, curvas, coches ni pilotos concretos (nada de "en Eau Rouge"): el consejo vale para cualquier pista. SÍ puedes nombrar el simulador (iRacing, ACC, Assetto Corsa, Le Mans Ultimate, Gran Turismo, F1) en el gancho si el consejo vale tal cual en él: es lo que mejor funciona en esta cuenta.
-0b. PROHIBIDO basarte en estas entradas, porque ya se han usado en las últimas tres semanas: {', '.join(dict.fromkeys(USED.get(user.get('id'), []) + entradas_recientes(user))) or 'ninguna todavía'}. Elige una entrada DISTINTA de todas ellas (si el tema solo tiene esas, explica un ángulo de otra entrada cercana que no esté en la lista).\n0c. Habla SOLO del tema: no metas la frenada si el tema no es de frenada (por ejemplo, un vídeo de telemetría puede hablar del acelerador, del volante o de los sectores, no siempre de dónde frenas).
+0b. PROHIBIDO basarte en estas entradas, porque ya se han usado (un consejo no se repite nunca): {', '.join(dict.fromkeys(USED.get(user.get('id'), []) + entradas_recientes(user))) or 'ninguna todavía'}. Elige una entrada DISTINTA de todas ellas (si el tema solo tiene esas, cambia el tema y el gancho a otra entrada que no esté en la lista).\n0d. Explícalo al nivel del consejo («Nivel:» en el conocimiento): para principiantes, sencillo y sin jerga; para avanzados, sin explicar lo básico.\n0c. Habla SOLO del tema: no metas la frenada si el tema no es de frenada (por ejemplo, un vídeo de telemetría puede hablar del acelerador, del volante o de los sectores, no siempre de dónde frenas).
 0. Si hay CONOCIMIENTO VERIFICADO: elige UNA entrada concreta que corresponda al TEMA. Si el tema no está cubierto o contradice el conocimiento, elige la entrada más cercana y cambia el tema y el gancho para que encajen. Todo lo técnico del vídeo sale de esa entrada (puedes explicarla con tus palabras y con ejemplos, nunca añadir afirmaciones técnicas nuevas).
 1. UNA sola idea por vídeo, explicada de principio a fin: gancho → por qué pasa → qué hacer exactamente (pasos concretos que el espectador puede aplicar hoy) → qué nota cuando lo hace bien → cierre.
 2. Entre {nmin} y {nmax} frases y entre {wmin} y {wmax} palabras en total. Cada frase de 6 a 14 palabras, una idea y UNA imagen posible por frase (algo que se pueda ver: una acción, un objeto, un lugar).
@@ -906,6 +905,8 @@ BORRADOR: {' | '.join(old)[:900]}
 """ + (f"""
 CONOCIMIENTO VERIFICADO DEL SECTOR (elige UNA entrada que encaje con el tema, o la más cercana cambiando el tema; todo lo técnico sale de ahí):
 {saber}
+
+PROHIBIDO basarte en estas entradas, porque ya se han usado (un consejo no se repite nunca): {', '.join(dict.fromkeys(USED.get(user.get('id'), []) + entradas_recientes(user))) or 'ninguna todavía'}.
 """ if saber else "") + f"""
 REGLAS
 - Entre {nmin} y {nmax} {'diapositivas' if carr else 'bloques'}: cada una con "titulo" (2-6 palabras) y "texto" (8-20 palabras) que se pueda leer de un vistazo.
@@ -917,8 +918,8 @@ REGLAS
 - "caption": 2-3 frases que resumen ESTE MISMO consejo (no otro tema) y acaban con una pregunta.""" + (f"""
 - ESTE CARRUSEL ES DE PRODUCTO: la ÚLTIMA diapositiva (en vez del cierre normal) tiene "titulo": "Con {prod['nombre']} lo ves" (o parecido, 2-6 palabras) y "texto": qué función CONCRETA de las que pone EL PRODUCTO te ayuda justo con este consejo, terminando con "{prod['cta']}". Sin exagerar ni prometer resultados.""" if prod else "") + """
 
-Responde SOLO con JSON: {"tema":"…","gancho":"…","escenas":[{"titulo":"…","texto":"…"}],"caption":"…"}"""
-    for _ in range(3):
+Responde SOLO con JSON: {"entrada":"la entrada del conocimiento que explicas","tema":"…","gancho":"…","escenas":[{"titulo":"…","texto":"…"}],"caption":"…"}"""
+    for _ in range(4):
         try:
             j = writer_json(prompt, key, log)
         except Exception as e:  # noqa: BLE001
@@ -933,7 +934,15 @@ Responde SOLO con JSON: {"tema":"…","gancho":"…","escenas":[{"titulo":"…",
         hype = [e["titulo"] for e in es if re.search(r"\b(duplica|triplica|multiplica|x2|definitiv)", e["titulo"] + " " + e["texto"], re.I)]
         hype += [e["titulo"] for e in es if CIRCUITOS.search(e["titulo"] + " " + e["texto"] + " " + str(j.get("tema", "")))]
         relleno += hype
+        _usadas = {_clave_entrada(e) for e in USED.get(user.get("id"), []) + entradas_recientes(user)}
+        if saber and j.get("entrada") and _clave_entrada(j["entrada"]) in _usadas:
+            prompt += f"\n\nLa entrada «{str(j['entrada'])[:60]}» ya se usó: un consejo no se repite nunca. Elige otra entrada que no esté en la lista de prohibidas."
+            continue
         if nmin <= len(es) <= nmax + 1 and not bad and not relleno and not dup:
+            if j.get("entrada"):
+                log(f"    📚 Basado en: {str(j['entrada'])[:90]}")
+                USED.setdefault(user.get("id"), []).append(str(j["entrada"]).split(":")[0][:60])
+                guardar_entrada(user, j["entrada"])
             prev = piece.get("escenas") or []
             piece["escenas"] = [{**(prev[k] if k < len(prev) else {}), **e} for k, e in enumerate(es[:nmax])]
             review_slides(piece, user, key, log)
@@ -1276,3 +1285,75 @@ Responde SOLO con JSON: {{"mundo":"…","persona":"…","evitar":"…","estilo":
     if j.get("estilo"):
         piece["estilo_visual"] = str(j["estilo"])[:200]
     return True
+
+
+def _entradas_banco(user):
+    return re.findall(r"^- ([^:\n]{4,80}):", knowledge_for(user), re.M)
+
+
+def ampliar_conocimiento(user, key, log=print, minimo=30, nuevas=15):
+    """Los consejos no se repiten nunca, así que el banco tiene que crecer: cuando quedan menos de `minimo` entradas
+    sin usar, un experto propone `nuevas` consejos distintos de los que ya hay y otro los revisa uno a uno; solo se
+    guardan los que el revisor da por correctos y seguros."""
+    usadas = {_clave_entrada(e) for e in entradas_recientes(user)}
+    todas = _entradas_banco(user)
+    libres = [t for t in todas if _clave_entrada(t) not in usadas]
+    if len(libres) >= minimo or not todas:
+        return 0
+    marca = ((user.get("config") or {}).get("marca") or {})
+    hay = " ".join(str(marca.get(k, "")) for k in ("name", "about", "aud", "pillars", "tone")).lower()
+    dest = None
+    for f in sorted(KNOW_DIR.glob("*.md")):
+        m = re.search(r"claves:\s*\[(.*?)\]", f.read_text(encoding="utf-8"))
+        if m and any(c.strip().lower() and c.strip().lower() in hay for c in m.group(1).split(",")):
+            dest = f
+            break
+    if not dest:
+        return 0
+    log(f"  📚 Quedan {len(libres)} consejos sin usar: amplío el banco de conocimiento")
+    prompt = f"""Eres un experto del sector de este negocio y escribes el banco de consejos verificados del que salen sus vídeos.
+NEGOCIO: {hay[:800]}
+CONSEJOS QUE YA EXISTEN (no repitas ninguno, ni con otras palabras ni con otro enfoque del mismo detalle):
+{chr(10).join('- ' + t for t in todas)}
+
+Escribe {nuevas + 5} consejos NUEVOS, concretos y aplicables, repartidos entre temas distintos (técnica, configuración del equipo, ajustes, carrera, aprendizaje…) y entre niveles: un tercio para principiantes, un tercio para nivel intermedio y un tercio para avanzados. Termina el texto de cada uno con «Nivel: principiante», «Nivel: intermedio» o «Nivel: avanzado».
+Reglas: solo cosas ampliamente aceptadas por guías y entrenadores reconocidos del sector, nada dudoso ni de opinión; cada consejo dice qué pasa, por qué y qué hacer, y si es útil el error común; sin cifras salvo las que todo el sector da por buenas; sin marcas comerciales, circuitos ni pilotos concretos; español de España.
+Responde SOLO con JSON: {{"consejos":[{{"titulo":"TÍTULO EN MAYÚSCULAS","texto":"una o dos frases"}}]}}"""
+    try:
+        j = writer_json(prompt, key, log)
+    except Exception as e:  # noqa: BLE001
+        log(f"    ⚠ No se pudo ampliar el conocimiento: {e}")
+        return 0
+    hechos = {_clave_entrada(t) for t in todas}
+    cands = []
+    for c in j.get("consejos") or []:
+        t, x = str(c.get("titulo", "")).strip().upper()[:70], re.sub(r"\s+", " ", str(c.get("texto", ""))).strip()[:400]
+        if len(t) > 3 and len(x) > 30 and ":" not in t and _clave_entrada(t) not in hechos:
+            cands.append((t, x))
+            hechos.add(_clave_entrada(t))
+    if not cands:
+        return 0
+    rev = f"""Eres un revisor muy exigente del sector de este negocio ({hay[:300]}). Para cada consejo, decide si es CORRECTO, seguro y aceptado por los expertos tal y como está escrito.
+Si tiene cualquier error, exageración, cifra dudosa o depende de opiniones, recházalo. Si es correcto pero se puede decir mejor sin cambiar su sentido, da el texto corregido.
+{chr(10).join(f'{i}. {t}: {x}' for i, (t, x) in enumerate(cands))}
+Responde SOLO con JSON: {{"revision":[{{"n":0,"ok":true,"texto":"texto final (o vacío si se rechaza)","por_que":"breve"}}]}}"""
+    try:
+        r = writer_json(rev, key, log)
+    except Exception as e:  # noqa: BLE001
+        log(f"    ⚠ No se pudo revisar el conocimiento nuevo: {e}")
+        return 0
+    ok = []
+    for v in r.get("revision") or []:
+        try:
+            i = int(v.get("n"))
+        except Exception:  # noqa: BLE001
+            continue
+        if v.get("ok") is True and 0 <= i < len(cands):
+            texto = re.sub(r"\s+", " ", str(v.get("texto") or cands[i][1])).strip()[:400]
+            ok.append(f"- {cands[i][0]}: {texto}")
+    ok = ok[:nuevas]
+    if ok:
+        with dest.open("a", encoding="utf-8") as fh:
+            fh.write(f"\n\n# Ampliado automáticamente ({datetime.now().date().isoformat()}, revisado por un segundo experto)\n" + "\n".join(ok) + "\n")
+        log(f"    📚 {len(ok)} consejo(s) nuevos en {dest.name} ({len(cands) - len(ok)} rechazados por el revisor)")
+    return len(ok)

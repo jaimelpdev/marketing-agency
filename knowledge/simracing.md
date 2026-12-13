@@ -109,3 +109,19 @@ descripcion: Banco de conocimiento verificado de técnica y configuración en si
 - COCHES PARA EMPEZAR: para aprender, mejor un coche de poca potencia y sin mucha aerodinámica: perdona más los errores y enseña a llevar velocidad en curva.
 - CLASIFICACIÓN: en clasificación busca hueco en el tráfico antes de empezar la vuelta rápida y llega con los neumáticos a temperatura.
 - SAFETY RATING EN IRACING: en iRacing los toques y salidas de pista suman puntos de incidente que bajan tu Safety Rating; correr limpio te sube de licencia antes que ir rápido.
+
+# Nivel intermedio y avanzado
+- VELOCIDAD DE SUELTA DEL FRENO: a partir de cierto nivel no basta con soltar el freno suave: la velocidad a la que lo sueltas decide cuánto gira el coche al entrar; soltarlo más despacio mantiene peso delante y ayuda a rotar, soltarlo antes da estabilidad. Nivel: avanzado.
+- FRENAR CON EL PIE IZQUIERDO: permite pasar del acelerador al freno sin perder tiempo y hacer pequeños toques de freno para equilibrar el coche; al principio se frena demasiado fuerte, así que se practica primero en rectas y frenadas suaves. Nivel: avanzado.
+- ACELERADOR DE MANTENIMIENTO: en curvas largas, un poco de acelerador constante en el vértice estabiliza el coche porque reparte mejor el peso; ir del todo sin gas o dando golpes de acelerador lo vuelve nervioso. Nivel: intermedio.
+- CURVAS ENLAZADAS: en una secuencia de curvas se sacrifica la primera para salir bien de la última, la que da a la recta; querer ser perfecto en todas suele dejarte mal colocado para la importante. Nivel: intermedio.
+- CHICANES: en un cambio de dirección rápido, el coche necesita un instante para pasar el peso de un lado al otro; ir demasiado brusco de un lado al otro hace que la trasera se descoloque. Nivel: intermedio.
+- LEER LAS TEMPERATURAS DEL NEUMÁTICO: si el simulador muestra la temperatura del interior, centro y exterior de cada neumático, sirven para ajustar la presión y la caída: el centro mucho más caliente que los bordes suele indicar demasiada presión. Nivel: avanzado.
+- AJUSTES DURANTE LA CARRERA: en coches que permiten cambiar el reparto de frenada, el control de tracción o el ABS desde el volante, ajustarlos a medida que baja el combustible y se gastan los neumáticos mantiene el coche equilibrado toda la tanda. Nivel: avanzado.
+- MOTOR DELANTERO, CENTRAL O TRASERO: la posición del motor cambia cómo se comporta el coche: los de motor trasero tienen mucha tracción pero la trasera se va de golpe si levantas en curva; los de motor delantero suelen subvirar más. Nivel: intermedio.
+- CAMBIAR ANTES DEL CORTE CON POCO AGARRE: con lluvia o neumáticos fríos, subir de marcha antes de lo normal reduce la fuerza en las ruedas y evita que patinen al acelerar. Nivel: intermedio.
+- LÍMITES DE PISTA: aprende en qué curvas se sancionan las salidas de pista y deja un pequeño margen ahí; una vuelta invalidada o una penalización cuestan más que la décima que ganas apurando. Nivel: intermedio.
+- RITMO EN CARRERAS DE RESISTENCIA: en carreras largas importa más repetir vueltas iguales durante horas que la vuelta más rápida; ir al límite todo el tiempo cansa y acaba en error. Nivel: avanzado.
+- SENTIR EL DESLIZAMIENTO DEL NEUMÁTICO: el agarre máximo llega con un poco de deslizamiento, no con el coche totalmente pegado; los pilotos rápidos aprenden a notar en el volante y en el sonido ese punto justo antes de que el coche se vaya. Nivel: avanzado.
+- PRIMEROS DÍAS CON VOLANTE: al principio cuesta ir recto y el coche hace eses; es normal, porque se tiende a corregir demasiado. Movimientos pequeños y mirar lejos lo arreglan en pocas sesiones. Nivel: principiante.
+- EMPEZAR CON EL CAMBIO AUTOMÁTICO: para tus primeras sesiones puedes usar el cambio automático y centrarte en la trazada; cuando vayas cómodo, pasa a las levas para ganar control. Nivel: principiante.
