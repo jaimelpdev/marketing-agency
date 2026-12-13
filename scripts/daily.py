@@ -1025,14 +1025,29 @@ def plan_user(browser, user, key, force=False, redo=None):
     if redo:
         replaced = [q for q in queue if q.get("id") == redo["id"]]
     elif force:  # rehacer la semana: menos lo marcado como fijo y los vídeos de Veo ya revisados de la bolsa
+        # con "rehacer_todo" en ajustes.json (una sola vez) también se rehacen los vídeos de la bolsa y sus guiones pendientes
+        _aj_r = load_json(CONTENT / "users" / uid / "ajustes.json", {})
+        todo = bool(_aj_r.get("rehacer_todo"))
         replaced = [q for q in queue if q.get("status") in ("pending", "scheduled", "esperando_veo", "hueco", "prueba") and datetime.fromisoformat(q["publishAt"]) > now
-                    and not (q.get("fijo") or q.get("bolsa"))]
+                    and not (q.get("fijo") or (q.get("bolsa") and not todo))]
+        if todo:
+            import bolsa as _bz
+            _bl = _bz.load(uid)
+            nb = 0
+            for b in _bl:
+                if b.get("status") in ("pendiente", "lista", "rehacer_guion"):
+                    b["status"], b["motivo"] = "descartada", "semana rehecha entera (temas repetidos)"
+                    nb += 1
+            _bz.save(uid, _bl)
+            _aj_r.pop("rehacer_todo", None)
+            (CONTENT / "users" / uid / "ajustes.json").write_text(json.dumps(_aj_r, ensure_ascii=False, indent=2), encoding="utf-8")
+            log(f"  ♻ Semana entera: también se rehacen los vídeos de la bolsa ({nb} guion(es) pendientes descartados)")
     else:
         replaced = [q for q in queue if q.get("date") == today and q.get("source") == "auto" and q.get("status") in ("pending", "scheduled", "esperando_veo", "hueco")]
     for q in replaced:
         zernio_cancel(q)
     gone = {q["id"] for q in replaced}
-    kept = [q for q in queue if (q.get("fijo") or q.get("bolsa")) and q.get("status") in ("pending", "scheduled", "prueba") and datetime.fromisoformat(q["publishAt"]) > now]
+    kept = [q for q in queue if q["id"] not in gone and (q.get("fijo") or q.get("bolsa")) and q.get("status") in ("pending", "scheduled", "prueba") and datetime.fromisoformat(q["publishAt"]) > now]
     if kept and not redo:  # lo nuevo no puede caer el mismo día que algo que se queda (un contenido de feed y una historia al día)
         def _clash(it):
             g = "historia" if it["tipo"] == "historia" else "feed"

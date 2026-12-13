@@ -51,3 +51,61 @@ descripcion: Banco de conocimiento verificado de técnica y configuración en si
 - SETUP DEL COCHE: antes de tocar el setup, mejora la técnica; un setup base estable es mejor para aprender. Cambia un solo parámetro cada vez y pruébalo en varias vueltas.
 - PRESIÓN DE NEUMÁTICOS: cada coche y simulador tiene una ventana de presiones en caliente en la que el neumático funciona mejor; fuera de ella se pierde agarre. Se mira en caliente, tras unas vueltas, no en frío.
 - REPARTO DE FRENADA: llevar más freno atrás ayuda a que el coche gire pero facilita bloquear las traseras; más delante es más estable pero subvira más.
+
+# Telemetría y análisis (más enfoques)
+- TELEMETRÍA DE VELOCIDAD MÍNIMA: en cada curva mira la velocidad más baja que llevas; si un piloto más rápido pasa por el vértice con más velocidad, tu problema está en cómo entras y giras, no en la recta.
+- TELEMETRÍA DEL ACELERADOR: mira cuándo vuelves a acelerar a fondo en la salida; quien llega antes al pleno sin corregir el volante gana tiempo en toda la recta siguiente.
+- TELEMETRÍA DEL VOLANTE: si el trazo del volante tiene dientes o correcciones en mitad de la curva, el coche desliza o vas corrigiendo; un trazo suave y en una sola fase suele ser más rápido.
+- TIEMPOS POR SECTORES: compara tus sectores con tu mejor vuelta ideal (la suma de tus mejores sectores); el sector donde más diferencia hay es el que toca entrenar primero.
+- DELTA EN DIRECTO: el delta en pantalla te dice si vas ganando o perdiendo frente a tu mejor vuelta; úsalo para probar un cambio en una curva y ver al momento si funciona.
+- MARCHA Y REVOLUCIONES: la telemetría muestra en qué marcha pasas cada curva; ir una marcha demasiado larga hace que el coche salga sin fuerza, y una demasiado corta lo hace nervioso.
+
+# Setup del coche (más enfoques)
+- ALERONES Y CARGA AERODINÁMICA: más ala da más agarre en curvas rápidas pero menos velocidad punta; menos ala, al revés. El equilibrio depende de si la pista tiene más curvas rápidas o más rectas.
+- BARRAS ESTABILIZADORAS: endurecer la delantera tiende a dar más subviraje y endurecer la trasera más sobreviraje; ablandarlas tiene el efecto contrario. Es de los ajustes más fáciles de entender para empezar.
+- DIFERENCIAL: más bloqueo da más tracción al acelerar en la salida, pero puede hacer que el coche gire peor; menos bloqueo ayuda a girar, pero la rueda interior puede patinar.
+- ALTURA AL SUELO: un coche más bajo tiene el centro de gravedad más bajo y, si tiene aerodinámica, más carga; pero si toca el suelo en baches o pianos pierde agarre de golpe.
+- CAÍDA DE LAS RUEDAS (CAMBER): inclinar la parte de arriba de la rueda hacia dentro da más agarre en curva; demasiada resta tracción en recta y gasta el borde interior del neumático.
+- DESARROLLOS DE LA CAJA DE CAMBIOS: marchas más largas dan más velocidad punta y más cortas más aceleración; lo habitual es que la última marcha llegue casi al corte al final de la recta más larga.
+- MUELLES Y AMORTIGUADORES: más duros dan una respuesta más rápida, pero en pistas con baches o pianos el coche rebota y pierde agarre; más blandos copian mejor el asfalto.
+- COMBUSTIBLE Y PESO: con el depósito lleno el coche pesa más, es más lento y gasta más los neumáticos; por eso una vuelta de clasificación con poco combustible no se parece al ritmo de carrera.
+- SETUPS DE OTROS PILOTOS: un setup descargado puede ser muy rápido pero difícil de llevar; si te cuesta, vuelve a un setup base y cambia solo lo que entiendas.
+
+# Neumáticos (más enfoques)
+- TEMPERATURA DE NEUMÁTICOS: el neumático agarra menos tanto frío como sobrecalentado; deslizar mucho lo calienta de más y luego el coche resbala todavía más.
+- NEUMÁTICOS FRÍOS AL SALIR: al salir de boxes o al empezar la carrera los neumáticos están fríos y agarran menos; las primeras curvas, con margen, hasta que cojan temperatura.
+- DESGASTE: deslizar, bloquear y patinar gastan y calientan los neumáticos; en carreras largas, conducir limpio hace que el coche siga rápido al final de la tanda.
+
+# Carrera y adelantamientos
+- SALIDAS: en la salida piensa en la primera curva: llegar entero vale más que ganar una posición, porque es donde más toques hay.
+- PREPARAR EL ADELANTAMIENTO: el adelantamiento se prepara en la curva anterior; una salida mejor que la del rival te da velocidad y rebufo para pasarle en la recta.
+- REBUFO Y AIRE SUCIO: detrás de otro coche en recta hay menos resistencia del aire y ganas velocidad; en curvas rápidas, en cambio, ese aire revuelto quita carga y tu coche subvira.
+- DEFENDER LA POSICIÓN: un solo cambio de trayectoria para defender, y hecho antes de la zona de frenada; moverse cuando el otro ya ha frenado es peligroso y suele estar sancionado.
+- DEJAR ESPACIO: si el rival tiene parte de su coche a tu altura al llegar al punto de giro, déjale sitio; cerrar la puerta acaba casi siempre en toque para los dos.
+- TRÁFICO MULTICLASE: si eres el coche lento, mantén tu línea y sé predecible, sin apartarte de golpe; si eres el rápido, te toca a ti adelantar limpio.
+- BANDERAS: azul significa que viene un coche más rápido que debes dejar pasar sin salirte de la trazada; amarilla, peligro en esa zona y prohibido adelantar.
+- VOLVER A PISTA: si te sales, mira el tráfico y reincorpórate en paralelo a la pista, sin cruzarte en la trazada; volver de golpe provoca muchos accidentes.
+- RITMO DE CARRERA AL NOVENTA Y CINCO POR CIENTO: en carrera, ir un poco por debajo del límite y sin errores suele ser más rápido al final que apurar cada curva y cometer fallos.
+- GESTIONAR COMBUSTIBLE: en carreras largas, levantar el pie del acelerador un poco antes del final de la recta y dejar rodar el coche ahorra combustible perdiendo muy poco tiempo.
+- ENTRADA A BOXES: practica la entrada y la salida de boxes y activa el limitador a tiempo; pasarse de velocidad en el pit lane suele costar una penalización.
+- LLUVIA: con agua hay mucho menos agarre: todos los movimientos más suaves y con margen, y muchas veces se busca una línea distinta a la seca, fuera de la goma, que con agua resbala más.
+- LA PISTA EVOLUCIONA: a lo largo de una sesión se va depositando goma en la trazada y hay más agarre; por eso los tiempos suelen bajar al final aunque no cambies nada.
+
+# Equipo (más enfoques)
+- TIPOS DE VOLANTE: los de engranajes son más ruidosos y menos finos, los de correa más suaves y los de accionamiento directo (direct drive) los más precisos; con cualquiera se aprende a pilotar bien.
+- CALIBRAR EN CADA SIMULADOR: calibra volante y pedales en cada juego y comprueba que cada pedal llega al cien por cien y no tiene zona muerta al principio del recorrido.
+- SATURACIÓN DEL FFB (CLIPPING): si la fuerza del volante llega a su máximo y se satura, dejas de notar los detalles justo cuando más falta hacen; baja la ganancia hasta que deje de saturar.
+- TRIPLE PANTALLA, ULTRAPANORÁMICA O GAFAS VR: más visión lateral ayuda en las peleas rueda con rueda y la realidad virtual da sensación de profundidad; una sola pantalla bien colocada y con su FOV correcto también vale.
+- FPS ESTABLES: mejor una imagen fluida y estable que gráficos al máximo con tirones; los tirones hacen que reacciones tarde y pierdas precisión.
+- EL SONIDO DE LOS NEUMÁTICOS: el chirrido avisa del límite: un chirrido suave suele indicar que vas al límite; uno fuerte y continuo, que estás deslizando y perdiendo tiempo.
+- POSICIÓN DEL VOLANTE: el volante a una altura que te deje ver bien los indicadores y la pista, sin tapar la parte baja de la pantalla.
+
+# Mentalidad y aprendizaje (más enfoques)
+- APRENDER UNA PISTA NUEVA: primeras vueltas tranquilas para aprender hacia dónde va cada curva; después trabaja por partes y, si puedes, mira una vuelta a bordo de otro piloto.
+- OBJETIVO POR SESIÓN: ponte un objetivo concreto en cada sesión (una curva, cinco vueltas sin salirte) en lugar de "ir más rápido"; así sabes si has mejorado.
+- DESPUÉS DE UN ERROR: olvida el fallo y céntrate en la siguiente curva; intentar recuperar el tiempo perdido de golpe suele provocar otro error.
+- NERVIOS EN CARRERA: los nervios te ponen tenso y agarras el volante con fuerza; respira en las rectas y suelta un poco las manos para notar mejor el coche.
+- SESIONES CORTAS Y CENTRADAS: cuando estás cansado la concentración baja y repites errores; mejor sesiones más cortas y con atención que horas dando vueltas sin objetivo.
+- COCHES PARA EMPEZAR: para aprender, mejor un coche de poca potencia y sin mucha aerodinámica: perdona más los errores y enseña a llevar velocidad en curva.
+- CLASIFICACIÓN: en clasificación busca hueco en el tráfico antes de empezar la vuelta rápida y llega con los neumáticos a temperatura.
+- SAFETY RATING EN IRACING: en iRacing los toques y salidas de pista suman puntos de incidente que bajan tu Safety Rating; correr limpio te sube de licencia antes que ir rápido.
