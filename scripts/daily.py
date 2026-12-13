@@ -674,6 +674,11 @@ def plan_user(browser, user, key, force=False, redo=None):
     mem_path = udir / "memoria.json"
     mem = brain.load(mem_path)
     notas = (plan_conf.get("notas") or [])
+    if not redo:  # los consejos no se repiten nunca: si quedan pocos sin usar, el banco crece (con revisión de un experto)
+        try:
+            brain.ampliar_conocimiento(user, key, log)
+        except Exception as e:  # noqa: BLE001
+            log("  ⚠ No se pudo ampliar el conocimiento:", e)
     if not redo and brain.needs_reflection(mem, force):
         try:
             mem = brain.reflect(mem, user, history, published, key, lambda *a: log(*a))
@@ -1604,7 +1609,9 @@ def main():
             try:
                 # FORCE (lanzado a mano con "rehacer"): sustituye TODO lo que aún no se ha publicado
                 # si en esta misma ejecución ya se rehízo su semana, no se rehace otra vez
-                plan_user(browser, u, key, force=bool(os.environ.get("FORCE")) and u["id"] not in REPLANNED)
+                # o "rehacer_todo" en su ajustes.json: rehacer la semana entera, bolsa incluida (se consume al hacerlo)
+                _todo = bool(load_json(CONTENT / "users" / u["id"] / "ajustes.json", {}).get("rehacer_todo"))
+                plan_user(browser, u, key, force=(bool(os.environ.get("FORCE")) or _todo) and u["id"] not in REPLANNED)
             except Exception as e:
                 errors += 1
                 log(f"  ✗ Error con {label}:", e)

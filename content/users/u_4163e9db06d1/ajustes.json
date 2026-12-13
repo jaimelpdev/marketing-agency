@@ -11,5 +11,6 @@
       "nota": "siempre: Flow (si el PC está encendido) + IA de Hugging Face + galería de Veo + Pexels"
     }
   ],
-  "rehacer_todo": true
+  "rehacer_todo": true,
+  "reciclar": false
 }

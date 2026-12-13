@@ -273,6 +273,11 @@ def reciclar(user, queue, tz, docs, now=None):
     """Si un reel de hace 3-21 días va por encima de la mediana, lo vuelve a sacar como historia (como mucho uno
     cada 3 días y en un día sin otra historia). Devuelve la pieza nueva de la cola o None."""
     now = now or datetime.now(tz)
+    try:  # "reciclar": false en ajustes.json → nunca se vuelve a sacar un reel (el dueño no quiere consejos repetidos)
+        if json.loads((Path(docs).parent / "content" / "users" / str(user.get("id", "")) / "ajustes.json").read_text(encoding="utf-8")).get("reciclar") is False:
+            return None
+    except Exception:  # noqa: BLE001
+        pass
     led = load(user)
     posts = led.get("posts", {})
     reels = [r for r in posts.values() if r.get("tipo") == "reel" and _score(r)]
