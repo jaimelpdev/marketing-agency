@@ -1450,6 +1450,59 @@
    "usos": 1,
    "revisado": true,
    "ultimo": "2026-12-13T04:27"
+  },
+  {
+   "id": "b-2026-12-13-03-historia-0-0",
+   "url": "https://github.com/jaimelpdev/marketing-agency/releases/download/galeria/u_4163e9db06d1-b-2026-12-13-03-historia-0.mp4",
+   "ini": 0.0,
+   "fin": 4.0,
+   "desc": "wide shot of a young man in his 20s with short brown hair wearing a black t-shirt sitting in an aluminium sim racing rig in a bright home gaming room, looking focused at a large monitor showing a racing game",
+   "t": "Si atacas todos los pianos, desestabilizas el coche y pierdes tiempo. La clave es probarlos en práctica para ver cuáles puedes pisar.",
+   "origen": "b-2026-12-13-03-historia",
+   "k": 0,
+   "fecha": "2026-12-13",
+   "usos": 0,
+   "revisado": true
+  },
+  {
+   "id": "b-2026-12-13-03-historia-0-1",
+   "url": "https://github.com/jaimelpdev/marketing-agency/releases/download/galeria/u_4163e9db06d1-b-2026-12-13-03-historia-0.mp4",
+   "ini": 4.0,
+   "fin": 8.0,
+   "desc": "side close-up of the driver's feet on a sim racing pedal set with three metal pedals on an aluminium frame, wearing black trainers, pressing the brake pedal too hard. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no real road",
+   "t": "Si atacas todos los pianos, desestabilizas el coche y pierdes tiempo. La clave es probarlos en práctica para ver cuáles puedes pisar.",
+   "origen": "b-2026-12-13-03-historia",
+   "k": 0,
+   "fecha": "2026-12-13",
+   "usos": 0,
+   "revisado": true
+  },
+  {
+   "id": "b-2026-12-13-03-historia-1-0",
+   "url": "https://github.com/jaimelpdev/marketing-agency/releases/download/galeria/u_4163e9db06d1-b-2026-12-13-03-historia-1.mp4",
+   "ini": 0.0,
+   "fin": 4.0,
+   "desc": "medium shot of the driver in the sim racing rig smiling and nodding at the camera, wearing a black t-shirt",
+   "t": "Pruébalos primero en modo práctica antes de usarlos en carrera. Cuando encuentres los seguros, ganarás constancia sin salidas de pista.",
+   "origen": "b-2026-12-13-03-historia",
+   "k": 1,
+   "fecha": "2026-12-13",
+   "usos": 0,
+   "revisado": true
+  },
+  {
+   "id": "b-2026-12-13-03-historia-1-1",
+   "url": "https://github.com/jaimelpdev/marketing-agency/releases/download/galeria/u_4163e9db06d1-b-2026-12-13-03-historia-1.mp4",
+   "ini": 4.0,
+   "fin": 8.0,
+   "desc": "close-up of hands wearing driving gloves gently turning a steering wheel attached to a sim racing base in a home gaming room, monitor showing a clean racing line. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no real road",
+   "t": "Pruébalos primero en modo práctica antes de usarlos en carrera. Cuando encuentres los seguros, ganarás constancia sin salidas de pista.",
+   "origen": "b-2026-12-13-03-historia",
+   "k": 1,
+   "fecha": "2026-12-13",
+   "usos": 0,
+   "revisado": true,
+   "malo": "e) Logos de marcas reales grandes y visibles (Ferrari)."
   }
  ]
 }

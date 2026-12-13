@@ -391,7 +391,8 @@
     "follows": 0,
     "avg_watch": 0
    },
-   "medido": "2026-12-09T18:58:26.376985+00:00"
+   "medido": "2026-12-13T19:21:08.926497+00:00",
+   "fija": true
   },
   "6b118f5d3ce1ae334cba76ef": {
    "fecha": "2026-12-04T09:00:00+01:00",
@@ -463,18 +464,19 @@
    "bolsa": "b-2026-12-02-03-reel",
    "formula": "nombra el simulador",
    "m": {
-    "views": 1469,
-    "reach": 1337,
-    "impressions": 1469,
+    "views": 1495,
+    "reach": 1361,
+    "impressions": 1495,
     "likes": 26,
     "comments": 1,
     "shares": 1,
     "saves": 6,
     "follows": 0,
-    "avg_watch": 9.73,
-    "retencion": 0.26
+    "avg_watch": 9.68,
+    "retencion": 0.25
    },
-   "medido": "2026-12-09T18:58:26.376985+00:00"
+   "medido": "2026-12-13T19:21:08.926497+00:00",
+   "fija": true
   },
   "6b146b9a559139491c0cacd2": {
    "fecha": "2026-12-07T09:00:00+01:00",
@@ -686,7 +688,20 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-08-03-reel/video.mp4"
    ],
    "bolsa": "b-2026-12-08-03-reel",
-   "formula": "error común"
+   "formula": "error común",
+   "m": {
+    "views": 1432,
+    "reach": 1277,
+    "impressions": 1432,
+    "likes": 21,
+    "comments": 1,
+    "shares": 0,
+    "saves": 4,
+    "follows": 0,
+    "avg_watch": 9.13,
+    "retencion": 0.42
+   },
+   "medido": "2026-12-13T19:21:08.926497+00:00"
   },
   "6b18e23aeed8752ef878a373": {
    "fecha": "2026-12-10T09:00:00+01:00",
@@ -709,7 +724,7 @@
     "follows": 0,
     "avg_watch": 0
    },
-   "medido": "2026-12-11T21:58:48.963445+00:00"
+   "medido": "2026-12-13T19:21:08.926497+00:00"
   },
   "6b18d80a4796716c77446542": {
    "fecha": "2026-12-11T19:00:00+01:00",
@@ -785,7 +800,19 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-11-02-historia/video.mp4"
    ],
    "bolsa": "b-2026-12-11-02-historia",
-   "formula": "directo"
+   "formula": "directo",
+   "m": {
+    "views": 338,
+    "reach": 268,
+    "impressions": 338,
+    "likes": 0,
+    "comments": 0,
+    "shares": 1,
+    "saves": 0,
+    "follows": 0,
+    "avg_watch": 0
+   },
+   "medido": "2026-12-13T19:21:08.926497+00:00"
   },
   "6b1d115e0a160045aa84019e": {
    "fecha": "2026-12-13T13:30:00+01:00",
@@ -829,8 +856,29 @@
    ],
    "bolsa": "b-2026-12-11-03-reel",
    "formula": "error común"
+  },
+  "6b1ef021f63f23e0254b3862": {
+   "fecha": "2026-12-14T14:00:00+01:00",
+   "tipo": "historia",
+   "tema": "Pianos",
+   "gancho": "Si atacas todos los pianos, desestabilizas el coche y pierdes tiempo.",
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-13-03-historia/video.mp4"
+   ],
+   "bolsa": "b-2026-12-13-03-historia",
+   "formula": "error común"
+  },
+  "6b1e21842ebca3e737a60f88": {
+   "fecha": "2026-12-19T13:30:00+01:00",
+   "tipo": "carrusel",
+   "tema": "Trazada",
+   "gancho": "Comparte tu trazada ideal",
+   "media": [
+    "media/u_4163e9db06d1/2026-12-13/2026-12-13-01-carrusel/01.jpg"
+   ],
+   "formula": "directo"
   }
  },
- "actualizado": "2026-12-13T04:24:41.174028+00:00",
+ "actualizado": "2026-12-13T19:21:08.926497+00:00",
  "ultimo_reciclado": "2026-12-12T05:24:54.328378+01:00"
 }
