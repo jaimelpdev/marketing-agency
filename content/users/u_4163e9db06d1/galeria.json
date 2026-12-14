@@ -53,8 +53,8 @@
    "origen": "b-2026-11-20-01-reel",
    "k": 3,
    "fecha": "2026-11-30",
-   "usos": 14,
-   "ultimo": "2026-12-14T01:58",
+   "usos": 15,
+   "ultimo": "2026-12-14T04:39",
    "revisado": true
   },
   {
@@ -280,9 +280,9 @@
    "origen": "b-2026-11-25-01-reel",
    "k": 0,
    "fecha": "2026-11-30",
-   "usos": 2,
+   "usos": 3,
    "revisado": true,
-   "ultimo": "2026-12-09T04:49"
+   "ultimo": "2026-12-14T04:39"
   },
   {
    "id": "b-2026-11-25-01-reel-1-0",
@@ -323,9 +323,9 @@
    "origen": "b-2026-11-25-01-reel",
    "k": 2,
    "fecha": "2026-11-30",
-   "usos": 4,
+   "usos": 5,
    "revisado": true,
-   "ultimo": "2026-12-08T15:48"
+   "ultimo": "2026-12-14T05:01"
   },
   {
    "id": "b-2026-11-25-01-reel-3-0",
@@ -788,9 +788,9 @@
    "origen": "b-2026-12-02-01-reel",
    "k": 1,
    "fecha": "2026-12-02",
-   "usos": 7,
+   "usos": 8,
    "revisado": true,
-   "ultimo": "2026-12-09T04:56"
+   "ultimo": "2026-12-14T05:01"
   },
   {
    "id": "b-2026-12-02-06-reel-0-0",
@@ -966,9 +966,9 @@
    "origen": "lapriq-app",
    "k": "lapriq-taller-panel",
    "fecha": "2026-12-08",
-   "usos": 1,
+   "usos": 2,
    "revisado": true,
-   "ultimo": "2026-12-11T22:00"
+   "ultimo": "2026-12-14T04:48"
   },
   {
    "id": "lapriq-taller-panel-1",
@@ -1128,9 +1128,9 @@
    "origen": "b-2026-12-09-01-reel",
    "k": 0,
    "fecha": "2026-12-09",
-   "usos": 1,
+   "usos": 2,
    "revisado": true,
-   "ultimo": "2026-12-12T09:17"
+   "ultimo": "2026-12-14T04:48"
   },
   {
    "id": "b-2026-12-09-01-reel-0-1",
@@ -1337,9 +1337,9 @@
    "origen": "b-2026-12-09-02-reel",
    "k": 0,
    "fecha": "2026-12-12",
-   "usos": 2,
+   "usos": 3,
    "revisado": true,
-   "ultimo": "2026-12-14T02:50"
+   "ultimo": "2026-12-14T04:57"
   },
   {
    "id": "b-2026-12-09-02-reel-0-1",
@@ -1351,9 +1351,9 @@
    "origen": "b-2026-12-09-02-reel",
    "k": 0,
    "fecha": "2026-12-12",
-   "usos": 1,
+   "usos": 2,
    "revisado": true,
-   "ultimo": "2026-12-13T04:27"
+   "ultimo": "2026-12-14T04:31"
   },
   {
    "id": "b-2026-12-09-02-reel-1-0",
@@ -1461,9 +1461,9 @@
    "origen": "b-2026-12-13-03-historia",
    "k": 0,
    "fecha": "2026-12-13",
-   "usos": 1,
+   "usos": 2,
    "revisado": true,
-   "ultimo": "2026-12-14T02:17"
+   "ultimo": "2026-12-14T04:27"
   },
   {
    "id": "b-2026-12-13-03-historia-0-1",
