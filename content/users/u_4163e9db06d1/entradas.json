@@ -78,5 +78,21 @@
  {
   "d": "2026-12-10",
   "e": "REPARTO DE FRENADA"
+ },
+ {
+  "d": "2026-12-14",
+  "e": "SATURACIÓN DEL FFB (CLIPPING)"
+ },
+ {
+  "d": "2026-12-14",
+  "e": "CAÍDA DE LAS RUEDAS (CAMBER)"
+ },
+ {
+  "d": "2026-12-14",
+  "e": "NEUMÁTICOS FRÍOS AL SALIR"
+ },
+ {
+  "d": "2026-12-14",
+  "e": "PANTALLA CERCA"
  }
 ]
