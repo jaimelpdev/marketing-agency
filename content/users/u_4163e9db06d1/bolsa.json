@@ -2052,7 +2052,7 @@
     "caption": "Force feedback saturado: pierdes la pista del asfalto 🏎️\n\n→ Reduce la ganancia del force feedback hasta que el motor no sature.\n→ Así percibirás el deslizamiento del neumático en curvas.\n\n¿Ya ajustaste la fuerza del volante hoy?\n\n#simracing #ffb #simracingsetup #simracingcommunity #lapriq",
     "nota": 8.0,
     "created": "2026-12-14",
-    "status": "descartada",
+    "status": "pendiente",
     "dir": 2,
     "veo": {
       "clips": [
@@ -2076,8 +2076,7 @@
       "ritmo": "+16%",
       "musica": "energetica",
       "hashtags": "#simracing #ffb #simracingsetup #simracingcommunity #lapriq"
-    },
-    "motivo": "semana rehecha entera (temas repetidos)"
+    }
   },
   {
     "id": "b-2026-12-14-02-reel",
@@ -2087,7 +2086,7 @@
     "caption": "Demasiada caída negativa te quita agarre en curva y frena tu ritmo 🏎️\n\n→ Reduce la inclinación de la parte superior de la rueda para ganar tracción en curva.\n→ No sobre‑inclines, pues pierdes agarre en recta y desgastas la goma interior.\n→ Busca el punto justo donde el coche apoya con fuerza sin castigar el neumático.\n\nLAPRIQ lee el setup de tu coche del juego y te propone cambios para equilibrar la caída de las ruedas.\nDescárgala gratis desde el enlace de la bio\n\n#simracing #simracingsetup #telemetria #racingtips #lapriq",
     "nota": 8.0,
     "created": "2026-12-14",
-    "status": "descartada",
+    "status": "pendiente",
     "dir": 2,
     "veo": {
       "clips": [
@@ -2115,8 +2114,7 @@
         "t": "LAPRIQ lee el setup de tu coche del juego y te propone cambios para cada circuito. Descárgala gratis desde el enlace de la bio.",
         "url": "https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/preparacion.jpg"
       }
-    },
-    "motivo": "semana rehecha entera (temas repetidos)"
+    }
   },
   {
     "id": "b-2026-12-14-03-reel",
@@ -2126,7 +2124,7 @@
     "caption": "Neumáticos fríos: pierde agarre al salir de boxes y te haces un trompo 🚗\n\n→ Frena ligeramente antes de la primera curva, el agarre está al mínimo.\n→ Gira el volante con suavidad, sin sobrecargar los neumáticos.\n→ Espera a que la temperatura suba (2‑3 vueltas) antes de atacar al límite.\n\n¿Cuántas vueltas esperas antes de ir a fondo?\n\n#iracing #simracing #simracinglife #racingtips #lapriq",
     "nota": 8.0,
     "created": "2026-12-14",
-    "status": "descartada",
+    "status": "pendiente",
     "dir": 2,
     "veo": {
       "clips": [
@@ -2155,7 +2153,6 @@
       "ritmo": "+16%",
       "musica": "rock",
       "hashtags": "#iracing #simracing #simracinglife #racingtips #lapriq"
-    },
-    "motivo": "semana rehecha entera (temas repetidos)"
+    }
   }
 ]

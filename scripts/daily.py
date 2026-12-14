@@ -1040,7 +1040,7 @@ def plan_user(browser, user, key, force=False, redo=None):
             _bl = _bz.load(uid)
             nb = 0
             for b in _bl:
-                if b.get("status") in ("pendiente", "lista", "rehacer_guion"):
+                if b.get("status") in ("pendiente", "lista", "rehacer_guion") and str(b.get("created", "")) < today:  # los de hoy son los nuevos
                     b["status"], b["motivo"] = "descartada", "semana rehecha entera (temas repetidos)"
                     nb += 1
             _bz.save(uid, _bl)
