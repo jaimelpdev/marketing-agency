@@ -980,12 +980,47 @@
     "date": "2026-12-14",
     "source": "auto",
     "tipo": "reel",
-    "tema": "",
+    "tema": "Neumáticos fríos",
     "publishAt": "2026-12-16T20:30:00+01:00",
-    "caption": "",
-    "media": [],
-    "status": "hueco",
-    "attempts": 0
+    "caption": "Neumáticos fríos: pierde agarre al salir de boxes y te haces un trompo 🚗\n\n→ Frena ligeramente antes de la primera curva, el agarre está al mínimo.\n→ Gira el volante con suavidad, sin sobrecargar los neumáticos.\n→ Espera a que la temperatura suba (2‑3 vueltas) antes de atacar al límite.\n\n¿Cuántas vueltas esperas antes de ir a fondo?\n\n#iracing #simracing #simracinglife #racingtips #lapriq",
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-14-03-reel/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "En iRacing, si fuerzas el coche nada más salir, trompeas seguro.",
+    "bolsa": "b-2026-12-14-03-reel",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-14-03-reel/cover.jpg",
+    "zernioPostId": "6b20718d76f4068536079596",
+    "veo": {
+      "clips": [
+        {
+          "t": "En iRacing, salir de boxes con neumáticos fríos reduce el agarre. El agarre es mínimo al salir y el coche patina muy fácil.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible. Shot 2 (4-8 s): side view, over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: real car interior, outdoor roads, text on screen, crashes. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        },
+        {
+          "t": "Deja un margen amplio de seguridad en las dos primeras vueltas. Frena antes de lo habitual y gira el volante con total suavidad.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): over-the-shoulder view of the big curved monitor, the driver cautiously navigating an empty race track apex with generous safety runoff room visible ahead. Shot 2 (4-8 s): side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers pressing the brake gently. Tight framing: only that detail fills the image, no face, no monitor, no room. real car interior, outdoor roads, text on screen, crashes. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: real car interior, outdoor roads, text on screen, crashes. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        },
+        {
+          "t": "Espera a que la temperatura suba para empezar a atacar al límite.",
+          "prompt": "close-up of the driver's hands in racing gloves firmly holding the steering wheel, ready to aggressively turn into a fast upcoming bend. Tight framing: only that detail fills the image, no face, no monitor, no room. real car interior, outdoor roads, text on screen, crashes. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: real car interior, outdoor roads, text on screen, crashes. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 6
+        },
+        {
+          "t": "Así evitas trompos tontos y mantienes el coche entero. Controla el frío inicial y síguenos para más consejos de pilotaje.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): low angle, over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible. Shot 2 (4-8 s): extreme close-up of the driver's gloved hand giving a confident thumbs up right in front of the rig's formula style steering wheel. Tight framing: only that detail fills the image, no face, no monitor, no room. real car interior, outdoor roads, text on screen, crashes. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: real car interior, outdoor roads, text on screen, crashes. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        }
+      ],
+      "voz": "es-ES-AlvaroNeural",
+      "ritmo": "+16%",
+      "musica": "rock",
+      "hashtags": "#iracing #simracing #simracinglife #racingtips #lapriq"
+    },
+    "revisada": true
   },
   {
     "id": "2026-12-14-03-reel",
@@ -1038,6 +1073,30 @@
     "producto": true,
     "bolsa": "b-2026-12-14-02-reel",
     "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-14-02-reel/cover.jpg",
-    "zernioPostId": "6b1f7829985221960b388a16"
+    "zernioPostId": "6b1f7829985221960b388a16",
+    "veo": {
+      "clips": [
+        {
+          "t": "Si abusas de la caída negativa en tu simulador, pierdes agarre en curva. Inclinar la parte superior de la rueda hacia dentro da más tracción al girar.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, driver hands gripping the wheel too tightly with a frustrated expression. Shot 2 (4-8 s): close-up of the driver's hands on a sim racing steering wheel with buttons, mounted on an aluminium rig, smoothly turning the wheel with correct posture. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no real road. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no dashboard, no real road. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing",
+          "dur": 8
+        },
+        {
+          "t": "Mucha inclinación resta agarre en recta y desgasta el borde interior de la goma.",
+          "prompt": "side view, over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, showing a graphic overlay of tire wear on the inner edge. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no dashboard, no real road. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 6
+        },
+        {
+          "t": "Busca el punto justo donde el coche apoya con fuerza sin castigar el neumático. Notarás el coche mucho más estable al pisar el vértice de cada giro.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): close-up of the driver's hands adjusting a dial on the sim racing steering wheel to find the optimal grip setting. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no real road. Shot 2 (4-8 s): side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, pressing the brake pedal steadily at the corner apex. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no real road. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no dashboard, no real road. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, tu",
+          "dur": 8
+        }
+      ],
+      "voz": "es-ES-AlvaroNeural",
+      "ritmo": "+8%",
+      "musica": "chill",
+      "hashtags": "#simracing #simracingsetup #telemetria #racingtips #lapriq"
+    },
+    "revisada": true
   }
 ]
