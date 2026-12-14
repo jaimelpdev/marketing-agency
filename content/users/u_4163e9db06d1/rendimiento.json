@@ -499,7 +499,8 @@
     "follows": 0,
     "avg_watch": 0
    },
-   "medido": "2026-12-10T20:20:51.376040+00:00"
+   "medido": "2026-12-14T22:37:48.865810+00:00",
+   "fija": true
   },
   "6b1465d0cc84efc444bd8fec": {
    "fecha": "2026-12-08T14:00:00+01:00",
@@ -537,18 +538,19 @@
    "bolsa": "b-2026-12-06-02-reel",
    "formula": "error común",
    "m": {
-    "views": 915,
-    "reach": 798,
-    "impressions": 915,
+    "views": 940,
+    "reach": 811,
+    "impressions": 940,
     "likes": 15,
     "comments": 1,
     "shares": 1,
     "saves": 3,
     "follows": 0,
-    "avg_watch": 7.74,
+    "avg_watch": 7.71,
     "retencion": 0.35
    },
-   "medido": "2026-12-10T20:20:51.376040+00:00"
+   "medido": "2026-12-14T22:37:48.865810+00:00",
+   "fija": true
   },
   "6b14e3790c6abd0eadf47c9e": {
    "fecha": "2026-12-08T19:00:00+01:00",
@@ -655,18 +657,18 @@
    "bolsa": "b-2026-12-08-02-reel",
    "formula": "resultado concreto",
    "m": {
-    "views": 1531,
-    "reach": 1328,
-    "impressions": 1531,
+    "views": 1642,
+    "reach": 1414,
+    "impressions": 1642,
     "likes": 31,
     "comments": 4,
     "shares": 1,
     "saves": 4,
     "follows": 0,
-    "avg_watch": 8.83,
+    "avg_watch": 8.85,
     "retencion": 0.33
    },
-   "medido": "2026-12-12T20:12:25.719594+00:00"
+   "medido": "2026-12-14T22:37:48.865810+00:00"
   },
   "6b18252934d0dc574d26d18c": {
    "fecha": "2026-12-14T14:00:00+01:00",
@@ -745,7 +747,7 @@
     "follows": 0,
     "avg_watch": 0
    },
-   "medido": "2026-12-12T20:12:25.719594+00:00"
+   "medido": "2026-12-14T22:37:48.865810+00:00"
   },
   "6b18e23ed4fc2d4aa9fbff69": {
    "fecha": "2026-12-15T20:30:00+01:00",
@@ -767,7 +769,20 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-09-01-reel/video.mp4"
    ],
    "bolsa": "b-2026-12-09-01-reel",
-   "formula": "error común"
+   "formula": "error común",
+   "m": {
+    "views": 1452,
+    "reach": 1259,
+    "impressions": 1452,
+    "likes": 15,
+    "comments": 1,
+    "shares": 0,
+    "saves": 1,
+    "follows": 0,
+    "avg_watch": 10.4,
+    "retencion": 0.5
+   },
+   "medido": "2026-12-14T22:37:48.865810+00:00"
   },
   "6b1a2df1367be8a3a831e066": {
    "fecha": "2026-12-16T14:00:00+01:00",
@@ -823,7 +838,19 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-12-02-historia/video.mp4"
    ],
    "bolsa": "b-2026-12-12-02-historia",
-   "formula": "resultado concreto"
+   "formula": "resultado concreto",
+   "m": {
+    "views": 222,
+    "reach": 197,
+    "impressions": 222,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0,
+    "avg_watch": 0
+   },
+   "medido": "2026-12-14T22:37:48.865810+00:00"
   },
   "6b1ccc974ba9da2e3c3bb6ec": {
    "fecha": "2026-12-15T19:00:00+01:00",
@@ -887,8 +914,31 @@
     "media/u_4163e9db06d1/2026-12-14/2026-12-14-01-carrusel/01.jpg"
    ],
    "formula": "directo"
+  },
+  "6b1f733702d20a84200e2dce": {
+   "fecha": "2026-12-14T14:00:00+01:00",
+   "tipo": "reel",
+   "tema": "Evita la saturación del force feedback",
+   "gancho": "Si subes la fuerza al máximo, pierdes toda la información del asfalto.",
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-14-01-reel/video.mp4"
+   ],
+   "bolsa": "b-2026-12-14-01-reel",
+   "formula": "error común"
+  },
+  "6b1f7829985221960b388a16": {
+   "fecha": "2026-12-15T14:00:00+01:00",
+   "tipo": "reel",
+   "tema": "Caída de las ruedas",
+   "gancho": "Si abusas de la caída negativa en tu simulador, pierdes agarre en curva.",
+   "producto": true,
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-14-02-reel/video.mp4"
+   ],
+   "bolsa": "b-2026-12-14-02-reel",
+   "formula": "error común"
   }
  },
- "actualizado": "2026-12-14T04:24:33.099992+00:00",
+ "actualizado": "2026-12-14T22:37:48.865810+00:00",
  "ultimo_reciclado": "2026-12-12T05:24:54.328378+01:00"
 }
