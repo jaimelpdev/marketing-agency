@@ -584,7 +584,7 @@ def captura_para(prod, texto):
     return best[0]
 
 
-def knowledge_for(user):
+def knowledge_for(user, cap=11000):
     """Banco de conocimiento verificado del sector del negocio (knowledge/*.md, por palabras clave) + lo que el dueño haya escrito."""
     marca = ((user.get("config") or {}).get("marca") or {})
     hay = " ".join(str(marca.get(k, "")) for k in ("name", "about", "aud", "pillars", "tone")).lower()
@@ -601,12 +601,31 @@ def knowledge_for(user):
     prod = producto(user)
     if prod:
         parts.insert(0, f"# El producto del negocio ({prod['nombre']}): lo ÚNICO que se puede decir de él\n" + prod["texto"][:2500])
-    return "\n\n".join(parts)[:24000]
+    return "\n\n".join(parts)[:cap] if cap else "\n\n".join(parts)
+
+
+def saber_para(user, texto, n=22, sin_usar=True):
+    """El trozo del conocimiento que necesita UNA pieza: las entradas que más tienen que ver con su texto (y, para
+    escribir, solo las aún no usadas), más lo del producto y lo que haya escrito el dueño. Mandar el banco entero en
+    cada llamada agota los límites por minuto de los modelos gratis."""
+    full = knowledge_for(user, cap=None)
+    entradas = [e for e in re.findall(r"^- [^:\n]{4,80}:.*$", full, re.M) if e[2:5].upper() == e[2:5]]
+    resto = "\n".join(l for l in full.splitlines() if not re.match(r"^- [^:\n]{4,80}:", l) and not l.startswith("#"))
+    usadas = {_clave_entrada(e) for e in entradas_recientes(user)} if sin_usar else set()
+    libres = [e for e in entradas if _clave_entrada(e[2:]) not in usadas] or entradas
+    ws = set(re.findall(r"\w{4,}", str(texto).lower()))
+    libres.sort(key=lambda e: -len(ws & set(re.findall(r"\w{4,}", e.lower()))))
+    extra = ""
+    for marca in ("# El producto del negocio", "# Del dueño del negocio"):
+        m = re.search(re.escape(marca) + r".*?(?=\n# |\Z)", full, re.S)
+        if m:
+            extra += m.group(0)[:2600] + "\n\n"
+    return (extra + "# Consejos verificados\n" + "\n".join(libres[:n]))[:9000] if libres else extra
 
 
 def knowledge_topics(user):
     """Lista corta de temas del banco de conocimiento, para que el plan elija temas con base real."""
-    k = knowledge_for(user)
+    k = knowledge_for(user, cap=None)
     out = []
     for t in re.findall(r"^- ([^:\n]{4,70}):", k, re.M):
         if t[:3].upper() == t[:3]:
@@ -748,7 +767,7 @@ def write_script(piece, user, key, log=print):
     marca = ((user.get("config") or {}).get("marca") or {})
     negocio = json.dumps({k: marca.get(k) for k in ("name", "about", "aud", "pillars", "tone") if marca.get(k)}, ensure_ascii=False)[:1500]
     borrador = " ".join(str(b.get("t", "")) for b in (piece.get("beats") or [])) or " ".join(piece.get("guion") or [])
-    saber = knowledge_for(user)
+    saber = saber_para(user, f"{piece.get('tema', '')} {piece.get('gancho', '')} {borrador}")
     base = f"""Eres guionista de vídeos cortos faceless (voz en off sobre imágenes) que consiguen muchas visitas porque ENSEÑAN algo de verdad. Escribe la narración de este vídeo en el idioma del borrador.
 
 NEGOCIO: {negocio}
@@ -854,7 +873,7 @@ def review_slides(piece, user, key, log=print):
     es = piece.get("escenas") or []
     if not es:
         return False
-    saber = knowledge_for(user)
+    saber = saber_para(user, f"{piece.get('tema', '')} " + " ".join(f"{e.get('titulo', '')} {e.get('texto', '')}" for e in es), n=12, sin_usar=False)
     txt = "\n".join(f"{k + 1}. {e.get('titulo', '')} — {e.get('texto', '')}" for k, e in enumerate(es))
     prompt = f"""Eres un experto del sector que revisa un {'carrusel' if len(es) > 1 else 'post'} de Instagram antes de publicarlo.
 TEMA: {piece.get('tema', '')}
@@ -895,8 +914,8 @@ def write_slides(piece, user, key, log=print):
     prod = producto(user) if piece.get("producto") and carr else None
     marca = ((user.get("config") or {}).get("marca") or {})
     negocio = json.dumps({k: marca.get(k) for k in ("name", "about", "aud", "pillars", "tone") if marca.get(k)}, ensure_ascii=False)[:1500]
-    saber = knowledge_for(user)
     old = [f"{e.get('titulo', '')}: {e.get('texto', '')}" for e in piece.get("escenas") or []]
+    saber = saber_para(user, f"{piece.get('tema', '')} {piece.get('gancho', '')} " + " ".join(old))
     prompt = f"""Eres redactor de {'carruseles' if carr else 'posts de imagen'} de Instagram que la gente guarda porque ENSEÑAN algo útil.
 NEGOCIO: {negocio}
 TEMA: {piece.get('tema', '')}
@@ -1084,7 +1103,7 @@ def write_caption(piece, user, key, log=print):
         contenido = " ".join(str(b.get("t", "")) for b in piece["beats"])
     else:
         contenido = " | ".join(f"{e.get('titulo', '')}: {e.get('texto', '')}" for e in piece.get("escenas") or [])
-    saber = knowledge_for(user)
+    saber = saber_para(user, f"{piece.get('tema', '')} {contenido}", n=12, sin_usar=False)
     formato = {"reel": "un reel", "carrusel": "un carrusel", "post": "un post de imagen"}.get(piece.get("tipo"), "una publicación")
     gancho = str(piece.get("gancho") or "").strip()
     prompt = f"""Escribe el pie de foto (caption) de Instagram para {formato}.
@@ -1288,7 +1307,7 @@ Responde SOLO con JSON: {{"mundo":"…","persona":"…","evitar":"…","estilo":
 
 
 def _entradas_banco(user):
-    return re.findall(r"^- ([^:\n]{4,80}):", knowledge_for(user), re.M)
+    return [t for t in re.findall(r"^- ([^:\n]{4,80}):", knowledge_for(user, cap=None), re.M) if t[:3].upper() == t[:3]]
 
 
 def ampliar_conocimiento(user, key, log=print, minimo=30, nuevas=15):
