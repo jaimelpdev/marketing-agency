@@ -1,0 +1,434 @@
+{
+  "date": "2026-12-14",
+  "estrategia": "Planificamos 4 publicaciones estratégicas para los próximos 7 días (Lunes, Miércoles, Jueves y Sábado), combinando reels de alcance y confianza con un carrusel de comunidad, respetando los temas prohibidos y enfocándonos en la postura, la fuerza del volante y la suavidad.",
+  "piezas": [
+    {
+      "id": "pmxmmgwbh_3",
+      "dia": 5,
+      "hora": "13:30",
+      "tipo": "carrusel",
+      "objetivo": "comunidad",
+      "razon": "Fomentar la participación de la comunidad compartiendo experiencias sobre el campo de visión.",
+      "tema": "Distancia de la pantalla y FOV",
+      "formato": "Desafío comunitario",
+      "gancho": "Coloca bien tu pantalla para calcular el FOV real",
+      "visual": "wide shot of a young man sitting in an aluminium sim racing rig with a bucket seat inside a bright home gaming room, looking at a big monitor showing a racing game; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no text, no blurry background",
+      "escenas": [
+        {
+          "titulo": "El fallo al colocar el monitor",
+          "texto": "Tener la pantalla lejos distorsiona las distancias reales y arruina por completo el cálculo del campo de visión.",
+          "emoji": "",
+          "visual": "medium shot of the young man sitting in the rig facing forward with a frustrated expression, holding the steering wheel while looking at a monitor placed too far away; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no text, no blurry background",
+          "visuales": [
+            "monitor placed directly behind sim racing steering wheel base"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "objetivo",
+            "etiqueta": "FOV real"
+          }
+        },
+        {
+          "titulo": "Pega el monitor a la base",
+          "texto": "Coloca la pantalla lo más cerca posible de tus ojos, situada justo por detrás de la base del volante.",
+          "emoji": "",
+          "visual": "close-up of the driver's hands on a sim racing steering wheel with buttons, mounted on an aluminium rig, pulling the monitor right behind the wheel base. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no text, no blurry background",
+          "visuales": [
+            "sim racer adjusting monitor height in home simulator setup"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "checklist",
+            "items": [
+              "Mide distancia",
+              "Usa calculadora",
+              "Ajusta ángulo"
+            ]
+          }
+        },
+        {
+          "emoji": "",
+          "visual": "close-up of the young man's hands aligning the center of the monitor screen directly at his eye level while sitting in the sim rig. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no text, no blurry background",
+          "visuales": [],
+          "foto": "",
+          "grafico": null,
+          "titulo": "Cuida la altura del panel",
+          "texto": "Alinea el centro de la pantalla justo a la altura de tus ojos para percibir la perspectiva correcta."
+        },
+        {
+          "emoji": "",
+          "visual": "close-up of the young man's hands adjusting the settings on a monitor showing colorful game graphics and telemetry bars, no text. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no text, no blurry background",
+          "visuales": [],
+          "foto": "",
+          "grafico": null,
+          "titulo": "Ajusta el FOV matemático",
+          "texto": "Al reducir la distancia entre tus ojos y el panel consigues configurar un FOV mucho más realista y natural."
+        },
+        {
+          "emoji": "",
+          "visual": "side view, close-up of the driver's hands on a sim racing steering wheel with buttons, mounted on an aluminium rig, turning smoothly into a corner with the monitor close to the base. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no text, no blurry background",
+          "visuales": [],
+          "foto": "",
+          "grafico": null,
+          "titulo": "Acerca tu monitor hoy mismo",
+          "texto": "Una pantalla pegada al volante transforma tus referencias visuales en pista. Guarda este post para colocarla bien en casa."
+        }
+      ],
+      "cta": "Comenta tu medida de FOV",
+      "sticker": null,
+      "fondo": "ia",
+      "estilo": "pop",
+      "caption": "Tu pantalla lejos arruina el FOV y tus tiempos en simracing 🚀\n\n→ Acerca el monitor a la base del volante, así reduce la distancia ocular.\n→ Alinea el centro de la pantalla a la altura de tus ojos para una perspectiva real.\n→ Ajusta el FOV matemático tras acercar el monitor y consigue una visión natural.\n\n¿Ya tienes tu pantalla pegada al volante?",
+      "hashtags": "#simracing #simracingsetup #simracinglife #pilotajevirtual #lapriq",
+      "audio": "solo_musica",
+      "voz": "hombre",
+      "ritmo_voz": "normal",
+      "musica": "funk",
+      "guion": [],
+      "beats": [],
+      "estilo_visual": "cinematic 35mm photo, bright natural light, vivid colors",
+      "visual_cierre": "sim racing triple monitor setup glowing in bright room",
+      "cierre_bio": "",
+      "foto": "",
+      "anim": "slide",
+      "serie": "Desafío de la semana",
+      "episodio": 2,
+      "look": 212,
+      "plantilla": 1224,
+      "layout": "cine",
+      "stickers": [
+        "🏁",
+        "🖥️",
+        "💬"
+      ]
+    },
+    {
+      "id": "pmxmmgwbh_0",
+      "dia": 0,
+      "hora": "19:30",
+      "tipo": "reel",
+      "objetivo": "alcance",
+      "razon": "Gancho de error común muy efectivo para captar nuevos seguidores interesados en mejorar su control.",
+      "tema": "Evita la saturación del force feedback",
+      "formato": "el error que todos cometen",
+      "gancho": "Si subes la fuerza al máximo, pierdes toda la información del asfalto.",
+      "visual": "close-up of hands gripping racing simulator steering wheel firmly in bright room",
+      "escenas": [
+        {
+          "titulo": "Saturación del FFB",
+          "texto": "Si sientes el volante demasiado duro, pierdes la lectura real del *agarre* en cada curva.",
+          "emoji": "",
+          "visual": "driver hands tensed on sim racing steering wheel with digital dash",
+          "visuales": [
+            "driver hands tensed on sim racing steering wheel with digital dash"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "velocimetro",
+            "valor": 90,
+            "etiqueta": "Clipping"
+          }
+        },
+        {
+          "titulo": "Busca el equilibrio",
+          "texto": "Baja la ganancia hasta notar los baches sin saturar el motor en apoyos fuertes.",
+          "emoji": "",
+          "visual": "hands adjusting settings on high end sim racing wheel base",
+          "visuales": [
+            "hands adjusting settings on high end sim racing wheel base"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "objetivo",
+            "etiqueta": "Sensación real"
+          }
+        }
+      ],
+      "cta": "Comenta FFB y te ayudo",
+      "sticker": null,
+      "fondo": "ia",
+      "estilo": "racing",
+      "caption": "Force feedback saturado: pierdes la pista del asfalto 🏎️\n\n→ Reduce la ganancia del force feedback hasta que el motor no sature.\n→ Así percibirás el deslizamiento del neumático en curvas.\n\n¿Ya ajustaste la fuerza del volante hoy?",
+      "hashtags": "#simracing #ffb #simracingsetup #simracingcommunity #lapriq",
+      "audio": "voz_y_musica",
+      "voz": "hombre",
+      "ritmo_voz": "energico",
+      "musica": "energetica",
+      "guion": [
+        "Si subes la fuerza al máximo, pierdes toda la información del asfalto.",
+        "Eso pasa cuando la fuerza del volante llega a su tope y satura.",
+        "Baja la ganancia del force feedback hasta que el motor no sature.",
+        "Así mantendrás los detalles clave justo cuando más falta te hacen.",
+        "Percibirás a tiempo cuándo el neumático pierde agarre en plena curva.",
+        "Sentirás el límite del coche en tus manos, síguenos para más."
+      ],
+      "beats": [
+        {
+          "t": "Si subes la fuerza al máximo, pierdes toda la información del asfalto.",
+          "img": "wide shot of a man in his late 20s with short dark hair sitting in a bucket seat in front of an aluminium sim racing rig and big monitor inside a bright home gaming room; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no blurry graphics, no text on screens"
+        },
+        {
+          "t": "Eso pasa cuando la fuerza del volante llega a su tope y satura.",
+          "img": "close-up of the driver's hands on a sim racing steering wheel with buttons, mounted on an aluminium rig, gripping too tightly with tension in the knuckles. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry graphics, no text on screens"
+        },
+        {
+          "t": "Baja la ganancia del force feedback hasta que el motor no sature.",
+          "img": "over-the-shoulder view towards the large monitor showing the racing game menu, with the man's hand adjusting a settings slider on a side panel; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no blurry graphics, no text on screens"
+        },
+        {
+          "t": "Así mantendrás los detalles clave justo cuando más falta te hacen.",
+          "img": "close-up of the driver's hands smoothly and loosely holding the sim racing steering wheel, showing relaxed fingers and precise control. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry graphics, no text on screens"
+        },
+        {
+          "t": "Percibirás a tiempo cuándo el neumático pierde agarre en plena curva.",
+          "img": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no blurry graphics, no text on screens"
+        },
+        {
+          "t": "Sentirás el límite del coche en tus manos, síguenos para más.",
+          "img": "medium shot of the man in his late 20s sitting in the sim racing rig, smiling and pointing forward at the camera while resting his hands on the wheel; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no blurry graphics, no text on screens"
+        }
+      ],
+      "estilo_visual": "bright and sharp photography, vivid colors, crisp lighting, highly detailed",
+      "visual_cierre": "hands driving smoothly on racing simulator steering wheel",
+      "cierre_bio": "Visita el enlace en mi perfil para descubrir más trucos de simracing.",
+      "foto": "",
+      "anim": "pop",
+      "serie": "Tip rápido del día",
+      "episodio": 10,
+      "look": 138,
+      "plantilla": 124,
+      "layout": "faceless",
+      "stickers": [
+        "🏎️",
+        "🛞",
+        "⚡"
+      ],
+      "nota": 8.0,
+      "persona": "a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt"
+    },
+    {
+      "id": "pmxmmgwbh_1",
+      "dia": 2,
+      "hora": "14:00",
+      "tipo": "reel",
+      "objetivo": "confianza",
+      "razon": "Mini tutorial práctico sobre la postura y el volante para pilotos principiantes e intermedios.",
+      "tema": "Caída de las ruedas",
+      "formato": "tutorial paso a paso",
+      "gancho": "Si abusas de la caída negativa en tu simulador, pierdes agarre en curva.",
+      "visual": "driver sitting upright in professional racing simulator cockpit illuminated",
+      "escenas": [
+        {
+          "titulo": "Distancia correcta",
+          "texto": "Tus muñecas deben descansar sobre la parte superior del aro con los hombros pegados.",
+          "emoji": "",
+          "visual": "driver measuring arm distance to steering wheel in simulator cockpit",
+          "visuales": [
+            "driver measuring arm distance to steering wheel in simulator cockpit"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "checklist",
+            "items": [
+              "Brazos flexionados",
+              "Hombros atrás",
+              "Pies firmes"
+            ]
+          }
+        },
+        {
+          "titulo": "La app te ayuda",
+          "texto": "En la app organizamos retos semanales para corregir tu técnica paso a paso.",
+          "emoji": "",
+          "visual": "smartphone displaying sim racing telemetry app next to steering wheel",
+          "visuales": [
+            "smartphone displaying sim racing telemetry app next to steering wheel"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "objetivo",
+            "etiqueta": "Postura pro"
+          }
+        }
+      ],
+      "cta": "Prueba los retos en el link de la bio",
+      "sticker": null,
+      "fondo": "animado",
+      "estilo": "neon",
+      "caption": "Demasiada caída negativa te quita agarre en curva y frena tu ritmo 🏎️\n\n→ Reduce la inclinación de la parte superior de la rueda para ganar tracción en curva.\n→ No sobre‑inclines, pues pierdes agarre en recta y desgastas la goma interior.\n→ Busca el punto justo donde el coche apoya con fuerza sin castigar el neumático.\n\nLAPRIQ lee el setup de tu coche del juego y te propone cambios para equilibrar la caída de las ruedas.\nDescárgala gratis desde el enlace de la bio",
+      "hashtags": "#simracing #simracingsetup #telemetria #racingtips #lapriq",
+      "audio": "voz_y_musica",
+      "voz": "hombre",
+      "ritmo_voz": "normal",
+      "musica": "chill",
+      "guion": [
+        "Si abusas de la caída negativa en tu simulador, pierdes agarre en curva.",
+        "Inclinar la parte superior de la rueda hacia dentro da más tracción al girar.",
+        "Mucha inclinación resta agarre en recta y desgasta el borde interior de la goma.",
+        "Busca el punto justo donde el coche apoya con fuerza sin castigar el neumático.",
+        "Notarás el coche mucho más estable al pisar el vértice de cada giro.",
+        "LAPRIQ lee el setup de tu coche del juego y te propone cambios para cada circuito.",
+        "Descárgala gratis desde el enlace de la bio."
+      ],
+      "beats": [
+        {
+          "t": "Si abusas de la caída negativa en tu simulador, pierdes agarre en curva.",
+          "img": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, driver hands gripping the wheel too tightly with a frustrated expression; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no real road"
+        },
+        {
+          "t": "Inclinar la parte superior de la rueda hacia dentro da más tracción al girar.",
+          "img": "close-up of the driver's hands on a sim racing steering wheel with buttons, mounted on an aluminium rig, smoothly turning the wheel with correct posture. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no real road"
+        },
+        {
+          "t": "Mucha inclinación resta agarre en recta y desgasta el borde interior de la goma.",
+          "img": "side view, over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, showing a graphic overlay of tire wear on the inner edge. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no real road"
+        },
+        {
+          "t": "Busca el punto justo donde el coche apoya con fuerza sin castigar el neumático.",
+          "img": "close-up of the driver's hands adjusting a dial on the sim racing steering wheel to find the optimal grip setting. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no real road"
+        },
+        {
+          "t": "Notarás el coche mucho más estable al pisar el vértice de cada giro.",
+          "img": "side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, pressing the brake pedal steadily at the corner apex. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no real road"
+        },
+        {
+          "t": "LAPRIQ lee el setup de tu coche del juego y te propone cambios para cada circuito.",
+          "img": "close-up of the big monitor showing a sim racing setup menu with color charts and telemetry graphs, no legible text. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no real road"
+        },
+        {
+          "t": "Descárgala gratis desde el enlace de la bio.",
+          "img": "medium shot of the driver in the sim racing rig smiling and nodding at the camera, wearing a black t-shirt; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no real road"
+        }
+      ],
+      "estilo_visual": "bright and sharp photography, vivid colors, clean lighting, no blur, high detail",
+      "visual_cierre": "smartphone displaying sim racing app dashboard clearly",
+      "cierre_bio": "Tienes el enlace en mi perfil para probarlo.",
+      "foto": "",
+      "anim": "fade",
+      "serie": "Detrás de la app",
+      "episodio": 8,
+      "look": 248,
+      "plantilla": 1173,
+      "layout": "faceless",
+      "stickers": [
+        "📱",
+        "🏁",
+        "📈"
+      ],
+      "producto": true,
+      "producto_nombre": "LAPRIQ",
+      "captura_url": "https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/preparacion.jpg",
+      "nota": 8.0,
+      "persona": "a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt"
+    },
+    {
+      "id": "pmxmmgwbh_2",
+      "dia": 3,
+      "hora": "19:30",
+      "tipo": "reel",
+      "objetivo": "alcance",
+      "razon": "Tip rápido sobre suavidad en el volante, un tema verificado que no se ha repetido esta semana.",
+      "tema": "Neumáticos fríos",
+      "formato": "el error que todos cometen",
+      "gancho": "En iRacing, si fuerzas el coche nada más salir, trompeas seguro.",
+      "visual": "driver hands making smooth small adjustments on racing simulator steering wheel",
+      "escenas": [
+        {
+          "titulo": "Giros limpios",
+          "texto": "Acompaña el giro con total suavidad para mantener la adherencia del neumático delantero.",
+          "emoji": "",
+          "visual": "close up of hands turning racing steering wheel smoothly",
+          "visuales": [
+            "close up of hands turning racing steering wheel smoothly"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "velocimetro",
+            "valor": 40,
+            "etiqueta": "Suavidad"
+          }
+        },
+        {
+          "titulo": "Gana décimas",
+          "texto": "Menos movimientos bruscos significan mayor velocidad de paso por curva.",
+          "emoji": "",
+          "visual": "racing simulator cockpit view showing digital dashboard speed",
+          "visuales": [
+            "racing simulator cockpit view showing digital dashboard speed"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "objetivo",
+            "etiqueta": "Fluidez"
+          }
+        }
+      ],
+      "cta": "Guarda este reel si te sirve",
+      "sticker": null,
+      "fondo": "ia",
+      "estilo": "racing",
+      "caption": "Neumáticos fríos: pierde agarre al salir de boxes y te haces un trompo 🚗\n\n→ Frena ligeramente antes de la primera curva, el agarre está al mínimo.\n→ Gira el volante con suavidad, sin sobrecargar los neumáticos.\n→ Espera a que la temperatura suba (2‑3 vueltas) antes de atacar al límite.\n\n¿Cuántas vueltas esperas antes de ir a fondo?",
+      "hashtags": "#iracing #simracing #simracinglife #racingtips #lapriq",
+      "audio": "voz_y_musica",
+      "voz": "hombre",
+      "ritmo_voz": "energico",
+      "musica": "rock",
+      "guion": [
+        "En iRacing, salir de boxes con neumáticos fríos reduce el agarre.",
+        "El agarre es mínimo al salir y el coche patina muy fácil.",
+        "Deja un margen amplio de seguridad en las dos primeras vueltas.",
+        "Frena antes de lo habitual y gira el volante con total suavidad.",
+        "Espera a que la temperatura suba para empezar a atacar al límite.",
+        "Así evitas trompos tontos y mantienes el coche entero.",
+        "Controla el frío inicial y síguenos para más consejos de pilotaje."
+      ],
+      "beats": [
+        {
+          "t": "En iRacing, salir de boxes con neumáticos fríos reduce el agarre.",
+          "img": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. real car interior, outdoor roads, text on screen, crashes"
+        },
+        {
+          "t": "El agarre es mínimo al salir y el coche patina muy fácil.",
+          "img": "side view, over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. real car interior, outdoor roads, text on screen, crashes"
+        },
+        {
+          "t": "Deja un margen amplio de seguridad en las dos primeras vueltas.",
+          "img": "over-the-shoulder view of the big curved monitor, the driver cautiously navigating an empty race track apex with generous safety runoff room visible ahead; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. real car interior, outdoor roads, text on screen, crashes"
+        },
+        {
+          "t": "Frena antes de lo habitual y gira el volante con total suavidad.",
+          "img": "side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers pressing the brake gently. Tight framing: only that detail fills the image, no face, no monitor, no room. real car interior, outdoor roads, text on screen, crashes"
+        },
+        {
+          "t": "Espera a que la temperatura suba para empezar a atacar al límite.",
+          "img": "close-up of the driver's hands in racing gloves firmly holding the steering wheel, ready to aggressively turn into a fast upcoming bend. Tight framing: only that detail fills the image, no face, no monitor, no room. real car interior, outdoor roads, text on screen, crashes"
+        },
+        {
+          "t": "Así evitas trompos tontos y mantienes el coche entero.",
+          "img": "low angle, over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. real car interior, outdoor roads, text on screen, crashes"
+        },
+        {
+          "t": "Controla el frío inicial y síguenos para más consejos de pilotaje.",
+          "img": "extreme close-up of the driver's gloved hand giving a confident thumbs up right in front of the rig's formula style steering wheel. Tight framing: only that detail fills the image, no face, no monitor, no room. real car interior, outdoor roads, text on screen, crashes"
+        }
+      ],
+      "estilo_visual": "bright crisp lighting, vibrant colors, sharp focus, clean modern gaming aesthetic",
+      "visual_cierre": "driver hands resting calmly on racing steering wheel",
+      "cierre_bio": "Controla el frío inicial y descubre la app en el enlace de la bio para mejorar tu pilotaje.",
+      "foto": "",
+      "anim": "pop",
+      "serie": "Tip rápido del día",
+      "episodio": 11,
+      "look": 102,
+      "plantilla": 2222,
+      "layout": "faceless",
+      "stickers": [
+        "🏎️",
+        "🎯",
+        "💪"
+      ],
+      "nota": 8.0,
+      "persona": "a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt"
+    }
+  ]
+}
