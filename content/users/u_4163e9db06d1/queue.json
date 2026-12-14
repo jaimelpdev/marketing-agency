@@ -938,12 +938,42 @@
     "date": "2026-12-14",
     "source": "auto",
     "tipo": "reel",
-    "tema": "",
+    "tema": "Evita la saturación del force feedback",
     "publishAt": "2026-12-14T14:00:00+01:00",
-    "caption": "",
-    "media": [],
-    "status": "hueco",
-    "attempts": 0
+    "caption": "Force feedback saturado: pierdes la pista del asfalto 🏎️\n\n→ Reduce la ganancia del force feedback hasta que el motor no sature.\n→ Así percibirás el deslizamiento del neumático en curvas.\n\n¿Ya ajustaste la fuerza del volante hoy?\n\n#simracing #ffb #simracingsetup #simracingcommunity #lapriq",
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-14-01-reel/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "Si subes la fuerza al máximo, pierdes toda la información del asfalto.",
+    "bolsa": "b-2026-12-14-01-reel",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-14-01-reel/cover.jpg",
+    "zernioPostId": "6b1f733702d20a84200e2dce",
+    "veo": {
+      "clips": [
+        {
+          "t": "Si subes la fuerza al máximo, pierdes toda la información del asfalto. Eso pasa cuando la fuerza del volante llega a su tope y satura.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): wide shot of a man in his late 20s with short dark hair sitting in a bucket seat in front of an aluminium sim racing rig and big monitor inside a bright home gaming room. Shot 2 (4-8 s): close-up of the driver's hands on a sim racing steering wheel with buttons, mounted on an aluminium rig, gripping too tightly with tension in the knuckles. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry graphics, no text on screens. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no blurry graphics, no text on screens. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        },
+        {
+          "t": "Baja la ganancia del force feedback hasta que el motor no sature. Así mantendrás los detalles clave justo cuando más falta te hacen.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): over-the-shoulder view towards the large monitor showing the racing game menu, with the man's hand adjusting a settings slider on a side panel. Shot 2 (4-8 s): close-up of the driver's hands smoothly and loosely holding the sim racing steering wheel, showing relaxed fingers and precise control. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry graphics, no text on screens. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no blurry graphics, no text on screens. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        },
+        {
+          "t": "Percibirás a tiempo cuándo el neumático pierde agarre en plena curva. Sentirás el límite del coche en tus manos, síguenos para más.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible. Shot 2 (4-8 s): medium shot of the man in his late 20s sitting in the sim racing rig, smiling and pointing forward at the camera while resting his hands on the wheel. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no blurry graphics, no text on screens. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        }
+      ],
+      "voz": "es-ES-AlvaroNeural",
+      "ritmo": "+16%",
+      "musica": "energetica",
+      "hashtags": "#simracing #ffb #simracingsetup #simracingcommunity #lapriq"
+    },
+    "revisada": true
   },
   {
     "id": "2026-12-14-02-reel",
@@ -990,5 +1020,24 @@
     "attempts": 0,
     "gancho": "Coloca bien tu pantalla para calcular el FOV real",
     "zernioPostId": "6b1f5eec1e1c2f5c29e25285"
+  },
+  {
+    "id": "2026-12-15-auto-reel",
+    "date": "2026-12-14",
+    "source": "bolsa",
+    "tipo": "reel",
+    "tema": "Caída de las ruedas",
+    "publishAt": "2026-12-15T14:00:00+01:00",
+    "caption": "Demasiada caída negativa te quita agarre en curva y frena tu ritmo 🏎️\n\n→ Reduce la inclinación de la parte superior de la rueda para ganar tracción en curva.\n→ No sobre‑inclines, pues pierdes agarre en recta y desgastas la goma interior.\n→ Busca el punto justo donde el coche apoya con fuerza sin castigar el neumático.\n\nLAPRIQ lee el setup de tu coche del juego y te propone cambios para equilibrar la caída de las ruedas.\nDescárgala gratis desde el enlace de la bio\n\n#simracing #simracingsetup #telemetria #racingtips #lapriq",
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-14-02-reel/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "Si abusas de la caída negativa en tu simulador, pierdes agarre en curva.",
+    "producto": true,
+    "bolsa": "b-2026-12-14-02-reel",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-14-02-reel/cover.jpg",
+    "zernioPostId": "6b1f7829985221960b388a16"
   }
 ]

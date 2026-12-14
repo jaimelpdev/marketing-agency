@@ -877,8 +877,18 @@
     "media/u_4163e9db06d1/2026-12-13/2026-12-13-01-carrusel/01.jpg"
    ],
    "formula": "directo"
+  },
+  "6b1f5eec1e1c2f5c29e25285": {
+   "fecha": "2026-12-19T13:30:00+01:00",
+   "tipo": "carrusel",
+   "tema": "Distancia de la pantalla y FOV",
+   "gancho": "Coloca bien tu pantalla para calcular el FOV real",
+   "media": [
+    "media/u_4163e9db06d1/2026-12-14/2026-12-14-01-carrusel/01.jpg"
+   ],
+   "formula": "directo"
   }
  },
- "actualizado": "2026-12-14T01:56:35.783805+00:00",
+ "actualizado": "2026-12-14T04:24:33.099992+00:00",
  "ultimo_reciclado": "2026-12-12T05:24:54.328378+01:00"
 }

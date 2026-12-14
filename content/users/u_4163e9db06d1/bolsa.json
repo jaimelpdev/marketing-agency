@@ -2052,7 +2052,7 @@
     "caption": "Force feedback saturado: pierdes la pista del asfalto 🏎️\n\n→ Reduce la ganancia del force feedback hasta que el motor no sature.\n→ Así percibirás el deslizamiento del neumático en curvas.\n\n¿Ya ajustaste la fuerza del volante hoy?\n\n#simracing #ffb #simracingsetup #simracingcommunity #lapriq",
     "nota": 8.0,
     "created": "2026-12-14",
-    "status": "pendiente",
+    "status": "usada",
     "dir": 2,
     "veo": {
       "clips": [
@@ -2076,7 +2076,14 @@
       "ritmo": "+16%",
       "musica": "energetica",
       "hashtags": "#simracing #ffb #simracingsetup #simracingcommunity #lapriq"
-    }
+    },
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-14-01-reel/video.mp4"
+    ],
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-14-01-reel/cover.jpg",
+    "fuente": "ia-hf+galeria+pexels",
+    "listo": "2026-12-14T04:40",
+    "usada": "2026-12-14-01-reel"
   },
   {
     "id": "b-2026-12-14-02-reel",
@@ -2086,7 +2093,7 @@
     "caption": "Demasiada caída negativa te quita agarre en curva y frena tu ritmo 🏎️\n\n→ Reduce la inclinación de la parte superior de la rueda para ganar tracción en curva.\n→ No sobre‑inclines, pues pierdes agarre en recta y desgastas la goma interior.\n→ Busca el punto justo donde el coche apoya con fuerza sin castigar el neumático.\n\nLAPRIQ lee el setup de tu coche del juego y te propone cambios para equilibrar la caída de las ruedas.\nDescárgala gratis desde el enlace de la bio\n\n#simracing #simracingsetup #telemetria #racingtips #lapriq",
     "nota": 8.0,
     "created": "2026-12-14",
-    "status": "pendiente",
+    "status": "usada",
     "dir": 2,
     "veo": {
       "clips": [
@@ -2114,7 +2121,14 @@
         "t": "LAPRIQ lee el setup de tu coche del juego y te propone cambios para cada circuito. Descárgala gratis desde el enlace de la bio.",
         "url": "https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/preparacion.jpg"
       }
-    }
+    },
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-14-02-reel/video.mp4"
+    ],
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-14-02-reel/cover.jpg",
+    "fuente": "ia-hf+galeria+pexels",
+    "listo": "2026-12-14T05:01",
+    "usada": "2026-12-15-auto-reel"
   },
   {
     "id": "b-2026-12-14-03-reel",
