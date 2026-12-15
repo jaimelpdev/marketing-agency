@@ -2,39 +2,6 @@
   "items": [
     {
       "date": "2026-11-23",
-      "tema": "Transferencia de peso al cambiar de marcha",
-      "formato": "Tip rápido del día",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 532,
-      "look": 207,
-      "serie": "Tip rápido del día",
-      "objetivo": "alcance"
-    },
-    {
-      "date": "2026-11-23",
-      "tema": "Dato curioso sobre la última vuelta",
-      "formato": "dato curioso o sorprendente",
-      "tipo": "post",
-      "layout": "cine",
-      "plantilla": 1594,
-      "look": 207,
-      "serie": "",
-      "objetivo": "confianza"
-    },
-    {
-      "date": "2026-11-23",
-      "tema": "Uso del pedal de freno en curvas rápidas",
-      "formato": "reel",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 1032,
-      "look": 238,
-      "serie": "Tip rápido del día",
-      "objetivo": "alcance"
-    },
-    {
-      "date": "2026-11-23",
       "tema": "Vértice tardío para ganar tiempo",
       "formato": "reel",
       "tipo": "reel",
@@ -246,7 +213,7 @@
       "date": "2026-11-24",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️53] En iRacing, una salida lanzada limpia empieza antes de acelerar: conserva tu posición y una separación constante durante la formación."
+      "tema": "[IG · ❤️52] En iRacing, una salida lanzada limpia empieza antes de acelerar: conserva tu posición y una separación constante durante la formación."
     },
     {
       "date": "2026-11-25",
@@ -836,12 +803,6 @@
       "objetivo": ""
     },
     {
-      "date": "2026-12-05",
-      "tipo": "carrusel",
-      "src": "red",
-      "tema": "[IG · ❤️14 💬1] Configura bien tu force feedback y siente el agarre real 🏎️ → El force feedback sirve para notar el agarre, el peso y los baches del coche. "
-    },
-    {
       "date": "2026-12-06",
       "tema": "Checklist para la primera curva bajo lluvia",
       "formato": "checklist visual",
@@ -1136,6 +1097,17 @@
       "objetivo": "confianza"
     },
     {
+      "date": "2026-12-14",
+      "tema": "Force feedback",
+      "formato": "el error que todos cometen",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 124,
+      "look": 138,
+      "serie": "Tip rápido del día",
+      "objetivo": "alcance"
+    },
+    {
       "date": "2026-12-15",
       "tema": "Pedal de freno",
       "formato": "tutorial paso a paso",
@@ -1191,6 +1163,17 @@
       "objetivo": "comunidad"
     },
     {
+      "date": "2026-12-16",
+      "tema": "Postura",
+      "formato": "tutorial paso a paso",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1173,
+      "look": 248,
+      "serie": "Detrás de la app",
+      "objetivo": "confianza"
+    },
+    {
       "date": "2026-12-17",
       "tema": "Postura",
       "formato": "guía paso a paso",
@@ -1224,6 +1207,17 @@
       "objetivo": "comunidad"
     },
     {
+      "date": "2026-12-17",
+      "tema": "Suavidad",
+      "formato": "el error que todos cometen",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 2222,
+      "look": 102,
+      "serie": "Tip rápido del día",
+      "objetivo": "alcance"
+    },
+    {
       "date": "2026-12-18",
       "tema": "Constancia antes que vuelta rápida",
       "formato": "opinión polémica",
@@ -1246,39 +1240,6 @@
       "objetivo": "comunidad"
     },
     {
-      "date": "2026-12-14",
-      "tema": "Force feedback",
-      "formato": "el error que todos cometen",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 124,
-      "look": 138,
-      "serie": "Tip rápido del día",
-      "objetivo": "alcance"
-    },
-    {
-      "date": "2026-12-16",
-      "tema": "Postura",
-      "formato": "tutorial paso a paso",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 1173,
-      "look": 248,
-      "serie": "Detrás de la app",
-      "objetivo": "confianza"
-    },
-    {
-      "date": "2026-12-17",
-      "tema": "Suavidad",
-      "formato": "el error que todos cometen",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 2222,
-      "look": 102,
-      "serie": "Tip rápido del día",
-      "objetivo": "alcance"
-    },
-    {
       "date": "2026-12-19",
       "tema": "Campo de visión (fov)",
       "formato": "Desafío comunitario",
@@ -1288,6 +1249,61 @@
       "look": 212,
       "serie": "Desafío de la semana",
       "objetivo": "comunidad"
+    },
+    {
+      "date": "2026-12-15",
+      "tema": "Subviraje (el morro no gira)",
+      "formato": "el error que todos cometen",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1131,
+      "look": 169,
+      "serie": "",
+      "objetivo": "alcance"
+    },
+    {
+      "date": "2026-12-17",
+      "tema": "Vértice tardío",
+      "formato": "tutorial paso a paso",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 2180,
+      "look": 23,
+      "serie": "Tip rápido del día",
+      "objetivo": "confianza"
+    },
+    {
+      "date": "2026-12-18",
+      "tema": "Delta en directo",
+      "formato": "mito vs realidad",
+      "tipo": "historia",
+      "layout": "faceless",
+      "plantilla": 925,
+      "look": 133,
+      "serie": "Mito o realidad",
+      "objetivo": "comunidad"
+    },
+    {
+      "date": "2026-12-19",
+      "tema": "Sobreviraje (la trasera se va)",
+      "formato": "comparativa",
+      "tipo": "carrusel",
+      "layout": "cine",
+      "plantilla": 1974,
+      "look": 243,
+      "serie": "Desafío de la semana",
+      "objetivo": "comunidad"
+    },
+    {
+      "date": "2026-12-20",
+      "tema": "Tiempos por sectores",
+      "formato": "detrás de las cámaras",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 218,
+      "look": 97,
+      "serie": "Detrás de la app",
+      "objetivo": "conversion"
     }
   ]
 }

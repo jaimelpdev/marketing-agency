@@ -94,5 +94,25 @@
  {
   "d": "2026-12-14",
   "e": "PANTALLA CERCA"
+ },
+ {
+  "d": "2026-12-15",
+  "e": "Motor delantero, central o trasero"
+ },
+ {
+  "d": "2026-12-15",
+  "e": "LEER LAS TEMPERATURAS DEL NEUMÁTICO"
+ },
+ {
+  "d": "2026-12-15",
+  "e": "DELTA EN DIRECTO"
+ },
+ {
+  "d": "2026-12-15",
+  "e": "SOBREVIRAJE (la trasera se va)"
+ },
+ {
+  "d": "2026-12-15",
+  "e": "TIEMPOS POR SECTORES"
  }
 ]
