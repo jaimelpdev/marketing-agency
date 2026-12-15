@@ -976,6 +976,49 @@
     "revisada": true
   },
   {
+    "id": "2026-12-15-auto-reel",
+    "date": "2026-12-14",
+    "source": "bolsa",
+    "tipo": "reel",
+    "tema": "Caída de las ruedas",
+    "publishAt": "2026-12-15T14:00:00+01:00",
+    "caption": "Demasiada caída negativa te quita agarre en curva y frena tu ritmo 🏎️\n\n→ Reduce la inclinación de la parte superior de la rueda para ganar tracción en curva.\n→ No sobre‑inclines, pues pierdes agarre en recta y desgastas la goma interior.\n→ Busca el punto justo donde el coche apoya con fuerza sin castigar el neumático.\n\nLAPRIQ lee el setup de tu coche del juego y te propone cambios para equilibrar la caída de las ruedas.\nDescárgala gratis desde el enlace de la bio\n\n#simracing #simracingsetup #telemetria #racingtips #lapriq",
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-14-02-reel/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "Si abusas de la caída negativa en tu simulador, pierdes agarre en curva.",
+    "producto": true,
+    "bolsa": "b-2026-12-14-02-reel",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-14-02-reel/cover.jpg",
+    "zernioPostId": "6b1f7829985221960b388a16",
+    "veo": {
+      "clips": [
+        {
+          "t": "Si abusas de la caída negativa en tu simulador, pierdes agarre en curva. Inclinar la parte superior de la rueda hacia dentro da más tracción al girar.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, driver hands gripping the wheel too tightly with a frustrated expression. Shot 2 (4-8 s): close-up of the driver's hands on a sim racing steering wheel with buttons, mounted on an aluminium rig, smoothly turning the wheel with correct posture. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no real road. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no dashboard, no real road. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing",
+          "dur": 8
+        },
+        {
+          "t": "Mucha inclinación resta agarre en recta y desgasta el borde interior de la goma.",
+          "prompt": "side view, over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, showing a graphic overlay of tire wear on the inner edge. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no dashboard, no real road. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 6
+        },
+        {
+          "t": "Busca el punto justo donde el coche apoya con fuerza sin castigar el neumático. Notarás el coche mucho más estable al pisar el vértice de cada giro.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): close-up of the driver's hands adjusting a dial on the sim racing steering wheel to find the optimal grip setting. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no real road. Shot 2 (4-8 s): side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, pressing the brake pedal steadily at the corner apex. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no real road. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no dashboard, no real road. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, tu",
+          "dur": 8
+        }
+      ],
+      "voz": "es-ES-AlvaroNeural",
+      "ritmo": "+8%",
+      "musica": "chill",
+      "hashtags": "#simracing #simracingsetup #telemetria #racingtips #lapriq"
+    },
+    "revisada": true
+  },
+  {
     "id": "2026-12-14-02-reel",
     "date": "2026-12-14",
     "source": "auto",
@@ -1027,8 +1070,38 @@
     "date": "2026-12-14",
     "source": "auto",
     "tipo": "reel",
+    "tema": "Motor trasero y levantadas en curva",
+    "publishAt": "2026-12-17T14:00:00+01:00",
+    "caption": "Trompos con motor trasero: por qué pasa al soltar el gas\n\n→ Mantén una presión muy suave en el acelerador al girar para repartir el peso.\n→ Ese pequeño gas constante evita que las ruedas traseras pierdan apoyo.\n→ Así mantendrás el coche estable para salir de la curva con confianza.\n\n¿Sueles sufrir este problema con los coches de motor trasero?\n\n#simracing #simracer #simracingespana #pilotajevirtual #lapriq",
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-15-01-reel/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "Si levantas gas en un motor trasero, la trasera te adelanta siempre.",
+    "bolsa": "b-2026-12-15-01-reel",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-15-01-reel/cover.jpg",
+    "zernioPostId": "6b20d1e161426e74ec97f70d"
+  },
+  {
+    "id": "2026-12-15-02-reel",
+    "date": "2026-12-15",
+    "source": "auto",
+    "tipo": "reel",
     "tema": "",
     "publishAt": "2026-12-17T14:00:00+01:00",
+    "caption": "",
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
+  },
+  {
+    "id": "2026-12-15-03-historia",
+    "date": "2026-12-15",
+    "source": "auto",
+    "tipo": "historia",
+    "tema": "",
+    "publishAt": "2026-12-18T09:30:00+01:00",
     "caption": "",
     "media": [],
     "status": "hueco",
@@ -1057,46 +1130,66 @@
     "zernioPostId": "6b1f5eec1e1c2f5c29e25285"
   },
   {
-    "id": "2026-12-15-auto-reel",
-    "date": "2026-12-14",
-    "source": "bolsa",
-    "tipo": "reel",
-    "tema": "Caída de las ruedas",
-    "publishAt": "2026-12-15T14:00:00+01:00",
-    "caption": "Demasiada caída negativa te quita agarre en curva y frena tu ritmo 🏎️\n\n→ Reduce la inclinación de la parte superior de la rueda para ganar tracción en curva.\n→ No sobre‑inclines, pues pierdes agarre en recta y desgastas la goma interior.\n→ Busca el punto justo donde el coche apoya con fuerza sin castigar el neumático.\n\nLAPRIQ lee el setup de tu coche del juego y te propone cambios para equilibrar la caída de las ruedas.\nDescárgala gratis desde el enlace de la bio\n\n#simracing #simracingsetup #telemetria #racingtips #lapriq",
+    "id": "2026-12-15-01-carrusel",
+    "date": "2026-12-15",
+    "source": "auto",
+    "tipo": "carrusel",
+    "tema": "Sobreviraje (la trasera se va)",
+    "publishAt": "2026-12-19T13:30:00+01:00",
+    "caption": "La trasera se va en plena curva y pierdes décimas valiosas.\n\n→ Causa en la entrada: levantar el pie de golpe descarga el eje trasero.\n→ Causa en la salida: acelerar muy pronto rompe la tracción de las ruedas.\n→ La corrección: contravolantea con suavidad y dosifica el gas.\n\n¿En qué fase de la curva te cuesta más controlar el coche?\n\n#simracing #simracingespana #pilotajevirtual #consejossimracing #lapriq",
     "media": [
-      "media/u_4163e9db06d1/bolsa/b-2026-12-14-02-reel/video.mp4"
+      "media/u_4163e9db06d1/2026-12-15/2026-12-15-01-carrusel/01.jpg",
+      "media/u_4163e9db06d1/2026-12-15/2026-12-15-01-carrusel/02.jpg",
+      "media/u_4163e9db06d1/2026-12-15/2026-12-15-01-carrusel/03.jpg",
+      "media/u_4163e9db06d1/2026-12-15/2026-12-15-01-carrusel/04.jpg",
+      "media/u_4163e9db06d1/2026-12-15/2026-12-15-01-carrusel/05.jpg",
+      "media/u_4163e9db06d1/2026-12-15/2026-12-15-01-carrusel/06.jpg"
     ],
     "status": "scheduled",
     "attempts": 0,
-    "gancho": "Si abusas de la caída negativa en tu simulador, pierdes agarre en curva.",
-    "producto": true,
-    "bolsa": "b-2026-12-14-02-reel",
-    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-14-02-reel/cover.jpg",
-    "zernioPostId": "6b1f7829985221960b388a16",
-    "veo": {
-      "clips": [
-        {
-          "t": "Si abusas de la caída negativa en tu simulador, pierdes agarre en curva. Inclinar la parte superior de la rueda hacia dentro da más tracción al girar.",
-          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, driver hands gripping the wheel too tightly with a frustrated expression. Shot 2 (4-8 s): close-up of the driver's hands on a sim racing steering wheel with buttons, mounted on an aluminium rig, smoothly turning the wheel with correct posture. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no real road. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no dashboard, no real road. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing",
-          "dur": 8
-        },
-        {
-          "t": "Mucha inclinación resta agarre en recta y desgasta el borde interior de la goma.",
-          "prompt": "side view, over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, showing a graphic overlay of tire wear on the inner edge. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no dashboard, no real road. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
-          "dur": 6
-        },
-        {
-          "t": "Busca el punto justo donde el coche apoya con fuerza sin castigar el neumático. Notarás el coche mucho más estable al pisar el vértice de cada giro.",
-          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): close-up of the driver's hands adjusting a dial on the sim racing steering wheel to find the optimal grip setting. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no real road. Shot 2 (4-8 s): side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, pressing the brake pedal steadily at the corner apex. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no real road. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no dashboard, no real road. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, tu",
-          "dur": 8
-        }
-      ],
-      "voz": "es-ES-AlvaroNeural",
-      "ritmo": "+8%",
-      "musica": "chill",
-      "hashtags": "#simracing #simracingsetup #telemetria #racingtips #lapriq"
-    },
-    "revisada": true
+    "gancho": "¿Sobreviraje al entrar o al salir?",
+    "zernioPostId": "6b20ceeb1fe032a2a241efea"
+  },
+  {
+    "id": "2026-12-15-05-reel",
+    "date": "2026-12-15",
+    "source": "auto",
+    "tipo": "reel",
+    "tema": "",
+    "publishAt": "2026-12-20T20:30:00+01:00",
+    "caption": "",
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
+  },
+  {
+    "id": "2026-12-18-auto-reel",
+    "date": "2026-12-15",
+    "source": "bolsa",
+    "tipo": "reel",
+    "tema": "",
+    "publishAt": "2026-12-18T20:30:00+01:00",
+    "caption": "",
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
+  },
+  {
+    "id": "2026-12-16-auto-historia",
+    "date": "2026-12-15",
+    "source": "bolsa",
+    "tipo": "historia",
+    "tema": "Delta en directo",
+    "publishAt": "2026-12-16T09:00:00+01:00",
+    "caption": "",
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-15-03-historia/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "Si miras el delta en cada curva, estás arruinando tu salida.",
+    "bolsa": "b-2026-12-15-03-historia",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-15-03-historia/cover.jpg",
+    "zernioPostId": "6b20d1dd2af09f31dea302e2"
   }
 ]

@@ -937,8 +937,19 @@
    ],
    "bolsa": "b-2026-12-14-02-reel",
    "formula": "error común"
+  },
+  "6b20718d76f4068536079596": {
+   "fecha": "2026-12-16T20:30:00+01:00",
+   "tipo": "reel",
+   "tema": "Neumáticos fríos",
+   "gancho": "En iRacing, si fuerzas el coche nada más salir, trompeas seguro.",
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-14-03-reel/video.mp4"
+   ],
+   "bolsa": "b-2026-12-14-03-reel",
+   "formula": "nombra el simulador"
   }
  },
- "actualizado": "2026-12-14T22:37:48.865810+00:00",
+ "actualizado": "2026-12-15T04:25:13.376290+00:00",
  "ultimo_reciclado": "2026-12-12T05:24:54.328378+01:00"
 }

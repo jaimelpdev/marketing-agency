@@ -1,0 +1,469 @@
+{
+  "date": "2026-12-15",
+  "estrategia": "Planificamos 5 piezas estratégicas concentradas en martes, jueves, viernes, sábado y domingo, descansando miércoles y lunes para no saturar tras semanas intensas. El hilo conductor aborda el subviraje y trazada con telemetría práctica, respetando las familias permitidas y priorizando la interacción comunitaria.",
+  "piezas": [
+    {
+      "id": "pmxo7aitv_3",
+      "dia": 4,
+      "hora": "13:30",
+      "tipo": "carrusel",
+      "objetivo": "comunidad",
+      "razon": "Sábado educativo con Desafío de la semana para generar guardados y debate.",
+      "tema": "Sobreviraje (la trasera se va)",
+      "formato": "comparativa",
+      "gancho": "¿Sobreviraje al entrar o al salir?",
+      "visual": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, inside a bright home gaming room. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no text, no blurry background",
+      "escenas": [
+        {
+          "titulo": "Causa en la entrada",
+          "texto": "Levantar el pie de golpe en plena curva descarga la trasera y hace que se vaya.",
+          "emoji": "",
+          "visual": "side close-up of the driver's feet on a sim racing pedal set, black trainers abruptly lifting off the accelerator pedal, inside a bright home gaming room. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no text, no blurry background",
+          "visuales": [
+            "telemetry trace showing abrupt brake release spike",
+            "weight transfer graphic shifting aggressively to the front"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "progreso",
+            "valor": 30,
+            "etiqueta": "estabilidad trasera"
+          }
+        },
+        {
+          "titulo": "Causa en la salida",
+          "texto": "Acelerar demasiado pronto o de forma muy brusca rompe la tracción de las ruedas.",
+          "emoji": "",
+          "visual": "side close-up of the driver's feet on a sim racing pedal set, black trainers slamming too fast onto the brake pedal, inside a bright home gaming room. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no text, no blurry background",
+          "visuales": [
+            "pedal telemetry indicating instant 100 percent throttle application",
+            "steering wheel struggling with quick countersteer"
+          ],
+          "foto": "",
+          "grafico": null
+        },
+        {
+          "titulo": "La corrección exacta",
+          "texto": "Contravolantea con suavidad y dosifica el acelerador para recuperar el control sin perder más tiempo.",
+          "emoji": "",
+          "visual": "low angle, side close-up of the driver's feet on a sim racing pedal set, black trainers smoothly modulating the throttle, inside a bright home gaming room. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no text, no blurry background",
+          "visuales": [
+            "smooth throttle progression bar filling steadily",
+            "car accelerating clean and planted on the racing line"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "checklist",
+            "items": [
+              "suelta suave",
+              "espera vértice",
+              "gas progresivo"
+            ]
+          }
+        },
+        {
+          "titulo": "Guarda este consejo",
+          "texto": "Guarda este post y coméntalo con la comunidad para mejorar tus tiempos en pista.",
+          "emoji": "",
+          "visual": "medium shot of the 30-year-old man smiling and pointing forward towards the camera, inside a bright home gaming room; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no text, no blurry background",
+          "visuales": [
+            "close up of mechanical differential settings in simulation menu",
+            "group of sim racers sharing setups online"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "objetivo",
+            "etiqueta": "tu turno"
+          }
+        }
+      ],
+      "cta": "Guarda este post y comenta tu setup",
+      "sticker": null,
+      "fondo": "ia",
+      "estilo": "pop",
+      "caption": "La trasera se va en plena curva y pierdes décimas valiosas.\n\n→ Causa en la entrada: levantar el pie de golpe descarga el eje trasero.\n→ Causa en la salida: acelerar muy pronto rompe la tracción de las ruedas.\n→ La corrección: contravolantea con suavidad y dosifica el gas.\n\n¿En qué fase de la curva te cuesta más controlar el coche?",
+      "hashtags": "#simracing #simracingespana #pilotajevirtual #consejossimracing #lapriq",
+      "audio": "solo_musica",
+      "voz": "hombre",
+      "ritmo_voz": "normal",
+      "musica": "rock",
+      "guion": [],
+      "beats": [],
+      "estilo_visual": "cinematic 35mm photo, detailed garage trackside atmosphere, sharp technical lighting",
+      "visual_cierre": "tablet screen displaying telemetry comparison graphs",
+      "cierre_bio": "si quieres aprender más, tienes el enlace en mi perfil",
+      "foto": "",
+      "anim": "slide",
+      "serie": "Desafío de la semana",
+      "episodio": 3,
+      "look": 243,
+      "plantilla": 1974,
+      "layout": "cine",
+      "stickers": [
+        "🛞",
+        "⚡",
+        "🔧",
+        "💬"
+      ]
+    },
+    {
+      "id": "pmxo7aitv_1",
+      "dia": 2,
+      "hora": "14:00",
+      "tipo": "reel",
+      "objetivo": "confianza",
+      "razon": "Episodio de serie recurrente Tip rápido del día para consolidar autoridad técnica.",
+      "tema": "Temperaturas de neumáticos",
+      "formato": "tutorial paso a paso",
+      "gancho": "Si destruyes los neumáticos en dos vueltas, estás cometiendo este fallo básico.",
+      "visual": "overhead view of racing circuit hairpin corner with two colored lines",
+      "escenas": [
+        {
+          "titulo": "Retrasa entrada",
+          "texto": "Aguanta por el exterior y no busques el interior hasta tener el *coche colocado*.",
+          "emoji": "",
+          "visual": "race car braking deep and wide before initiating turn in",
+          "visuales": [
+            "driver looking ahead towards exit rather than early apex",
+            "telemetry showing sustained high entry speed"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "ruta",
+            "desde": "exterior amplio",
+            "hasta": "vértice tardío"
+          }
+        },
+        {
+          "titulo": "Coche recto",
+          "texto": "Al tocar el piano interior más tarde, la dirección queda *casi recta* para acelerar.",
+          "emoji": "",
+          "visual": "car clipping the second half of inside kerb pointed straight",
+          "visuales": [
+            "cockpit telemetry showing steering wheel centered early",
+            "rear tires gripping hard on tarmac"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "velocimetro",
+            "valor": 95,
+            "etiqueta": "potencia útil"
+          }
+        },
+        {
+          "titulo": "Velocidad punta",
+          "texto": "Ganarás metros cruciales en toda la *recta siguiente*, bajando varias décimas de golpe.",
+          "emoji": "",
+          "visual": "sports car shooting down long straight away at top speed",
+          "visuales": [
+            "digital lap timer turning purple with fast sector",
+            "driver relaxed holding steering wheel firmly on straight"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "contador",
+            "valor": 3,
+            "unidad": "décimas menos"
+          }
+        }
+      ],
+      "cta": "Comenta CURVA y revisamos tu trazada",
+      "sticker": null,
+      "fondo": "animado",
+      "estilo": "neon",
+      "caption": "Presión de neumáticos alta: el centro se sobrecalienta y pierdes agarre.\n\n→ El centro del neumático se calienta más que los bordes por exceso de presión.\n→ Llevas demasiada presión en el aire interior de la rueda.\n→ Baja unas décimas la presión para recuperar el agarre óptimo en pista.\n\nLAPRIQ lee la telemetría del simulador mientras conduces y te habla por una radio de equipo, como un ingeniero de carreras.\nDescárgala gratis desde el enlace de la bio.",
+      "hashtags": "#simracing #simracingespana #setup #telemetria #lapriq",
+      "audio": "voz_y_musica",
+      "voz": "hombre",
+      "ritmo_voz": "energico",
+      "musica": "hiphop",
+      "guion": [
+        "Si destruyes los neumáticos en dos vueltas, estás cometiendo este fallo básico.",
+        "El centro del neumático se pone mucho más caliente que los bordes.",
+        "Eso indica que llevas demasiada presión en el aire interior.",
+        "Baja unas décimas la presión para recuperar el agarre óptimo en pista.",
+        "LAPRIQ te ayuda a monitorizar estos datos durante tus tandas.",
+        "Descárgala gratis desde el enlace de la bio."
+      ],
+      "beats": [
+        {
+          "t": "Si destruyes los neumáticos en dos vueltas, estás cometiendo este fallo básico.",
+          "img": "wide shot of a 30-year-old male with short dark hair sitting in an aluminium sim racing rig with bucket seat and steering wheel inside a bright home gaming room. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no text on screens"
+        },
+        {
+          "t": "El centro del neumático se pone mucho más caliente que los bordes.",
+          "img": "medium shot of the 30-year-old male driver of front looking frustrated at a monitor showing glowing red tire temperature data; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no text on screens"
+        },
+        {
+          "t": "Eso indica que llevas demasiada presión en el aire interior.",
+          "img": "over-the-shoulder view of the big monitor showing tire pressure data graphs in bright red colors. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no text on screens"
+        },
+        {
+          "t": "Baja unas décimas la presión para recuperar el agarre óptimo en pista.",
+          "img": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no text on screens"
+        },
+        {
+          "t": "LAPRIQ te ayuda a monitorizar estos datos durante tus tandas.",
+          "img": "close-up of hands adjusting dials on the steering wheel to change tire pressure settings. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no text on screens"
+        },
+        {
+          "t": "Descárgala gratis desde el enlace de la bio.",
+          "img": "medium shot of the driver in the sim racing rig smiling and nodding at the camera in the bright gaming room; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no text on screens"
+        }
+      ],
+      "estilo_visual": "bright and sharp photography, vivid colors, highly detailed, photorealistic",
+      "visual_cierre": "dashboard display indicating personal best sector time in purple",
+      "cierre_bio": "Descárgala gratis desde el enlace de la bio.",
+      "foto": "",
+      "anim": "pop",
+      "serie": "Tip rápido del día",
+      "episodio": 12,
+      "look": 23,
+      "plantilla": 2180,
+      "layout": "faceless",
+      "stickers": [
+        "⚡",
+        "🏁",
+        "🎯",
+        "⏱️"
+      ],
+      "producto": true,
+      "producto_nombre": "LAPRIQ",
+      "captura_url": "https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/curvas.jpg",
+      "nota": 9.0,
+      "persona": "a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt"
+    },
+    {
+      "id": "pmxo7aitv_2",
+      "dia": 3,
+      "hora": "09:30",
+      "tipo": "historia",
+      "objetivo": "comunidad",
+      "razon": "Viernes de serie recurrente Mito o realidad y activar engagement directo por DM.",
+      "tema": "Delta en directo",
+      "formato": "mito vs realidad",
+      "gancho": "Si miras el delta en cada curva, estás arruinando tu salida.",
+      "visual": "sim racing monitor with green delta bar flashing during lap",
+      "escenas": [
+        {
+          "titulo": "Distracción total",
+          "texto": "Mirar la barra verde constantemente hace que pierdas tus *referencias visuales* en pista.",
+          "emoji": "",
+          "visual": "driver eyes glancing up at screen delta instead of corner entrance",
+          "visuales": [
+            "car running slightly wide due to delayed steering action",
+            "delta screen turning suddenly red"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "comparacion",
+            "mal": "mirar delta",
+            "bien": "mirar pista"
+          }
+        },
+        {
+          "titulo": "Apágalo y rueda",
+          "texto": "Pilota por sensaciones y revisa los datos al terminar la *tanda en boxes*.",
+          "emoji": "",
+          "visual": "clean clean dashboard view without HUD elements racing smoothly",
+          "visuales": [
+            "driver fully focused on braking markers ahead",
+            "lap time showing personal record at session end"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "objetivo",
+            "etiqueta": "foco puro"
+          }
+        }
+      ],
+      "cta": "Escríbeme por mensaje privado",
+      "sticker": {
+        "tipo": "pregunta",
+        "texto": "¿Llevas el delta activado al rodar?",
+        "opciones": [],
+        "auto": true
+      },
+      "fondo": "ia",
+      "estilo": "racing",
+      "caption": "Aprovecha el delta en directo para probar cambios en tus curvas y comprobar al momento si ganas tiempo frente a tu mejor vuelta. ¿Lo utilizas en tus entrenamientos?",
+      "hashtags": "",
+      "audio": "voz_y_musica",
+      "voz": "hombre",
+      "ritmo_voz": "normal",
+      "musica": "chill",
+      "guion": [
+        "El delta en pantalla te dice al instante si ganas tiempo.",
+        "Mucha gente no sabe cómo aprovechar esta referencia en directo.",
+        "Úsalo para probar un cambio concreto en cada curva difícil.",
+        "Así verás en el momento exacto si esa trazada funciona.",
+        "Dime en comentarios: ¿sueles mirar el delta mientras entrenas?"
+      ],
+      "beats": [
+        {
+          "t": "El delta en pantalla te dice al instante si ganas tiempo.",
+          "img": "wide shot of a mid 30s man with short brown hair sitting in an aluminium sim racing rig inside a bright home gaming room, looking at a big monitor showing a racing game with a live delta time graph on screen; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no text"
+        },
+        {
+          "t": "Mucha gente no sabe cómo aprovechar esta referencia en directo.",
+          "img": "medium shot of the man of front, looking slightly confused with a thoughtful expression while looking at the monitor; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no text"
+        },
+        {
+          "t": "Úsalo para probar un cambio concreto en cada curva difícil.",
+          "img": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, a live red and green delta timer bar on screen. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no text"
+        },
+        {
+          "t": "Así verás en el momento exacto si esa trazada funciona.",
+          "img": "side view, over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, highlighting a smooth cornering line with a green delta indicator. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no text"
+        },
+        {
+          "t": "Dime en comentarios: ¿sueles mirar el delta mientras entrenas?",
+          "img": "medium shot of the driver in the sim racing rig smiling and nodding at the camera; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no text"
+        }
+      ],
+      "estilo_visual": "bright and sharp photography, vivid colors, realistic lighting, highly detailed",
+      "visual_cierre": "driver smiling taking off headset in modern sim racing room",
+      "cierre_bio": "Si quieres analizar tu telemetría como un profesional, echa un vistazo al enlace de la bio.",
+      "foto": "",
+      "anim": "slide",
+      "serie": "Mito o realidad",
+      "episodio": 11,
+      "look": 133,
+      "plantilla": 925,
+      "layout": "faceless",
+      "stickers": [
+        "📊",
+        "🏎️",
+        "👀"
+      ],
+      "nota": 8.0,
+      "persona": "a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt"
+    },
+    {
+      "id": "pmxo7aitv_4",
+      "dia": 5,
+      "hora": "14:00",
+      "tipo": "reel",
+      "objetivo": "conversion",
+      "razon": "Domingo con gancho de error y cierre suave hacia los módulos gratuitos de la app.",
+      "tema": "Tiempos por sectores",
+      "formato": "detrás de las cámaras",
+      "gancho": "Si buscas la vuelta perfecta de golpe, arruinas tu carrera.",
+      "visual": "race driver frustrated looking at invalid lap warning on screen",
+      "escenas": [
+        {
+          "titulo": "Sectores aislados",
+          "texto": "Los pilotos pro no ruedan horas sin rumbo: trabajan *sector a sector* metódicamente.",
+          "emoji": "",
+          "visual": "split screen analyzing sector one braking point on tablet",
+          "visuales": [
+            "racing app interface displaying sector delta comparisons",
+            "driver repeating the same chicane consistently"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "checklist",
+            "items": [
+              "aislar sector",
+              "fijar frenada",
+              "unir vuelta"
+            ]
+          }
+        },
+        {
+          "titulo": "La telemetría manda",
+          "texto": "Comparar tu velocidad mínima en curva te dice *dónde regalas tiempo* al instante.",
+          "emoji": "",
+          "visual": "telemetry line overlay showing minimum corner speed comparison",
+          "visuales": [
+            "highlighted speed difference of eight kilometers per hour in mid corner",
+            "clean throttle input graph leading to faster sector"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "velocimetro",
+            "valor": 78,
+            "etiqueta": "velocidad media"
+          }
+        },
+        {
+          "titulo": "Progreso guiado",
+          "texto": "Nuestra app centraliza tus lecciones y retos semanales con *acceso gratuito inicial*.",
+          "emoji": "",
+          "visual": "smartphone in sim rig displaying LAPRIQ app dashboard lessons",
+          "visuales": [
+            "interactive sim racing community challenge feed inside app",
+            "driver smiling seeing lap times improve steadily"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "objetivo",
+            "etiqueta": "link en bio"
+          }
+        }
+      ],
+      "cta": "Prueba los módulos gratis en el perfil",
+      "sticker": null,
+      "fondo": "ia",
+      "estilo": "racing",
+      "caption": "Tiempos por sectores en el simulador: deja de buscar la vuelta perfecta de golpe\n\n→ Divide la pista en tramos y entrena cada zona por separado para mejorar de verdad.\n→ Compara tus sectores y localiza exactamente dónde estás perdiendo más tiempo en la pista.\n→ Repite solo el sector débil y une todas las zonas cuando ya domines cada una de ellas.\n\n¿En qué sector te cuesta más bajar el tiempo?",
+      "hashtags": "#simracing #simracingespana #telemetria #simracer #lapriq",
+      "audio": "voz_y_musica",
+      "voz": "hombre",
+      "ritmo_voz": "energico",
+      "musica": "electronica",
+      "guion": [
+        "Arruinas tu carrera si buscas la vuelta perfecta de golpe.",
+        "Intentar clavar todo el circuito de golpe solo te hace más lento.",
+        "Los mejores pilotos dividen la pista y entrenan por tramos separados.",
+        "Compara tus sectores con tu mejor vuelta ideal sumando lo mejor de cada uno.",
+        "El sector donde pierdas más tiempo es el único que debes repetir.",
+        "Cuando domines cada zona por separado, únelas para volar."
+      ],
+      "beats": [
+        {
+          "t": "Arruinas tu carrera si buscas la vuelta perfecta de golpe.",
+          "img": "wide shot of a 30-year-old man with short brown hair sitting in an aluminium sim racing rig with bucket seat inside a bright home gaming room, looking frustrated at a big monitor showing a racing game; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no text, no blurry background"
+        },
+        {
+          "t": "Intentar clavar todo el circuito de golpe solo te hace más lento.",
+          "img": "medium shot of a 30-year-old man with short brown hair sitting in the sim racing rig, facing the camera with a tense and stressed expression; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no text, no blurry background"
+        },
+        {
+          "t": "Los mejores pilotos dividen la pista y entrenan por tramos separados.",
+          "img": "over-the-shoulder view of a 30-year-old man looking at a big monitor showing a racing game split into different colored sections, inside a bright home gaming room; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no text, no blurry background"
+        },
+        {
+          "t": "Compara tus sectores con tu mejor vuelta ideal sumando lo mejor de cada uno.",
+          "img": "close-up of hands of a 30-year-old man comparing telemetry graphs on a big monitor next to the steering wheel in a bright home gaming room. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no text, no blurry background"
+        },
+        {
+          "t": "El sector donde pierdas más tiempo es el único que debes repetir.",
+          "img": "close-up of feet of a 30-year-old man sharply braking on the pedals of an aluminium sim racing rig inside a bright home gaming room. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no text, no blurry background"
+        },
+        {
+          "t": "Cuando domines cada zona por separado, únelas para volar.",
+          "img": "overhead shot of an aluminium sim racing rig with bucket seat and steering wheel inside a bright home gaming room, a big monitor showing a racing car speeding forward. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no text, no blurry background"
+        }
+      ],
+      "estilo_visual": "bright and crisp photography, vivid colors, sharp focus, clean lighting",
+      "visual_cierre": "smartphone mounted next to sim wheel showing LAPRIQ learning interface",
+      "cierre_bio": "Entrena tus sectores como un profesional con el enlace de nuestro perfil.",
+      "foto": "",
+      "anim": "fade",
+      "serie": "Detrás de la app",
+      "episodio": 9,
+      "look": 97,
+      "plantilla": 218,
+      "layout": "faceless",
+      "stickers": [
+        "📱",
+        "🏎️",
+        "📈",
+        "🚀"
+      ],
+      "nota": 8.0,
+      "persona": "a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt"
+    }
+  ]
+}
