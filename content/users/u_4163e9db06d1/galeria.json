@@ -1514,6 +1514,59 @@
    "usos": 0,
    "revisado": true,
    "malo": "e) Logos de marcas reales grandes y visibles (Ferrari)."
+  },
+  {
+   "id": "b-2026-12-15-02-reel-0-0",
+   "url": "https://github.com/jaimelpdev/marketing-agency/releases/download/galeria/u_4163e9db06d1-b-2026-12-15-02-reel-0.mp4",
+   "ini": 0.0,
+   "fin": 4.0,
+   "desc": "wide shot of a 30-year-old male with short dark hair sitting in an aluminium sim racing rig with bucket seat and steering wheel inside a bright home gaming room",
+   "t": "Si destruyes los neumáticos en dos vueltas, estás cometiendo este fallo básico. El centro del neumático se pone mucho más caliente que los bordes.",
+   "origen": "b-2026-12-15-02-reel",
+   "k": 0,
+   "fecha": "2026-12-15",
+   "usos": 0,
+   "revisado": true,
+   "malo": "c) Más de una pantalla, o la pantalla fuera de su sitio (no está delante del volante), flotando o deformada."
+  },
+  {
+   "id": "b-2026-12-15-02-reel-0-1",
+   "url": "https://github.com/jaimelpdev/marketing-agency/releases/download/galeria/u_4163e9db06d1-b-2026-12-15-02-reel-0.mp4",
+   "ini": 4.0,
+   "fin": 8.0,
+   "desc": "medium shot of the 30-year-old male driver of front looking frustrated at a monitor showing glowing red tire temperature data",
+   "t": "Si destruyes los neumáticos en dos vueltas, estás cometiendo este fallo básico. El centro del neumático se pone mucho más caliente que los bordes.",
+   "origen": "b-2026-12-15-02-reel",
+   "k": 0,
+   "fecha": "2026-12-15",
+   "usos": 0,
+   "revisado": true
+  },
+  {
+   "id": "b-2026-12-15-02-reel-1-0",
+   "url": "https://github.com/jaimelpdev/marketing-agency/releases/download/galeria/u_4163e9db06d1-b-2026-12-15-02-reel-1.mp4",
+   "ini": 0.0,
+   "fin": 4.0,
+   "desc": "over-the-shoulder view of the big monitor showing tire pressure data graphs in bright red colors",
+   "t": "Eso indica que llevas demasiada presión en el aire interior. Baja unas décimas la presión para recuperar el agarre óptimo en pista.",
+   "origen": "b-2026-12-15-02-reel",
+   "k": 1,
+   "fecha": "2026-12-15",
+   "usos": 0,
+   "revisado": true
+  },
+  {
+   "id": "b-2026-12-15-02-reel-1-1",
+   "url": "https://github.com/jaimelpdev/marketing-agency/releases/download/galeria/u_4163e9db06d1-b-2026-12-15-02-reel-1.mp4",
+   "ini": 4.0,
+   "fin": 8.0,
+   "desc": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible",
+   "t": "Eso indica que llevas demasiada presión en el aire interior. Baja unas décimas la presión para recuperar el agarre óptimo en pista.",
+   "origen": "b-2026-12-15-02-reel",
+   "k": 1,
+   "fecha": "2026-12-15",
+   "usos": 0,
+   "revisado": true
   }
  ]
 }

@@ -827,7 +827,7 @@
     "follows": 0,
     "avg_watch": 0
    },
-   "medido": "2026-12-13T19:21:08.926497+00:00"
+   "medido": "2026-12-15T11:05:34.778478+00:00"
   },
   "6b1d115e0a160045aa84019e": {
    "fecha": "2026-12-13T13:30:00+01:00",
@@ -948,8 +948,52 @@
    ],
    "bolsa": "b-2026-12-14-03-reel",
    "formula": "nombra el simulador"
+  },
+  "6b20d1e161426e74ec97f70d": {
+   "fecha": "2026-12-17T14:00:00+01:00",
+   "tipo": "reel",
+   "tema": "Motor trasero y levantadas en curva",
+   "gancho": "Si levantas gas en un motor trasero, la trasera te adelanta siempre.",
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-15-01-reel/video.mp4"
+   ],
+   "bolsa": "b-2026-12-15-01-reel",
+   "formula": "directo"
+  },
+  "6b20ceeb1fe032a2a241efea": {
+   "fecha": "2026-12-19T13:30:00+01:00",
+   "tipo": "carrusel",
+   "tema": "Sobreviraje (la trasera se va)",
+   "gancho": "¿Sobreviraje al entrar o al salir?",
+   "media": [
+    "media/u_4163e9db06d1/2026-12-15/2026-12-15-01-carrusel/01.jpg"
+   ],
+   "formula": "pregunta"
+  },
+  "6b211efb8a88eea763478544": {
+   "fecha": "2026-12-18T20:30:00+01:00",
+   "tipo": "reel",
+   "tema": "Temperaturas de neumáticos",
+   "gancho": "Si destruyes los neumáticos en dos vueltas, estás cometiendo este fallo básico.",
+   "producto": true,
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-15-02-reel/video.mp4"
+   ],
+   "bolsa": "b-2026-12-15-02-reel",
+   "formula": "error común"
+  },
+  "6b20d1dd2af09f31dea302e2": {
+   "fecha": "2026-12-16T09:00:00+01:00",
+   "tipo": "historia",
+   "tema": "Delta en directo",
+   "gancho": "Si miras el delta en cada curva, estás arruinando tu salida.",
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-15-03-historia/video.mp4"
+   ],
+   "bolsa": "b-2026-12-15-03-historia",
+   "formula": "directo"
   }
  },
- "actualizado": "2026-12-15T04:25:13.376290+00:00",
+ "actualizado": "2026-12-15T11:05:34.778478+00:00",
  "ultimo_reciclado": "2026-12-12T05:24:54.328378+01:00"
 }
