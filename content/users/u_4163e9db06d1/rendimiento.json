@@ -645,7 +645,8 @@
     "follows": 0,
     "avg_watch": 0
    },
-   "medido": "2026-12-12T09:18:25.555700+00:00"
+   "medido": "2026-12-16T10:34:21.906582+00:00",
+   "fija": true
   },
   "6b1793c6b4c8965c6ab9db4b": {
    "fecha": "2026-12-11T14:00:00+01:00",
@@ -1018,8 +1019,30 @@
    ],
    "bolsa": "b-2026-12-16-01-reel",
    "formula": "directo"
+  },
+  "6b22692a3d37c99c416e2aa7": {
+   "fecha": "2026-12-17T14:00:00+01:00",
+   "tipo": "reel",
+   "tema": "Marchas y revoluciones",
+   "gancho": "Si usas mal las marchas en cada curva, estás tirando tus vueltas.",
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-16-03-reel/video.mp4"
+   ],
+   "bolsa": "b-2026-12-16-03-reel",
+   "formula": "error común"
+  },
+  "6b22141e3f79a3d0e8c0ba7a": {
+   "fecha": "2026-12-17T09:00:00+01:00",
+   "tipo": "historia",
+   "tema": "Rigidez del cockpit",
+   "gancho": "Si pisas el freno con flexión en el soporte, pierdes toda la constancia.",
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-16-02-historia/video.mp4"
+   ],
+   "bolsa": "b-2026-12-16-02-historia",
+   "formula": "error común"
   }
  },
- "actualizado": "2026-12-16T04:25:00.219186+00:00",
+ "actualizado": "2026-12-16T10:34:21.906582+00:00",
  "ultimo_reciclado": "2026-12-12T05:24:54.328378+01:00"
 }
