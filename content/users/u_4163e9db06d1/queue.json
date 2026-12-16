@@ -1019,6 +1019,48 @@
     "revisada": true
   },
   {
+    "id": "2026-12-16-auto-historia",
+    "date": "2026-12-15",
+    "source": "bolsa",
+    "tipo": "historia",
+    "tema": "Delta en directo",
+    "publishAt": "2026-12-16T09:00:00+01:00",
+    "caption": "",
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-15-03-historia/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "Si miras el delta en cada curva, estás arruinando tu salida.",
+    "bolsa": "b-2026-12-15-03-historia",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-15-03-historia/cover.jpg",
+    "zernioPostId": "6b20d1dd2af09f31dea302e2",
+    "veo": {
+      "clips": [
+        {
+          "t": "El delta en pantalla te dice al instante si ganas tiempo. Mucha gente no sabe cómo aprovechar esta referencia en directo.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): wide shot of a mid 30s man with short brown hair sitting in an aluminium sim racing rig inside a bright home gaming room, looking at a big monitor showing a racing game with a live delta time graph on screen. Shot 2 (4-8 s): medium shot of the man of front, looking slightly confused with a thoughtful expression while looking at the monitor. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no dashboard, no text. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        },
+        {
+          "t": "Úsalo para probar un cambio concreto en cada curva difícil.",
+          "prompt": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, a live red and green delta timer bar on screen. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no dashboard, no text. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 6
+        },
+        {
+          "t": "Así verás en el momento exacto si esa trazada funciona. Dime en comentarios: ¿sueles mirar el delta mientras entrenas?",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): side view, over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, highlighting a smooth cornering line with a green delta indicator. Shot 2 (4-8 s): medium shot of the driver in the sim racing rig smiling and nodding at the camera. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no dashboard, no text. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        }
+      ],
+      "voz": "es-ES-AlvaroNeural",
+      "ritmo": "+8%",
+      "musica": "chill",
+      "hashtags": ""
+    },
+    "revisada": true
+  },
+  {
     "id": "2026-12-14-02-reel",
     "date": "2026-12-14",
     "source": "auto",
@@ -1109,6 +1151,44 @@
     "attempts": 0
   },
   {
+    "id": "2026-12-18-auto-reel",
+    "date": "2026-12-15",
+    "source": "bolsa",
+    "tipo": "reel",
+    "tema": "Temperaturas de neumáticos",
+    "publishAt": "2026-12-18T20:30:00+01:00",
+    "caption": "Presión de neumáticos alta: el centro se sobrecalienta y pierdes agarre.\n\n→ El centro del neumático se calienta más que los bordes por exceso de presión.\n→ Llevas demasiada presión en el aire interior de la rueda.\n→ Baja unas décimas la presión para recuperar el agarre óptimo en pista.\n\nLAPRIQ lee la telemetría del simulador mientras conduces y te habla por una radio de equipo, como un ingeniero de carreras.\nDescárgala gratis desde el enlace de la bio.\n\n#simracing #simracingespana #setup #telemetria #lapriq",
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-15-02-reel/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "Si destruyes los neumáticos en dos vueltas, estás cometiendo este fallo básico.",
+    "producto": true,
+    "bolsa": "b-2026-12-15-02-reel",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-15-02-reel/cover.jpg",
+    "zernioPostId": "6b211efb8a88eea763478544",
+    "veo": {
+      "clips": [
+        {
+          "t": "Si destruyes los neumáticos en dos vueltas, estás cometiendo este fallo básico. El centro del neumático se pone mucho más caliente que los bordes.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): wide shot of a 30-year-old male with short dark hair sitting in an aluminium sim racing rig with bucket seat and steering wheel inside a bright home gaming room. Shot 2 (4-8 s): medium shot of the 30-year-old male driver of front looking frustrated at a monitor showing glowing red tire temperature data. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no dashboard, no text on screens. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        },
+        {
+          "t": "Eso indica que llevas demasiada presión en el aire interior. Baja unas décimas la presión para recuperar el agarre óptimo en pista.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): over-the-shoulder view of the big monitor showing tire pressure data graphs in bright red colors. Shot 2 (4-8 s): over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no dashboard, no text on screens. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        }
+      ],
+      "voz": "es-ES-AlvaroNeural",
+      "ritmo": "+16%",
+      "musica": "hiphop",
+      "hashtags": "#simracing #simracingespana #setup #telemetria #lapriq"
+    },
+    "revisada": true
+  },
+  {
     "id": "2026-12-14-01-carrusel",
     "date": "2026-12-14",
     "source": "auto",
@@ -1152,6 +1232,18 @@
     "zernioPostId": "6b20ceeb1fe032a2a241efea"
   },
   {
+    "id": "2026-12-16-03-historia",
+    "date": "2026-12-16",
+    "source": "auto",
+    "tipo": "historia",
+    "tema": "",
+    "publishAt": "2026-12-20T09:00:00+01:00",
+    "caption": "",
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
+  },
+  {
     "id": "2026-12-15-05-reel",
     "date": "2026-12-15",
     "source": "auto",
@@ -1164,83 +1256,33 @@
     "attempts": 0
   },
   {
-    "id": "2026-12-18-auto-reel",
-    "date": "2026-12-15",
-    "source": "bolsa",
+    "id": "2026-12-16-04-reel",
+    "date": "2026-12-16",
+    "source": "auto",
     "tipo": "reel",
-    "tema": "Temperaturas de neumáticos",
-    "publishAt": "2026-12-18T20:30:00+01:00",
-    "caption": "Presión de neumáticos alta: el centro se sobrecalienta y pierdes agarre.\n\n→ El centro del neumático se calienta más que los bordes por exceso de presión.\n→ Llevas demasiada presión en el aire interior de la rueda.\n→ Baja unas décimas la presión para recuperar el agarre óptimo en pista.\n\nLAPRIQ lee la telemetría del simulador mientras conduces y te habla por una radio de equipo, como un ingeniero de carreras.\nDescárgala gratis desde el enlace de la bio.\n\n#simracing #simracingespana #setup #telemetria #lapriq",
+    "tema": "Levantar el pie del acelerador",
+    "publishAt": "2026-12-22T14:00:00+01:00",
+    "caption": "Pérdida de tracción en curva: el error al soltar el acelerador\n\n→ Dosifica el acelerador de forma suave en lugar de cortar gas de golpe.\n→ Evita descargar el peso del eje trasero para que el coche no pierda agarre atrás.\n→ Modula la potencia para notar el coche mucho más estable al trazar cualquier curva. 🏎️\n\n¿Te suele culear el coche al salir de las curvas lentas?\n\n#simracing #simracer #simracingespana #trazada #lapriq",
     "media": [
-      "media/u_4163e9db06d1/bolsa/b-2026-12-15-02-reel/video.mp4"
+      "media/u_4163e9db06d1/bolsa/b-2026-12-16-01-reel/video.mp4"
     ],
     "status": "scheduled",
     "attempts": 0,
-    "gancho": "Si destruyes los neumáticos en dos vueltas, estás cometiendo este fallo básico.",
-    "producto": true,
-    "bolsa": "b-2026-12-15-02-reel",
-    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-15-02-reel/cover.jpg",
-    "zernioPostId": "6b211efb8a88eea763478544",
-    "veo": {
-      "clips": [
-        {
-          "t": "Si destruyes los neumáticos en dos vueltas, estás cometiendo este fallo básico. El centro del neumático se pone mucho más caliente que los bordes.",
-          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): wide shot of a 30-year-old male with short dark hair sitting in an aluminium sim racing rig with bucket seat and steering wheel inside a bright home gaming room. Shot 2 (4-8 s): medium shot of the 30-year-old male driver of front looking frustrated at a monitor showing glowing red tire temperature data. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no dashboard, no text on screens. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
-          "dur": 8
-        },
-        {
-          "t": "Eso indica que llevas demasiada presión en el aire interior. Baja unas décimas la presión para recuperar el agarre óptimo en pista.",
-          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): over-the-shoulder view of the big monitor showing tire pressure data graphs in bright red colors. Shot 2 (4-8 s): over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no dashboard, no text on screens. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
-          "dur": 8
-        }
-      ],
-      "voz": "es-ES-AlvaroNeural",
-      "ritmo": "+16%",
-      "musica": "hiphop",
-      "hashtags": "#simracing #simracingespana #setup #telemetria #lapriq"
-    },
-    "revisada": true
+    "gancho": "Si cortas gas de golpe en plena curva, estás regalando el control.",
+    "bolsa": "b-2026-12-16-01-reel",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-16-01-reel/cover.jpg",
+    "zernioPostId": "6b21e9e19e17a3551d8ecb70"
   },
   {
-    "id": "2026-12-16-auto-historia",
-    "date": "2026-12-15",
+    "id": "2026-12-17-auto-historia",
+    "date": "2026-12-16",
     "source": "bolsa",
     "tipo": "historia",
-    "tema": "Delta en directo",
-    "publishAt": "2026-12-16T09:00:00+01:00",
+    "tema": "",
+    "publishAt": "2026-12-17T09:00:00+01:00",
     "caption": "",
-    "media": [
-      "media/u_4163e9db06d1/bolsa/b-2026-12-15-03-historia/video.mp4"
-    ],
-    "status": "scheduled",
-    "attempts": 0,
-    "gancho": "Si miras el delta en cada curva, estás arruinando tu salida.",
-    "bolsa": "b-2026-12-15-03-historia",
-    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-15-03-historia/cover.jpg",
-    "zernioPostId": "6b20d1dd2af09f31dea302e2",
-    "veo": {
-      "clips": [
-        {
-          "t": "El delta en pantalla te dice al instante si ganas tiempo. Mucha gente no sabe cómo aprovechar esta referencia en directo.",
-          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): wide shot of a mid 30s man with short brown hair sitting in an aluminium sim racing rig inside a bright home gaming room, looking at a big monitor showing a racing game with a live delta time graph on screen. Shot 2 (4-8 s): medium shot of the man of front, looking slightly confused with a thoughtful expression while looking at the monitor. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no dashboard, no text. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
-          "dur": 8
-        },
-        {
-          "t": "Úsalo para probar un cambio concreto en cada curva difícil.",
-          "prompt": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, a live red and green delta timer bar on screen. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no dashboard, no text. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
-          "dur": 6
-        },
-        {
-          "t": "Así verás en el momento exacto si esa trazada funciona. Dime en comentarios: ¿sueles mirar el delta mientras entrenas?",
-          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): side view, over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, highlighting a smooth cornering line with a green delta indicator. Shot 2 (4-8 s): medium shot of the driver in the sim racing rig smiling and nodding at the camera. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no dashboard, no text. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
-          "dur": 8
-        }
-      ],
-      "voz": "es-ES-AlvaroNeural",
-      "ritmo": "+8%",
-      "musica": "chill",
-      "hashtags": ""
-    },
-    "revisada": true
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
   }
 ]

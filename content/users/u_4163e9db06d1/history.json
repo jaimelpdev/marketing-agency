@@ -2,72 +2,6 @@
   "items": [
     {
       "date": "2026-11-23",
-      "tema": "Vértice tardío para ganar tiempo",
-      "formato": "reel",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 1192,
-      "look": 128,
-      "serie": "Tip rápido del día",
-      "objetivo": "alcance"
-    },
-    {
-      "date": "2026-11-23",
-      "tema": "Trail braking en Eau Roue",
-      "formato": "lista",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 4,
-      "look": 128,
-      "serie": "Tip rápido del día",
-      "objetivo": "alcance"
-    },
-    {
-      "date": "2026-11-23",
-      "tema": "Setup del seguidor #3 - Ajuste de suspensión",
-      "formato": "carrusel",
-      "tipo": "carrusel",
-      "layout": "cine",
-      "plantilla": 2282,
-      "look": 238,
-      "serie": "",
-      "objetivo": "comunidad"
-    },
-    {
-      "date": "2026-11-23",
-      "tema": "Setup del seguidor para la chicane de Spa",
-      "formato": "guía paso a paso",
-      "tipo": "carrusel",
-      "layout": "cine",
-      "plantilla": 965,
-      "look": 238,
-      "serie": "Setup del seguidor",
-      "objetivo": "comunidad"
-    },
-    {
-      "date": "2026-11-23",
-      "tema": "Telemetría: identifica el punto de frenado óptimo",
-      "formato": "tutorial paso a paso",
-      "tipo": "post",
-      "layout": "cine",
-      "plantilla": 1052,
-      "look": 92,
-      "serie": "",
-      "objetivo": ""
-    },
-    {
-      "date": "2026-11-23",
-      "tema": "Trail braking en fases",
-      "formato": "top",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 1355,
-      "look": 152,
-      "serie": "Tip rápido del día",
-      "objetivo": "alcance"
-    },
-    {
-      "date": "2026-11-23",
       "tema": "Puntos de referencia en Eau Roue",
       "formato": "error que cuesta tiempo",
       "tipo": "reel",
@@ -1152,6 +1086,23 @@
       "objetivo": "confianza"
     },
     {
+      "date": "2026-12-15",
+      "tema": "Subviraje (el morro no gira)",
+      "formato": "el error que todos cometen",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1131,
+      "look": 169,
+      "serie": "",
+      "objetivo": "alcance"
+    },
+    {
+      "date": "2026-12-15",
+      "tipo": "reel",
+      "src": "red",
+      "tema": "[IG · ❤️18 💬1] Demasiada caída negativa te quita agarre en curva y frena tu ritmo 🏎️ → Reduce la inclinación de la parte superior de la rueda para ganar tr"
+    },
+    {
       "date": "2026-12-16",
       "tema": "Practica una cosa cada vez",
       "formato": "opinión polémica",
@@ -1218,6 +1169,17 @@
       "objetivo": "alcance"
     },
     {
+      "date": "2026-12-17",
+      "tema": "Vértice tardío",
+      "formato": "tutorial paso a paso",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 2180,
+      "look": 23,
+      "serie": "Tip rápido del día",
+      "objetivo": "confianza"
+    },
+    {
       "date": "2026-12-18",
       "tema": "Constancia antes que vuelta rápida",
       "formato": "opinión polémica",
@@ -1226,6 +1188,17 @@
       "plantilla": 931,
       "look": 4,
       "serie": "",
+      "objetivo": "comunidad"
+    },
+    {
+      "date": "2026-12-18",
+      "tema": "Delta en directo",
+      "formato": "mito vs realidad",
+      "tipo": "historia",
+      "layout": "faceless",
+      "plantilla": 925,
+      "look": 133,
+      "serie": "Mito o realidad",
       "objetivo": "comunidad"
     },
     {
@@ -1251,39 +1224,6 @@
       "objetivo": "comunidad"
     },
     {
-      "date": "2026-12-15",
-      "tema": "Subviraje (el morro no gira)",
-      "formato": "el error que todos cometen",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 1131,
-      "look": 169,
-      "serie": "",
-      "objetivo": "alcance"
-    },
-    {
-      "date": "2026-12-17",
-      "tema": "Vértice tardío",
-      "formato": "tutorial paso a paso",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 2180,
-      "look": 23,
-      "serie": "Tip rápido del día",
-      "objetivo": "confianza"
-    },
-    {
-      "date": "2026-12-18",
-      "tema": "Delta en directo",
-      "formato": "mito vs realidad",
-      "tipo": "historia",
-      "layout": "faceless",
-      "plantilla": 925,
-      "look": 133,
-      "serie": "Mito o realidad",
-      "objetivo": "comunidad"
-    },
-    {
       "date": "2026-12-19",
       "tema": "Sobreviraje (la trasera se va)",
       "formato": "comparativa",
@@ -1304,6 +1244,50 @@
       "look": 97,
       "serie": "Detrás de la app",
       "objetivo": "conversion"
+    },
+    {
+      "date": "2026-12-16",
+      "tema": "Frenada en línea recta",
+      "formato": "el error que todos cometen",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 2138,
+      "look": 200,
+      "serie": "",
+      "objetivo": "alcance"
+    },
+    {
+      "date": "2026-12-18",
+      "tema": "Vértice tardío",
+      "formato": "guía paso a paso",
+      "tipo": "carrusel",
+      "layout": "cine",
+      "plantilla": 883,
+      "look": 54,
+      "serie": "",
+      "objetivo": ""
+    },
+    {
+      "date": "2026-12-20",
+      "tema": "Postura",
+      "formato": "mito vs realidad",
+      "tipo": "historia",
+      "layout": "faceless",
+      "plantilla": 1932,
+      "look": 164,
+      "serie": "Mito o realidad",
+      "objetivo": "comunidad"
+    },
+    {
+      "date": "2026-12-22",
+      "tema": "Telemetría",
+      "formato": "detrás de las cámaras",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 677,
+      "look": 18,
+      "serie": "Detrás de la app",
+      "objetivo": "confianza"
     }
   ]
 }
