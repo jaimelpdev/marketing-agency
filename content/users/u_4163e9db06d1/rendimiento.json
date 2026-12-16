@@ -587,18 +587,19 @@
    "bolsa": "b-2026-12-02-04-reel",
    "formula": "nombra el simulador",
    "m": {
-    "views": 1044,
-    "reach": 910,
-    "impressions": 1044,
+    "views": 1060,
+    "reach": 926,
+    "impressions": 1060,
     "likes": 15,
     "comments": 1,
     "shares": 0,
     "saves": 2,
     "follows": 0,
-    "avg_watch": 8.17,
+    "avg_watch": 8.09,
     "retencion": 0.27
    },
-   "medido": "2026-12-12T20:12:25.719594+00:00"
+   "medido": "2026-12-16T15:59:23.772914+00:00",
+   "fija": true
   },
   "6b15718a90fa26717121daf0": {
    "fecha": "2026-12-10T20:30:00+01:00",
@@ -774,18 +775,18 @@
    "bolsa": "b-2026-12-09-01-reel",
    "formula": "error común",
    "m": {
-    "views": 1452,
-    "reach": 1259,
-    "impressions": 1452,
+    "views": 1507,
+    "reach": 1302,
+    "impressions": 1507,
     "likes": 15,
     "comments": 1,
     "shares": 0,
     "saves": 1,
     "follows": 0,
-    "avg_watch": 10.4,
-    "retencion": 0.5
+    "avg_watch": 10.33,
+    "retencion": 0.49
    },
-   "medido": "2026-12-14T22:37:48.865810+00:00"
+   "medido": "2026-12-16T15:59:23.772914+00:00"
   },
   "6b1a2df1367be8a3a831e066": {
    "fecha": "2026-12-16T14:00:00+01:00",
@@ -853,7 +854,7 @@
     "follows": 0,
     "avg_watch": 0
    },
-   "medido": "2026-12-14T22:37:48.865810+00:00"
+   "medido": "2026-12-16T15:59:23.772914+00:00"
   },
   "6b1ccc974ba9da2e3c3bb6ec": {
    "fecha": "2026-12-15T19:00:00+01:00",
@@ -952,7 +953,20 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-14-02-reel/video.mp4"
    ],
    "bolsa": "b-2026-12-14-02-reel",
-   "formula": "error común"
+   "formula": "error común",
+   "m": {
+    "views": 1623,
+    "reach": 1422,
+    "impressions": 1623,
+    "likes": 18,
+    "comments": 1,
+    "shares": 3,
+    "saves": 6,
+    "follows": 0,
+    "avg_watch": 10.85,
+    "retencion": 0.37
+   },
+   "medido": "2026-12-16T15:59:23.772914+00:00"
   },
   "6b20718d76f4068536079596": {
    "fecha": "2026-12-16T20:30:00+01:00",
@@ -1043,6 +1057,6 @@
    "formula": "error común"
   }
  },
- "actualizado": "2026-12-16T10:34:21.906582+00:00",
+ "actualizado": "2026-12-16T15:59:23.772914+00:00",
  "ultimo_reciclado": "2026-12-12T05:24:54.328378+01:00"
 }
