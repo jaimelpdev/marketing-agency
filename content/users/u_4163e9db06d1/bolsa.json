@@ -2338,7 +2338,7 @@
     },
     "intentos": {
       "1": 2,
-      "2": 1
+      "2": 2
     },
     "rehacer": [
       1,
@@ -2435,7 +2435,7 @@
     "caption": "Errores con el cambio de marcha en simracing que arruinan tus tiempos\n\n→ Compara las marchas que usas en cada curva con tu referencia exacta.\n→ Evita una marcha demasiado larga que deje el coche sin fuerza al salir.\n→ Cuidado con la marcha muy baja porque vuelve el coche nervioso y lento.\n\n¿Qué marcha sueles usar en la curva más lenta de tu pista actual?\n\n#simracing #simracer #pilotajevirtual #simracingespana #lapriq",
     "nota": 8.0,
     "created": "2026-12-16",
-    "status": "lista",
+    "status": "usada",
     "dir": 2,
     "veo": {
       "clips": [
@@ -2466,6 +2466,7 @@
     "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-16-03-reel/cover.jpg",
     "fuente": "galeria+pexels",
     "listo": "2026-12-16T04:31",
-    "revisada": true
+    "revisada": true,
+    "usada": "2026-12-15-02-reel"
   }
 ]
