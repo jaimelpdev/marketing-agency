@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-16",
+  "estrategia": "Planificamos 4 piezas para los próximos 7 días, alternando días de alto impacto y descanso. Publicaremos en días alternos para maximizar el alcance y la retención, enfocándonos en la comunidad y la autoridad mediante errores comunes y técnicas de pilotaje.",
+  "piezas": [
+    {
+      "id": "pmxpfpowf_2",
+      "dia": 4,
+      "hora": "09:00",
+      "tipo": "historia",
+      "objetivo": "comunidad",
+      "razon": "Historia con pregunta abierta para conectar con la comunidad sobre errores de postura.",
+      "tema": "Rigidez del cockpit",
+      "formato": "mito vs realidad",
+      "gancho": "Si pisas el freno con flexión en el soporte, pierdes toda la constancia.",
+      "visual": "driver sitting in ergonomic simracing cockpit with steering wheel",
+      "escenas": [
+        {
+          "titulo": "Postura correcta",
+          "texto": "Brazos ligeramente flexionados para *sentir* cada reacción del coche.",
+          "emoji": "",
+          "visual": "close-up of driver hands correctly positioned on steering wheel",
+          "visuales": [
+            "close-up of driver hands correctly positioned on steering wheel"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "objetivo",
+            "etiqueta": "Postura"
+          }
+        }
+      ],
+      "cta": "Responde por mensaje directo",
+      "sticker": {
+        "tipo": "pregunta",
+        "texto": "¿A qué distancia colocas la pantalla de tu volante?",
+        "opciones": [],
+        "auto": true
+      },
+      "fondo": "ia",
+      "estilo": "racing",
+      "caption": "Un soporte flexible te quita precisión al frenar. ¿Notas que tu pedal se mueve al fondo?",
+      "hashtags": "",
+      "audio": "voz_y_musica",
+      "voz": "hombre",
+      "ritmo_voz": "tranquilo",
+      "musica": "ambiental",
+      "guion": [
+        "Si pisas el freno con flexión en el soporte, pierdes precisión.",
+        "La flexión de la estructura arruina la constancia de tus tiempos.",
+        "Un soporte totalmente rígido evita que los pedales se muevan al pisar.",
+        "Notarás el tacto firme y directo en tus pies desde la primera curva."
+      ],
+      "beats": [
+        {
+          "t": "Si pisas el freno con flexión en el soporte, pierdes precisión.",
+          "img": "side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, pressing the brake pedal with a slight flex in the metal bracket. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no text"
+        },
+        {
+          "t": "La flexión de la estructura arruina la constancia de tus tiempos.",
+          "img": "medium shot of the man sitting in the rig facing forward, showing a frustrated facial expression and tense shoulders while looking at the screen; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no text"
+        },
+        {
+          "t": "Un soporte totalmente rígido evita que los pedales se muevan al pisar.",
+          "img": "side view, side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, firmly pressing the rigid brake pedal without any movement. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no text"
+        },
+        {
+          "t": "Notarás el tacto firme y directo en tus pies desde la primera curva.",
+          "img": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no text"
+        }
+      ],
+      "estilo_visual": "bright and sharp photography, vivid colors, highly detailed, no blur",
+      "visual_cierre": "driver adjusting seat in racing simulator",
+      "cierre_bio": "Descubre cómo mejorar tu rendimiento bajando la app desde el enlace de la bio.",
+      "foto": "",
+      "anim": "slide",
+      "serie": "Mito o realidad",
+      "episodio": 12,
+      "look": 164,
+      "plantilla": 1932,
+      "layout": "faceless",
+      "stickers": [
+        "🧠",
+        "🏎️"
+      ],
+      "nota": 8.0,
+      "persona": "a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt"
+    },
+    {
+      "id": "pmxpfpowf_3",
+      "dia": 6,
+      "hora": "19:30",
+      "tipo": "reel",
+      "objetivo": "confianza",
+      "razon": "Reel explicativo corto sobre telemetría y análisis de datos para generar autoridad.",
+      "tema": "Marchas y revoluciones",
+      "formato": "detrás de las cámaras",
+      "gancho": "Si usas mal las marchas en cada curva, estás tirando tus vueltas.",
+      "visual": "computer monitor showing racing telemetry graphs and lap data",
+      "escenas": [
+        {
+          "titulo": "Analiza datos",
+          "texto": "Compara tu trazada con la *vuelta* rápida para ver el fallo.",
+          "emoji": "",
+          "visual": "driver pointing at telemetry screen in simulator room",
+          "visuales": [
+            "driver pointing at telemetry screen in simulator room"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "progreso",
+            "valor": 90,
+            "etiqueta": "Análisis"
+          }
+        },
+        {
+          "titulo": "Mejora continua",
+          "texto": "Ajusta tu frenada y araña esas *décimas* perdidas.",
+          "emoji": "",
+          "visual": "sports car accelerating smoothly on track straight",
+          "visuales": [
+            "sports car accelerating smoothly on track straight"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "objetivo",
+            "etiqueta": "Ritmo"
+          }
+        }
+      ],
+      "cta": "Entra en el enlace de la bio para aprender más",
+      "sticker": null,
+      "fondo": "ia",
+      "estilo": "pop",
+      "caption": "Errores con el cambio de marcha en simracing que arruinan tus tiempos\n\n→ Compara las marchas que usas en cada curva con tu referencia exacta.\n→ Evita una marcha demasiado larga que deje el coche sin fuerza al salir.\n→ Cuidado con la marcha muy baja porque vuelve el coche nervioso y lento.\n\n¿Qué marcha sueles usar en la curva más lenta de tu pista actual?",
+      "hashtags": "#simracing #simracer #pilotajevirtual #simracingespana #lapriq",
+      "audio": "voz_y_musica",
+      "voz": "hombre",
+      "ritmo_voz": "energico",
+      "musica": "electronica",
+      "guion": [
+        "Si usas mal las marchas en cada curva, estás tirando tus tiempos.",
+        "Compara las marchas que usas en cada curva con tu referencia.",
+        "Ir con una marcha demasiado larga deja el coche sin fuerza al salir.",
+        "Entrar con una marcha muy baja lo vuelve demasiado nervioso y lento.",
+        "Revisa los datos y ajusta el cambio para ganar velocidad en la recta.",
+        "Sigue esta cuenta para mejorar tus tiempos de verdad."
+      ],
+      "beats": [
+        {
+          "t": "Si usas mal las marchas en cada curva, estás tirando tus tiempos.",
+          "img": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, man's hands gripping the steering wheel too tightly in frustration; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no readable text, no blur"
+        },
+        {
+          "t": "Compara las marchas que usas en cada curva con tu referencia.",
+          "img": "side view, over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, man looking intently at the screen comparing racing lines; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no readable text, no blur"
+        },
+        {
+          "t": "Ir con una marcha demasiado larga deja el coche sin fuerza al salir.",
+          "img": "close-up of the man's foot resting too long and heavy on the accelerator pedal inside the simulator rig, no car interior. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no readable text, no blur"
+        },
+        {
+          "t": "Entrar con una marcha muy baja lo vuelve demasiado nervioso y lento.",
+          "img": "close-up of the man's hands turning the steering wheel too sharply and nervously inside the simulator rig. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no readable text, no blur"
+        },
+        {
+          "t": "Revisa los datos y ajusta el cambio para ganar velocidad en la recta.",
+          "img": "over-the-shoulder view of the big monitor showing colourful telemetry graphs, no readable text, man pointing at the screen; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no readable text, no blur"
+        },
+        {
+          "t": "Sigue esta cuenta para mejorar tus tiempos de verdad.",
+          "img": "medium shot of the man sitting in the sim racing rig smiling and pointing forward to the camera; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no readable text, no blur"
+        }
+      ],
+      "estilo_visual": "bright and sharp photography, vivid colors, clean lighting, high detail",
+      "visual_cierre": "simracing steering wheel lit by screen light",
+      "cierre_bio": "Descubre cómo nuestra app analiza tus marchas curva a curva en el enlace de la bio.",
+      "foto": "",
+      "anim": "fade",
+      "serie": "Detrás de la app",
+      "episodio": 10,
+      "look": 18,
+      "plantilla": 677,
+      "layout": "faceless",
+      "stickers": [
+        "📊",
+        "⚡",
+        "🏁"
+      ],
+      "nota": 8.0,
+      "persona": "a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt"
+    }
+  ]
+}
