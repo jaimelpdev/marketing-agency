@@ -464,9 +464,9 @@
    "origen": "b-2026-11-27-01-historia",
    "k": 0,
    "fecha": "2026-11-30",
-   "usos": 7,
+   "usos": 8,
    "revisado": true,
-   "ultimo": "2026-12-16T01:30"
+   "ultimo": "2026-12-16T04:30"
   },
   {
    "id": "b-2026-11-27-01-historia-0-1",
@@ -661,9 +661,9 @@
    "origen": "b-2026-11-30-04-reel",
    "k": 0,
    "fecha": "2026-12-01",
-   "usos": 3,
+   "usos": 4,
    "revisado": true,
-   "ultimo": "2026-12-12T09:16"
+   "ultimo": "2026-12-16T04:29"
   },
   {
    "id": "b-2026-11-30-04-reel-1-0",
@@ -1011,9 +1011,9 @@
    "origen": "lapriq-app",
    "k": "lapriq-taller-panel",
    "fecha": "2026-12-08",
-   "usos": 3,
+   "usos": 4,
    "revisado": true,
-   "ultimo": "2026-12-15T05:25"
+   "ultimo": "2026-12-16T04:30"
   },
   {
    "id": "lapriq-aula-escena-0",
@@ -1231,9 +1231,9 @@
    "origen": "b-2026-12-10-02-reel",
    "k": 0,
    "fecha": "2026-12-10",
-   "usos": 1,
+   "usos": 2,
    "revisado": true,
-   "ultimo": "2026-12-12T04:27"
+   "ultimo": "2026-12-16T04:29"
   },
   {
    "id": "b-2026-12-10-02-reel-1-0",
@@ -1441,9 +1441,9 @@
    "origen": "b-2026-12-11-03-reel",
    "k": 0,
    "fecha": "2026-12-12",
-   "usos": 1,
+   "usos": 2,
    "revisado": true,
-   "ultimo": "2026-12-14T22:44"
+   "ultimo": "2026-12-16T04:29"
   },
   {
    "id": "b-2026-12-11-03-reel-1-0",
@@ -1455,9 +1455,9 @@
    "origen": "b-2026-12-11-03-reel",
    "k": 1,
    "fecha": "2026-12-12",
-   "usos": 5,
+   "usos": 7,
    "revisado": true,
-   "ultimo": "2026-12-16T01:18"
+   "ultimo": "2026-12-16T04:30"
   },
   {
    "id": "b-2026-12-13-03-historia-0-0",
@@ -1483,9 +1483,9 @@
    "origen": "b-2026-12-13-03-historia",
    "k": 0,
    "fecha": "2026-12-13",
-   "usos": 1,
+   "usos": 2,
    "revisado": true,
-   "ultimo": "2026-12-15T04:41"
+   "ultimo": "2026-12-16T04:29"
   },
   {
    "id": "b-2026-12-13-03-historia-1-0",
@@ -1566,9 +1566,9 @@
    "origen": "b-2026-12-15-02-reel",
    "k": 1,
    "fecha": "2026-12-15",
-   "usos": 2,
+   "usos": 3,
    "revisado": true,
-   "ultimo": "2026-12-16T01:30"
+   "ultimo": "2026-12-16T04:30"
   }
  ]
 }
