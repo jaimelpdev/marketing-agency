@@ -2311,7 +2311,7 @@
     "caption": "Tiempos por sectores en el simulador: deja de buscar la vuelta perfecta de golpe\n\n→ Divide la pista en tramos y entrena cada zona por separado para mejorar de verdad.\n→ Compara tus sectores y localiza exactamente dónde estás perdiendo más tiempo en la pista.\n→ Repite solo el sector débil y une todas las zonas cuando ya domines cada una de ellas.\n\n¿En qué sector te cuesta más bajar el tiempo?\n\n#simracing #simracingespana #telemetria #simracer #lapriq",
     "nota": 8.0,
     "created": "2026-12-15",
-    "status": "pendiente",
+    "status": "usada",
     "dir": 2,
     "veo": {
       "clips": [
@@ -2340,10 +2340,12 @@
       "1": 2,
       "2": 2
     },
-    "rehacer": [
-      1,
-      2
-    ]
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-15-04-reel/video.mp4"
+    ],
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-15-04-reel/cover.jpg",
+    "listo": "2026-12-16T21:24",
+    "usada": "2026-12-15-05-reel"
   },
   {
     "id": "b-2026-12-16-01-reel",

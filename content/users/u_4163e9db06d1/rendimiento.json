@@ -1055,8 +1055,19 @@
    ],
    "bolsa": "b-2026-12-16-02-historia",
    "formula": "error común"
+  },
+  "6b23017358d14e51f5c1c7f7": {
+   "fecha": "2026-12-20T20:30:00+01:00",
+   "tipo": "reel",
+   "tema": "Tiempos por sectores",
+   "gancho": "Si buscas la vuelta perfecta de golpe, arruinas tu carrera.",
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-15-04-reel/video.mp4"
+   ],
+   "bolsa": "b-2026-12-15-04-reel",
+   "formula": "resultado concreto"
   }
  },
- "actualizado": "2026-12-16T15:59:23.772914+00:00",
+ "actualizado": "2026-12-16T21:24:06.594453+00:00",
  "ultimo_reciclado": "2026-12-12T05:24:54.328378+01:00"
 }
