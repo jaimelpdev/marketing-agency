@@ -1,0 +1,136 @@
+"""Kerbo, la mascota animada de LAPRIQ (personaje 3D estilizado, no fotorrealista: no hace falta etiqueta de IA).
+
+Se pide escribiendo content/avatar/pedido.json (lo lanza el flujo «Kerbo» al subirlo):
+  {"paso": "retratos"}                         → 3 diseños: content/avatar/kerbo-1.jpg … kerbo-3.jpg
+  {"paso": "video", "retrato": "kerbo-2.jpg",
+   "texto": "¿Sabías que…?"}                   → content/avatar/kerbo-prueba.mp4 (habla con la voz de la agencia)
+"""
+import base64
+import json
+import os
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+import daily  # noqa: E402
+
+DIR = daily.CONTENT / "avatar"
+SPACES = [s.strip() for s in os.environ.get("KERBO_SPACES", "lulavc/AnimaStudio").split(",") if s.strip()]
+
+BASE = ("stylized 3D animated character render, original cartoon mascot in the style of a modern animated feature film, "
+        "clearly not a real person, big expressive eyes, smooth stylized skin, soft studio lighting, "
+        "young man around 23 years old named Kerbo, a friendly sim racing coach, wearing a plain red and black hoodie with no logos and no text, "
+        "head and shoulders portrait facing the camera, looking straight into the lens, mouth closed with a slight confident smile, "
+        "face centered in the upper half of a vertical frame, background: a softly blurred home sim racing setup with a steering wheel and a monitor, "
+        "red and dark grey colour palette, no text, no letters, no watermark, no logo")
+VARIANTES = [
+    "short dark brown messy hair, light stubble, warm brown eyes",
+    "short curly black hair, racing headset resting around his neck, hazel eyes",
+    "dark hair with a short quiff, a black cap worn backwards, green eyes, small freckles",
+]
+
+
+def _guardar(data_url, out):
+    raw = base64.b64decode(data_url.split(",", 1)[1])
+    tmp = out.with_suffix(".src")
+    tmp.write_bytes(raw)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(tmp), "-q:v", "3", str(out)], check=True)
+    tmp.unlink()
+
+
+def retratos():
+    hechos = []
+    for i, v in enumerate(VARIANTES, 1):
+        prompt = f"{BASE}, {v}"
+        for seed in (101 * i, 101 * i + 7, 101 * i + 13):
+            d = daily.gen_image_worker(prompt, seed, daily.log) or daily.gen_pollinations(prompt, seed, daily.log)
+            if d:
+                out = DIR / f"kerbo-{i}.jpg"
+                _guardar(d, out)
+                hechos.append(out.name)
+                daily.log(f"🎨 {out.name}: {v}")
+                break
+    return hechos
+
+
+def _voz(texto, out):
+    import voz
+    try:
+        r = voz.lines([texto], "hombre", "normal", DIR / "_voz", daily.log)
+        src = r[0][0]
+    except Exception as e:  # noqa: BLE001
+        daily.log("  Voz de Gemini no disponible, uso edge-tts:", e)
+        src = str(DIR / "_voz" / "edge.mp3")
+        (DIR / "_voz").mkdir(exist_ok=True)
+        subprocess.run([sys.executable, "-m", "edge_tts", "--voice", "es-ES-AlvaroNeural", "--text", texto,
+                        "--write-media", src], check=True)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-ar", "24000", "-ac", "1", str(out)], check=True)
+    return out
+
+
+def video(retrato, texto):
+    from gradio_client import Client, handle_file
+    img = DIR / retrato
+    wav = _voz(texto, DIR / "kerbo-prueba.wav")
+    tok = os.environ.get("HF_TOKEN", "").strip()
+    for sp in SPACES:
+        try:
+            c = Client(sp, token=tok or None, verbose=False)
+            api = c.view_api(return_format="dict", print_info=False)
+        except Exception as e:  # noqa: BLE001
+            daily.log(f"· {sp}: no disponible ({str(e)[:120]})")
+            continue
+        eps = api.get("named_endpoints") or {}
+        daily.log(f"· {sp}: endpoints {list(eps)}")
+        for name, ep in eps.items():
+            ps = ep.get("parameters") or []
+            nombres = [str(p.get("parameter_name") or "").lower() for p in ps]
+            if not any("image" in n or "portrait" in n for n in nombres) or not any("audio" in n for n in nombres):
+                continue
+            kw = {}
+            for p in ps:
+                n = str(p.get("parameter_name") or "")
+                l = n.lower()
+                if "image" in l or "portrait" in l:
+                    kw[n] = handle_file(str(img))
+                elif "audio" in l:
+                    kw[n] = handle_file(str(wav))
+                elif "aspect" in l:
+                    kw[n] = "9:16"
+            daily.log(f"  → {name} con {list(kw)} (parámetros: {nombres})")
+            try:
+                res = c.predict(api_name=name, **kw)
+            except Exception as e:  # noqa: BLE001
+                daily.log(f"  ✗ {name}: {str(e)[:300]}")
+                continue
+            import hf_video
+            src = hf_video._mp4(res)
+            if src:
+                shutil.copy(src, DIR / "kerbo-prueba.mp4")
+                daily.log(f"🎬 kerbo-prueba.mp4 con {sp} ({name})")
+                return True
+            daily.log(f"  ? respuesta sin vídeo: {str(res)[:300]}")
+    return False
+
+
+def main():
+    f = DIR / "pedido.json"
+    if not f.exists():
+        return
+    p = json.loads(f.read_text(encoding="utf-8"))
+    DIR.mkdir(parents=True, exist_ok=True)
+    if p.get("paso") == "retratos":
+        r = retratos()
+    elif p.get("paso") == "video":
+        r = video(p.get("retrato", "kerbo-1.jpg"), p.get("texto", "¡Hola! Soy Kerbo, de LAPRIQ."))
+    else:
+        r = None
+    (DIR / "resultado.json").write_text(json.dumps({"paso": p.get("paso"), "ok": bool(r), "res": r}, ensure_ascii=False), encoding="utf-8")
+    shutil.rmtree(DIR / "_voz", ignore_errors=True)
+    f.unlink()
+
+
+if __name__ == "__main__":
+    main()
