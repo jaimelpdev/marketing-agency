@@ -17,8 +17,8 @@ sys.path.insert(0, str(Path(__file__).parent))
 import daily  # noqa: E402
 
 DIR = daily.CONTENT / "avatar"
-SPACES = [s.strip() for s in os.environ.get("KERBO_SPACES", "fffiloni/EchoMimic,multimodalart/MoDA-fast-talking-head,"
-                                                               "acvlab/FantasyTalking,hugging-apps/leaptalk-talking-head,"
+SPACES = [s.strip() for s in os.environ.get("KERBO_SPACES", "acvlab/FantasyTalking,fffiloni/EchoMimic,"
+                                                               ""
                                                                "lulavc/AnimaStudio").split(",") if s.strip()]
 
 BASE = ("stylized 3D animated character render, original cartoon mascot in the style of a modern animated feature film, "
@@ -140,8 +140,10 @@ def video(retrato, texto):
             ps = ep.get("parameters") or []
             nombres = [str(p.get("parameter_name") or "").lower() for p in ps]
             daily.log(f"  {name}: {nombres}")
-            es_img = lambda n: any(k in n for k in ("image", "portrait", "img", "photo", "face"))  # noqa: E731
-            es_aud = lambda n: any(k in n for k in ("audio", "wav", "voice", "speech"))  # noqa: E731
+            IMG = {"uploaded_img", "image_path", "source_image_path", "portrait_image", "image", "portrait", "img", "input_image"}
+            AUD = {"uploaded_audio", "audio_path", "driving_audio_path", "speech_audio", "audio", "input_audio", "audio_file"}
+            es_img = lambda n: n in IMG  # noqa: E731
+            es_aud = lambda n: n in AUD  # noqa: E731
             if not any(es_img(n) for n in nombres) or not any(es_aud(n) for n in nombres):
                 continue
             kw = {}
@@ -154,6 +156,9 @@ def video(retrato, texto):
                     kw[n] = handle_file(str(wav))
                 elif "aspect" in l:
                     kw[n] = "9:16"
+                elif l == "prompt":
+                    kw[n] = ("a stylized 3D animated cartoon young man talking to the camera, natural lip movement, "
+                             "friendly expression, subtle head movement, high quality animation")
             daily.log(f"  → {name} con {list(kw)} (parámetros: {nombres})")
             try:
                 res = c.predict(api_name=name, **kw)
