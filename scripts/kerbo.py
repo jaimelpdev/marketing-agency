@@ -186,7 +186,7 @@ def video(retrato, texto):
 BOCAS = {
     "m": "Make the character close his lips gently together, relaxed neutral mouth.",
     "medio": "Make the character open his mouth slightly, as if in the middle of speaking.",
-    "a": "Make the character open his mouth wide as if saying 'ah', upper teeth slightly visible.",
+    "a": "Make the character open his mouth moderately as if saying 'ah' in a calm conversation, relaxed jaw, upper teeth slightly visible. Not shouting, not surprised, natural talking expression.",
     "o": "Make the character round his lips as if saying 'oh'.",
     "e": "Make the character open his mouth in a wide shape as if saying 'eh', teeth visible.",
     "parpadeo": "Make the character close both eyes as if blinking, mouth gently closed.",
@@ -244,6 +244,8 @@ def bocas(retrato):
     hechos = []
     for k, p in BOCAS.items():
         out = DIR / f"kerbo-{k}.jpg"
+        if out.exists():  # ya hecha y revisada
+            continue
         if _editar(img, p + FIJO, out):
             hechos.append(out.name)
     return hechos
