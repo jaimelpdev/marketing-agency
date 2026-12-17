@@ -183,6 +183,72 @@ def video(retrato, texto):
     return hechos
 
 
+BOCAS = {
+    "m": "Make the character close his lips gently together, relaxed neutral mouth.",
+    "medio": "Make the character open his mouth slightly, as if in the middle of speaking.",
+    "a": "Make the character open his mouth wide as if saying 'ah', upper teeth slightly visible.",
+    "o": "Make the character round his lips as if saying 'oh'.",
+    "e": "Make the character open his mouth in a wide shape as if saying 'eh', teeth visible.",
+    "parpadeo": "Make the character close both eyes as if blinking, mouth gently closed.",
+}
+FIJO = (" Keep everything else exactly the same: same character, same face shape, same hair, same hoodie with the same text, "
+        "same pose, same camera framing, same lighting and same background.")
+
+
+def _editar(img, prompt, out, seed=7):
+    from gradio_client import Client, handle_file
+    tok = os.environ.get("HF_TOKEN", "").strip() or None
+    for sp in [x.strip() for x in os.environ.get("KERBO_EDIT_SPACES", "black-forest-labs/FLUX.1-Kontext-Dev,Qwen/Qwen-Image-Edit").split(",") if x.strip()]:
+        try:
+            c = Client(sp, token=tok, verbose=False)
+            api = c.view_api(return_format="dict", print_info=False)
+        except Exception as e:  # noqa: BLE001
+            daily.log(f"· {sp}: no disponible ({str(e)[:120]})")
+            continue
+        for name, ep in (api.get("named_endpoints") or {}).items():
+            ps = [str(x.get("parameter_name") or "") for x in ep.get("parameters") or []]
+            low = [x.lower() for x in ps]
+            if "prompt" not in low or not any("image" in x for x in low):
+                continue
+            kw = {}
+            for n in ps:
+                l = n.lower()
+                if "image" in l and "num" not in l:
+                    kw[n] = handle_file(str(img))
+                elif l == "prompt":
+                    kw[n] = prompt
+                elif l == "seed":
+                    kw[n] = seed
+                elif "randomize" in l:
+                    kw[n] = False
+            try:
+                res = c.predict(api_name=name, **kw)
+            except Exception as e:  # noqa: BLE001
+                daily.log(f"  ✗ {sp}{name}: {str(e)[:200]}")
+                continue
+            src = res[0] if isinstance(res, (list, tuple)) else res
+            if isinstance(src, dict):
+                src = src.get("path") or src.get("value") or src.get("image")
+            if isinstance(src, dict):
+                src = src.get("path")
+            if src and Path(str(src)).exists():
+                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-q:v", "2", str(out)], check=True)
+                daily.log(f"  🖌 {out.name} con {sp}{name}")
+                return True
+            daily.log(f"  ? {sp}{name}: {str(res)[:200]}")
+    return False
+
+
+def bocas(retrato):
+    img = DIR / retrato
+    hechos = []
+    for k, p in BOCAS.items():
+        out = DIR / f"kerbo-{k}.jpg"
+        if _editar(img, p + FIJO, out):
+            hechos.append(out.name)
+    return hechos
+
+
 def main():
     f = DIR / "pedido.json"
     if not f.exists():
@@ -191,6 +257,8 @@ def main():
     DIR.mkdir(parents=True, exist_ok=True)
     if p.get("paso") == "retratos":
         r = retratos()
+    elif p.get("paso") == "bocas":
+        r = bocas(p.get("retrato", "kerbo-2.jpg"))
     elif p.get("paso") == "video":
         r = video(p.get("retrato", "kerbo-1.jpg"), p.get("texto", "¡Hola! Soy Kerbo, de LAPRIQ."))
     else:
