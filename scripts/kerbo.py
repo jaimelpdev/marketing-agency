@@ -17,7 +17,9 @@ sys.path.insert(0, str(Path(__file__).parent))
 import daily  # noqa: E402
 
 DIR = daily.CONTENT / "avatar"
-SPACES = [s.strip() for s in os.environ.get("KERBO_SPACES", "lulavc/AnimaStudio").split(",") if s.strip()]
+SPACES = [s.strip() for s in os.environ.get("KERBO_SPACES", "fffiloni/EchoMimic,multimodalart/MoDA-fast-talking-head,"
+                                                               "acvlab/FantasyTalking,hugging-apps/leaptalk-talking-head,"
+                                                               "lulavc/AnimaStudio").split(",") if s.strip()]
 
 BASE = ("stylized 3D animated character render, original cartoon mascot in the style of a modern animated feature film, "
         "clearly not a real person, big expressive eyes, smooth stylized skin, soft studio lighting, "
@@ -100,8 +102,15 @@ def retratos():
 def _voz(texto, out):
     import voz
     try:
-        r = voz.lines([texto], "hombre", "normal", DIR / "_voz", daily.log)
-        src = r[0][0]
+        import re
+        frases = [f for f in re.split(r"(?<=[.!?])\s+", texto.strip()) if f] or [texto]
+        if len(frases) < 2:
+            frases = [texto, "Vamos."]
+        r = [x for x in voz.lines(frases, "hombre", "normal", DIR / "_voz", daily.log) if x]
+        lst = DIR / "_voz" / "lista.txt"
+        lst.write_text("".join(f"file '{Path(m).resolve()}'\n" for m, _ in r), encoding="utf-8")
+        src = str(DIR / "_voz" / "todo.mp3")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-af", "apad=pad_dur=0.15", src], check=True)
     except Exception as e:  # noqa: BLE001
         daily.log("  Voz de Gemini no disponible, uso edge-tts:", e)
         src = str(DIR / "_voz" / "edge.mp3")
