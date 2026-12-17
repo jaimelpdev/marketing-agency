@@ -21,6 +21,10 @@ SPACES = [s.strip() for s in os.environ.get("KERBO_SPACES", "acvlab/FantasyTalki
                                                                ""
                                                                "lulavc/AnimaStudio").split(",") if s.strip()]
 
+# ajustes para que quepa en el tiempo de GPU de la cuenta gratuita (clip corto, menos pasos y menos resolución)
+LIGERO = {"max_num_frames": 81, "inference_steps": 18, "image_size": 512, "steps": 12, "length": 100,
+          "width": 512, "height": 512, "context_frames": 12, "num_inference_steps": 16, "max_seconds": 4}
+
 BASE = ("stylized 3D animated character render, original cartoon mascot in the style of a modern animated feature film, "
         "clearly not a real person, big expressive eyes, smooth stylized skin, soft studio lighting, "
         "young man around 23 years old named Kerbo, a friendly sim racing coach, wearing a plain red and black hoodie with no logos and no text, "
@@ -156,6 +160,8 @@ def video(retrato, texto):
                     kw[n] = handle_file(str(wav))
                 elif "aspect" in l:
                     kw[n] = "9:16"
+                elif l in LIGERO:
+                    kw[n] = LIGERO[l]
                 elif l == "prompt":
                     kw[n] = ("a stylized 3D animated cartoon young man talking to the camera, natural lip movement, "
                              "friendly expression, subtle head movement, high quality animation")
