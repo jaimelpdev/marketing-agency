@@ -1,10 +1,9 @@
-[agencia]     🎙 Voz de Gemini «Charon» (gemini-3.8-flash-lite-tts): 2 frases en una sola toma de 3.8 s (11 palabras)
-[agencia] · acvlab/FantasyTalking: endpoints ['/generate_video']
-[agencia]   /generate_video: ['image_path', 'audio_path', 'prompt', 'prompt_cfg_scale', 'audio_cfg_scale', 'audio_weight', 'image_size', 'max_num_frames', 'inference_steps', 'seed']
-[agencia]   → /generate_video con ['image_path', 'audio_path', 'prompt', 'image_size', 'max_num_frames', 'inference_steps'] (parámetros: ['image_path', 'audio_path', 'prompt', 'prompt_cfg_scale', 'audio_cfg_scale', 'audio_weight', 'image_size', 'max_num_frames', 'inference_steps', 'seed'])
-[agencia]   ✗ /generate_video: The requested GPU duration (450s) is larger than the maximum allowed. Subscribe to Hugging Face PRO to allow GPU tasks up to 40 min - https://huggingface.co/subscribe/pro?from=ZeroGPU
-[agencia] · fffiloni/EchoMimic: endpoints ['/generate_video']
-[agencia]   /generate_video: ['uploaded_img', 'uploaded_audio', 'width', 'height', 'length', 'seed', 'facemask_dilation_ratio', 'facecrop_dilation_ratio', 'context_frames', 'context_overlap', 'cfg', 'steps', 'sample_rate', 'fps', 'device']
-[agencia]   → /generate_video con ['uploaded_img', 'uploaded_audio', 'width', 'height', 'length', 'context_frames', 'steps'] (parámetros: ['uploaded_img', 'uploaded_audio', 'width', 'height', 'length', 'seed', 'facemask_dilation_ratio', 'facecrop_dilation_ratio', 'context_frames', 'context_overlap', 'cfg', 'steps', 'sample_rate', 'fps', 'device'])
-[agencia]   ✗ /generate_video: The requested GPU duration (200s) is larger than the maximum allowed
-[agencia] · lulavc/AnimaStudio: no disponible (The current space is in the invalid state: CONFIG_ERROR. Please contact the owner to fix this.)
+[agencia]   🖌 kerbo-m.jpg con black-forest-labs/FLUX.1-Kontext-Dev/infer
+[agencia]   🖌 kerbo-medio.jpg con black-forest-labs/FLUX.1-Kontext-Dev/infer
+[agencia]   🖌 kerbo-a.jpg con black-forest-labs/FLUX.1-Kontext-Dev/infer
+[agencia]   ✗ black-forest-labs/FLUX.1-Kontext-Dev/infer: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens
+[agencia]   ✗ Qwen/Qwen-Image-Edit/infer: You have exceeded your ZeroGPU quota (240s requested vs. -120s left). Try again in 0:00:00. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens
+[agencia]   ✗ black-forest-labs/FLUX.1-Kontext-Dev/infer: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens
+[agencia]   ✗ Qwen/Qwen-Image-Edit/infer: You have exceeded your ZeroGPU quota (240s requested vs. -120s left). Try again in 0:00:00. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens
+[agencia]   ✗ black-forest-labs/FLUX.1-Kontext-Dev/infer: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens
+[agencia]   ✗ Qwen/Qwen-Image-Edit/infer: You have exceeded your ZeroGPU quota (240s requested vs. -120s left). Try again in 0:00:00. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens
