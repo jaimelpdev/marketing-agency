@@ -2387,7 +2387,7 @@
     "caption": "Subviraje en el simracing: cómo ajustar las barras estabilizadoras\n\n→ Si el morro no entra bien, el coche sufre subviraje.\n→ Endurece la trasera o ablanda la delantera para girar mejor.\n→ Prueba un solo cambio a la vez y busca el equilibrio.\n\n¿Sueles notar mucho el subviraje en tus tandas?\n\n#simracing #simracer #simracingsetup #setup #lapriq",
     "nota": 9.0,
     "created": "2026-12-17",
-    "status": "pendiente",
+    "status": "lista",
     "dir": 2,
     "veo": {
       "clips": [
@@ -2411,7 +2411,14 @@
       "ritmo": "+16%",
       "musica": "energetica",
       "hashtags": "#simracing #simracer #simracingsetup #setup #lapriq"
-    }
+    },
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-17-01-reel/video.mp4"
+    ],
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-17-01-reel/cover.jpg",
+    "fuente": "galeria+pexels",
+    "listo": "2026-12-17T11:47",
+    "revisada": true
   },
   {
     "id": "b-2026-12-17-02-reel",

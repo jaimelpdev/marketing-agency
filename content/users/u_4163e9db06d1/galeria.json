@@ -956,8 +956,9 @@
    "origen": "lapriq-app",
    "k": "lapriq-taller-escena",
    "fecha": "2026-12-08",
-   "usos": 0,
-   "revisado": true
+   "usos": 1,
+   "revisado": true,
+   "ultimo": "2026-12-17T11:42"
   },
   {
    "id": "lapriq-taller-panel-0",
@@ -983,9 +984,9 @@
    "origen": "lapriq-app",
    "k": "lapriq-taller-panel",
    "fecha": "2026-12-08",
-   "usos": 1,
+   "usos": 2,
    "revisado": true,
-   "ultimo": "2026-12-11T21:59"
+   "ultimo": "2026-12-17T11:43"
   },
   {
    "id": "lapriq-taller-panel-2",
@@ -997,9 +998,9 @@
    "origen": "lapriq-app",
    "k": "lapriq-taller-panel",
    "fecha": "2026-12-08",
-   "usos": 3,
+   "usos": 4,
    "revisado": true,
-   "ultimo": "2026-12-15T05:32"
+   "ultimo": "2026-12-17T11:42"
   },
   {
    "id": "lapriq-taller-panel-3",
@@ -1011,9 +1012,9 @@
    "origen": "lapriq-app",
    "k": "lapriq-taller-panel",
    "fecha": "2026-12-08",
-   "usos": 4,
+   "usos": 5,
    "revisado": true,
-   "ultimo": "2026-12-16T04:30"
+   "ultimo": "2026-12-17T11:47"
   },
   {
    "id": "lapriq-aula-escena-0",
@@ -1203,9 +1204,9 @@
    "origen": "b-2026-12-09-01-reel",
    "k": 2,
    "fecha": "2026-12-09",
-   "usos": 2,
+   "usos": 3,
    "revisado": true,
-   "ultimo": "2026-12-16T01:30"
+   "ultimo": "2026-12-17T11:46"
   },
   {
    "id": "b-2026-12-10-02-reel-0-0",
@@ -1567,9 +1568,9 @@
    "origen": "b-2026-12-15-02-reel",
    "k": 1,
    "fecha": "2026-12-15",
-   "usos": 5,
+   "usos": 6,
    "revisado": true,
-   "ultimo": "2026-12-17T04:53"
+   "ultimo": "2026-12-17T11:43"
   },
   {
    "id": "b-2026-12-15-04-reel-0-0",
