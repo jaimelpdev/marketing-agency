@@ -1,2 +1,5 @@
-[agencia]   Voz de Gemini no disponible, uso edge-tts: list index out of range
-[agencia] · lulavc/AnimaStudio: no disponible (The current space is in the invalid state: CONFIG_ERROR. Please contact the owner to fix this.)
+[agencia]     🎙 Voz de Gemini «Charon» (gemini-3.8-flash-lite-tts): 2 frases en una sola toma de 7.7 s (22 palabras)
+[agencia] · fffiloni/EchoMimic: endpoints ['/generate_video']
+[agencia] · multimodalart/MoDA-fast-talking-head: endpoints ['/generate_motion']
+[agencia]   → /generate_motion con ['source_image_path', 'driving_audio_path'] (parámetros: ['source_image_path', 'driving_audio_path', 'emotion_name', 'cfg_scale'])
+[agencia] 🎬 kerbo-prueba.mp4 con multimodalart/MoDA-fast-talking-head (/generate_motion)
