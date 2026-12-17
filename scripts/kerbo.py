@@ -126,6 +126,7 @@ def video(retrato, texto):
     img = DIR / retrato
     wav = _voz(texto, DIR / "kerbo-prueba.wav")
     tok = os.environ.get("HF_TOKEN", "").strip()
+    hechos = []
     for sp in SPACES:
         try:
             c = Client(sp, token=tok or None, verbose=False)
@@ -138,15 +139,18 @@ def video(retrato, texto):
         for name, ep in eps.items():
             ps = ep.get("parameters") or []
             nombres = [str(p.get("parameter_name") or "").lower() for p in ps]
-            if not any("image" in n or "portrait" in n for n in nombres) or not any("audio" in n for n in nombres):
+            daily.log(f"  {name}: {nombres}")
+            es_img = lambda n: any(k in n for k in ("image", "portrait", "img", "photo", "face"))  # noqa: E731
+            es_aud = lambda n: any(k in n for k in ("audio", "wav", "voice", "speech"))  # noqa: E731
+            if not any(es_img(n) for n in nombres) or not any(es_aud(n) for n in nombres):
                 continue
             kw = {}
             for p in ps:
                 n = str(p.get("parameter_name") or "")
                 l = n.lower()
-                if "image" in l or "portrait" in l:
+                if es_img(l) and not es_aud(l):
                     kw[n] = handle_file(str(img))
-                elif "audio" in l:
+                elif es_aud(l):
                     kw[n] = handle_file(str(wav))
                 elif "aspect" in l:
                     kw[n] = "9:16"
@@ -159,11 +163,13 @@ def video(retrato, texto):
             import hf_video
             src = hf_video._mp4(res)
             if src:
-                shutil.copy(src, DIR / "kerbo-prueba.mp4")
-                daily.log(f"🎬 kerbo-prueba.mp4 con {sp} ({name})")
-                return True
+                out = DIR / f"kerbo-prueba-{sp.split('/')[-1].lower()}.mp4"
+                shutil.copy(src, out)
+                daily.log(f"🎬 {out.name} con {sp} ({name})")
+                hechos.append(out.name)
+                break
             daily.log(f"  ? respuesta sin vídeo: {str(res)[:300]}")
-    return False
+    return hechos
 
 
 def main():
