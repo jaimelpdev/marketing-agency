@@ -1,0 +1,7 @@
+[agencia]   ⚠ Pollinations rechaza la clave (HTTP 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it: you have $0.0000 in Quest balance and $0.0000 in paid bala). Uso el generador de reserva.
+[agencia]   🖼 con black-forest-labs/FLUX.1-schnell
+[agencia] 🎨 kerbo-1.jpg: short dark brown messy hair, light stubble, warm brown eyes
+[agencia]   🖼 con black-forest-labs/FLUX.1-schnell
+[agencia] 🎨 kerbo-2.jpg: short curly black hair, racing headset resting around his neck, hazel eyes
+[agencia]   🖼 con black-forest-labs/FLUX.1-schnell
+[agencia] 🎨 kerbo-3.jpg: dark hair with a short quiff, a black cap worn backwards, green eyes, small freckles
