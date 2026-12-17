@@ -153,8 +153,9 @@ def _tempo(rate):
 
 
 def _fin_util(wav, total):
-    """Gemini a veces añade al final de la toma un chasquido o un «ts ts» corto y muy fuerte. Si tras la última pausa
-    solo queda un trozo de menos de 0,35 s, es ese ruido y no voz: la toma termina en la pausa."""
+    """Gemini a veces añade al final de la toma un chasquido o un «ts ts» corto y muy fuerte (más que la propia voz).
+    Si el último trozo con sonido dura menos de 0,45 s, va detrás de una pausa y satura o suena mucho más fuerte
+    que la voz, es ese ruido: la toma termina en la pausa."""
     import array
     import wave
     try:
@@ -168,28 +169,27 @@ def _fin_util(wav, total):
     for i in range(0, len(a), hop):
         seg = a[i:i + hop]
         rms.append((sum(x * x for x in seg) / max(1, len(seg))) ** 0.5)
-    on = [r > 600 for r in rms]  # ~ -35 dBFS
-    for _ in range(2):  # huecos de 20-40 ms dentro de un mismo ruido no cuentan como pausa
-        on = [v or (0 < i < len(on) - 1 and on[i - 1] and on[i + 1]) for i, v in enumerate(on)]
+    if len(rms) < 30:
+        return total
+    sm = [sum(rms[max(0, i - 1):i + 2]) / len(rms[max(0, i - 1):i + 2]) for i in range(len(rms))]  # media de 60 ms
+    habla = sorted(sm)[len(sm) * 3 // 4] or 1
+    on = [v > max(400, habla * 0.18) for v in sm]
     if not any(on):
         return total
     last = max(i for i, v in enumerate(on) if v)
     k = last
     while k >= 0 and on[k]:
         k -= 1
-    gap_end = k + 1  # empieza el último trozo con sonido
+    ini = k + 1
     j = k
     while j >= 0 and not on[j]:
         j -= 1
-    hueco = (k - j) * 0.02
-    trozo = (last - gap_end + 1) * 0.02
-    pico = max((abs(x) for x in a[gap_end * hop:(last + 1) * hop]), default=0)
-    habla = sorted(rms[:j + 1])[len(rms[:j + 1]) * 3 // 4] if j > 10 else 0  # nivel típico de la voz
-    ruido = pico >= 31000 or max(rms[gap_end:last + 1], default=0) > 2 * habla  # satura o suena mucho más que la voz
-    if j >= 0 and hueco >= 0.08 and trozo <= 0.35 and ruido:
+    hueco, trozo = (k - j) * 0.02, (last - ini + 1) * 0.02
+    pico = max((abs(x) for x in a[ini * hop:(last + 1) * hop]), default=0)
+    fuerte = pico >= 31000 or max(sm[ini:last + 1]) > 1.6 * habla
+    if j >= 0 and hueco >= 0.06 and trozo <= 0.45 and fuerte:
         return min(total, (j + 1) * 0.02 + 0.06)
     return total
-
 
 def lines(texts, gender, ritmo, outdir, log=print):
     """Devuelve [(ruta_mp3, palabras)] (una por frase; None si la frase está vacía) o lanza excepción."""
