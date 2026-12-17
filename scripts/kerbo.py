@@ -40,15 +40,57 @@ def _guardar(data_url, out):
     tmp.unlink()
 
 
+def _hf_imagen(prompt, seed, out):
+    """FLUX en un Space gratuito de Hugging Face (con el token del dueño)."""
+    from gradio_client import Client
+    tok = os.environ.get("HF_TOKEN", "").strip() or None
+    for sp in [x.strip() for x in os.environ.get("KERBO_IMG_SPACES", "black-forest-labs/FLUX.1-schnell,black-forest-labs/FLUX.1-dev").split(",") if x.strip()]:
+        try:
+            c = Client(sp, token=tok, verbose=False)
+            api = c.view_api(return_format="dict", print_info=False)
+        except Exception as e:  # noqa: BLE001
+            daily.log(f"· {sp}: no disponible ({str(e)[:120]})")
+            continue
+        for name, ep in (api.get("named_endpoints") or {}).items():
+            ps = [str(x.get("parameter_name") or "") for x in ep.get("parameters") or []]
+            if "prompt" not in [x.lower() for x in ps]:
+                continue
+            kw = {"prompt": prompt}
+            for n in ps:
+                l = n.lower()
+                if l == "seed":
+                    kw[n] = seed
+                elif "randomize" in l:
+                    kw[n] = False
+                elif l == "width":
+                    kw[n] = 768
+                elif l == "height":
+                    kw[n] = 1344
+            try:
+                res = c.predict(api_name=name, **kw)
+            except Exception as e:  # noqa: BLE001
+                daily.log(f"  ✗ {sp}{name}: {str(e)[:200]}")
+                continue
+            src = res[0] if isinstance(res, (list, tuple)) else res
+            if isinstance(src, dict):
+                src = src.get("path") or src.get("value")
+            if src and Path(str(src)).exists():
+                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-q:v", "3", str(out)], check=True)
+                daily.log(f"  🖼 con {sp}")
+                return True
+    return False
+
+
 def retratos():
     hechos = []
     for i, v in enumerate(VARIANTES, 1):
         prompt = f"{BASE}, {v}"
         for seed in (101 * i, 101 * i + 7, 101 * i + 13):
+            out = DIR / f"kerbo-{i}.jpg"
             d = daily.gen_image_worker(prompt, seed, daily.log) or daily.gen_pollinations(prompt, seed, daily.log)
             if d:
-                out = DIR / f"kerbo-{i}.jpg"
                 _guardar(d, out)
+            if d or _hf_imagen(prompt, seed, out):
                 hechos.append(out.name)
                 daily.log(f"🎨 {out.name}: {v}")
                 break
