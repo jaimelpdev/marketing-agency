@@ -261,6 +261,11 @@ def main():
         r = retratos()
     elif p.get("paso") == "bocas":
         r = bocas(p.get("retrato", "kerbo-2.jpg"))
+    elif p.get("paso") == "kaggle":
+        import kerbo_kaggle
+        wav = _voz(p.get("texto", "¡Hola! Soy Kerbo, de LAPRIQ."), DIR / "kerbo-prueba.wav")
+        r = kerbo_kaggle.hablar(DIR / p.get("retrato", "kerbo-2.jpg"), wav, DIR / "kerbo-kaggle.mp4", daily.log)
+        r = r and r.name
     elif p.get("paso") == "video":
         r = video(p.get("retrato", "kerbo-1.jpg"), p.get("texto", "¡Hola! Soy Kerbo, de LAPRIQ."))
     else:
