@@ -1,5 +1,18 @@
-[agencia]     🎙 Voz de Gemini «Charon» (gemini-3.8-flash-lite-tts): 2 frases en una sola toma de 7.7 s (22 palabras)
+[agencia]     🎙 Voz de Gemini «Charon» (gemini-3.8-flash-lite-tts): 2 frases en una sola toma de 8.5 s (22 palabras)
 [agencia] · fffiloni/EchoMimic: endpoints ['/generate_video']
+[agencia]   /generate_video: ['uploaded_img', 'uploaded_audio', 'width', 'height', 'length', 'seed', 'facemask_dilation_ratio', 'facecrop_dilation_ratio', 'context_frames', 'context_overlap', 'cfg', 'steps', 'sample_rate', 'fps', 'device']
+[agencia]   → /generate_video con ['uploaded_img', 'uploaded_audio', 'facemask_dilation_ratio', 'facecrop_dilation_ratio'] (parámetros: ['uploaded_img', 'uploaded_audio', 'width', 'height', 'length', 'seed', 'facemask_dilation_ratio', 'facecrop_dilation_ratio', 'context_frames', 'context_overlap', 'cfg', 'steps', 'sample_rate', 'fps', 'device'])
+[agencia]   ✗ /generate_video: '<' not supported between instances of 'dict' and 'float'
 [agencia] · multimodalart/MoDA-fast-talking-head: endpoints ['/generate_motion']
+[agencia]   /generate_motion: ['source_image_path', 'driving_audio_path', 'emotion_name', 'cfg_scale']
 [agencia]   → /generate_motion con ['source_image_path', 'driving_audio_path'] (parámetros: ['source_image_path', 'driving_audio_path', 'emotion_name', 'cfg_scale'])
-[agencia] 🎬 kerbo-prueba.mp4 con multimodalart/MoDA-fast-talking-head (/generate_motion)
+[agencia] 🎬 kerbo-prueba-moda-fast-talking-head.mp4 con multimodalart/MoDA-fast-talking-head (/generate_motion)
+[agencia] · acvlab/FantasyTalking: endpoints ['/generate_video']
+[agencia]   /generate_video: ['image_path', 'audio_path', 'prompt', 'prompt_cfg_scale', 'audio_cfg_scale', 'audio_weight', 'image_size', 'max_num_frames', 'inference_steps', 'seed']
+[agencia]   → /generate_video con ['image_path', 'audio_path', 'audio_cfg_scale', 'audio_weight', 'image_size'] (parámetros: ['image_path', 'audio_path', 'prompt', 'prompt_cfg_scale', 'audio_cfg_scale', 'audio_weight', 'image_size', 'max_num_frames', 'inference_steps', 'seed'])
+[agencia]   ✗ /generate_video: No value provided for required argument: prompt
+[agencia] · hugging-apps/leaptalk-talking-head: endpoints ['/generate']
+[agencia]   /generate: ['portrait_image', 'speech_audio', 'max_seconds', 'num_inference_steps', 'guidance_scale', 'seed', 'auto_crop_face']
+[agencia]   → /generate con ['portrait_image', 'speech_audio', 'auto_crop_face'] (parámetros: ['portrait_image', 'speech_audio', 'max_seconds', 'num_inference_steps', 'guidance_scale', 'seed', 'auto_crop_face'])
+[agencia] 🎬 kerbo-prueba-leaptalk-talking-head.mp4 con hugging-apps/leaptalk-talking-head (/generate)
+[agencia] · lulavc/AnimaStudio: no disponible (The current space is in the invalid state: CONFIG_ERROR. Please contact the owner to fix this.)
