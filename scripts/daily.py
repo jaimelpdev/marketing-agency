@@ -404,21 +404,29 @@ def zernio_schedule(user, item, piece, tz):
     for a in social:
         by.setdefault(a.get("platform"), a)
     tipo = item["tipo"]
+    # Etiqueta de IA: la voz y las imágenes/clips realistas generados con IA la necesitan (Instagram deja de recomendar
+    # lo realista sin etiqueta; lo etiquetado no se penaliza). Se puede quitar con "etiqueta_ia": false en ajustes.json.
+    ia = load_json(CONTENT / "users" / str(user.get("id", "")) / "ajustes.json", {}).get("etiqueta_ia", True) is not False
     platforms = []
     if "instagram" in by:
         pl = {"platform": "instagram", "accountId": by["instagram"]["id"]}
+        psd = {}
         if tipo == "historia":
-            pl["platformSpecificData"] = {"contentType": "story"}
+            psd["contentType"] = "story"
         else:
             fc = first_comment(user)
             if fc:  # el primer comentario lo pone la propia cuenta en cuanto sale la publicación
-                pl["platformSpecificData"] = {"firstComment": fc}
+                psd["firstComment"] = fc
+        if ia:
+            psd["isAiGenerated"] = True
+        if psd:
+            pl["platformSpecificData"] = psd
         platforms.append(pl)
     if tipo == "reel":
         if "tiktok" in by:
-            platforms.append({"platform": "tiktok", "accountId": by["tiktok"]["id"]})
+            platforms.append({"platform": "tiktok", "accountId": by["tiktok"]["id"], **({"platformSpecificData": {"videoMadeWithAi": True}} if ia else {})})
         if "youtube" in by:
-            platforms.append({"platform": "youtube", "accountId": by["youtube"]["id"]})
+            platforms.append({"platform": "youtube", "accountId": by["youtube"]["id"], **({"platformSpecificData": {"containsSyntheticMedia": True}} if ia else {})})
     if not platforms:
         return None
     urls = [zernio_upload(DOCS / m) for m in item["media"]]
