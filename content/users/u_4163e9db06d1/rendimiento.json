@@ -1081,7 +1081,19 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-16-02-historia/video.mp4"
    ],
    "bolsa": "b-2026-12-16-02-historia",
-   "formula": "error común"
+   "formula": "error común",
+   "m": {
+    "views": 151,
+    "reach": 134,
+    "impressions": 151,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0,
+    "avg_watch": 0
+   },
+   "medido": "2026-12-18T11:17:56.366900+00:00"
   },
   "6b23017358d14e51f5c1c7f7": {
    "fecha": "2026-12-20T20:30:00+01:00",
@@ -1125,8 +1137,30 @@
    ],
    "bolsa": "b-2026-12-17-04-reel",
    "formula": "error común"
+  },
+  "6b24bb749e94927dec5c2b8e": {
+   "fecha": "2026-12-19T09:00:00+01:00",
+   "tipo": "historia",
+   "tema": "practicar con un solo coche y pista",
+   "gancho": "Si cambias de coche constantemente, estás tirando tus mejores vueltas.",
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-18-03-historia/video.mp4"
+   ],
+   "bolsa": "b-2026-12-18-03-historia",
+   "formula": "resultado concreto"
+  },
+  "6b24b9b59aac60eb7b684024": {
+   "fecha": "2026-12-19T14:00:00+01:00",
+   "tipo": "carrusel",
+   "tema": "Vértice tardío",
+   "gancho": "Cómo dominar el vértice tardío para salir más rápido",
+   "producto": true,
+   "media": [
+    "media/u_4163e9db06d1/2026-12-18/2026-12-18-01-carrusel/01.jpg"
+   ],
+   "formula": "resultado concreto"
   }
  },
- "actualizado": "2026-12-18T04:24:45.556149+00:00",
+ "actualizado": "2026-12-18T11:17:56.366900+00:00",
  "ultimo_reciclado": "2026-12-12T05:24:54.328378+01:00"
 }
