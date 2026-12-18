@@ -63,7 +63,10 @@ def hablar(imagen, wav, out, log=print, prompt=None, espera_max=110 * 60):
             "dataset_sources": [], "competition_sources": [], "kernel_sources": [], "model_sources": [],
             "machine_shape": "NvidiaTeslaT4"}), encoding="utf-8")
         log("  ☁ Kaggle: subo el trabajo de Kerbo")
-        log("   " + _kaggle("kernels", "push", "-p", str(d)).strip()[-300:])
+        res = _kaggle("kernels", "push", "-p", str(d)).strip()
+        log("   " + res[-300:])
+        if "error" in res.lower():  # p. ej. cuenta demasiado nueva: no tiene sentido esperar
+            return None
     t0 = time.time()
     estado = ""
     while time.time() - t0 < espera_max:
