@@ -1,33 +1,5 @@
-[agencia]     🎙 Voz de Gemini «Charon» (gemini-3.8-flash-lite-tts): 2 frases en una sola toma de 6.7 s (19 palabras)
+[agencia]     🎙 Voz de Gemini «Charon» (gemini-3.8-flash-lite-tts): 2 frases en una sola toma de 10.8 s (19 palabras)
 [agencia]   ☁ Kaggle: subo el trabajo de Kerbo
-[agencia] ✗ k/marketing-agency/marketing-agency/scripts/kerbo.py", line 261, in main
-    r = _paso(p)
-        ^^^^^^^^
-  File "/home/runner/work/marketing-agency/marketing-agency/scripts/kerbo.py", line 279, in _paso
-    r = kerbo_kaggle.hablar(DIR / p.get("retrato", "kerbo-2.jpg"), wav, DIR / "kerbo-kaggle.mp4", daily.log)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/marketing-agency/marketing-agency/scripts/kerbo_kaggle.py", line 49, in hablar
-    log("   " + _kaggle("kernels", "push", "-p", str(d)).strip()[-300:])
-                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/marketing-agency/marketing-agency/scripts/kerbo_kaggle.py", line 25, in _kaggle
-    raise RuntimeError((r.stderr or r.stdout)[-800:])
-RuntimeError: Authentication required to call the Kaggle API.
-
-First, you will need a Kaggle account. You can sign up at
-  https://www.kaggle.com/account/login
-
-Recommended: log in with OAuth via a web-based authorization flow.
-No token to manage; credentials are cached locally for you.
-    kaggle auth login
-
-If you'd rather not use OAuth, generate an API token at
-  https://www.kaggle.com/settings/api  (click "Generate New Token" under "API")
-and supply it to the CLI in one of these ways:
-
-  Option A: Environment variable
-    export KAGGLE_API_TOKEN=xxxxxxxxxxxxxx  # token copied from the settings UI
-
-  Option B: API token file
-    Save the token to ~/.kaggle/access_token
-
-
+[agencia]    Kernel push error: Your account is too new to run notebooks. Please try again later.
+[agencia]   ☁ Kaggle:  can find in the resource's url.
+to search for one, try 'kaggle search <query>'. en 6637 s
