@@ -257,6 +257,18 @@ def main():
         return
     p = json.loads(f.read_text(encoding="utf-8"))
     DIR.mkdir(parents=True, exist_ok=True)
+    try:
+        r = _paso(p)
+    except Exception as e:  # noqa: BLE001
+        import traceback
+        daily.log("✗", traceback.format_exc()[-1500:])
+        r = None
+    (DIR / "resultado.json").write_text(json.dumps({"paso": p.get("paso"), "ok": bool(r), "res": r}, ensure_ascii=False), encoding="utf-8")
+    shutil.rmtree(DIR / "_voz", ignore_errors=True)
+    f.unlink()
+
+
+def _paso(p):
     if p.get("paso") == "retratos":
         r = retratos()
     elif p.get("paso") == "bocas":
@@ -270,9 +282,7 @@ def main():
         r = video(p.get("retrato", "kerbo-1.jpg"), p.get("texto", "¡Hola! Soy Kerbo, de LAPRIQ."))
     else:
         r = None
-    (DIR / "resultado.json").write_text(json.dumps({"paso": p.get("paso"), "ok": bool(r), "res": r}, ensure_ascii=False), encoding="utf-8")
-    shutil.rmtree(DIR / "_voz", ignore_errors=True)
-    f.unlink()
+    return r
 
 
 if __name__ == "__main__":

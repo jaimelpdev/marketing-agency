@@ -1,2 +1,0 @@
-file '/home/runner/work/marketing-agency/marketing-agency/content/avatar/_voz/gem_00.mp3'
-file '/home/runner/work/marketing-agency/marketing-agency/content/avatar/_voz/gem_01.mp3'
