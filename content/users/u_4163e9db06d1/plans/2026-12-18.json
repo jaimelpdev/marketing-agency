@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-18",
+  "estrategia": "Planificamos 4 publicaciones estratégicas para los próximos 7 días (viernes a jueves), descansando lunes y miércoles para mantener alta la retención. El arco se centra en la técnica de frenada y trazada, utilizando ganchos de error común que han demostrado superar la mediana de visualizaciones.",
+  "piezas": [
+    {
+      "id": "pmxshiwvk_1",
+      "dia": 1,
+      "hora": "14:00",
+      "tipo": "carrusel",
+      "objetivo": "",
+      "razon": "Guía paso a paso para aportar valor profundo y fomentar guardados.",
+      "tema": "Vértice tardío",
+      "formato": "guía paso a paso",
+      "gancho": "Cómo dominar el vértice tardío para salir más rápido",
+      "visual": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, close-up of hands turning the steering wheel smoothly inside an aluminium sim racing rig with bucket seat inside a bright home gaming room, not a real car interior. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no text",
+      "escenas": [
+        {
+          "titulo": "Sacrifica la primera curva",
+          "texto": "En una secuencia de curvas, la clave es sacrificar la entrada de la primera para salir bien.",
+          "emoji": "",
+          "visual": "side view, over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, close-up of feet on pedals inside an aluminium sim racing rig with bucket seat inside a bright home gaming room, not a real car interior. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no text",
+          "visuales": [
+            "Racing car entering a wide corner on a sunny track"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "ruta",
+            "desde": "Exterior",
+            "hasta": "Vértice"
+          }
+        },
+        {
+          "titulo": "Busca la salida buena",
+          "texto": "La curva que de verdad importa es la última, la que te deja bien colocado para la recta.",
+          "emoji": "",
+          "visual": "low angle, over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, close-up of hands holding a racing steering wheel inside an aluminium sim racing rig with bucket seat inside a bright home gaming room, not a real car interior. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no text",
+          "visuales": [
+            "Cockpit view of racing simulator steering wheel turning towards the apex"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "objetivo",
+            "etiqueta": "Punto exacto"
+          }
+        },
+        {
+          "emoji": "",
+          "visual": "top-down view, over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, close-up of hands making a sharp correction on the steering wheel inside an aluminium sim racing rig with bucket seat inside a bright home gaming room, not a real car interior. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no text",
+          "visuales": [],
+          "foto": "",
+          "grafico": null,
+          "titulo": "Evita el error habitual",
+          "texto": "Querer ser perfecto en todas las curvas de la secuencia te deja mal colocado para la importante."
+        },
+        {
+          "emoji": "",
+          "visual": "CAPTURA https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/curva_consejo.jpg",
+          "visuales": [],
+          "foto": "",
+          "grafico": null,
+          "titulo": "Con LAPRIQ lo ves",
+          "texto": "Analiza tu velocidad en cada curva comparada con tu referencia. Descárgala gratis desde el enlace de la bio."
+        }
+      ],
+      "cta": "Guárdalo para tu próxima sesión",
+      "sticker": null,
+      "fondo": "ia",
+      "estilo": "neon",
+      "caption": "Ganar velocidad en curva: sacrifica la entrada para volar en la salida\n\n→ No intentes ser perfecto en la primera curva: sacrifica la entrada para salir bien colocado hacia la recta.\n→ La curva que de verdad importa es la última de la secuencia, la que te da velocidad en recta.\n→ Querer clavar cada metro de la trazada te deja sin tracción en el momento clave.\n\nLAPRIQ desglosa la velocidad en curva, la frenada, el acelerador y el volante de cada curva comparados con tu referencia.\nDescárgala gratis desde el enlace de la bio.",
+      "hashtags": "#simracing #trazada #simracingespana #racingtips #lapriq",
+      "audio": "solo_musica",
+      "voz": "hombre",
+      "ritmo_voz": "normal",
+      "musica": "chill",
+      "guion": [],
+      "beats": [],
+      "estilo_visual": "cinematic 35mm photo, bright natural light, vivid colors",
+      "visual_cierre": "Racing car accelerating out of a corner leaving tire marks",
+      "cierre_bio": "",
+      "foto": "",
+      "anim": "fade",
+      "serie": "",
+      "episodio": 0,
+      "look": 116,
+      "plantilla": 593,
+      "layout": "cine",
+      "stickers": [
+        "🏁",
+        "📈",
+        "🚗"
+      ],
+      "producto": true,
+      "producto_nombre": "LAPRIQ",
+      "captura_url": "https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/curvas.jpg"
+    },
+    {
+      "id": "pmxshiwvk_3",
+      "dia": 5,
+      "hora": "11:00",
+      "tipo": "historia",
+      "objetivo": "",
+      "razon": "Historia interactiva con pregunta abierta para conectar con la comunidad.",
+      "tema": "practicar con un solo coche y pista",
+      "formato": "mito vs realidad",
+      "gancho": "Si cambias de coche constantemente, estás tirando tus mejores vueltas.",
+      "visual": "Close-up of racing simulator monitor showing telemetry data and lap times",
+      "escenas": [
+        {
+          "titulo": "Enfoque",
+          "texto": "Intentar mejorar frenada, trazada y setup al mismo tiempo solo te bloquea.",
+          "emoji": "",
+          "visual": "Simracer looking at multiple telemetry graphs on screen with concentration",
+          "visuales": [
+            "Simracer looking at multiple telemetry graphs on screen with concentration"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "objetivo",
+            "etiqueta": "Un objetivo"
+          }
+        }
+      ],
+      "cta": "Responde por mensaje privado",
+      "sticker": {
+        "tipo": "pregunta",
+        "texto": "¿Qué curva te cuesta más dominar esta semana?",
+        "opciones": [],
+        "auto": true
+      },
+      "fondo": "ia",
+      "estilo": "pop",
+      "caption": "Cambiar de coche y circuito en cada sesión solo consigue confundirte. Quédate con uno solo y mira cómo mejoras.\n\n¿Cuál es tu combinación favorita para entrenar?",
+      "hashtags": "",
+      "audio": "voz_y_musica",
+      "voz": "hombre",
+      "ritmo_voz": "normal",
+      "musica": "ambiental",
+      "guion": [
+        "Si cambias de coche constantemente, estás tirando tus mejores vueltas.",
+        "Aprender con un mismo coche y circuito hace que el progreso se note.",
+        "Elige un solo coche y una pista para empezar a entrenar.",
+        "Mantén esa combinación durante varias sesiones seguidas sin cambios.",
+        "Notarás que tus tiempos bajan al dominar cada detalle de la pista."
+      ],
+      "beats": [
+        {
+          "t": "Si cambias de coche constantemente, estás tirando tus mejores vueltas.",
+          "img": "wide shot of a 30-year-old man sitting in an aluminium sim racing rig inside a bright home gaming room, looking frustrated at a big monitor showing a racing game, not a real car interior; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no blurry graphics, no text"
+        },
+        {
+          "t": "Aprender con un mismo coche y circuito hace que el progreso se note.",
+          "img": "medium shot of a 30-year-old man sitting in an aluminium sim racing rig inside a bright home gaming room, looking confident and focused facing the camera, not a real car interior; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no blurry graphics, no text"
+        },
+        {
+          "t": "Elige un solo coche y una pista para empezar a entrenar.",
+          "img": "over-the-shoulder view of a 30-year-old man looking at a big monitor showing a single sports car on a single racing track inside a bright home gaming room, not a real car interior; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no blurry graphics, no text"
+        },
+        {
+          "t": "Mantén esa combinación durante varias sesiones seguidas sin cambios.",
+          "img": "close-up of hands gripping a steering wheel tightly on an aluminium sim racing rig inside a bright home gaming room, not a real car interior. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry graphics, no text"
+        },
+        {
+          "t": "Notarás que tus tiempos bajan al dominar cada detalle de la pista.",
+          "img": "close-up of feet on racing pedals pressing smoothly inside a bright home gaming room with an aluminium sim racing rig, not a real car interior. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry graphics, no text"
+        }
+      ],
+      "estilo_visual": "bright and sharp studio photography, vivid colors, clean lighting",
+      "visual_cierre": "Racing simulator steering wheel close up in bright light",
+      "cierre_bio": "Descubre cómo mejorar tus tiempos con la app del enlace del perfil.",
+      "foto": "",
+      "anim": "slide",
+      "serie": "Mito o realidad",
+      "episodio": 14,
+      "look": 80,
+      "plantilla": 387,
+      "layout": "faceless",
+      "stickers": [
+        "🧠",
+        "✅",
+        "📚"
+      ],
+      "nota": 8.0,
+      "persona": "a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt"
+    }
+  ]
+}

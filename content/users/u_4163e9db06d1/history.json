@@ -2,83 +2,6 @@
   "items": [
     {
       "date": "2026-11-24",
-      "tema": "Mito: Los pedales de freno de 2 piezas son mejores",
-      "formato": "Mito o realidad",
-      "tipo": "historia",
-      "layout": "faceless",
-      "plantilla": 2156,
-      "look": 61,
-      "serie": "Mito o realidad",
-      "objetivo": ""
-    },
-    {
-      "date": "2026-11-24",
-      "tema": "FOV amplio siempre ayuda",
-      "formato": "pregunta",
-      "tipo": "historia",
-      "layout": "faceless",
-      "plantilla": 237,
-      "look": 61,
-      "serie": "",
-      "objetivo": ""
-    },
-    {
-      "date": "2026-11-24",
-      "tema": "Telemetría en la app",
-      "formato": "reel",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 2303,
-      "look": 92,
-      "serie": "Detrás de la app",
-      "objetivo": "confianza"
-    },
-    {
-      "date": "2026-11-24",
-      "tema": "Replays de vueltas para comparar y mejorar",
-      "formato": "reel",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 2241,
-      "look": 238,
-      "serie": "Detrás de la app",
-      "objetivo": "confianza"
-    },
-    {
-      "date": "2026-11-24",
-      "tema": "Analiza telemetría en tiempo real con la app",
-      "formato": "mini tutorial",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 633,
-      "look": 238,
-      "serie": "Detrás de la app",
-      "objetivo": "confianza"
-    },
-    {
-      "date": "2026-11-24",
-      "tema": "30 % del tiempo se pierde en la chicane de Spa",
-      "formato": "checklist para guardar",
-      "tipo": "post",
-      "layout": "cine",
-      "plantilla": 1630,
-      "look": 92,
-      "serie": "",
-      "objetivo": ""
-    },
-    {
-      "date": "2026-11-24",
-      "tema": "Novedades y funciones de la app",
-      "formato": "detrás de las cámaras",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 807,
-      "look": 42,
-      "serie": "Detrás de la app",
-      "objetivo": "confianza"
-    },
-    {
-      "date": "2026-11-24",
       "tema": "Mini tutorial de análisis de telemetría en la app",
       "formato": "mini tutorial",
       "tipo": "reel",
@@ -1045,7 +968,7 @@
       "date": "2026-12-15",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️18 💬1] Demasiada caída negativa te quita agarre en curva y frena tu ritmo 🏎️ → Reduce la inclinación de la parte superior de la rueda para ganar tr"
+      "tema": "[IG · ❤️19 💬1] Demasiada caída negativa te quita agarre en curva y frena tu ritmo 🏎️ → Reduce la inclinación de la parte superior de la rueda para ganar tr"
     },
     {
       "date": "2026-12-16",
@@ -1084,7 +1007,7 @@
       "date": "2026-12-16",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️4 💬1] Neumáticos fríos: pierde agarre al salir de boxes y te haces un trompo 🚗 → Frena ligeramente antes de la primera curva, el agarre está al mí"
+      "tema": "[IG · ❤️6 💬1] Neumáticos fríos: pierde agarre al salir de boxes y te haces un trompo 🚗 → Frena ligeramente antes de la primera curva, el agarre está al mí"
     },
     {
       "date": "2026-12-17",
@@ -1142,6 +1065,29 @@
       "objetivo": "confianza"
     },
     {
+      "date": "2026-12-17",
+      "tema": "Campo de visión (fov)",
+      "formato": "el error que todos cometen",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 841,
+      "look": 231,
+      "serie": "",
+      "objetivo": "alcance"
+    },
+    {
+      "date": "2026-12-17",
+      "tipo": "reel",
+      "src": "red",
+      "tema": "[IG · ❤️53 💬1] Errores con el cambio de marcha en simracing que arruinan tus tiempos → Compara las marchas que usas en cada curva con tu referencia exacta."
+    },
+    {
+      "date": "2026-12-17",
+      "tipo": "reel",
+      "src": "red",
+      "tema": "[IG · ❤️5 💬1] Trompos con motor trasero: por qué pasa al soltar el gas → Mantén una presión muy suave en el acelerador al girar para repartir el peso. → E"
+    },
+    {
       "date": "2026-12-18",
       "tema": "Constancia antes que vuelta rápida",
       "formato": "opinión polémica",
@@ -1173,6 +1119,17 @@
       "look": 54,
       "serie": "",
       "objetivo": ""
+    },
+    {
+      "date": "2026-12-18",
+      "tema": "Postura",
+      "formato": "tip rápido del día",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1890,
+      "look": 85,
+      "serie": "Tip rápido del día",
+      "objetivo": "confianza"
     },
     {
       "date": "2026-12-19",
@@ -1208,6 +1165,17 @@
       "objetivo": "comunidad"
     },
     {
+      "date": "2026-12-19",
+      "tema": "Trazada",
+      "formato": "guía paso a paso",
+      "tipo": "carrusel",
+      "layout": "clasico",
+      "plantilla": 635,
+      "look": 195,
+      "serie": "",
+      "objetivo": ""
+    },
+    {
       "date": "2026-12-20",
       "tema": "Tiempos por sectores",
       "formato": "detrás de las cámaras",
@@ -1230,50 +1198,6 @@
       "objetivo": "comunidad"
     },
     {
-      "date": "2026-12-22",
-      "tema": "Telemetría",
-      "formato": "detrás de las cámaras",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 677,
-      "look": 18,
-      "serie": "Detrás de la app",
-      "objetivo": "confianza"
-    },
-    {
-      "date": "2026-12-17",
-      "tema": "Campo de visión (fov)",
-      "formato": "el error que todos cometen",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 841,
-      "look": 231,
-      "serie": "",
-      "objetivo": "alcance"
-    },
-    {
-      "date": "2026-12-18",
-      "tema": "Postura",
-      "formato": "tip rápido del día",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 1890,
-      "look": 85,
-      "serie": "Tip rápido del día",
-      "objetivo": "confianza"
-    },
-    {
-      "date": "2026-12-19",
-      "tema": "Trazada",
-      "formato": "guía paso a paso",
-      "tipo": "carrusel",
-      "layout": "clasico",
-      "plantilla": 635,
-      "look": 195,
-      "serie": "",
-      "objetivo": ""
-    },
-    {
       "date": "2026-12-20",
       "tema": "Pedal de freno",
       "formato": "mito vs realidad",
@@ -1294,6 +1218,61 @@
       "look": 159,
       "serie": "Detrás de la app",
       "objetivo": "comunidad"
+    },
+    {
+      "date": "2026-12-22",
+      "tema": "Telemetría",
+      "formato": "detrás de las cámaras",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 677,
+      "look": 18,
+      "serie": "Detrás de la app",
+      "objetivo": "confianza"
+    },
+    {
+      "date": "2026-12-18",
+      "tema": "Pedal de freno",
+      "formato": "el error que todos cometen",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1848,
+      "look": 6,
+      "serie": "",
+      "objetivo": "alcance"
+    },
+    {
+      "date": "2026-12-19",
+      "tema": "Vértice tardío",
+      "formato": "guía paso a paso",
+      "tipo": "carrusel",
+      "layout": "cine",
+      "plantilla": 593,
+      "look": 116,
+      "serie": "",
+      "objetivo": ""
+    },
+    {
+      "date": "2026-12-21",
+      "tema": "Postura",
+      "formato": "tip rápido del día",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1642,
+      "look": 226,
+      "serie": "Tip rápido del día",
+      "objetivo": "comunidad"
+    },
+    {
+      "date": "2026-12-23",
+      "tema": "Practica una cosa cada vez",
+      "formato": "mito vs realidad",
+      "tipo": "historia",
+      "layout": "faceless",
+      "plantilla": 387,
+      "look": 80,
+      "serie": "Mito o realidad",
+      "objetivo": ""
     }
   ]
 }
