@@ -1290,12 +1290,18 @@
     "date": "2026-12-16",
     "source": "bolsa",
     "tipo": "historia",
-    "tema": "",
+    "tema": "practicar con un solo coche y pista",
     "publishAt": "2026-12-19T09:00:00+01:00",
     "caption": "",
-    "media": [],
-    "status": "hueco",
-    "attempts": 0
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-18-03-historia/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "Si cambias de coche constantemente, estás tirando tus mejores vueltas.",
+    "bolsa": "b-2026-12-18-03-historia",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-18-03-historia/cover.jpg",
+    "zernioPostId": "6b24bb749e94927dec5c2b8e"
   },
   {
     "id": "2026-12-14-01-carrusel",
@@ -1360,6 +1366,28 @@
     "attempts": 0,
     "gancho": "Cómo clavar la trazada perfecta en curvas lentas",
     "zernioPostId": "6b2369f174de9ce83db7a2ab"
+  },
+  {
+    "id": "2026-12-18-01-carrusel",
+    "date": "2026-12-18",
+    "source": "auto",
+    "tipo": "carrusel",
+    "tema": "Vértice tardío",
+    "publishAt": "2026-12-19T14:00:00+01:00",
+    "caption": "Ganar velocidad en curva: sacrifica la entrada para volar en la salida\n\n→ No intentes ser perfecto en la primera curva: sacrifica la entrada para salir bien colocado hacia la recta.\n→ La curva que de verdad importa es la última de la secuencia, la que te da velocidad en recta.\n→ Querer clavar cada metro de la trazada te deja sin tracción en el momento clave.\n\nLAPRIQ desglosa la velocidad en curva, la frenada, el acelerador y el volante de cada curva comparados con tu referencia.\nDescárgala gratis desde el enlace de la bio.\n\n#simracing #trazada #simracingespana #racingtips #lapriq",
+    "media": [
+      "media/u_4163e9db06d1/2026-12-18/2026-12-18-01-carrusel/01.jpg",
+      "media/u_4163e9db06d1/2026-12-18/2026-12-18-01-carrusel/02.jpg",
+      "media/u_4163e9db06d1/2026-12-18/2026-12-18-01-carrusel/03.jpg",
+      "media/u_4163e9db06d1/2026-12-18/2026-12-18-01-carrusel/04.jpg",
+      "media/u_4163e9db06d1/2026-12-18/2026-12-18-01-carrusel/05.jpg",
+      "media/u_4163e9db06d1/2026-12-18/2026-12-18-01-carrusel/06.jpg"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "producto": true,
+    "gancho": "Cómo dominar el vértice tardío para salir más rápido",
+    "zernioPostId": "6b24b9b59aac60eb7b684024"
   },
   {
     "id": "2026-12-16-03-historia",
@@ -1487,5 +1515,29 @@
     "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-16-01-reel/cover.jpg",
     "zernioPostId": "6b21e9e19e17a3551d8ecb70",
     "revisada": true
+  },
+  {
+    "id": "2026-12-18-04-historia",
+    "date": "2026-12-18",
+    "source": "auto",
+    "tipo": "historia",
+    "tema": "",
+    "publishAt": "2026-12-23T11:00:00+01:00",
+    "caption": "",
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
+  },
+  {
+    "id": "2026-12-21-auto-historia",
+    "date": "2026-12-18",
+    "source": "bolsa",
+    "tipo": "historia",
+    "tema": "",
+    "publishAt": "2026-12-21T09:00:00+01:00",
+    "caption": "",
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
   }
 ]
