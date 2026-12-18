@@ -19,8 +19,25 @@ def disponible():
     return bool(os.environ.get("KAGGLE_USERNAME", "").strip() and os.environ.get("KAGGLE_KEY", "").strip())
 
 
+def _env():
+    """Kaggle tiene dos tipos de credencial: el token nuevo («Generate New Token», KAGGLE_API_TOKEN) y el antiguo
+    usuario + clave (kaggle.json). Con lo guardado en KAGGLE_KEY se prueban las dos."""
+    env = dict(os.environ)
+    k = env.get("KAGGLE_KEY", "").strip()
+    u = env.get("KAGGLE_USERNAME", "").strip()
+    if k:
+        env.setdefault("KAGGLE_API_TOKEN", k)
+        d = Path.home() / ".kaggle"
+        d.mkdir(exist_ok=True)
+        (d / "access_token").write_text(k, encoding="utf-8")
+        (d / "kaggle.json").write_text(json.dumps({"username": u, "key": k}), encoding="utf-8")
+        for f in ("access_token", "kaggle.json"):
+            os.chmod(d / f, 0o600)
+    return env
+
+
 def _kaggle(*args, check=True):
-    r = subprocess.run(["kaggle", *args], capture_output=True, text=True)
+    r = subprocess.run(["kaggle", *args], capture_output=True, text=True, env=_env())
     if check and r.returncode:
         raise RuntimeError((r.stderr or r.stdout)[-800:])
     return (r.stdout or "") + (r.stderr or "")
