@@ -1301,7 +1301,31 @@
     "gancho": "Si cambias de coche constantemente, estás tirando tus mejores vueltas.",
     "bolsa": "b-2026-12-18-03-historia",
     "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-18-03-historia/cover.jpg",
-    "zernioPostId": "6b24bb749e94927dec5c2b8e"
+    "zernioPostId": "6b24bb749e94927dec5c2b8e",
+    "veo": {
+      "clips": [
+        {
+          "t": "Si cambias de coche constantemente, estás tirando tus mejores vueltas. Aprender con un mismo coche y circuito hace que el progreso se note.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-3 s): wide shot of a 30-year-old man sitting in an aluminium sim racing rig inside a bright home gaming room, looking frustrated at a big monitor showing a racing game, not a real car interior. Shot 2 (3-8 s): medium shot of a 30-year-old man sitting in an aluminium sim racing rig inside a bright home gaming room, looking confident and focused facing the camera, not a real car interior. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no blurry graphics, no text. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        },
+        {
+          "t": "Elige un solo coche y una pista para empezar a entrenar.",
+          "prompt": "over-the-shoulder view of a 30-year-old man looking at a big monitor showing a single sports car on a single racing track inside a bright home gaming room, not a real car interior. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no blurry graphics, no text. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 6
+        },
+        {
+          "t": "Mantén esa combinación durante varias sesiones seguidas sin cambios. Notarás que tus tiempos bajan al dominar cada detalle de la pista.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-3 s): close-up of hands gripping a steering wheel tightly on an aluminium sim racing rig inside a bright home gaming room, not a real car interior. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry graphics, no text. Shot 2 (3-8 s): close-up of feet on racing pedals pressing smoothly inside a bright home gaming room with an aluminium sim racing rig, not a real car interior. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry graphics, no text. The person is always the same: a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no blurry graphics, no text. smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, tur",
+          "dur": 8
+        }
+      ],
+      "voz": "es-ES-AlvaroNeural",
+      "ritmo": "+8%",
+      "musica": "ambiental",
+      "hashtags": ""
+    },
+    "revisada": true
   },
   {
     "id": "2026-12-14-01-carrusel",
