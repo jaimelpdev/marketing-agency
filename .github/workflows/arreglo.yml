@@ -1,0 +1,41 @@
+name: 🔧 Arreglo puntual de lo programado
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "content/users/*/arreglo.json"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: agencia
+  cancel-in-progress: false
+
+jobs:
+  arreglo:
+    runs-on: ubuntu-latest
+    environment: github-pages
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - name: Arreglar
+        env:
+          AGENCIA_API: ${{ vars.AGENCIA_API || 'https://agencia-marketing.lopezsimrace29.workers.dev' }}
+          AGENCIA_ADMIN_TOKEN: ${{ secrets.AGENCIA_ADMIN_TOKEN }}
+        run: python scripts/arreglo.py
+      - name: Guardar
+        run: |
+          git config user.name "agencia-bot"
+          git config user.email "agencia-bot@users.noreply.github.com"
+          git add -A content || true
+          git diff --cached --quiet || git commit -m "🔧 Arreglo puntual de lo programado"
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && break; sleep 8; done
