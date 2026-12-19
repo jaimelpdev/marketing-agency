@@ -1286,6 +1286,8 @@ Responde SOLO con JSON: {{"mundo":"…","persona":"…","evitar":"…","estilo":
     mundo = str(user.get("escenario_veo") or j.get("mundo") or "").strip()[:300]  # escenario fijo de la marca, si lo tiene
     persona = str(user.get("persona_veo") or j.get("persona") or "").strip()[:110]  # presentador fijo de la marca, si lo tiene
     piece["persona"] = persona
+    if user.get("estilo_visual"):
+        piece["estilo"] = user["estilo_visual"]  # p. ej. "animado": los clips salen en dibujo 3D como Kerbo
     mundo_no = str(j.get("evitar") or "").strip()[:160]
     for k, (b, im) in enumerate(zip(beats, imgs)):
         if forced[k] and _subject(forced[k]) not in im.lower():

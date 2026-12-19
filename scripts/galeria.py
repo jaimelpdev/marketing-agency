@@ -90,7 +90,8 @@ def guardar(user, item_id, clips, segs, log=print):
             continue
         for j, (a, b, desc) in enumerate(planos_de(c.get("prompt"), c.get("dur"))):
             g["planos"].append({"id": f"{item_id}-{k}-{j}", "url": url, "ini": a, "fin": b, "desc": desc, "t": str(c.get("t", ""))[:200],
-                                "origen": item_id, "k": k, "fecha": datetime.now().date().isoformat(), "usos": 0})
+                                "origen": item_id, "k": k, "fecha": datetime.now().date().isoformat(), "usos": 0,
+                                **({"estilo": "animado"} if "stylized 3D animation" in str(c.get("prompt", "")) else {})})
             nuevos += 1
     if nuevos:
         save(uid, g)
@@ -134,12 +135,24 @@ def prioridad(p, cal, hoy=None):
     return 2 * reciente + 0.8 * q - usado
 
 
+def _animado(user):
+    if user.get("estilo_visual"):
+        return user["estilo_visual"] == "animado"
+    try:
+        aj = json.loads((Path(__file__).resolve().parent.parent / "content" / "users" / str(user.get("id", "")) / "ajustes.json").read_text(encoding="utf-8"))
+        return aj.get("estilo_visual") == "animado"
+    except Exception:  # noqa: BLE001
+        return False
+
+
 def elegir(user, frases, key, log=print, origen_evitar=None):
     """Para cada frase, el plano de la galería que la ilustra bien (o None). No repite plano en el mismo vídeo y
     prefiere los menos usados; nunca usa planos del propio guion que se está montando."""
     import brain
     g = load(user["id"])
     cands = [p for p in g["planos"] if p.get("revisado") and not p.get("malo") and p.get("origen") != origen_evitar and p["id"] not in EN_USO["ids"] and p["desc"] not in EN_USO["descs"]]
+    if _animado(user):  # estilo animado: solo planos animados o pantallas reales de la app (nada de personas realistas)
+        cands = [p for p in cands if p.get("estilo") == "animado" or p.get("origen") == "lapriq-app"]
     if not cands or not frases:
         return [None] * len(frases)
     cands.sort(key=lambda p: -prioridad(p, calidad(user)))

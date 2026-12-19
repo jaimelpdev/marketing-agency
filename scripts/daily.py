@@ -636,6 +636,7 @@ def plan_user(browser, user, key, force=False, redo=None):
         import bolsa
         _aj = load_json(udir / "ajustes.json", {})
         user["persona_veo"], user["escenario_veo"] = _aj.get("persona_veo", ""), _aj.get("escenario_veo", "")
+        user["estilo_visual"] = _aj.get("estilo_visual", "")
         if bolsa.redirect(user, key, lambda *a: log(*a)):
             log("  🎯 Bolsa: planos de Veo actualizados")
         fill_bolsa(user, queue)
@@ -832,6 +833,7 @@ def plan_user(browser, user, key, force=False, redo=None):
             if vp.get("layout") == "faceless" and len(vp.get("beats") or []) >= 2:
                 _aj = load_json(CONTENT / "users" / user["id"] / "ajustes.json", {})
                 user["persona_veo"], user["escenario_veo"] = _aj.get("persona_veo", ""), _aj.get("escenario_veo", "")
+                user["estilo_visual"] = _aj.get("estilo_visual", "")
                 if brain.art_direct(vp, user, key, lambda *a: log(*a)):
                     page.evaluate("a=>{const p=S.today.videos[a[0]];p.beats=a[1];p.estilo_visual=a[2];}", [vi, vp["beats"], vp.get("estilo_visual", "")])
                     log(f"    🎨 Imágenes dirigidas para «{vp.get('tema', '')}»: {vp['beats'][-1]['img'][:90]}…")
@@ -1278,6 +1280,7 @@ def assemble_veo(user, iid):
         import bolsa
         aj = load_json(udir / "ajustes.json", {})
         user["persona_veo"] = aj.get("persona_veo", "")
+        user["estilo_visual"] = aj.get("estilo_visual", "")
         if datetime.fromisoformat(item["publishAt"]) > datetime.now(tz) + timedelta(hours=8):
             malos = bolsa.review_clips(user, {"veo": v, "intentos": item.setdefault("intentos", {})}, segs, log)
             if malos:
