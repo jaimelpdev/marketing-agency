@@ -17,6 +17,10 @@ MAX_CLIPS = {"reel": 5, "historia": 3}  # 50 créditos gratis al día en Flow = 
 TAIL = ("smooth natural camera movement, vertical 9:16 video, photorealistic, bright natural light, sharp focus, "
         "no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit "
         "and only moves forward along the road: no car spinning, sliding, turning around or facing the camera")
+# estilo animado (el de Kerbo, la mascota): mismo encuadre y reglas, pero dibujo 3D en vez de imagen real
+TAIL_ANIMADO = TAIL.replace("photorealistic, bright natural light, sharp focus",
+                            "stylized 3D animation in the style of a modern animated feature film, the same cartoon art style in every shot, "
+                            "vibrant colours, soft studio lighting, clean shapes, clearly not live action")
 WORDS_PER_S = 2.7
 
 
@@ -112,7 +116,8 @@ def plan_clips(piece):
             img = f"{len(acts)} shots with hard cuts between them. " + ". ".join(shots)
         # la misma persona y el mismo sitio, con las mismas palabras, en todos los clips: así Veo no cambia de protagonista
         who = f". The person is always the same: {persona}" if persona and PERSON.search(img) else ""
-        prompt = img + who + (". Setting: " + setting if setting else "") + (". Avoid: " + avoid if avoid else "") + ". " + TAIL
+        cola = TAIL_ANIMADO if piece.get("estilo") == "animado" else TAIL
+        prompt = img + who + (". Setting: " + setting if setting else "") + (". Avoid: " + avoid if avoid else "") + ". " + cola
         clips.append({"t": text, "prompt": prompt[:1400], "dur": dur})
     return clips
 

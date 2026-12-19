@@ -1,6 +1,6 @@
 {
   "no_publicar_antes": "2026-11-26T00:00:00+01:00",
-  "persona_veo": "a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt",
+  "persona_veo": "Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hoodie and black headphones resting around his neck",
   "escenario_veo": "a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in that same place",
   "primer_comentario": "📲 LAPRIQ analiza tu vuelta curva a curva y te dice dónde pierdes tiempo y qué hacer. Funciona con 20 simuladores y tiene plan gratis para PC: el enlace está en el perfil 🏁",
   "fuente_video": [
@@ -12,5 +12,6 @@
     }
   ],
   "reciclar": false,
-  "rehacer_pedido": "2026-12-14T02:40"
+  "rehacer_pedido": "2026-12-14T02:40",
+  "estilo_visual": "animado"
 }
