@@ -53,7 +53,11 @@ def _pcm(text, voice, log):
                                   headers={"x-goog-api-key": _key(), "content-type": "application/json"},
                                   json={"contents": [{"parts": [{"text": text}]}],
                                         "generationConfig": {"responseModalities": ["AUDIO"],
-                                                             "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}})
+                                                             "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}},
+                                                                              **({} if STATE.get("sin_lang") else {"languageCode": "es-ES"})}}})
+                if r.status_code == 400 and not STATE.get("sin_lang") and "language" in r.text.lower():
+                    STATE["sin_lang"] = True  # el modelo no acepta fijar el idioma: se repite sin él
+                    continue
                 if r.status_code in (429, 500, 502, 503, 504):
                     last = f"{model}: HTTP {r.status_code}"
                     time.sleep(8 + 8 * intento)
@@ -152,6 +156,48 @@ def _tempo(rate):
     return max(0.92, min(1.12, 1 + pct / 100 * 0.6))  # Gemini ya habla a buen ritmo: el ajuste es más suave
 
 
+def _norm(t):
+    import unicodedata
+    t = unicodedata.normalize("NFD", str(t).lower())
+    t = "".join(c for c in t if unicodedata.category(c) != "Mn")
+    return re.findall(r"[a-zñ0-9]+", t)
+
+
+def _dice_lo_escrito(wav, guion, log):
+    """Transcribe la toma con un modelo de texto de Gemini y comprueba que dice el guion en español: si ha leído en
+    inglés (o traducido) casi no coinciden las palabras. Si la comprobación no se puede hacer, no bloquea."""
+    try:
+        r = requests.get(f"{API}/models", params={"pageSize": 200}, headers={"x-goog-api-key": _key()}, timeout=30)
+        ids = [m["name"].split("/")[-1] for m in r.json().get("models", [])
+               if "flash" in m["name"] and not any(b in m["name"] for b in ("tts", "image", "live", "audio", "embedding"))]
+        ids.sort(key=lambda m: ("lite" in m, "preview" in m, m), reverse=False)
+        mp3 = Path(wav).with_suffix(".chk.mp3")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-ac", "1", "-b:a", "48k", str(mp3)], check=True)
+        audio = base64.b64encode(mp3.read_bytes()).decode()
+        mp3.unlink()
+        for model in ids[:3]:
+            rr = requests.post(f"{API}/models/{model}:generateContent", timeout=90,
+                               headers={"x-goog-api-key": _key(), "content-type": "application/json"},
+                               json={"contents": [{"parts": [
+                                   {"text": "Transcribe this audio word by word, exactly in the language that is spoken (do not translate). "
+                                            "Reply only with the transcription."},
+                                   {"inlineData": {"mimeType": "audio/mpeg", "data": audio}}]}],
+                                   "generationConfig": {"temperature": 0}})
+            if rr.status_code != 200:
+                continue
+            txt = "".join(p.get("text", "") for p in rr.json()["candidates"][0]["content"]["parts"])
+            esperado, oido = _norm(guion), set(_norm(txt))
+            if not esperado:
+                return True
+            ok = sum(1 for w in esperado if w in oido) / len(esperado)
+            if ok < 0.6:
+                log(f"    🔎 Transcripción: «{txt[:120]}» ({ok:.0%} del guion)")
+            return ok >= 0.6
+    except Exception as e:  # noqa: BLE001
+        log(f"    (no pude comprobar el idioma de la voz: {str(e)[:80]})")
+    return True
+
+
 def _fin_util(wav, total):
     """Gemini a veces añade al final de la toma un chasquido o un «ts ts» corto y muy fuerte (más que la propia voz).
     Si el último trozo con sonido dura menos de 0,45 s, va detrás de una pausa y satura o suena mucho más fuerte
@@ -201,8 +247,10 @@ def lines(texts, gender, ritmo, outdir, log=print):
     voice = VOCES.get(gender, VOCES["mujer"])
     guion = "\n".join(texts[k].strip() for k in idx)
     words_n = len(guion.split())
-    prompts = [f"Read aloud in {ESTILO.get(ritmo, ESTILO['normal'])}, with a natural accent from Spain, pausing briefly between lines:\n" + guion,
-               "Say:\n" + guion]
+    regla = "Speak only in Spanish from Spain: every single word in Spanish, never in English, never translate"
+    prompts = [f"Read aloud in {ESTILO.get(ritmo, ESTILO['normal'])}, with a natural accent from Spain, pausing briefly between lines. {regla}:\n" + guion,
+               f"Read aloud in Spanish from Spain, pausing briefly between lines. {regla}:\n" + guion,
+               f"Say in Spanish from Spain ({regla}):\n" + guion]
     outdir = Path(outdir)
     outdir.mkdir(parents=True, exist_ok=True)
     wav = outdir / "gemini_full.wav"
@@ -211,11 +259,15 @@ def lines(texts, gender, ritmo, outdir, log=print):
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "s16le", "-ar", "24000", "-ac", "1", "-i", "-", str(wav)], input=pcm, check=True)
         total = _fin_util(wav, _dur(wav))
         # ~2,6 palabras por segundo + pausas: si dura mucho más, ha leído también la instrucción
-        if total <= words_n / 2.6 * 1.45 + 0.9 * len(idx) + 1.5:
-            break
-        log(f"    ⚠ La voz de Gemini dura demasiado ({total:.0f} s para {words_n} palabras); repito con otra indicación")
+        if total > words_n / 2.6 * 1.45 + 0.9 * len(idx) + 1.5:
+            log(f"    ⚠ La voz de Gemini dura demasiado ({total:.0f} s para {words_n} palabras); repito con otra indicación")
+            continue
+        if not _dice_lo_escrito(wav, guion, log):
+            log("    ⚠ La voz de Gemini no ha dicho el texto en español (p. ej. ha empezado en inglés); la repito")
+            continue
+        break
     else:
-        raise RuntimeError(f"la toma dura {total:.0f} s para {words_n} palabras")
+        raise RuntimeError("ninguna toma de Gemini ha salido bien (duración o idioma)")
     n = len(idx)
     sil = [s for s in _silences(wav) if s[0] > 0.2 and s[1] < total - 0.1]
     if len(sil) < n - 1:
