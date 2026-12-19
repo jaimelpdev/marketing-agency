@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-19",
+  "estrategia": "Planificamos 5 piezas para los próximos 7 días (sábado a viernes), descansando domingo y jueves para mantener la frecuencia sana. El arco semanal se centra en el vértice tardío y la trazada limpia, alternando reels de alcance con carruseles de autoridad y una historia interactiva para la comunidad, respetando la prohibición de tocar acelerador, pesos o configuración de equipo.",
+  "piezas": [
+    {
+      "id": "pmxtwyc6h_0",
+      "dia": 0,
+      "hora": "13:00",
+      "tipo": "carrusel",
+      "objetivo": "",
+      "razon": "Carruseles educativos a mediodía para fomentar guardados y explicar técnica paso a paso.",
+      "tema": "Vértice tardío",
+      "formato": "guía paso a paso",
+      "gancho": "El error en la curva anterior que te impide adelantar",
+      "visual": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, hands gripping the steering wheel too tightly with a tense expression. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no text",
+      "escenas": [
+        {
+          "titulo": "Prepara el adelantamiento antes",
+          "texto": "Una salida mejor que la de tu rival en la curva previa te da la velocidad necesaria.",
+          "emoji": "",
+          "visual": "side view, over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, smooth steering input showing the early corner entry. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no text",
+          "visuales": [
+            "close-up of sim racing pedals pressed firmly in motion"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "checklist",
+            "items": [
+              "Frenar recto",
+              "Soltar suave",
+              "Girar tarde"
+            ]
+          }
+        },
+        {
+          "titulo": "Busca un vértice tardío",
+          "texto": "Retrasar el punto de giro en curvas clave te permite enderezar el coche antes y acelerar con fuerza.",
+          "emoji": "",
+          "visual": "side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, the right foot smoothly delaying the throttle application for a late apex. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no text",
+          "visuales": [
+            "cockpit view of racing track apex ahead"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "objetivo",
+            "etiqueta": "punto clave"
+          }
+        },
+        {
+          "titulo": "Aprovecha el rebufo",
+          "texto": "Sal con más velocidad a la recta para superar al coche de delante sin riesgo.",
+          "emoji": "",
+          "visual": "low angle, over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, the virtual car exiting the corner cleanly onto a straight. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no text",
+          "visuales": [
+            "sports car accelerating out of corner on track"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "progreso",
+            "valor": 100,
+            "etiqueta": "salida"
+          }
+        },
+        {
+          "emoji": "",
+          "visual": "medium shot of the driver in the sim racing rig smiling and nodding at the camera, holding a smartphone showing colorful telemetry graphs without text; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no text",
+          "visuales": [],
+          "foto": "",
+          "grafico": null,
+          "titulo": "Mejora con LAPRIQ",
+          "texto": "Descarga gratis la app en el enlace de la bio para analizar tu telemetría y perfeccionar tu trazada."
+        }
+      ],
+      "cta": "Guarda este carrusel para tu próxima sesión",
+      "sticker": null,
+      "fondo": "ia",
+      "estilo": "racing",
+      "caption": "Vértice tardío en simracing: la clave para ganar velocidad a la salida\n\n→ Prepara el adelantamiento antes saliendo mejor de la curva previa.\n→ Retrasa el punto de giro para enderezar el coche antes.\n→ Acelera con fuerza aprovechando el rebufo en la recta.\n\n¿Tú sueles retrasar el vértice en las curvas lentas?",
+      "hashtags": "#simracing #simracingespana #trazada #simracingsetup #lapriq",
+      "audio": "solo_musica",
+      "voz": "",
+      "ritmo_voz": "",
+      "musica": "energetica",
+      "guion": [],
+      "beats": [],
+      "estilo_visual": "cinematic 35mm photo, bright natural light, vivid colors",
+      "visual_cierre": "sports car accelerating out of corner on track",
+      "cierre_bio": "",
+      "foto": "",
+      "anim": "pop",
+      "serie": "",
+      "episodio": 0,
+      "look": 37,
+      "plantilla": 551,
+      "layout": "cine",
+      "stickers": [
+        "🏎️",
+        "🏁",
+        "📈"
+      ]
+    },
+    {
+      "id": "pmxtwyc6i_4",
+      "dia": 5,
+      "hora": "10:00",
+      "tipo": "historia",
+      "objetivo": "comunidad",
+      "razon": "Historia matutina de la serie mito o realidad para generar interacción cercana.",
+      "tema": "Mira lejos",
+      "formato": "mito vs realidad",
+      "gancho": "Si miras el morro de tu coche, pierdes velocidad en cada curva.",
+      "visual": "driver eyes focused looking far ahead through virtual windshield",
+      "escenas": [
+        {
+          "titulo": "El gran mito",
+          "texto": "¿Crees que mirar justo delante del coche te da más control en la curva?",
+          "emoji": "",
+          "visual": "driver eyes focused looking far ahead through virtual windshield",
+          "visuales": [
+            "driver eyes focused looking far ahead through virtual windshield"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "comparacion",
+            "mal": "mirar el morro",
+            "bien": "mirar lejos"
+          }
+        }
+      ],
+      "cta": "Cuéntame por mensaje directo qué te cuesta más al mirar lejos",
+      "sticker": {
+        "tipo": "pregunta",
+        "texto": "¿Dónde sueles fijar la vista cuando entras en una curva rápida?",
+        "opciones": [],
+        "auto": true
+      },
+      "fondo": "ia",
+      "estilo": "racing",
+      "caption": "Mirar el morro del coche solo empeora tus trazadas. Aprende a mirar lejos y haz movimientos pequeños para ganar estabilidad. ¿En qué circuito te cuesta más mantener el coche centrado?",
+      "hashtags": "",
+      "audio": "voz_y_musica",
+      "voz": "",
+      "ritmo_voz": "",
+      "musica": "ambiental",
+      "guion": [
+        "Si miras el morro de tu coche, pierdes velocidad en cada curva.",
+        "La realidad es que te hace llegar tarde a cada reacción.",
+        "Al principio el coche hace eses porque cuesta ir recto con el volante.",
+        "Haz movimientos pequeños y mira lejos para solucionarlo en pocas sesiones.",
+        "Notarás que el coche va más recto muy pronto.",
+        "¿En qué circuito te cuesta más mantener el coche centrado?"
+      ],
+      "beats": [
+        {
+          "t": "Si miras el morro de tu coche, pierdes velocidad en cada curva.",
+          "img": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no text on screen"
+        },
+        {
+          "t": "La realidad es que te hace llegar tarde a cada reacción.",
+          "img": "medium shot of the man looking frustrated and late at his reaction, sitting in the rig; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no text on screen"
+        },
+        {
+          "t": "Al principio el coche hace eses porque cuesta ir recto con el volante.",
+          "img": "close-up of the driver's hands on a sim racing steering wheel with buttons, mounted on an aluminium rig, making erratic jerky movements. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no text on screen"
+        },
+        {
+          "t": "Haz movimientos pequeños y mira lejos para solucionarlo en pocas sesiones.",
+          "img": "close-up of the driver's hands making small smooth inputs on the steering wheel while looking ahead. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no text on screen"
+        },
+        {
+          "t": "Notarás que el coche va más recto muy pronto.",
+          "img": "close-up of the driver's feet on the pedals showing smooth and controlled braking inputs. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no text on screen"
+        },
+        {
+          "t": "¿En qué circuito te cuesta más mantener el coche centrado?",
+          "img": "medium shot of the man sitting in the rig, looking thoughtfully at the big monitor showing a racing track; the person is a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no text on screen"
+        }
+      ],
+      "estilo_visual": "bright and sharp photography, vivid colors, crisp lighting, high quality",
+      "visual_cierre": "driver eyes focused looking far ahead through virtual windshield",
+      "cierre_bio": "Si quieres mejorar tus trazadas y aprender más trucos como este, echa un vistazo al enlace de la bio.",
+      "foto": "",
+      "anim": "pop",
+      "serie": "Mito o realidad",
+      "episodio": 15,
+      "look": 221,
+      "plantilla": 139,
+      "layout": "faceless",
+      "stickers": [
+        "🧠",
+        "💬",
+        "🏁"
+      ],
+      "nota": 8.0,
+      "persona": "a Spanish man in his late twenties with short dark hair, light stubble and a plain black t-shirt"
+    }
+  ]
+}

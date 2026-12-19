@@ -1,56 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-24",
-      "tema": "Mini tutorial de análisis de telemetría en la app",
-      "formato": "mini tutorial",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 1140,
-      "look": 42,
-      "serie": "Detrás de la app",
-      "objetivo": "confianza"
-    },
-    {
-      "date": "2026-11-24",
-      "tipo": "reel",
-      "src": "red",
-      "tema": "[IG · ❤️52] En iRacing, una salida lanzada limpia empieza antes de acelerar: conserva tu posición y una separación constante durante la formación."
-    },
-    {
-      "date": "2026-11-25",
-      "tema": "Llamada a envío de setup para Eau Roue",
-      "formato": "carrusel",
-      "tipo": "carrusel",
-      "layout": "cine",
-      "plantilla": 986,
-      "look": 92,
-      "serie": "Setup del seguidor",
-      "objetivo": "comunidad"
-    },
-    {
-      "date": "2026-11-25",
-      "tema": "Llamada a envío de setup para Eau Roue",
-      "formato": "guía paso a paso",
-      "tipo": "carrusel",
-      "layout": "cine",
-      "plantilla": 1915,
-      "look": 92,
-      "serie": "",
-      "objetivo": "comunidad"
-    },
-    {
-      "date": "2026-11-25",
-      "tema": "Tutoriales de conducción",
-      "formato": "mito vs realidad",
-      "tipo": "historia",
-      "layout": "faceless",
-      "plantilla": 2078,
-      "look": 152,
-      "serie": "Mito o realidad",
-      "objetivo": "comunidad"
-    },
-    {
       "date": "2026-11-25",
       "tema": "Setup del seguidor para Nürburgring",
       "formato": "guía paso a paso",
@@ -569,7 +519,7 @@
       "date": "2026-12-04",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️76 💬3] ¿Perdón velocidad al frenar en Assetto Corsa? → Aplica toda la presión al principio de la frenada en línea recta. → Evita empezar frenando s"
+      "tema": "[IG · ❤️77 💬3] ¿Perdón velocidad al frenar en Assetto Corsa? → Aplica toda la presión al principio de la frenada en línea recta. → Evita empezar frenando s"
     },
     {
       "date": "2026-12-05",
@@ -652,7 +602,7 @@
       "date": "2026-12-06",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️26 💬1] FOV incorrecto en Assetto Corsa: frena siempre a tiempo → Coloca la pantalla justo detrás de la base del volante → Usa una calculadora onlin"
+      "tema": "[IG · ❤️27 💬1] FOV incorrecto en Assetto Corsa: frena siempre a tiempo → Coloca la pantalla justo detrás de la base del volante → Usa una calculadora onlin"
     },
     {
       "date": "2026-12-07",
@@ -669,7 +619,7 @@
       "date": "2026-12-07",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️15 💬1] Errores en el volante del simulador: por qué pierdes décimas en cada giro → Acompaña el giro con total suavidad para no romper la adherencia"
+      "tema": "[IG · ❤️16 💬1] Errores en el volante del simulador: por qué pierdes décimas en cada giro → Acompaña el giro con total suavidad para no romper la adherencia"
     },
     {
       "date": "2026-12-08",
@@ -697,7 +647,7 @@
       "date": "2026-12-08",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️26 💬1] Bajar tus tiempos en ACC o iRacing exige frenar siempre en el mismo sitio exacto. → Frena siempre en el mismo punto exacto y sin salirte. → "
+      "tema": "[IG · ❤️27 💬1] Bajar tus tiempos en ACC o iRacing exige frenar siempre en el mismo sitio exacto. → Frena siempre en el mismo punto exacto y sin salirte. → "
     },
     {
       "date": "2026-12-09",
@@ -775,7 +725,7 @@
       "date": "2026-12-11",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️31 💬4] Configurar la suspensión a ciegas arruina tus mejores vueltas → Domina una base estable antes de cambiar nada en tu coche → Modifica un solo"
+      "tema": "[IG · ❤️32 💬4] Configurar la suspensión a ciegas arruina tus mejores vueltas → Domina una base estable antes de cambiar nada en tu coche → Modifica un solo"
     },
     {
       "date": "2026-12-12",
@@ -1079,13 +1029,13 @@
       "date": "2026-12-17",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️53 💬1] Errores con el cambio de marcha en simracing que arruinan tus tiempos → Compara las marchas que usas en cada curva con tu referencia exacta."
+      "tema": "[IG · ❤️56 💬1] Errores con el cambio de marcha en simracing que arruinan tus tiempos → Compara las marchas que usas en cada curva con tu referencia exacta."
     },
     {
       "date": "2026-12-17",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️5 💬1] Trompos con motor trasero: por qué pasa al soltar el gas → Mantén una presión muy suave en el acelerador al girar para repartir el peso. → E"
+      "tema": "[IG · ❤️9 💬1] Trompos con motor trasero: por qué pasa al soltar el gas → Mantén una presión muy suave en el acelerador al girar para repartir el peso. → E"
     },
     {
       "date": "2026-12-18",
@@ -1132,6 +1082,23 @@
       "objetivo": "confianza"
     },
     {
+      "date": "2026-12-18",
+      "tema": "Pedal de freno",
+      "formato": "el error que todos cometen",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1848,
+      "look": 6,
+      "serie": "",
+      "objetivo": "alcance"
+    },
+    {
+      "date": "2026-12-18",
+      "tipo": "reel",
+      "src": "red",
+      "tema": "[IG · ❤️9 💬1] Presión de neumáticos alta: el centro se sobrecalienta y pierdes agarre. → El centro del neumático se calienta más que los bordes por exceso"
+    },
+    {
       "date": "2026-12-19",
       "tema": "Trazada",
       "formato": "Desafío comunitario",
@@ -1172,6 +1139,17 @@
       "layout": "clasico",
       "plantilla": 635,
       "look": 195,
+      "serie": "",
+      "objetivo": ""
+    },
+    {
+      "date": "2026-12-19",
+      "tema": "Vértice tardío",
+      "formato": "guía paso a paso",
+      "tipo": "carrusel",
+      "layout": "cine",
+      "plantilla": 593,
+      "look": 116,
       "serie": "",
       "objetivo": ""
     },
@@ -1220,39 +1198,6 @@
       "objetivo": "comunidad"
     },
     {
-      "date": "2026-12-22",
-      "tema": "Telemetría",
-      "formato": "detrás de las cámaras",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 677,
-      "look": 18,
-      "serie": "Detrás de la app",
-      "objetivo": "confianza"
-    },
-    {
-      "date": "2026-12-18",
-      "tema": "Pedal de freno",
-      "formato": "el error que todos cometen",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 1848,
-      "look": 6,
-      "serie": "",
-      "objetivo": "alcance"
-    },
-    {
-      "date": "2026-12-19",
-      "tema": "Vértice tardío",
-      "formato": "guía paso a paso",
-      "tipo": "carrusel",
-      "layout": "cine",
-      "plantilla": 593,
-      "look": 116,
-      "serie": "",
-      "objetivo": ""
-    },
-    {
       "date": "2026-12-21",
       "tema": "Postura",
       "formato": "tip rápido del día",
@@ -1264,6 +1209,17 @@
       "objetivo": "comunidad"
     },
     {
+      "date": "2026-12-22",
+      "tema": "Telemetría",
+      "formato": "detrás de las cámaras",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 677,
+      "look": 18,
+      "serie": "Detrás de la app",
+      "objetivo": "confianza"
+    },
+    {
       "date": "2026-12-23",
       "tema": "Practica una cosa cada vez",
       "formato": "mito vs realidad",
@@ -1273,6 +1229,61 @@
       "look": 80,
       "serie": "Mito o realidad",
       "objetivo": ""
+    },
+    {
+      "date": "2026-12-19",
+      "tema": "Vértice tardío",
+      "formato": "guía paso a paso",
+      "tipo": "carrusel",
+      "layout": "cine",
+      "plantilla": 551,
+      "look": 37,
+      "serie": "",
+      "objetivo": ""
+    },
+    {
+      "date": "2026-12-20",
+      "tema": "Vértice tardío",
+      "formato": "el error que todos cometen",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1569,
+      "look": 147,
+      "serie": "",
+      "objetivo": "alcance"
+    },
+    {
+      "date": "2026-12-21",
+      "tema": "Practica una cosa cada vez",
+      "formato": "lista rápida",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1008,
+      "look": 1,
+      "serie": "Tip rápido del día",
+      "objetivo": "comunidad"
+    },
+    {
+      "date": "2026-12-22",
+      "tema": "Setup del coche",
+      "formato": "comparativa",
+      "tipo": "carrusel",
+      "layout": "cine",
+      "plantilla": 2279,
+      "look": 111,
+      "serie": "",
+      "objetivo": "confianza"
+    },
+    {
+      "date": "2026-12-24",
+      "tema": "Mira lejos",
+      "formato": "mito vs realidad",
+      "tipo": "historia",
+      "layout": "faceless",
+      "plantilla": 139,
+      "look": 221,
+      "serie": "Mito o realidad",
+      "objetivo": "comunidad"
     }
   ]
 }

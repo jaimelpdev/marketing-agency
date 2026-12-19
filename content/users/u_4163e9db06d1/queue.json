@@ -1328,6 +1328,27 @@
     "revisada": true
   },
   {
+    "id": "2026-12-19-01-carrusel",
+    "date": "2026-12-19",
+    "source": "auto",
+    "tipo": "carrusel",
+    "tema": "Vértice tardío",
+    "publishAt": "2026-12-19T13:00:00+01:00",
+    "caption": "Vértice tardío en simracing: la clave para ganar velocidad a la salida\n\n→ Prepara el adelantamiento antes saliendo mejor de la curva previa.\n→ Retrasa el punto de giro para enderezar el coche antes.\n→ Acelera con fuerza aprovechando el rebufo en la recta.\n\n¿Tú sueles retrasar el vértice en las curvas lentas?\n\n#simracing #simracingespana #trazada #simracingsetup #lapriq",
+    "media": [
+      "media/u_4163e9db06d1/2026-12-19/2026-12-19-01-carrusel/01.jpg",
+      "media/u_4163e9db06d1/2026-12-19/2026-12-19-01-carrusel/02.jpg",
+      "media/u_4163e9db06d1/2026-12-19/2026-12-19-01-carrusel/03.jpg",
+      "media/u_4163e9db06d1/2026-12-19/2026-12-19-01-carrusel/04.jpg",
+      "media/u_4163e9db06d1/2026-12-19/2026-12-19-01-carrusel/05.jpg",
+      "media/u_4163e9db06d1/2026-12-19/2026-12-19-01-carrusel/06.jpg"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "El error en la curva anterior que te impide adelantar",
+    "zernioPostId": "6b260d629e117c4255c42ed8"
+  },
+  {
     "id": "2026-12-14-01-carrusel",
     "date": "2026-12-14",
     "source": "auto",
@@ -1418,12 +1439,18 @@
     "date": "2026-12-16",
     "source": "auto",
     "tipo": "historia",
-    "tema": "",
+    "tema": "Mira lejos",
     "publishAt": "2026-12-20T09:00:00+01:00",
     "caption": "",
-    "media": [],
-    "status": "hueco",
-    "attempts": 0
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-19-03-historia/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "Si miras el morro de tu coche, pierdes velocidad en cada curva.",
+    "bolsa": "b-2026-12-19-03-historia",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-19-03-historia/cover.jpg",
+    "zernioPostId": "6b260e9c6f619e7ab9089bd9"
   },
   {
     "id": "2026-12-17-04-historia",
@@ -1478,6 +1505,18 @@
       "hashtags": "#simracing #simracingespana #telemetria #simracer #lapriq"
     },
     "revisada": true
+  },
+  {
+    "id": "2026-12-21-auto-historia",
+    "date": "2026-12-18",
+    "source": "bolsa",
+    "tipo": "historia",
+    "tema": "",
+    "publishAt": "2026-12-21T09:00:00+01:00",
+    "caption": "",
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
   },
   {
     "id": "2026-12-17-05-reel",
@@ -1553,12 +1592,24 @@
     "attempts": 0
   },
   {
-    "id": "2026-12-21-auto-historia",
-    "date": "2026-12-18",
+    "id": "2026-12-19-05-historia",
+    "date": "2026-12-19",
+    "source": "auto",
+    "tipo": "historia",
+    "tema": "",
+    "publishAt": "2026-12-24T10:00:00+01:00",
+    "caption": "",
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
+  },
+  {
+    "id": "2026-12-22-auto-historia",
+    "date": "2026-12-19",
     "source": "bolsa",
     "tipo": "historia",
     "tema": "",
-    "publishAt": "2026-12-21T09:00:00+01:00",
+    "publishAt": "2026-12-22T09:00:00+01:00",
     "caption": "",
     "media": [],
     "status": "hueco",
