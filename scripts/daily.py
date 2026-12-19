@@ -1060,12 +1060,21 @@ def plan_user(browser, user, key, force=False, redo=None):
     for q in replaced:
         zernio_cancel(q)
     gone = {q["id"] for q in replaced}
-    kept = [q for q in queue if q["id"] not in gone and (q.get("fijo") or q.get("bolsa")) and q.get("status") in ("pending", "scheduled", "prueba") and datetime.fromisoformat(q["publishAt"]) > now]
+    # todo lo que ya está programado y se queda (no solo lo fijo o de la bolsa: también lo de planes de días anteriores,
+    # que si no se acumulaba en el mismo día; p. ej. cinco carruseles el mismo sábado)
+    kept = [q for q in queue if q["id"] not in gone and q.get("status") in ("pending", "scheduled", "prueba", "hueco", "esperando_veo")
+            and datetime.fromisoformat(q["publishAt"]) > now]
     if kept and not redo:  # lo nuevo no puede caer el mismo día que algo que se queda (un contenido de feed y una historia al día)
+        def _t(x):
+            return re.sub(r"[^a-z0-9ñ]", "", str(x or "").lower())
+
+        temas = {_t(k.get("tema")) for k in kept if k.get("tema")}
+
         def _clash(it):
             g = "historia" if it["tipo"] == "historia" else "feed"
             d = datetime.fromisoformat(it["publishAt"]).astimezone(tz).date()
-            return any(("historia" if k["tipo"] == "historia" else "feed") == g and datetime.fromisoformat(k["publishAt"]).astimezone(tz).date() == d for k in kept)
+            mismo_dia = any(("historia" if k["tipo"] == "historia" else "feed") == g and datetime.fromisoformat(k["publishAt"]).astimezone(tz).date() == d for k in kept)
+            return mismo_dia or (bool(it.get("tema")) and _t(it.get("tema")) in temas)  # ni el mismo tema que algo ya programado
         pares = [(it, pc) for it, pc in zip(new_items, pieces + [None] * (len(new_items) - len(pieces))) if not _clash(it)]
         if len(pares) < len(new_items):
             log(f"  ↷ {len(new_items) - len(pares)} pieza(s) nuevas movidas fuera: ese día ya hay algo que se queda")
