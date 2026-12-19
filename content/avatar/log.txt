@@ -1,5 +1,5 @@
 [agencia]     (no pude comprobar el idioma de la voz: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read ti)
-[agencia]     🎙 Voz de Gemini «Charon» (gemini-3.8-flash-lite-tts): 2 frases en una sola toma de 7.1 s (19 palabras)
+[agencia]     🎙 Voz de Gemini «Charon» (gemini-3.8-flash-lite-tts): 2 frases en una sola toma de 7.9 s (19 palabras)
 [agencia]   ☁ Kaggle: subo el trabajo de Kerbo
-[agencia]    Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/blogbiglp/kerbo-habla
-[agencia]   ☁ Kaggle: error en 1228 s
+[agencia]    Kernel version 2 successfully pushed.  Please check progress at https://www.kaggle.com/code/blogbiglp/kerbo-habla
+[agencia]   ☁ Kaggle: complete en 6301 s
