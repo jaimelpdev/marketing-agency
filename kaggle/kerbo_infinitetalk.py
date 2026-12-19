@@ -17,7 +17,7 @@ MODELOS = {
     "text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors": RP + "text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors",
     "vae/wan_2.1_vae.safetensors": RP + "vae/wan_2.1_vae.safetensors",
     "model_patches/wan2.1_infiniteTalk_single_fp16.safetensors": RP + "model_patches/wan2.1_infiniteTalk_single_fp16.safetensors",
-    "audio_encoders/wav2vec2-chinese-base_fp16.safetensors": RP + "audio_encoders/wav2vec2-chinese-base_fp16.safetensors",
+    "audio_encoders/wav2vec2-chinese-base_fp16.safetensors": "https://huggingface.co/Kijai/wav2vec2_safetensors/resolve/main/wav2vec2-chinese-base_fp16.safetensors",
     "loras/lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors":
         "https://huggingface.co/Kijai/WanVideo_comfy/resolve/main/Lightx2v/lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors",
 }
