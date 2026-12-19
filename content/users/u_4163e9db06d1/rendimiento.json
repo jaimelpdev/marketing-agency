@@ -914,7 +914,7 @@
    "formula": "directo"
   },
   "6b1f5eec1e1c2f5c29e25285": {
-   "fecha": "2026-12-19T13:30:00+01:00",
+   "fecha": "2026-12-20T13:00:00+01:00",
    "tipo": "carrusel",
    "tema": "Distancia de la pantalla y FOV",
    "gancho": "Coloca bien tu pantalla para calcular el FOV real",
@@ -1021,7 +1021,7 @@
    "medido": "2026-12-19T04:24:26.623498+00:00"
   },
   "6b20ceeb1fe032a2a241efea": {
-   "fecha": "2026-12-19T13:30:00+01:00",
+   "fecha": "2026-12-21T13:00:00+01:00",
    "tipo": "carrusel",
    "tema": "Sobreviraje (la trasera se va)",
    "gancho": "¿Sobreviraje al entrar o al salir?",
@@ -1063,7 +1063,7 @@
     "follows": 0,
     "avg_watch": 0
    },
-   "medido": "2026-12-17T11:41:44.807906+00:00"
+   "medido": "2026-12-19T09:31:54.417033+00:00"
   },
   "6b21e9e19e17a3551d8ecb70": {
    "fecha": "2026-12-22T14:00:00+01:00",
@@ -1143,10 +1143,22 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-17-03-historia/video.mp4"
    ],
    "bolsa": "b-2026-12-17-03-historia",
-   "formula": "resultado concreto"
+   "formula": "resultado concreto",
+   "m": {
+    "views": 312,
+    "reach": 264,
+    "impressions": 312,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0,
+    "avg_watch": 0
+   },
+   "medido": "2026-12-19T09:31:54.417033+00:00"
   },
   "6b2369f174de9ce83db7a2ab": {
-   "fecha": "2026-12-19T14:00:00+01:00",
+   "fecha": "2026-12-23T13:00:00+01:00",
    "tipo": "carrusel",
    "tema": "Trazada",
    "gancho": "Cómo clavar la trazada perfecta en curvas lentas",
@@ -1187,8 +1199,29 @@
     "media/u_4163e9db06d1/2026-12-18/2026-12-18-01-carrusel/01.jpg"
    ],
    "formula": "resultado concreto"
+  },
+  "6b260d629e117c4255c42ed8": {
+   "fecha": "2026-12-19T13:00:00+01:00",
+   "tipo": "carrusel",
+   "tema": "Vértice tardío",
+   "gancho": "El error en la curva anterior que te impide adelantar",
+   "media": [
+    "media/u_4163e9db06d1/2026-12-19/2026-12-19-01-carrusel/01.jpg"
+   ],
+   "formula": "error común"
+  },
+  "6b260e9c6f619e7ab9089bd9": {
+   "fecha": "2026-12-20T09:00:00+01:00",
+   "tipo": "historia",
+   "tema": "Mira lejos",
+   "gancho": "Si miras el morro de tu coche, pierdes velocidad en cada curva.",
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-19-03-historia/video.mp4"
+   ],
+   "bolsa": "b-2026-12-19-03-historia",
+   "formula": "error común"
   }
  },
- "actualizado": "2026-12-19T04:24:26.623498+00:00",
+ "actualizado": "2026-12-19T09:31:54.417033+00:00",
  "ultimo_reciclado": "2026-12-12T05:24:54.328378+01:00"
 }

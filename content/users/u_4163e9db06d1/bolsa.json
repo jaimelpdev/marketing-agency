@@ -2439,7 +2439,13 @@
       "ritmo": "+16%",
       "musica": "energetica",
       "hashtags": "#simracing #simracer #simracingespana #racingtips #lapriq"
-    }
+    },
+    "intentos": {
+      "1": 1
+    },
+    "rehacer": [
+      1
+    ]
   },
   {
     "id": "b-2026-12-18-02-reel",
@@ -2478,7 +2484,13 @@
       "ritmo": "+16%",
       "musica": "funk",
       "hashtags": "#simracing #volante #simracingsetup #simracingespana #lapriq"
-    }
+    },
+    "intentos": {
+      "2": 1
+    },
+    "rehacer": [
+      2
+    ]
   },
   {
     "id": "b-2026-12-18-03-historia",
