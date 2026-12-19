@@ -1,0 +1,25 @@
+[{"stream_name":"stdout","time":1.324352396,"data":"$ git clone -q --depth 1 https://github.com/comfyanonymous/ComfyUI /tmp/ComfyUI\n"}
+,{"stream_name":"stdout","time":3.132103975,"data":"$ cd /tmp/ComfyUI \u0026\u0026 pip install -q -r requirements.txt 2\u003e\u00261 | tail -2\n"}
+,{"stream_name":"stdout","time":44.358069941,"data":"$ wget -q -O '/tmp/ComfyUI/models/diffusion_models/wan2.1_i2v_480p_14B_fp8_scaled.safetensors.part' 'https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/diffusion_models/wan2.1_i2v_480p_14B_fp8_scaled.safetensors' \u0026\u0026 mv '/tmp/ComfyUI/models/diffusion_models/wan2.1_i2v_480p_14B_fp8_scaled.safetensors.part' '/tmp/ComfyUI/models/diffusion_models/wan2.1_i2v_480p_14B_fp8_scaled.safetensors'\n"}
+,{"stream_name":"stdout","time":228.873889041,"data":"$ wget -q -O '/tmp/ComfyUI/models/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors.part' 'https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors' \u0026\u0026 mv '/tmp/ComfyUI/models/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors.part' '/tmp/ComfyUI/models/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors'\n"}
+,{"stream_name":"stdout","time":294.877197948,"data":"$ wget -q -O '/tmp/ComfyUI/models/vae/wan_2.1_vae.safetensors.part' 'https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/vae/wan_2.1_vae.safetensors' \u0026\u0026 mv '/tmp/ComfyUI/models/vae/wan_2.1_vae.safetensors.part' '/tmp/ComfyUI/models/vae/wan_2.1_vae.safetensors'\n"}
+,{"stream_name":"stdout","time":300.131161611,"data":"$ wget -q -O '/tmp/ComfyUI/models/model_patches/wan2.1_infiniteTalk_single_fp16.safetensors.part' 'https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/model_patches/wan2.1_infiniteTalk_single_fp16.safetensors' \u0026\u0026 mv '/tmp/ComfyUI/models/model_patches/wan2.1_infiniteTalk_single_fp16.safetensors.part' '/tmp/ComfyUI/models/model_patches/wan2.1_infiniteTalk_single_fp16.safetensors'\n"}
+,{"stream_name":"stdout","time":351.597093706,"data":"$ wget -q -O '/tmp/ComfyUI/models/audio_encoders/wav2vec2-chinese-base_fp16.safetensors.part' 'https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/audio_encoders/wav2vec2-chinese-base_fp16.safetensors' \u0026\u0026 mv '/tmp/ComfyUI/models/audio_encoders/wav2vec2-chinese-base_fp16.safetensors.part' '/tmp/ComfyUI/models/audio_encoders/wav2vec2-chinese-base_fp16.safetensors'\n"}
+,{"stream_name":"stderr","time":351.844196226,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":351.845662263,"data":"  File \"/kaggle/src/script.py\", line 28, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":351.845678129,"data":"    sh(f\"wget -q -O '{dst}.part' '{url}' \u0026\u0026 mv '{dst}.part' '{dst}'\")\n"}
+,{"stream_name":"stderr","time":351.845684472,"data":"    ~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":351.845689723,"data":"  File \"/kaggle/src/script.py\", line 9, in sh\n"}
+,{"stream_name":"stderr","time":351.845695152,"data":"    def sh(c): print(\"$\", c, flush=True); subprocess.run(c, shell=True, check=True)\n"}
+,{"stream_name":"stderr","time":351.845700927,"data":"                                          ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":351.845711252,"data":"  File \"/usr/lib/python3.13/subprocess.py\", line 578, in run\n"}
+,{"stream_name":"stderr","time":351.845716159,"data":"    raise CalledProcessError(retcode, process.args,\n"}
+,{"stream_name":"stderr","time":351.845720477,"data":"                             output=stdout, stderr=stderr)\n"}
+,{"stream_name":"stderr","time":351.845736788,"data":"subprocess.CalledProcessError: Command 'wget -q -O '/tmp/ComfyUI/models/audio_encoders/wav2vec2-chinese-base_fp16.safetensors.part' 'https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/audio_encoders/wav2vec2-chinese-base_fp16.safetensors' \u0026\u0026 mv '/tmp/ComfyUI/models/audio_encoders/wav2vec2-chinese-base_fp16.safetensors.part' '/tmp/ComfyUI/models/audio_encoders/wav2vec2-chinese-base_fp16.safetensors'' returned non-zero exit status 8.\n"}
+,{"stream_name":"stderr","time":354.179157425,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":354.179203758,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":354.731579075,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":354.731604471,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":357.007772183,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":358.173792508,"data":"[NbConvertApp] Writing 1024391 bytes to __results__.html\n"}
+]

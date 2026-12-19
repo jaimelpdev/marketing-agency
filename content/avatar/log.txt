@@ -1,5 +1,5 @@
-[agencia]     🎙 Voz de Gemini «Charon» (gemini-3.8-flash-lite-tts): 2 frases en una sola toma de 10.8 s (19 palabras)
+[agencia]     (no pude comprobar el idioma de la voz: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read ti)
+[agencia]     🎙 Voz de Gemini «Charon» (gemini-3.8-flash-lite-tts): 2 frases en una sola toma de 7.1 s (19 palabras)
 [agencia]   ☁ Kaggle: subo el trabajo de Kerbo
-[agencia]    Kernel push error: Your account is too new to run notebooks. Please try again later.
-[agencia]   ☁ Kaggle:  can find in the resource's url.
-to search for one, try 'kaggle search <query>'. en 6637 s
+[agencia]    Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/blogbiglp/kerbo-habla
+[agencia]   ☁ Kaggle: error en 1228 s
