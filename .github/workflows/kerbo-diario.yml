@@ -1,0 +1,50 @@
+name: 🏎 Kerbo presenta el reel del día
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 5-17/2 * * *"   # cada 2 horas de día (UTC); hace como mucho uno al día
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kerbo
+  cancel-in-progress: false
+
+jobs:
+  kerbo:
+    runs-on: ubuntu-latest
+    environment: github-pages
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Instalar dependencias
+        run: |
+          pip install -q -r requirements.txt kaggle six
+          if ! command -v ffmpeg >/dev/null; then
+            mkdir -p "$HOME/ffbin" && curl -sSL --retry 3 https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz | tar -xJ -C "$HOME/ffbin" --strip-components=2 --wildcards '*/bin/ffmpeg' '*/bin/ffprobe'
+            echo "$HOME/ffbin" >> "$GITHUB_PATH"
+          fi
+      - name: Kerbo
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+          AGENCIA_API: ${{ vars.AGENCIA_API || 'https://agencia-marketing.lopezsimrace29.workers.dev' }}
+          AGENCIA_ADMIN_TOKEN: ${{ secrets.AGENCIA_ADMIN_TOKEN }}
+        run: |
+          git config user.name "agencia-bot"
+          git config user.email "agencia-bot@users.noreply.github.com"
+          python scripts/kerbo_reel.py
+      - name: Guardar
+        if: always()
+        run: |
+          git add -A content docs/media || true
+          git diff --cached --quiet || git commit -m "🏎 Kerbo presenta el reel"
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && break; sleep 8; done

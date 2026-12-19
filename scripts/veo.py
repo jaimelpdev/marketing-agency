@@ -1,5 +1,7 @@
 """Modo Veo (gratis): la agencia prepara los clips que hay que generar en Google Flow (Veo 3.1 Lite),
 la persona los sube desde la app y aquí se montan con la voz, los subtítulos y la música de la agencia."""
+import json
+import shutil
 import math
 import os
 import re
@@ -318,6 +320,13 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p", "-profile:v", "high", "-r", str(FPS),
             "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", str(out)]
     subprocess.run(cmd, check=True)
+    try:  # lo necesario para poner a Kerbo diciendo el gancho más tarde (scripts/kerbo_reel.py) sin tocar el resto
+        shutil.copy(segs[0]["mp3"], Path(out).parent / "voz0.mp3")
+        shutil.copy(ass, Path(out).parent / "subs.ass")
+        (Path(out).parent / "montaje.json").write_text(json.dumps(
+            {"cortes": [round(s["start"], 3) for s in segs] + [round(total, 3)], "voz0_retraso": 0.15}), encoding="utf-8")
+    except Exception:  # noqa: BLE001
+        pass
     cover = Path(out).with_name("cover.jpg")
     if not make_cover(segs[0]["clip"] if segs else None, cover_txt, cover, tmp, fonts, font, bold, log):
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "0.6", "-i", str(out), "-frames:v", "1", "-q:v", "3", str(cover)], check=False)

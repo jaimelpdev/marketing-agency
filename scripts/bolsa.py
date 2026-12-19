@@ -491,7 +491,9 @@ def fill(user, queue, tz, log=print):
         import brain
         cerca = {brain.familia(q.get("tema")) for q in queue if q is not h and q.get("tema") and q.get("status") in ("pending", "scheduled", "prueba", "published")
                  and abs((datetime.fromisoformat(q["publishAt"]) - when).total_seconds()) < 2 * 86400}
-        cands = sorted([b for b in bolsa if b.get("status") == "lista" and b["tipo"] == h["tipo"]],
+        kerbo = daily.load_json(daily.CONTENT / "users" / uid / "kerbo.json", {})
+        cands = sorted([b for b in bolsa if b.get("status") == "lista" and b["tipo"] == h["tipo"]
+                        and (kerbo.get(b["id"]) or {}).get("estado") != "pendiente"],  # mientras Kerbo graba su gancho, ese vídeo espera
                        key=lambda b: (brain.familia(b.get("tema")) in cerca, -float(b.get("nota") or 0), b.get("listo", "")))
         if cands and brain.familia(cands[0].get("tema")) in cerca and when > now + timedelta(hours=30):
             continue  # solo hay vídeos del mismo tema que lo de alrededor: se espera a que haya otro (si no llega, sale este cerca de la hora)
