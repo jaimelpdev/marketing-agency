@@ -1349,70 +1349,6 @@
     "zernioPostId": "6b260d629e117c4255c42ed8"
   },
   {
-    "id": "2026-12-14-01-carrusel",
-    "date": "2026-12-14",
-    "source": "auto",
-    "tipo": "carrusel",
-    "tema": "Distancia de la pantalla y FOV",
-    "publishAt": "2026-12-20T13:00:00+01:00",
-    "caption": "Tu pantalla lejos arruina el FOV y tus tiempos en simracing 🚀\n\n→ Acerca el monitor a la base del volante, así reduce la distancia ocular.\n→ Alinea el centro de la pantalla a la altura de tus ojos para una perspectiva real.\n→ Ajusta el FOV matemático tras acercar el monitor y consigue una visión natural.\n\n¿Ya tienes tu pantalla pegada al volante?\n\n#simracing #simracingsetup #simracinglife #pilotajevirtual #lapriq",
-    "media": [
-      "media/u_4163e9db06d1/2026-12-14/2026-12-14-01-carrusel/01.jpg",
-      "media/u_4163e9db06d1/2026-12-14/2026-12-14-01-carrusel/02.jpg",
-      "media/u_4163e9db06d1/2026-12-14/2026-12-14-01-carrusel/03.jpg",
-      "media/u_4163e9db06d1/2026-12-14/2026-12-14-01-carrusel/04.jpg",
-      "media/u_4163e9db06d1/2026-12-14/2026-12-14-01-carrusel/05.jpg",
-      "media/u_4163e9db06d1/2026-12-14/2026-12-14-01-carrusel/06.jpg",
-      "media/u_4163e9db06d1/2026-12-14/2026-12-14-01-carrusel/07.jpg"
-    ],
-    "status": "scheduled",
-    "attempts": 0,
-    "gancho": "Coloca bien tu pantalla para calcular el FOV real",
-    "zernioPostId": "6b1f5eec1e1c2f5c29e25285"
-  },
-  {
-    "id": "2026-12-15-01-carrusel",
-    "date": "2026-12-15",
-    "source": "auto",
-    "tipo": "carrusel",
-    "tema": "Sobreviraje (la trasera se va)",
-    "publishAt": "2026-12-21T13:00:00+01:00",
-    "caption": "La trasera se va en plena curva y pierdes décimas valiosas.\n\n→ Causa en la entrada: levantar el pie de golpe descarga el eje trasero.\n→ Causa en la salida: acelerar muy pronto rompe la tracción de las ruedas.\n→ La corrección: contravolantea con suavidad y dosifica el gas.\n\n¿En qué fase de la curva te cuesta más controlar el coche?\n\n#simracing #simracingespana #pilotajevirtual #consejossimracing #lapriq",
-    "media": [
-      "media/u_4163e9db06d1/2026-12-15/2026-12-15-01-carrusel/01.jpg",
-      "media/u_4163e9db06d1/2026-12-15/2026-12-15-01-carrusel/02.jpg",
-      "media/u_4163e9db06d1/2026-12-15/2026-12-15-01-carrusel/03.jpg",
-      "media/u_4163e9db06d1/2026-12-15/2026-12-15-01-carrusel/04.jpg",
-      "media/u_4163e9db06d1/2026-12-15/2026-12-15-01-carrusel/05.jpg",
-      "media/u_4163e9db06d1/2026-12-15/2026-12-15-01-carrusel/06.jpg"
-    ],
-    "status": "scheduled",
-    "attempts": 0,
-    "gancho": "¿Sobreviraje al entrar o al salir?",
-    "zernioPostId": "6b20ceeb1fe032a2a241efea"
-  },
-  {
-    "id": "2026-12-17-01-carrusel",
-    "date": "2026-12-17",
-    "source": "auto",
-    "tipo": "carrusel",
-    "tema": "Trazada",
-    "publishAt": "2026-12-23T13:00:00+01:00",
-    "caption": "Subviraje en curvas lentas: el fallo está en la suelta del freno\n\n→ Evita soltar el freno de golpe al girar para no descargar el eje delantero y provocar subviraje.\n→ Mantén peso delante soltando el pedal muy despacio mientras giras hacia el interior.\n→ Busca la rotación con una transición progresiva que ayude al coche a redondear la curva.\n\n¿Tú sueltas el freno de golpe o de forma progresiva?\n\n#simracing #trazada #trailbraking #simracingespana #lapriq",
-    "media": [
-      "media/u_4163e9db06d1/2026-12-17/2026-12-17-01-carrusel/01.jpg",
-      "media/u_4163e9db06d1/2026-12-17/2026-12-17-01-carrusel/02.jpg",
-      "media/u_4163e9db06d1/2026-12-17/2026-12-17-01-carrusel/03.jpg",
-      "media/u_4163e9db06d1/2026-12-17/2026-12-17-01-carrusel/04.jpg",
-      "media/u_4163e9db06d1/2026-12-17/2026-12-17-01-carrusel/05.jpg",
-      "media/u_4163e9db06d1/2026-12-17/2026-12-17-01-carrusel/06.jpg"
-    ],
-    "status": "scheduled",
-    "attempts": 0,
-    "gancho": "Cómo clavar la trazada perfecta en curvas lentas",
-    "zernioPostId": "6b2369f174de9ce83db7a2ab"
-  },
-  {
     "id": "2026-12-18-01-carrusel",
     "date": "2026-12-18",
     "source": "auto",
@@ -1490,6 +1426,28 @@
     "attempts": 0
   },
   {
+    "id": "2026-12-14-01-carrusel",
+    "date": "2026-12-14",
+    "source": "auto",
+    "tipo": "carrusel",
+    "tema": "Distancia de la pantalla y FOV",
+    "publishAt": "2026-12-20T13:00:00+01:00",
+    "caption": "Tu pantalla lejos arruina el FOV y tus tiempos en simracing 🚀\n\n→ Acerca el monitor a la base del volante, así reduce la distancia ocular.\n→ Alinea el centro de la pantalla a la altura de tus ojos para una perspectiva real.\n→ Ajusta el FOV matemático tras acercar el monitor y consigue una visión natural.\n\n¿Ya tienes tu pantalla pegada al volante?\n\n#simracing #simracingsetup #simracinglife #pilotajevirtual #lapriq",
+    "media": [
+      "media/u_4163e9db06d1/2026-12-14/2026-12-14-01-carrusel/01.jpg",
+      "media/u_4163e9db06d1/2026-12-14/2026-12-14-01-carrusel/02.jpg",
+      "media/u_4163e9db06d1/2026-12-14/2026-12-14-01-carrusel/03.jpg",
+      "media/u_4163e9db06d1/2026-12-14/2026-12-14-01-carrusel/04.jpg",
+      "media/u_4163e9db06d1/2026-12-14/2026-12-14-01-carrusel/05.jpg",
+      "media/u_4163e9db06d1/2026-12-14/2026-12-14-01-carrusel/06.jpg",
+      "media/u_4163e9db06d1/2026-12-14/2026-12-14-01-carrusel/07.jpg"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "Coloca bien tu pantalla para calcular el FOV real",
+    "zernioPostId": "6b1f5eec1e1c2f5c29e25285"
+  },
+  {
     "id": "2026-12-15-05-reel",
     "date": "2026-12-15",
     "source": "auto",
@@ -1544,6 +1502,27 @@
     "attempts": 0
   },
   {
+    "id": "2026-12-15-01-carrusel",
+    "date": "2026-12-15",
+    "source": "auto",
+    "tipo": "carrusel",
+    "tema": "Sobreviraje (la trasera se va)",
+    "publishAt": "2026-12-21T13:00:00+01:00",
+    "caption": "La trasera se va en plena curva y pierdes décimas valiosas.\n\n→ Causa en la entrada: levantar el pie de golpe descarga el eje trasero.\n→ Causa en la salida: acelerar muy pronto rompe la tracción de las ruedas.\n→ La corrección: contravolantea con suavidad y dosifica el gas.\n\n¿En qué fase de la curva te cuesta más controlar el coche?\n\n#simracing #simracingespana #pilotajevirtual #consejossimracing #lapriq",
+    "media": [
+      "media/u_4163e9db06d1/2026-12-15/2026-12-15-01-carrusel/01.jpg",
+      "media/u_4163e9db06d1/2026-12-15/2026-12-15-01-carrusel/02.jpg",
+      "media/u_4163e9db06d1/2026-12-15/2026-12-15-01-carrusel/03.jpg",
+      "media/u_4163e9db06d1/2026-12-15/2026-12-15-01-carrusel/04.jpg",
+      "media/u_4163e9db06d1/2026-12-15/2026-12-15-01-carrusel/05.jpg",
+      "media/u_4163e9db06d1/2026-12-15/2026-12-15-01-carrusel/06.jpg"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "¿Sobreviraje al entrar o al salir?",
+    "zernioPostId": "6b20ceeb1fe032a2a241efea"
+  },
+  {
     "id": "2026-12-17-05-reel",
     "date": "2026-12-17",
     "source": "auto",
@@ -1586,6 +1565,18 @@
     "revisada": true
   },
   {
+    "id": "2026-12-22-auto-historia",
+    "date": "2026-12-19",
+    "source": "bolsa",
+    "tipo": "historia",
+    "tema": "",
+    "publishAt": "2026-12-22T09:00:00+01:00",
+    "caption": "",
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
+  },
+  {
     "id": "2026-12-16-04-reel",
     "date": "2026-12-16",
     "source": "auto",
@@ -1617,6 +1608,27 @@
     "attempts": 0
   },
   {
+    "id": "2026-12-17-01-carrusel",
+    "date": "2026-12-17",
+    "source": "auto",
+    "tipo": "carrusel",
+    "tema": "Trazada",
+    "publishAt": "2026-12-23T13:00:00+01:00",
+    "caption": "Subviraje en curvas lentas: el fallo está en la suelta del freno\n\n→ Evita soltar el freno de golpe al girar para no descargar el eje delantero y provocar subviraje.\n→ Mantén peso delante soltando el pedal muy despacio mientras giras hacia el interior.\n→ Busca la rotación con una transición progresiva que ayude al coche a redondear la curva.\n\n¿Tú sueltas el freno de golpe o de forma progresiva?\n\n#simracing #trazada #trailbraking #simracingespana #lapriq",
+    "media": [
+      "media/u_4163e9db06d1/2026-12-17/2026-12-17-01-carrusel/01.jpg",
+      "media/u_4163e9db06d1/2026-12-17/2026-12-17-01-carrusel/02.jpg",
+      "media/u_4163e9db06d1/2026-12-17/2026-12-17-01-carrusel/03.jpg",
+      "media/u_4163e9db06d1/2026-12-17/2026-12-17-01-carrusel/04.jpg",
+      "media/u_4163e9db06d1/2026-12-17/2026-12-17-01-carrusel/05.jpg",
+      "media/u_4163e9db06d1/2026-12-17/2026-12-17-01-carrusel/06.jpg"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "Cómo clavar la trazada perfecta en curvas lentas",
+    "zernioPostId": "6b2369f174de9ce83db7a2ab"
+  },
+  {
     "id": "2026-12-19-05-historia",
     "date": "2026-12-19",
     "source": "auto",
@@ -1629,15 +1641,42 @@
     "attempts": 0
   },
   {
-    "id": "2026-12-22-auto-historia",
-    "date": "2026-12-19",
-    "source": "bolsa",
-    "tipo": "historia",
-    "tema": "",
-    "publishAt": "2026-12-22T09:00:00+01:00",
-    "caption": "",
-    "media": [],
-    "status": "hueco",
-    "attempts": 0
+    "id": "2026-12-20-03-reel",
+    "date": "2026-12-20",
+    "source": "auto",
+    "tipo": "reel",
+    "tema": "barras estabilizadoras",
+    "publishAt": "2026-12-24T14:00:00+01:00",
+    "caption": "Subviraje en el simracing: cómo ajustar las barras estabilizadoras\n\n→ Si el morro no entra bien, el coche sufre subviraje.\n→ Endurece la trasera o ablanda la delantera para girar mejor.\n→ Prueba un solo cambio a la vez y busca el equilibrio.\n\n¿Sueles notar mucho el subviraje en tus tandas?\n\n#simracing #simracer #simracingsetup #setup #lapriq",
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-17-01-reel/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "Si tocas las barras estabilizadoras a ciegas, estás arruinando el giro de tu coche.",
+    "bolsa": "b-2026-12-17-01-reel",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-17-01-reel/cover.jpg",
+    "zernioPostId": "6b275df58cac6fe81bb45cff"
+  },
+  {
+    "id": "2026-12-20-01-carrusel",
+    "date": "2026-12-20",
+    "source": "auto",
+    "tipo": "carrusel",
+    "tema": "Vértice tardío",
+    "publishAt": "2026-12-26T12:00:00+01:00",
+    "caption": "Inestabilidad en curvas lentas: el fallo al acelerar en el vértice.\n\n→ No des golpes de acelerador ni dejes el coche sin gas en el vértice.\n→ Aplica gas de mantenimiento constante para asentar el coche.\n→ Este reparto de peso equilibra el chasis y evita que patines al salir.\n\nGuarda este post para tu próxima sesión y cuéntanos, ¿qué simulador usas hoy? 🏎️\n\n#simracing #trazada #consejossimracing #racingtips #lapriq",
+    "media": [
+      "media/u_4163e9db06d1/2026-12-20/2026-12-20-01-carrusel/01.jpg",
+      "media/u_4163e9db06d1/2026-12-20/2026-12-20-01-carrusel/02.jpg",
+      "media/u_4163e9db06d1/2026-12-20/2026-12-20-01-carrusel/03.jpg",
+      "media/u_4163e9db06d1/2026-12-20/2026-12-20-01-carrusel/04.jpg",
+      "media/u_4163e9db06d1/2026-12-20/2026-12-20-01-carrusel/05.jpg",
+      "media/u_4163e9db06d1/2026-12-20/2026-12-20-01-carrusel/06.jpg"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "El error que cometes al dar gas en el vértice de curvas lentas",
+    "zernioPostId": "6b275de9faad888d1d1e82e9"
   }
 ]

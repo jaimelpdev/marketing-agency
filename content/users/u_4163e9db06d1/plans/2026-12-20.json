@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-20",
+  "estrategia": "Planificamos 4 publicaciones estratégicas en los próximos 7 días para mantener alta la comunidad y confianza sin saturar. Publicamos el domingo (día 0), martes (día 2), jueves (día 4) y sábado (día 6), descansando los días intermedios para respetar la frecuencia sana y dar espacio al algoritmo.",
+  "piezas": [
+    {
+      "id": "pmxvcecsa_3",
+      "dia": 6,
+      "hora": "12:00",
+      "tipo": "carrusel",
+      "objetivo": "comunidad",
+      "razon": "Invitar a la participación con un desafío comunitario sobre la trazada y puntos clave.",
+      "tema": "Vértice tardío",
+      "formato": "desafío comunitario",
+      "gancho": "El error que cometes al dar gas en el vértice de curvas lentas",
+      "visual": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, sharp focus on the virtual apex. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car, no text, no blurry background",
+      "escenas": [
+        {
+          "titulo": "El error en curvas lentas",
+          "texto": "Dar golpes de acelerador o ir sin gas en el vértice vuelve el coche nervioso.",
+          "emoji": "",
+          "visual": "side close-up of the driver's feet on a sim racing pedal set with three metal pedals on an aluminium frame, wearing black trainers, showing a sudden abrupt stab on the throttle pedal. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car, no text, no blurry background",
+          "visuales": [
+            "close up of steering wheel turning during hairpin turn"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "objetivo",
+            "etiqueta": "Desafío"
+          }
+        },
+        {
+          "emoji": "",
+          "visual": "side view, side close-up of the driver's feet on a sim racing pedal set with three metal pedals on an aluminium frame, wearing black trainers, showing a steady gentle constant pressure on the throttle pedal. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car, no text, no blurry background",
+          "visuales": [],
+          "foto": "",
+          "grafico": null,
+          "titulo": "Usa acelerador de mantenimiento",
+          "texto": "Mantén un poco de gas constante en el vértice para estabilizar el coche."
+        },
+        {
+          "emoji": "",
+          "visual": "close-up of hands firmly and smoothly holding a Force Feedback steering wheel, making small precise corrections in a bright home gaming room. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car, no text, no blurry background",
+          "visuales": [],
+          "foto": "",
+          "grafico": null,
+          "titulo": "Cómo reparte el peso",
+          "texto": "Ese pequeño gas constante ayuda a repartir mejor el peso y evita que patines."
+        },
+        {
+          "emoji": "",
+          "visual": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, with the man smiling towards the camera; the person is Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car, no text, no blurry background",
+          "visuales": [],
+          "foto": "",
+          "grafico": null,
+          "titulo": "Domina el vértice tardío",
+          "texto": "Guarda este post si te sirve y cuéntanos qué simulador usas hoy."
+        }
+      ],
+      "cta": "Cuéntanos tu técnica en los comentarios",
+      "sticker": null,
+      "fondo": "ia",
+      "estilo": "pop",
+      "caption": "Inestabilidad en curvas lentas: el fallo al acelerar en el vértice.\n\n→ No des golpes de acelerador ni dejes el coche sin gas en el vértice.\n→ Aplica gas de mantenimiento constante para asentar el coche.\n→ Este reparto de peso equilibra el chasis y evita que patines al salir.\n\nGuarda este post para tu próxima sesión y cuéntanos, ¿qué simulador usas hoy? 🏎️",
+      "hashtags": "#simracing #trazada #consejossimracing #racingtips #lapriq",
+      "audio": "solo_musica",
+      "voz": "hombre",
+      "ritmo_voz": "normal",
+      "musica": "energetica",
+      "guion": [],
+      "beats": [],
+      "estilo_visual": "cinematic 35mm photo, bright natural light, vivid colors",
+      "visual_cierre": "driver hands on wheel focused on track ahead",
+      "cierre_bio": "si quieres aprender más, tienes el enlace en mi perfil",
+      "foto": "",
+      "anim": "pop",
+      "serie": "Desafío de la semana",
+      "episodio": 4,
+      "look": 25,
+      "plantilla": 508,
+      "layout": "cine",
+      "stickers": [
+        "🏁",
+        "🧠",
+        "🔥"
+      ]
+    },
+    {
+      "id": "pmxvcecsa_2",
+      "dia": 4,
+      "hora": "14:00",
+      "tipo": "reel",
+      "objetivo": "alcance",
+      "razon": "Ofrecer un tip rápido muy dinámico para captar nuevos seguidores y retener audiencia.",
+      "tema": "Diferencial",
+      "formato": "lista rápida",
+      "gancho": "Si aceleras a fondo y el coche no gira, estás perdiendo tiempo.",
+      "visual": "driver adjusting racing seat position in high end simulator rig",
+      "escenas": [
+        {
+          "titulo": "Distancia",
+          "texto": "Flexiona ligeramente los codos al agarrar el aro.",
+          "emoji": "",
+          "visual": "driver hands holding steering wheel with proper elbow angle",
+          "visuales": [
+            "driver hands holding steering wheel with proper elbow angle"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "checklist",
+            "items": [
+              "Brazos",
+              "Pedales",
+              "Altura"
+            ]
+          }
+        }
+      ],
+      "cta": "Comenta POSTURA para más tips rápidos",
+      "sticker": null,
+      "fondo": "ia",
+      "estilo": "animado",
+      "caption": "Subviraje al salir de las curvas: ajusta el diferencial\n\n→ Más bloqueo: mayor tracción al acelerar en la salida.\n→ Menos bloqueo: mejor giro pero la rueda interior puede patinar.\n→ Busca el punto exacto para salir rápido sin perder el control 🏁\n\n¿Llevas el diferencial muy abierto o muy cerrado en tus tandas?",
+      "hashtags": "#simracing #simracingsetup #setup #simracingespana #lapriq",
+      "audio": "voz_y_musica",
+      "voz": "hombre",
+      "ritmo_voz": "energico",
+      "musica": "funk",
+      "guion": [
+        "Si aceleras a fondo y el coche no gira, estás perdiendo tiempo.",
+        "El secreto está en el ajuste del diferencial trasero.",
+        "Más bloqueo da más tracción al acelerar en la salida.",
+        "Menos bloqueo ayuda a girar pero la rueda interior puede patinar.",
+        "Busca el punto exacto donde el coche tracciona y gira a la vez.",
+        "Notarás que sales mucho más rápido sin perder el control.",
+        "Guarda el reel y síuenos para dominar tu coche."
+      ],
+      "beats": [
+        {
+          "t": "Si aceleras a fondo y el coche no gira, estás perdiendo tiempo.",
+          "img": "side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, pressing the accelerator aggressively while the foot slips slightly to show the mistake. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry graphics, no text"
+        },
+        {
+          "t": "El secreto está en el ajuste del diferencial trasero.",
+          "img": "medium shot of the young man facing forward, concentrating intently with a focused expression while adjusting settings on a steering wheel; the person is Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no blurry graphics, no text"
+        },
+        {
+          "t": "Más bloqueo da más tracción al acelerar en la salida.",
+          "img": "side view, side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, firmly pressing down with full control to show traction. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry graphics, no text"
+        },
+        {
+          "t": "Menos bloqueo ayuda a girar pero la rueda interior puede patinar.",
+          "img": "low angle, side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, easing off the pedal gently to show the lighter control. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry graphics, no text"
+        },
+        {
+          "t": "Busca el punto exacto donde el coche tracciona y gira a la vez.",
+          "img": "extreme close-up of hands gripping a gaming steering wheel tightly, making a smooth and precise micro-adjustment. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry graphics, no text"
+        },
+        {
+          "t": "Notarás que sales mucho más rápido sin perder el control.",
+          "img": "high-angle close-up of the aluminum sim racing rig in action, showing the driver's hands smoothly turning the wheel while feet operate pedals seamlessly. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry graphics, no text"
+        },
+        {
+          "t": "Guarda el reel y síuenos para dominar tu coche.",
+          "img": "close-up of the young man smiling and pointing slightly towards the camera with a confident gesture; the person is Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no blurry graphics, no text"
+        }
+      ],
+      "estilo_visual": "bright and sharp photography, vivid colors, clean and professional lighting",
+      "visual_cierre": "driver ready in cockpit smiling at camera",
+      "cierre_bio": "Descubre la app en el enlace de la bio para mejorar tu pilotaje.",
+      "foto": "",
+      "anim": "fade",
+      "serie": "Tip rápido del día",
+      "episodio": 13,
+      "look": 171,
+      "plantilla": 1763,
+      "layout": "faceless",
+      "stickers": [
+        "⚡",
+        "🛞",
+        "✅"
+      ],
+      "nota": 9.0,
+      "persona": "Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood"
+    }
+  ]
+}
