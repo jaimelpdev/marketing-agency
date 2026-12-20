@@ -1,61 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-25",
-      "tema": "Setup del seguidor para Nürburgring",
-      "formato": "guía paso a paso",
-      "tipo": "carrusel",
-      "layout": "cine",
-      "plantilla": 719,
-      "look": 152,
-      "serie": "Setup del seguidor",
-      "objetivo": "comunidad"
-    },
-    {
-      "date": "2026-11-25",
-      "tema": "Análisis de la primera curva con la app",
-      "formato": "reel",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 939,
-      "look": 233,
-      "serie": "Detrás de la app",
-      "objetivo": "alcance"
-    },
-    {
-      "date": "2026-11-25",
-      "tema": "Error común al abordar la primera curva",
-      "formato": "el error que todos cometen",
-      "tipo": "post",
-      "layout": "cine",
-      "plantilla": 702,
-      "look": 154,
-      "serie": "",
-      "objetivo": "confianza"
-    },
-    {
-      "date": "2026-11-25",
-      "tema": "Mira lejos en la primera curva",
-      "formato": "carrusel",
-      "tipo": "carrusel",
-      "layout": "cine",
-      "plantilla": 812,
-      "look": 154,
-      "serie": "",
-      "objetivo": ""
-    },
-    {
-      "date": "2026-11-26",
-      "tema": "Setup destacado de Eau Roue",
-      "formato": "opinion polémica",
-      "tipo": "post",
-      "layout": "cine",
-      "plantilla": 100,
-      "look": 6,
-      "serie": "",
-      "objetivo": "comunidad"
-    },
-    {
       "date": "2026-11-26",
       "tema": "Acelerador progresivo en curvas",
       "formato": "secreto",
@@ -708,7 +653,7 @@
       "date": "2026-12-10",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️27 💬1] Mirar el morro en el simracing arruina tus tiempos por vuelta 🏁 → Busca siempre el vértice de la curva antes de llegar a ella. → Levanta la "
+      "tema": "[IG · ❤️28 💬1] Mirar el morro en el simracing arruina tus tiempos por vuelta 🏁 → Busca siempre el vértice de la curva antes de llegar a ella. → Levanta la "
     },
     {
       "date": "2026-12-11",
@@ -1096,7 +1041,7 @@
       "date": "2026-12-18",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️9 💬1] Presión de neumáticos alta: el centro se sobrecalienta y pierdes agarre. → El centro del neumático se calienta más que los bordes por exceso"
+      "tema": "[IG · ❤️14 💬1] Presión de neumáticos alta: el centro se sobrecalienta y pierdes agarre. → El centro del neumático se calienta más que los bordes por exceso"
     },
     {
       "date": "2026-12-19",
@@ -1154,6 +1099,17 @@
       "objetivo": ""
     },
     {
+      "date": "2026-12-19",
+      "tema": "Vértice tardío",
+      "formato": "guía paso a paso",
+      "tipo": "carrusel",
+      "layout": "cine",
+      "plantilla": 551,
+      "look": 37,
+      "serie": "",
+      "objetivo": ""
+    },
+    {
       "date": "2026-12-20",
       "tema": "Tiempos por sectores",
       "formato": "detrás de las cámaras",
@@ -1187,6 +1143,17 @@
       "objetivo": "comunidad"
     },
     {
+      "date": "2026-12-20",
+      "tema": "Vértice tardío",
+      "formato": "el error que todos cometen",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1569,
+      "look": 147,
+      "serie": "",
+      "objetivo": "alcance"
+    },
+    {
       "date": "2026-12-21",
       "tema": "Telemetría",
       "formato": "detrás de las cámaras",
@@ -1209,6 +1176,17 @@
       "objetivo": "comunidad"
     },
     {
+      "date": "2026-12-21",
+      "tema": "Practica una cosa cada vez",
+      "formato": "lista rápida",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1008,
+      "look": 1,
+      "serie": "Tip rápido del día",
+      "objetivo": "comunidad"
+    },
+    {
       "date": "2026-12-22",
       "tema": "Telemetría",
       "formato": "detrás de las cámaras",
@@ -1217,6 +1195,17 @@
       "plantilla": 677,
       "look": 18,
       "serie": "Detrás de la app",
+      "objetivo": "confianza"
+    },
+    {
+      "date": "2026-12-22",
+      "tema": "Setup del coche",
+      "formato": "comparativa",
+      "tipo": "carrusel",
+      "layout": "cine",
+      "plantilla": 2279,
+      "look": 111,
+      "serie": "",
       "objetivo": "confianza"
     },
     {
@@ -1231,50 +1220,6 @@
       "objetivo": ""
     },
     {
-      "date": "2026-12-19",
-      "tema": "Vértice tardío",
-      "formato": "guía paso a paso",
-      "tipo": "carrusel",
-      "layout": "cine",
-      "plantilla": 551,
-      "look": 37,
-      "serie": "",
-      "objetivo": ""
-    },
-    {
-      "date": "2026-12-20",
-      "tema": "Vértice tardío",
-      "formato": "el error que todos cometen",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 1569,
-      "look": 147,
-      "serie": "",
-      "objetivo": "alcance"
-    },
-    {
-      "date": "2026-12-21",
-      "tema": "Practica una cosa cada vez",
-      "formato": "lista rápida",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 1008,
-      "look": 1,
-      "serie": "Tip rápido del día",
-      "objetivo": "comunidad"
-    },
-    {
-      "date": "2026-12-22",
-      "tema": "Setup del coche",
-      "formato": "comparativa",
-      "tipo": "carrusel",
-      "layout": "cine",
-      "plantilla": 2279,
-      "look": 111,
-      "serie": "",
-      "objetivo": "confianza"
-    },
-    {
       "date": "2026-12-24",
       "tema": "Mira lejos",
       "formato": "mito vs realidad",
@@ -1283,6 +1228,50 @@
       "plantilla": 139,
       "look": 221,
       "serie": "Mito o realidad",
+      "objetivo": "comunidad"
+    },
+    {
+      "date": "2026-12-20",
+      "tema": "Trazada",
+      "formato": "el error que todos cometen",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1969,
+      "look": 207,
+      "serie": "",
+      "objetivo": "comunidad"
+    },
+    {
+      "date": "2026-12-22",
+      "tema": "Telemetría",
+      "formato": "detrás de las cámaras",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 714,
+      "look": 61,
+      "serie": "Detrás de la app",
+      "objetivo": "confianza"
+    },
+    {
+      "date": "2026-12-24",
+      "tema": "Postura",
+      "formato": "lista rápida",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1763,
+      "look": 171,
+      "serie": "Tip rápido del día",
+      "objetivo": "alcance"
+    },
+    {
+      "date": "2026-12-26",
+      "tema": "Vértice tardío",
+      "formato": "desafío comunitario",
+      "tipo": "carrusel",
+      "layout": "cine",
+      "plantilla": 508,
+      "look": 25,
+      "serie": "Desafío de la semana",
       "objetivo": "comunidad"
     }
   ]

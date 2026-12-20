@@ -1,19 +1,19 @@
 {
  "version": 1,
  "creada": "2026-11-18T17:28:47",
- "actualizada": "2026-12-14T01:56:50",
- "semana": 4,
+ "actualizada": "2026-12-20T04:24:49",
+ "semana": 5,
  "fase": "comunidad",
  "objetivo_mes": "Fomentar la interacción y consolidar la comunidad alrededor de la academia, ofreciendo contenido práctico y retos que inviten a la participación",
  "arco_semana": {
-  "tema": "Telemetría avanzada para detectar pérdidas de tiempo en cada vuelta",
-  "porque": "Los reels de telemetría (p.ej. 2026-12-06 \"Telemetría en tiempo real – cómo usarla para mejorar la primera curva\") obtuvieron alta retención y buen engagement, demostrando que la audiencia valora contenidos que les permitan analizar y corregir errores en pista"
+  "tema": "Frenada perfecta: cómo distribuir la presión y evitar pérdidas de tiempo",
+  "porque": "Los reels sobre frenada (p.ej. 2026-12-04 y 2026-12-11) obtuvieron la mayor retención y engagement, demostrando que la audiencia valora consejos concretos que corrigen errores de frenada y mejoran los tiempos"
  },
  "mezcla": {
-  "alcance": 20,
-  "confianza": 25,
-  "comunidad": 45,
-  "conversion": 10
+  "alcance": 15,
+  "confianza": 20,
+  "comunidad": 50,
+  "conversion": 15
  },
  "series": [
   {
@@ -21,7 +21,7 @@
    "formato": "reel",
    "cuando": "lunes y jueves",
    "descripcion": "Consejo breve y práctico para mejorar en pista o ajustar el coche en segundos",
-   "episodios": 12
+   "episodios": 13
   },
   {
    "nombre": "Mito o realidad",
@@ -42,23 +42,24 @@
    "formato": "carrusel",
    "cuando": "sábado",
    "descripcion": "Retamos a la comunidad a compartir su mejor setup o estrategia para un tema concreto; recopilamos respuestas y premiamos la creatividad",
-   "episodios": 3
+   "episodios": 4
   }
  ],
  "aprendizajes": [
-  "Los reels que abren con un error común (p.ej. \"En ACC, si atacas el vértice temprano, pierdes velocidad\") retienen más (≈51 %) y generan más vistas; los ganchos de error siguen siendo la fórmula ganadora",
-  "Reels de 17‑22 s con guion de 4‑5 frases alcanzan la mayor retención (≈47 %) y vistas medias (≈2.9 k); mantén la duración máxima en 22 s",
-  "Cerrar el reel con una llamada suave a la app (después del consejo) mantiene el engagement, mientras que terminar con \"Descarga la app\" reduce la retención",
-  "Los carruseles son útiles para guardados pero no para alcance; úsalos para comparativas paso a paso",
-  "Publicar a las 14:00 maximiza vistas y engagement"
+  "Los reels de 17‑22 s con guion de 4‑5 frases retienen ~42 % y generan más vistas; los de >26 s pierden retención significativamente",
+  "Abrir con un error común (p.ej. \"En Assetto Corsa, si abusas del freno al entrar, pierdes velocidad\") es el gancho con mayor retención y compartidos",
+  "Nombrar el simulador al inicio («En [simulador]…») aumenta vistas y retención; evitar afirmaciones genéricas sin referencia al simulador",
+  "Cerrar el reel con una mención suave a la app después del consejo mantiene el engagement; los reels que terminan con una llamada directa a descargar la app reducen retención",
+  "Publicar reels a las 14:00 maximiza vistas (≈1.5 k medianas); evitar horarios de 20:30 y 21:00"
  ],
  "que_evitar": [
-  "Ventas directas en los primeros contenidos",
-  "Jargon técnico sin explicación sencilla",
-  "Carruseles o posts estáticos con bajo valor percibido",
-  "Exceso de llamadas a la acción sin aportar contenido de valor",
-  "Polémicas sin valor añadido",
-  "Repetir el mismo pilar (acelerador) dos semanas seguidas"
+  "Reels >22 s o sin guion de 4‑5 frases",
+  "Gancho sin error concreto ni referencia al simulador",
+  "Llamadas a la acción de venta directa al inicio o sin aportar valor",
+  "Carruseles de bajo valor percibido o sin comparativas paso a paso",
+  "Repetir el mismo pilar de contenido dos semanas seguidas (p.ej. telemetría)",
+  "Publicar a las 20:30 o 21:00",
+  "Jargon técnico sin explicación sencilla"
  ],
  "promesas_pendientes": [
   "Lanzar encuesta en historias para que la comunidad vote el próximo tema de \"Tip rápido del día\"",
@@ -66,11 +67,11 @@
   "Incluir al final de cada reel un motivo concreto para seguir la cuenta (p.ej. \"Mañana vemos otro tip de telemetría\")"
  ],
  "ideas": [
-  "Crear encuesta en historias para elegir el próximo tema de Tip rápido del día",
-  "Publicar carrusel comparativo de setups bajo lluvia vs seco con enlaces a la app",
-  "Realizar reels de 15‑30 s con mini‑tutorial de análisis de telemetría en tiempo real",
-  "Añadir al cierre de cada reel un llamado suave a la app después del consejo",
-  "Producir un reel de error común sobre telemetría: \"Si no revisas la zona de frenado en la telemetría, pierdes décimas\""
+  "Crear reel de 15‑20 s con error común de frenada y solución práctica",
+  "Publicar carrusel comparativo de setups de frenada bajo lluvia vs seco con enlaces a la app",
+  "Añadir al cierre de cada reel una llamada suave a la app después del consejo",
+  "Realizar historia interactiva con encuesta rápida sobre qué aspecto de la frenada les cuesta más",
+  "Producir mini‑tutorial de análisis de telemetría de frenada en tiempo real (serie Detrás de la app)"
  ],
  "tono_comunidad": "Energético, motivador y cercano; habla como un compañero de pista que celebra cada progreso y anima a compartir experiencias",
  "hitos": [
@@ -83,24 +84,16 @@
  "metricas": {
   "publicaciones_medidas": 25,
   "media_por_formato": {
-   "reel": 39.3,
-   "carrusel": 11.5,
-   "post": 4.0
+   "carrusel": 11.0,
+   "reel": 31.7,
+   "post": 5.0
   },
   "mejores": [
    {
     "tipo": "reel",
-    "date": "2026-11-22",
-    "eng": 103,
-    "likes": 103,
-    "com": 0,
-    "tema": "En ACC, compara un clic de barra delantera en curvas medias: cambia solo ese ajuste y mide la salida. Guarda e"
-   },
-   {
-    "tipo": "reel",
     "date": "2026-12-04",
-    "eng": 85,
-    "likes": 76,
+    "eng": 86,
+    "likes": 77,
     "com": 3,
     "tema": "¿Perdón velocidad al frenar en Assetto Corsa? → Aplica toda la presión al principio de la frenada en línea rec"
    },
@@ -114,22 +107,46 @@
    },
    {
     "tipo": "reel",
-    "date": "2026-11-15",
-    "eng": 67,
-    "likes": 67,
-    "com": 0,
-    "tema": "En iRacing, calcula el combustible para preparar y clasificar sin cargar peso de más. Guarda esta fórmula y pr"
+    "date": "2026-12-17",
+    "eng": 59,
+    "likes": 56,
+    "com": 1,
+    "tema": "Errores con el cambio de marcha en simracing que arruinan tus tiempos → Compara las marchas que usas en cada c"
    },
    {
     "tipo": "reel",
-    "date": "2026-11-17",
-    "eng": 56,
-    "likes": 56,
-    "com": 0,
-    "tema": "Un coche que toca fondo pierde estabilidad justo cuando más necesitas apoyo. Comprueba el recorrido de suspens"
+    "date": "2026-12-11",
+    "eng": 44,
+    "likes": 32,
+    "com": 4,
+    "tema": "Configurar la suspensión a ciegas arruina tus mejores vueltas → Domina una base estable antes de cambiar nada "
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-11-28",
+    "eng": 44,
+    "likes": 38,
+    "com": 2,
+    "tema": "Si tus neumáticos se pasan de presión, pierdes agarre y el coche desliza. → No mires las presiones en frío por"
    }
   ],
   "peores": [
+   {
+    "tipo": "reel",
+    "date": "2026-12-14",
+    "eng": 6,
+    "likes": 3,
+    "com": 1,
+    "tema": "Force feedback saturado: pierdes la pista del asfalto 🏎️ → Reduce la ganancia del force feedback hasta que el "
+   },
+   {
+    "tipo": "carrusel",
+    "date": "2026-11-30",
+    "eng": 6,
+    "likes": 6,
+    "com": 0,
+    "tema": "¿Perdiendo tiempo en pista? Evita estos fallos de setup. → Frenar antes de la recta corta la tracción. → Demas"
+   },
    {
     "tipo": "post",
     "date": "2026-11-29",
@@ -137,30 +154,70 @@
     "likes": 5,
     "com": 0,
     "tema": "¿Por qué pierdes tiempo en las rectas? ⏱️ → Reduce la velocidad en la entrada de la curva. → Acelera antes par"
-   },
-   {
-    "tipo": "reel",
-    "date": "2026-11-13",
-    "eng": 4,
-    "likes": 4,
-    "com": 0,
-    "tema": "Descarga la app para dejar de adivinar donde pierdes tiempo en cada vuelta/pasada!!"
-   },
-   {
-    "tipo": "post",
-    "date": "2026-11-14",
-    "eng": 3,
-    "likes": 3,
-    "com": 0,
-    "tema": "🚦 La zona de frenado que más te cuesta puede robarte décimas. Descubre cómo identificarla y ajustarla. ¿Cuál e"
    }
   ],
   "todas": [
    {
+    "tipo": "carrusel",
+    "date": "2026-12-19",
+    "eng": 8,
+    "likes": 5,
+    "com": 1,
+    "tema": "Vértice tardío en simracing: la clave para ganar velocidad a la salida → Prepara el adelantamiento antes salie"
+   },
+   {
     "tipo": "reel",
-    "date": "2026-12-13",
+    "date": "2026-12-18",
     "eng": 17,
     "likes": 14,
+    "com": 1,
+    "tema": "Presión de neumáticos alta: el centro se sobrecalienta y pierdes agarre. → El centro del neumático se calienta"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-12-17",
+    "eng": 59,
+    "likes": 56,
+    "com": 1,
+    "tema": "Errores con el cambio de marcha en simracing que arruinan tus tiempos → Compara las marchas que usas en cada c"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-12-17",
+    "eng": 12,
+    "likes": 9,
+    "com": 1,
+    "tema": "Trompos con motor trasero: por qué pasa al soltar el gas → Mantén una presión muy suave en el acelerador al gi"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-12-16",
+    "eng": 9,
+    "likes": 6,
+    "com": 1,
+    "tema": "Neumáticos fríos: pierde agarre al salir de boxes y te haces un trompo 🚗 → Frena ligeramente antes de la prime"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-12-15",
+    "eng": 22,
+    "likes": 19,
+    "com": 1,
+    "tema": "Demasiada caída negativa te quita agarre en curva y frena tu ritmo 🏎️ → Reduce la inclinación de la parte supe"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-12-14",
+    "eng": 6,
+    "likes": 3,
+    "com": 1,
+    "tema": "Force feedback saturado: pierdes la pista del asfalto 🏎️ → Reduce la ganancia del force feedback hasta que el "
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-12-13",
+    "eng": 20,
+    "likes": 17,
     "com": 1,
     "tema": "Subviraje en curvas: por qué tu coche se va de morro → No sueltes el freno de golpe al entrar en la curva para"
    },
@@ -175,64 +232,64 @@
    {
     "tipo": "reel",
     "date": "2026-12-11",
-    "eng": 43,
-    "likes": 31,
+    "eng": 44,
+    "likes": 32,
     "com": 4,
     "tema": "Configurar la suspensión a ciegas arruina tus mejores vueltas → Domina una base estable antes de cambiar nada "
    },
    {
     "tipo": "reel",
     "date": "2026-12-10",
-    "eng": 30,
-    "likes": 27,
+    "eng": 31,
+    "likes": 28,
     "com": 1,
     "tema": "Mirar el morro en el simracing arruina tus tiempos por vuelta 🏁 → Busca siempre el vértice de la curva antes d"
    },
    {
     "tipo": "reel",
     "date": "2026-12-09",
-    "eng": 18,
-    "likes": 15,
+    "eng": 19,
+    "likes": 16,
     "com": 1,
     "tema": "Postura en Assetto Corsa: evita sentarte demasiado lejos al volante → Dobla ligeramente los codos y las pierna"
    },
    {
     "tipo": "reel",
     "date": "2026-12-08",
-    "eng": 29,
-    "likes": 26,
+    "eng": 30,
+    "likes": 27,
     "com": 1,
     "tema": "Bajar tus tiempos en ACC o iRacing exige frenar siempre en el mismo sitio exacto. → Frena siempre en el mismo "
    },
    {
     "tipo": "reel",
     "date": "2026-12-07",
-    "eng": 18,
-    "likes": 15,
+    "eng": 19,
+    "likes": 16,
     "com": 1,
     "tema": "Errores en el volante del simulador: por qué pierdes décimas en cada giro → Acompaña el giro con total suavida"
    },
    {
     "tipo": "reel",
     "date": "2026-12-06",
-    "eng": 29,
-    "likes": 26,
+    "eng": 30,
+    "likes": 27,
     "com": 1,
     "tema": "FOV incorrecto en Assetto Corsa: frena siempre a tiempo → Coloca la pantalla justo detrás de la base del volan"
    },
    {
     "tipo": "carrusel",
     "date": "2026-12-05",
-    "eng": 17,
-    "likes": 14,
+    "eng": 19,
+    "likes": 16,
     "com": 1,
     "tema": "Configura bien tu force feedback y siente el agarre real 🏎️ → El force feedback sirve para notar el agarre, el"
    },
    {
     "tipo": "reel",
     "date": "2026-12-04",
-    "eng": 85,
-    "likes": 76,
+    "eng": 86,
+    "likes": 77,
     "com": 3,
     "tema": "¿Perdón velocidad al frenar en Assetto Corsa? → Aplica toda la presión al principio de la frenada en línea rec"
    },
@@ -299,64 +356,8 @@
     "likes": 35,
     "com": 0,
     "tema": "Aprende a dosificar el gas en la salida de las curvas para ganar velocidad sin perder el control. ¿En qué curv"
-   },
-   {
-    "tipo": "reel",
-    "date": "2026-11-24",
-    "eng": 53,
-    "likes": 53,
-    "com": 0,
-    "tema": "En iRacing, una salida lanzada limpia empieza antes de acelerar: conserva tu posición y una separación constan"
-   },
-   {
-    "tipo": "reel",
-    "date": "2026-11-22",
-    "eng": 103,
-    "likes": 103,
-    "com": 0,
-    "tema": "En ACC, compara un clic de barra delantera en curvas medias: cambia solo ese ajuste y mide la salida. Guarda e"
-   },
-   {
-    "tipo": "reel",
-    "date": "2026-11-19",
-    "eng": 12,
-    "likes": 12,
-    "com": 0,
-    "tema": "En ACC, el adelantamiento en Imola empieza antes de la recta: prepara una salida limpia y gana velocidad sin f"
-   },
-   {
-    "tipo": "reel",
-    "date": "2026-11-17",
-    "eng": 56,
-    "likes": 56,
-    "com": 0,
-    "tema": "Un coche que toca fondo pierde estabilidad justo cuando más necesitas apoyo. Comprueba el recorrido de suspens"
-   },
-   {
-    "tipo": "reel",
-    "date": "2026-11-15",
-    "eng": 67,
-    "likes": 67,
-    "com": 0,
-    "tema": "En iRacing, calcula el combustible para preparar y clasificar sin cargar peso de más. Guarda esta fórmula y pr"
-   },
-   {
-    "tipo": "post",
-    "date": "2026-11-14",
-    "eng": 3,
-    "likes": 3,
-    "com": 0,
-    "tema": "🚦 La zona de frenado que más te cuesta puede robarte décimas. Descubre cómo identificarla y ajustarla. ¿Cuál e"
-   },
-   {
-    "tipo": "reel",
-    "date": "2026-11-13",
-    "eng": 4,
-    "likes": 4,
-    "com": 0,
-    "tema": "Descarga la app para dejar de adivinar donde pierdes tiempo en cada vuelta/pasada!!"
    }
   ]
  },
- "resumen_para_dueño": "Esta semana pasamos a la fase de comunidad enfocándonos en telemetría avanzada, aprovechando el buen rendimiento de los reels de análisis en tiempo real. Mantendremos las series que ya funcionan, lanzaremos la encuesta pendiente y reforzaremos la participación con motivos claros para seguir la cuenta."
+ "resumen_para_dueño": "Esta semana nos enfocamos en la fase de comunidad con el pilar de frenada perfecta, replicando los formatos y ganchos que mejor han funcionado (reels cortos de error común, mención suave a la app y publicación a las 14:00). Cumpliremos las promesas pendientes (encuesta, resultados y llamado a seguir) y reforzaremos la participación sin introducir ventas directas."
 }
