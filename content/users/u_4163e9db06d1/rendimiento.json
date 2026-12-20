@@ -1136,7 +1136,7 @@
     "follows": 0,
     "avg_watch": 0
    },
-   "medido": "2026-12-18T11:17:56.366900+00:00"
+   "medido": "2026-12-20T09:37:17.578648+00:00"
   },
   "6b23017358d14e51f5c1c7f7": {
    "fecha": "2026-12-20T20:30:00+01:00",
@@ -1235,8 +1235,29 @@
    ],
    "bolsa": "b-2026-12-19-03-historia",
    "formula": "error común"
+  },
+  "6b275df58cac6fe81bb45cff": {
+   "fecha": "2026-12-24T14:00:00+01:00",
+   "tipo": "reel",
+   "tema": "barras estabilizadoras",
+   "gancho": "Si tocas las barras estabilizadoras a ciegas, estás arruinando el giro de tu coche.",
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-17-01-reel/video.mp4"
+   ],
+   "bolsa": "b-2026-12-17-01-reel",
+   "formula": "directo"
+  },
+  "6b275de9faad888d1d1e82e9": {
+   "fecha": "2026-12-26T12:00:00+01:00",
+   "tipo": "carrusel",
+   "tema": "Vértice tardío",
+   "gancho": "El error que cometes al dar gas en el vértice de curvas lentas",
+   "media": [
+    "media/u_4163e9db06d1/2026-12-20/2026-12-20-01-carrusel/01.jpg"
+   ],
+   "formula": "error común"
   }
  },
- "actualizado": "2026-12-20T04:24:28.101271+00:00",
+ "actualizado": "2026-12-20T09:37:17.578648+00:00",
  "ultimo_reciclado": "2026-12-12T05:24:54.328378+01:00"
 }

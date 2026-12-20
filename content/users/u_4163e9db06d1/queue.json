@@ -1422,8 +1422,9 @@
     "publishAt": "2026-12-20T10:00:00+01:00",
     "caption": "",
     "media": [],
-    "status": "hueco",
-    "attempts": 0
+    "status": "sin_veo",
+    "attempts": 0,
+    "error": "No había ningún vídeo de Veo listo para este hueco."
   },
   {
     "id": "2026-12-14-01-carrusel",
@@ -1656,7 +1657,8 @@
     "gancho": "Si tocas las barras estabilizadoras a ciegas, estás arruinando el giro de tu coche.",
     "bolsa": "b-2026-12-17-01-reel",
     "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-17-01-reel/cover.jpg",
-    "zernioPostId": "6b275df58cac6fe81bb45cff"
+    "zernioPostId": "6b275df58cac6fe81bb45cff",
+    "revisada": true
   },
   {
     "id": "2026-12-20-01-carrusel",
