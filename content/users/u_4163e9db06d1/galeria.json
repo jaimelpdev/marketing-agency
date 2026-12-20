@@ -1012,9 +1012,9 @@
    "origen": "lapriq-app",
    "k": "lapriq-taller-panel",
    "fecha": "2026-12-08",
-   "usos": 5,
+   "usos": 6,
    "revisado": true,
-   "ultimo": "2026-12-17T11:47"
+   "ultimo": "2026-12-20T09:32"
   },
   {
    "id": "lapriq-aula-escena-0",
@@ -1081,9 +1081,9 @@
    "origen": "lapriq-app",
    "k": "lapriq-aula-panel",
    "fecha": "2026-12-08",
-   "usos": 3,
+   "usos": 4,
    "revisado": true,
-   "ultimo": "2026-12-17T04:55"
+   "ultimo": "2026-12-20T09:32"
   },
   {
    "id": "lapriq-aula-panel-2",
