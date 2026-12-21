@@ -1725,9 +1725,10 @@
    "origen": "b-2026-12-20-01-reel",
    "k": 0,
    "fecha": "2026-12-20",
-   "usos": 0,
+   "usos": 1,
    "estilo": "animado",
-   "revisado": true
+   "revisado": true,
+   "ultimo": "2026-12-21T04:26"
   },
   {
    "id": "b-2026-12-20-01-reel-0-1",
@@ -1739,9 +1740,10 @@
    "origen": "b-2026-12-20-01-reel",
    "k": 0,
    "fecha": "2026-12-20",
-   "usos": 0,
+   "usos": 1,
    "estilo": "animado",
-   "revisado": true
+   "revisado": true,
+   "ultimo": "2026-12-21T04:26"
   },
   {
    "id": "b-2026-12-20-01-reel-1-0",

@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-21",
+  "estrategia": "Planificamos 4 publicaciones estratégicas en los próximos 7 días (días 0, 2, 4 y 6) alternando reels de alcance y carruseles de valor, asegurando días de descanso para optimizar la retención y evitar la saturación de la audiencia.",
+  "piezas": [
+    {
+      "id": "pmxwrvhq3_2",
+      "dia": 4,
+      "hora": "14:00",
+      "tipo": "reel",
+      "objetivo": "comunidad",
+      "razon": "Mostrar el uso práctico de la app con un formato detrás de las cámaras.",
+      "tema": "Subir de marcha",
+      "formato": "detrás de las cámaras",
+      "gancho": "Si cambias de marcha con apoyo, desequilibras el coche por completo.",
+      "visual": "Smartphone screen showing simracing telemetry app in cockpit",
+      "escenas": [
+        {
+          "titulo": "Revisar datos",
+          "texto": "Compara tus gráficas de acelerador con la vuelta perfecta.",
+          "emoji": "",
+          "visual": "Close-up of telemetry graphs on mobile device",
+          "visuales": [
+            "Close-up of telemetry graphs on mobile device"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "progreso",
+            "valor": 85,
+            "etiqueta": "precisión"
+          }
+        }
+      ],
+      "cta": "Explora la app en el link de la bio",
+      "sticker": null,
+      "fondo": "ia",
+      "estilo": "animado",
+      "caption": "Pérdida de tracción al subir de marcha en simracing: el error de tacto\n\n→ Cambia de marcha con el coche lo más recto posible\n→ Evita la brusquedad para no desequilibrar la trasera\n→ Espera a enderezar la dirección antes de subir\n\n¿Sueles notar que la trasera se desliza al cambiar en apoyo?",
+      "hashtags": "#simracing #simracer #pilotajevirtual #consejossimracing #lapriq",
+      "audio": "voz_y_musica",
+      "voz": "hombre",
+      "ritmo_voz": "normal",
+      "musica": "electronica",
+      "guion": [
+        "Un cambio brusco de marcha con el coche cargado altera su equilibrio.",
+        "Hazlo siempre con el coche lo más recto posible y sin brusquedad.",
+        "Un cambio agresivo con apoyo en curva descoloca la trasera.",
+        "Espera a enderezar la dirección antes de subir de marcha.",
+        "Notarás que la trasera deja de deslizarse sin control.",
+        "Practica este detalle para ganar finura en cada recta."
+      ],
+      "beats": [
+        {
+          "t": "Un cambio brusco de marcha con el coche cargado altera su equilibrio.",
+          "img": "wide shot of a mid 20s man with short brown hair sitting in an aluminium sim racing rig in a bright home gaming room, looking tense while driving; the person is Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no text, no blurry background"
+        },
+        {
+          "t": "Hazlo siempre con el coche lo más recto posible y sin brusquedad.",
+          "img": "medium shot of a mid 20s man in a sim racing rig looking focused and calm, hands on the steering wheel, bright room background; the person is Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no text, no blurry background"
+        },
+        {
+          "t": "Un cambio agresivo con apoyo en curva descoloca la trasera.",
+          "img": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no text, no blurry background"
+        },
+        {
+          "t": "Espera a enderezar la dirección antes de subir de marcha.",
+          "img": "close-up of hands on a steering wheel smoothly straightening the angle, inside a bright gaming room. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no text, no blurry background"
+        },
+        {
+          "t": "Notarás que la trasera deja de deslizarse sin control.",
+          "img": "close-up of feet on racing pedals pressing smoothly without sudden movements, aluminium sim racing rig. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no text, no blurry background"
+        },
+        {
+          "t": "Practica este detalle para ganar finura en cada recta.",
+          "img": "medium shot of the driver in the sim racing rig smiling and nodding at the camera, bright home gaming room background; the person is Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no text, no blurry background"
+        }
+      ],
+      "estilo_visual": "bright and sharp photography, vivid colors, clean lighting, highly detailed",
+      "visual_cierre": "Simracer smiling looking at mobile screen",
+      "cierre_bio": "Mejora tu técnica en pista con el enlace de la bio.",
+      "foto": "",
+      "anim": "pop",
+      "serie": "Detrás de la app",
+      "episodio": 12,
+      "look": 202,
+      "plantilla": 466,
+      "layout": "faceless",
+      "stickers": [
+        "📱",
+        "📈",
+        "🧠"
+      ],
+      "nota": 8.0,
+      "persona": "Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood"
+    }
+  ]
+}
