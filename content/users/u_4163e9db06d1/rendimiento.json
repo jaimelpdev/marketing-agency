@@ -925,7 +925,19 @@
    "media": [
     "media/u_4163e9db06d1/2026-12-14/2026-12-14-01-carrusel/01.jpg"
    ],
-   "formula": "directo"
+   "formula": "directo",
+   "m": {
+    "views": 481,
+    "reach": 225,
+    "impressions": 481,
+    "likes": 6,
+    "comments": 1,
+    "shares": 0,
+    "saves": 2,
+    "follows": 0,
+    "avg_watch": 0
+   },
+   "medido": "2026-12-21T12:58:45.373078+00:00"
   },
   "6b1f733702d20a84200e2dce": {
    "fecha": "2026-12-14T14:00:00+01:00",
@@ -1172,7 +1184,7 @@
     "follows": 0,
     "avg_watch": 0
    },
-   "medido": "2026-12-19T09:31:54.417033+00:00"
+   "medido": "2026-12-21T12:58:45.373078+00:00"
   },
   "6b2369f174de9ce83db7a2ab": {
    "fecha": "2026-12-23T13:00:00+01:00",
@@ -1248,7 +1260,19 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-19-03-historia/video.mp4"
    ],
    "bolsa": "b-2026-12-19-03-historia",
-   "formula": "error común"
+   "formula": "error común",
+   "m": {
+    "views": 347,
+    "reach": 296,
+    "impressions": 347,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0,
+    "avg_watch": 0
+   },
+   "medido": "2026-12-21T12:58:45.373078+00:00"
   },
   "6b275df58cac6fe81bb45cff": {
    "fecha": "2026-12-24T14:00:00+01:00",
@@ -1270,8 +1294,19 @@
     "media/u_4163e9db06d1/2026-12-20/2026-12-20-01-carrusel/01.jpg"
    ],
    "formula": "error común"
+  },
+  "6b28aea6a2d8d651e2249e08": {
+   "fecha": "2026-12-25T14:00:00+01:00",
+   "tipo": "reel",
+   "tema": "Trail braking por fases",
+   "gancho": "Cometer este error de frenada te arruina la entrada a curva.",
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-20-01-reel/video.mp4"
+   ],
+   "bolsa": "b-2026-12-20-01-reel",
+   "formula": "error común"
   }
  },
- "actualizado": "2026-12-21T04:25:33.106788+00:00",
+ "actualizado": "2026-12-21T12:58:45.373078+00:00",
  "ultimo_reciclado": "2026-12-12T05:24:54.328378+01:00"
 }

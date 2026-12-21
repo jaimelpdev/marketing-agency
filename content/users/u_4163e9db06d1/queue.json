@@ -1499,8 +1499,9 @@
     "publishAt": "2026-12-21T09:00:00+01:00",
     "caption": "",
     "media": [],
-    "status": "hueco",
-    "attempts": 0
+    "status": "sin_veo",
+    "attempts": 0,
+    "error": "No había ningún vídeo de Veo listo para este hueco."
   },
   {
     "id": "2026-12-15-01-carrusel",
@@ -1676,7 +1677,8 @@
     "gancho": "Cometer este error de frenada te arruina la entrada a curva.",
     "bolsa": "b-2026-12-20-01-reel",
     "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-20-01-reel/cover.jpg",
-    "zernioPostId": "6b28aea6a2d8d651e2249e08"
+    "zernioPostId": "6b28aea6a2d8d651e2249e08",
+    "revisada": true
   },
   {
     "id": "2026-12-20-01-carrusel",
