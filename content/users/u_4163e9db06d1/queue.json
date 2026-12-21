@@ -1661,6 +1661,24 @@
     "revisada": true
   },
   {
+    "id": "2026-12-21-03-reel",
+    "date": "2026-12-21",
+    "source": "auto",
+    "tipo": "reel",
+    "tema": "Trail braking por fases",
+    "publishAt": "2026-12-25T14:00:00+01:00",
+    "caption": "Frenar tarde arruina tu trazada y te hace perder décimas\n\n→ Domina primero la frenada en recta de forma totalmente recta.\n→ Suelta el pedal con mucha suavidad antes de empezar a girar.\n→ Alarga la suelta hacia el interior para ganar estabilidad.\n\n¿Tú sueltas el freno progresivamente o de golpe?\n\n#simracing #trailbraking #frenada #trazada #lapriq",
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-20-01-reel/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "Cometer este error de frenada te arruina la entrada a curva.",
+    "bolsa": "b-2026-12-20-01-reel",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-20-01-reel/cover.jpg",
+    "zernioPostId": "6b28aea6a2d8d651e2249e08"
+  },
+  {
     "id": "2026-12-20-01-carrusel",
     "date": "2026-12-20",
     "source": "auto",

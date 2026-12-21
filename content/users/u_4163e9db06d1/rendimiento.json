@@ -780,18 +780,19 @@
    "bolsa": "b-2026-12-09-01-reel",
    "formula": "error común",
    "m": {
-    "views": 1507,
-    "reach": 1302,
-    "impressions": 1507,
-    "likes": 15,
+    "views": 1544,
+    "reach": 1336,
+    "impressions": 1544,
+    "likes": 17,
     "comments": 1,
     "shares": 0,
     "saves": 1,
     "follows": 0,
-    "avg_watch": 10.33,
+    "avg_watch": 10.32,
     "retencion": 0.49
    },
-   "medido": "2026-12-16T15:59:23.772914+00:00"
+   "medido": "2026-12-21T04:25:33.106788+00:00",
+   "fija": true
   },
   "6b1a2df1367be8a3a831e066": {
    "fecha": "2026-12-16T14:00:00+01:00",
@@ -860,7 +861,8 @@
     "follows": 0,
     "avg_watch": 0
    },
-   "medido": "2026-12-16T15:59:23.772914+00:00"
+   "medido": "2026-12-21T04:25:33.106788+00:00",
+   "fija": true
   },
   "6b1ccc974ba9da2e3c3bb6ec": {
    "fecha": "2026-12-15T19:00:00+01:00",
@@ -1009,18 +1011,18 @@
    "bolsa": "b-2026-12-15-01-reel",
    "formula": "directo",
    "m": {
-    "views": 804,
-    "reach": 734,
-    "impressions": 804,
+    "views": 834,
+    "reach": 754,
+    "impressions": 834,
     "likes": 9,
     "comments": 1,
     "shares": 0,
-    "saves": 6,
+    "saves": 7,
     "follows": 0,
-    "avg_watch": 9.16,
-    "retencion": 0.37
+    "avg_watch": 9.06,
+    "retencion": 0.36
    },
-   "medido": "2026-12-19T04:24:26.623498+00:00"
+   "medido": "2026-12-21T04:25:33.106788+00:00"
   },
   "6b20ceeb1fe032a2a241efea": {
    "fecha": "2026-12-21T13:00:00+01:00",
@@ -1102,18 +1104,18 @@
    "bolsa": "b-2026-12-16-03-reel",
    "formula": "error común",
    "m": {
-    "views": 1602,
-    "reach": 1297,
-    "impressions": 1602,
+    "views": 1647,
+    "reach": 1328,
+    "impressions": 1647,
     "likes": 56,
     "comments": 1,
     "shares": 0,
     "saves": 8,
     "follows": 0,
-    "avg_watch": 9.67,
+    "avg_watch": 9.64,
     "retencion": 0.44
    },
-   "medido": "2026-12-19T04:24:26.623498+00:00"
+   "medido": "2026-12-21T04:25:33.106788+00:00"
   },
   "6b22141e3f79a3d0e8c0ba7a": {
    "fecha": "2026-12-17T09:00:00+01:00",
@@ -1223,7 +1225,19 @@
    "media": [
     "media/u_4163e9db06d1/2026-12-19/2026-12-19-01-carrusel/01.jpg"
    ],
-   "formula": "error común"
+   "formula": "error común",
+   "m": {
+    "views": 351,
+    "reach": 180,
+    "impressions": 351,
+    "likes": 6,
+    "comments": 1,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0,
+    "avg_watch": 0
+   },
+   "medido": "2026-12-21T04:25:33.106788+00:00"
   },
   "6b260e9c6f619e7ab9089bd9": {
    "fecha": "2026-12-20T09:00:00+01:00",
@@ -1258,6 +1272,6 @@
    "formula": "error común"
   }
  },
- "actualizado": "2026-12-20T10:49:39.871463+00:00",
+ "actualizado": "2026-12-21T04:25:33.106788+00:00",
  "ultimo_reciclado": "2026-12-12T05:24:54.328378+01:00"
 }

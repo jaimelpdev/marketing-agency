@@ -2,39 +2,6 @@
   "items": [
     {
       "date": "2026-11-26",
-      "tema": "Acelerador progresivo en curvas",
-      "formato": "secreto",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 1045,
-      "look": 6,
-      "serie": "Tip rápido del día",
-      "objetivo": "comunidad"
-    },
-    {
-      "date": "2026-11-26",
-      "tema": "Ajustar la línea de salida en la primera curva",
-      "formato": "reel",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 1988,
-      "look": 87,
-      "serie": "Tip rápido del día",
-      "objetivo": "alcance"
-    },
-    {
-      "date": "2026-11-26",
-      "tema": "Transferencia de peso en curvas",
-      "formato": "reto",
-      "tipo": "post",
-      "layout": "cine",
-      "plantilla": 1946,
-      "look": 8,
-      "serie": "",
-      "objetivo": "confianza"
-    },
-    {
-      "date": "2026-11-26",
       "tema": "Subviraje: detecta y corrige en 3 pasos",
       "formato": "POV",
       "tipo": "carrusel",
@@ -65,18 +32,6 @@
       "look": 8,
       "serie": "",
       "objetivo": "confianza"
-    },
-    {
-      "date": "2026-11-26",
-      "tipo": "reel",
-      "src": "red",
-      "tema": "[IG · ❤️35] Aprende a dosificar el gas en la salida de las curvas para ganar velocidad sin perder el control. ¿En qué curva te cuesta más mantener la tr"
-    },
-    {
-      "date": "2026-11-26",
-      "tipo": "reel",
-      "src": "red",
-      "tema": "[IG · ❤️77] En ACC y Spa, la lluvia vuelve resbaladiza la goma acumulada. Prueba una trazada alternativa, frena antes y compara vueltas limpias."
     },
     {
       "date": "2026-11-27",
@@ -1041,7 +996,7 @@
       "date": "2026-12-18",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️14 💬1] Presión de neumáticos alta: el centro se sobrecalienta y pierdes agarre. → El centro del neumático se calienta más que los bordes por exceso"
+      "tema": "[IG · ❤️15 💬2] Presión de neumáticos alta: el centro se sobrecalienta y pierdes agarre. → El centro del neumático se calienta más que los bordes por exceso"
     },
     {
       "date": "2026-12-19",
@@ -1154,6 +1109,23 @@
       "objetivo": "alcance"
     },
     {
+      "date": "2026-12-20",
+      "tema": "Trazada",
+      "formato": "el error que todos cometen",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1969,
+      "look": 207,
+      "serie": "",
+      "objetivo": "comunidad"
+    },
+    {
+      "date": "2026-12-20",
+      "tipo": "carrusel",
+      "src": "red",
+      "tema": "[IG · ❤️5 💬1] Tu pantalla lejos arruina el FOV y tus tiempos en simracing 🚀 → Acerca el monitor a la base del volante, así reduce la distancia ocular. → A"
+    },
+    {
       "date": "2026-12-21",
       "tema": "Telemetría",
       "formato": "detrás de las cámaras",
@@ -1209,6 +1181,17 @@
       "objetivo": "confianza"
     },
     {
+      "date": "2026-12-22",
+      "tema": "Telemetría",
+      "formato": "detrás de las cámaras",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 714,
+      "look": 61,
+      "serie": "Detrás de la app",
+      "objetivo": "confianza"
+    },
+    {
       "date": "2026-12-23",
       "tema": "Practica una cosa cada vez",
       "formato": "mito vs realidad",
@@ -1231,28 +1214,6 @@
       "objetivo": "comunidad"
     },
     {
-      "date": "2026-12-20",
-      "tema": "Trazada",
-      "formato": "el error que todos cometen",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 1969,
-      "look": 207,
-      "serie": "",
-      "objetivo": "comunidad"
-    },
-    {
-      "date": "2026-12-22",
-      "tema": "Telemetría",
-      "formato": "detrás de las cámaras",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 714,
-      "look": 61,
-      "serie": "Detrás de la app",
-      "objetivo": "confianza"
-    },
-    {
       "date": "2026-12-24",
       "tema": "Postura",
       "formato": "lista rápida",
@@ -1272,6 +1233,39 @@
       "plantilla": 508,
       "look": 25,
       "serie": "Desafío de la semana",
+      "objetivo": "comunidad"
+    },
+    {
+      "date": "2026-12-21",
+      "tema": "Pedal de freno",
+      "formato": "el error que todos cometen",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 672,
+      "look": 238,
+      "serie": "Tip rápido del día",
+      "objetivo": "alcance"
+    },
+    {
+      "date": "2026-12-23",
+      "tema": "Setup del coche",
+      "formato": "guía paso a paso",
+      "tipo": "carrusel",
+      "layout": "cine",
+      "plantilla": 1721,
+      "look": 92,
+      "serie": "",
+      "objetivo": ""
+    },
+    {
+      "date": "2026-12-25",
+      "tema": "Telemetría",
+      "formato": "detrás de las cámaras",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 466,
+      "look": 202,
+      "serie": "Detrás de la app",
       "objetivo": "comunidad"
     }
   ]

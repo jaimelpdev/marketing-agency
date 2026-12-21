@@ -2662,7 +2662,7 @@
     "caption": "Frenar tarde arruina tu trazada y te hace perder décimas\n\n→ Domina primero la frenada en recta de forma totalmente recta.\n→ Suelta el pedal con mucha suavidad antes de empezar a girar.\n→ Alarga la suelta hacia el interior para ganar estabilidad.\n\n¿Tú sueltas el freno progresivamente o de golpe?\n\n#simracing #trailbraking #frenada #trazada #lapriq",
     "nota": 9.0,
     "created": "2026-12-20",
-    "status": "lista",
+    "status": "usada",
     "dir": 2,
     "veo": {
       "clips": [
@@ -2693,7 +2693,8 @@
     ],
     "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-20-01-reel/cover.jpg",
     "listo": "2026-12-20T09:47",
-    "revisada": true
+    "revisada": true,
+    "usada": "2026-12-21-03-reel"
   },
   {
     "id": "b-2026-12-20-02-reel",
@@ -2783,5 +2784,78 @@
     "fuente": "galeria+pexels",
     "listo": "2026-12-20T09:37",
     "revisada": true
+  },
+  {
+    "id": "b-2026-12-21-01-reel",
+    "tipo": "reel",
+    "tema": "El sonido de los neumáticos",
+    "gancho": "Si ignoras el chirrido de tus neumáticos, estás perdiendo décimas en cada curva.",
+    "caption": "Chirrido de neumáticos en simracing: cómo saber si vas al límite\n\n→ Chirrido suave: vas justo en el límite de adherencia.\n→ Chirrido fuerte: estás deslizando demasiado y pierdes segundos.\n→ Escucha tus ruedas para decidir cuándo aflojar el ritmo.\n\n¿Tú sueles escuchar el sonido de los neumáticos mientras pilotas?\n\n#simracing #simracer #simracingespana #racingtips #lapriq",
+    "nota": 8.0,
+    "created": "2026-12-21",
+    "status": "pendiente",
+    "dir": 2,
+    "veo": {
+      "clips": [
+        {
+          "t": "Si ignoras el chirrido de tus neumáticos, estás perdiendo décimas en cada curva. Muchos pilotos ignoran lo que el coche intenta decirles en pista.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible. Shot 2 (4-8 s): medium shot of the man looking frustrated at the screen with furrowed brows. The person is always the same: Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no blurry background, no text on screen. smooth natural camera movement, vertical 9:16 video, stylized 3D animation in the style of a modern animated feature film, the same cartoon art style in every shot, vibrant colours, soft studio lighting, clean shapes, clearly not live action, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        },
+        {
+          "t": "El chirrido de los neumáticos es tu mejor chivato del límite. Un chirrido suave avisa de que vas justo al límite de adherencia.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): over-the-shoulder view of the big monitor showing a racing game corner, road flowing smoothly towards the viewer. Shot 2 (4-8 s): close-up of hands gripping the steering wheel smoothly with gentle micro-corrections. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry background, no text on screen. The person is always the same: Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no blurry background, no text on screen. smooth natural camera movement, vertical 9:16 video, stylized 3D animation in the style of a modern animated feature film, the same cartoon art style in every shot, vibrant colours, soft studio lighting, clean shapes, clearly not live action, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        },
+        {
+          "t": "Si el chirrido es fuerte y continuo, estás deslizando demasiado. Ese exceso de deslizamiento te hace perder segundos valiosos.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): close-up of the right foot pressing too hard and slipping off the brake pedal. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry background, no text on screen. Shot 2 (4-8 s): medium shot of the man shaking his head in disappointment while looking at the monitor. The person is always the same: Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no blurry background, no text on screen. smooth natural camera movement, vertical 9:16 video, stylized 3D animation in the style of a modern animated feature film, the same cartoon art style in every shot, vibrant colours, soft studio lighting, clean shapes, clearly not live action, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        },
+        {
+          "t": "Escucha tus ruedas para saber cuándo aflojar un poco el ritmo. Sígueme para descubrir más secretos de conducción cada día.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): extreme close-up of fingers gently adjusting a dial on the steering wheel base. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry background, no text on screen. Shot 2 (4-8 s): medium shot of the driver in the sim racing rig smiling and nodding at the camera. The person is always the same: Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no blurry background, no text on screen. smooth natural camera movement, vertical 9:16 video, stylized 3D animation in the style of a modern animated feature film, the same cartoon art style in every shot, vibrant colours, soft studio lighting, clean shapes, clearly not live action, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        }
+      ],
+      "voz": "es-ES-AlvaroNeural",
+      "ritmo": "+16%",
+      "musica": "energetica",
+      "hashtags": "#simracing #simracer #simracingespana #racingtips #lapriq"
+    }
+  },
+  {
+    "id": "b-2026-12-21-02-reel",
+    "tipo": "reel",
+    "tema": "Subir de marcha",
+    "gancho": "Si cambias de marcha con apoyo, desequilibras el coche por completo.",
+    "caption": "Pérdida de tracción al subir de marcha en simracing: el error de tacto\n\n→ Cambia de marcha con el coche lo más recto posible\n→ Evita la brusquedad para no desequilibrar la trasera\n→ Espera a enderezar la dirección antes de subir\n\n¿Sueles notar que la trasera se desliza al cambiar en apoyo?\n\n#simracing #simracer #pilotajevirtual #consejossimracing #lapriq",
+    "nota": 8.0,
+    "created": "2026-12-21",
+    "status": "pendiente",
+    "dir": 2,
+    "veo": {
+      "clips": [
+        {
+          "t": "Un cambio brusco de marcha con el coche cargado altera su equilibrio. Hazlo siempre con el coche lo más recto posible y sin brusquedad.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): wide shot of a mid 20s man with short brown hair sitting in an aluminium sim racing rig in a bright home gaming room, looking tense while driving. Shot 2 (4-8 s): medium shot of a mid 20s man in a sim racing rig looking focused and calm, hands on the steering wheel, bright room background. The person is always the same: Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no text, no blurry background. smooth natural camera movement, vertical 9:16 video, stylized 3D animation in the style of a modern animated feature film, the same cartoon art style in every shot, vibrant colours, soft studio lighting, clean shapes, clearly not live action, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        },
+        {
+          "t": "Un cambio agresivo con apoyo en curva descoloca la trasera. Espera a enderezar la dirección antes de subir de marcha.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible. Shot 2 (4-8 s): close-up of hands on a steering wheel smoothly straightening the angle, inside a bright gaming room. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no text, no blurry background. The person is always the same: Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no text, no blurry background. smooth natural camera movement, vertical 9:16 video, stylized 3D animation in the style of a modern animated feature film, the same cartoon art style in every shot, vibrant colours, soft studio lighting, clean shapes, clearly not live action, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, s",
+          "dur": 8
+        },
+        {
+          "t": "Notarás que la trasera deja de deslizarse sin control. Practica este detalle para ganar finura en cada recta.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): close-up of feet on racing pedals pressing smoothly without sudden movements, aluminium sim racing rig. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no text, no blurry background. Shot 2 (4-8 s): medium shot of the driver in the sim racing rig smiling and nodding at the camera, bright home gaming room background. The person is always the same: Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no text, no blurry background. smooth natural camera movement, vertical 9:16 video, stylized 3D animation in the style of a modern animated feature film, the same cartoon art style in every shot, vibrant colours, soft studio lighting, clean shapes, clearly not live action, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        }
+      ],
+      "voz": "es-ES-AlvaroNeural",
+      "ritmo": "+8%",
+      "musica": "electronica",
+      "hashtags": "#simracing #simracer #pilotajevirtual #consejossimracing #lapriq"
+    }
   }
 ]
