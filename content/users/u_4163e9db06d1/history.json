@@ -1,39 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-26",
-      "tema": "Subviraje: detecta y corrige en 3 pasos",
-      "formato": "POV",
-      "tipo": "carrusel",
-      "layout": "cine",
-      "plantilla": 2111,
-      "look": 8,
-      "serie": "",
-      "objetivo": "confianza"
-    },
-    {
-      "date": "2026-11-26",
-      "tema": "Trazada y frenada en la primera curva",
-      "formato": "dato curioso o sorprendente",
-      "tipo": "carrusel",
-      "layout": "cine",
-      "plantilla": 571,
-      "look": 8,
-      "serie": "",
-      "objetivo": ""
-    },
-    {
-      "date": "2026-11-26",
-      "tema": "Mira lejos: anticipación de la línea",
-      "formato": "checklist",
-      "tipo": "carrusel",
-      "layout": "cine",
-      "plantilla": 464,
-      "look": 8,
-      "serie": "",
-      "objetivo": "confianza"
-    },
-    {
       "date": "2026-11-27",
       "tema": "¿El pedal de freno en la primera curva te hace perder tiempo?",
       "formato": "historia",
@@ -120,18 +87,6 @@
       "look": 39,
       "serie": "",
       "objetivo": ""
-    },
-    {
-      "date": "2026-11-27",
-      "tipo": "reel",
-      "src": "red",
-      "tema": "[IG · ❤️27] Frena con un punto de referencia y suelta suavemente al girar. La mirada al vértice te ayuda a trazar la línea perfecta. ¿Cuál es tu referen"
-    },
-    {
-      "date": "2026-11-28",
-      "tipo": "reel",
-      "src": "red",
-      "tema": "[IG · ❤️38 💬2] Si tus neumáticos se pasan de presión, pierdes agarre y el coche desliza. → No mires las presiones en frío porque engañan y no muestran el c"
     },
     {
       "date": "2026-11-29",
@@ -929,7 +884,7 @@
       "date": "2026-12-17",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️56 💬1] Errores con el cambio de marcha en simracing que arruinan tus tiempos → Compara las marchas que usas en cada curva con tu referencia exacta."
+      "tema": "[IG · ❤️57 💬1] Errores con el cambio de marcha en simracing que arruinan tus tiempos → Compara las marchas que usas en cada curva con tu referencia exacta."
     },
     {
       "date": "2026-12-17",
@@ -1123,7 +1078,7 @@
       "date": "2026-12-20",
       "tipo": "carrusel",
       "src": "red",
-      "tema": "[IG · ❤️5 💬1] Tu pantalla lejos arruina el FOV y tus tiempos en simracing 🚀 → Acerca el monitor a la base del volante, así reduce la distancia ocular. → A"
+      "tema": "[IG · ❤️6 💬1] Tu pantalla lejos arruina el FOV y tus tiempos en simracing 🚀 → Acerca el monitor a la base del volante, así reduce la distancia ocular. → A"
     },
     {
       "date": "2026-12-21",
@@ -1157,6 +1112,29 @@
       "look": 1,
       "serie": "Tip rápido del día",
       "objetivo": "comunidad"
+    },
+    {
+      "date": "2026-12-21",
+      "tema": "Pedal de freno",
+      "formato": "el error que todos cometen",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 672,
+      "look": 238,
+      "serie": "Tip rápido del día",
+      "objetivo": "alcance"
+    },
+    {
+      "date": "2026-12-21",
+      "tipo": "reel",
+      "src": "red",
+      "tema": "[IG · ❤️18 💬1] Velocidad mínima en el vértice: el secreto para bajar tus tiempos → Compara tu vuelta con la del piloto más rápido → Revisa la velocidad más"
+    },
+    {
+      "date": "2026-12-21",
+      "tipo": "carrusel",
+      "src": "red",
+      "tema": "[IG · ❤️7 💬1] La trasera se va en plena curva y pierdes décimas valiosas. → Causa en la entrada: levantar el pie de golpe descarga el eje trasero. → Causa"
     },
     {
       "date": "2026-12-22",
@@ -1203,6 +1181,17 @@
       "objetivo": ""
     },
     {
+      "date": "2026-12-23",
+      "tema": "Setup del coche",
+      "formato": "guía paso a paso",
+      "tipo": "carrusel",
+      "layout": "cine",
+      "plantilla": 1721,
+      "look": 92,
+      "serie": "",
+      "objetivo": ""
+    },
+    {
       "date": "2026-12-24",
       "tema": "Mira lejos",
       "formato": "mito vs realidad",
@@ -1225,6 +1214,17 @@
       "objetivo": "alcance"
     },
     {
+      "date": "2026-12-25",
+      "tema": "Telemetría",
+      "formato": "detrás de las cámaras",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 466,
+      "look": 202,
+      "serie": "Detrás de la app",
+      "objetivo": "comunidad"
+    },
+    {
       "date": "2026-12-26",
       "tema": "Vértice tardío",
       "formato": "desafío comunitario",
@@ -1236,13 +1236,13 @@
       "objetivo": "comunidad"
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "tema": "Pedal de freno",
       "formato": "el error que todos cometen",
       "tipo": "reel",
       "layout": "faceless",
-      "plantilla": 672,
-      "look": 238,
+      "plantilla": 1679,
+      "look": 13,
       "serie": "Tip rápido del día",
       "objetivo": "alcance"
     },
@@ -1252,8 +1252,8 @@
       "formato": "guía paso a paso",
       "tipo": "carrusel",
       "layout": "cine",
-      "plantilla": 1721,
-      "look": 92,
+      "plantilla": 1297,
+      "look": 123,
       "serie": "",
       "objetivo": ""
     },
@@ -1263,10 +1263,32 @@
       "formato": "detrás de las cámaras",
       "tipo": "reel",
       "layout": "faceless",
-      "plantilla": 466,
-      "look": 202,
+      "plantilla": 264,
+      "look": 233,
       "serie": "Detrás de la app",
       "objetivo": "comunidad"
+    },
+    {
+      "date": "2026-12-26",
+      "tema": "Pedal de freno",
+      "formato": "mito vs realidad",
+      "tipo": "historia",
+      "layout": "faceless",
+      "plantilla": 1535,
+      "look": 87,
+      "serie": "Mito o realidad",
+      "objetivo": ""
+    },
+    {
+      "date": "2026-12-28",
+      "tema": "Setup del coche",
+      "formato": "lista rápida",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1267,
+      "look": 197,
+      "serie": "Desafío de la semana",
+      "objetivo": ""
     }
   ]
 }
