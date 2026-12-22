@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-22",
+  "estrategia": "Planificamos 5 piezas para los próximos 7 días, descansando el día 2 (jueves) y el día 5 (domingo) para evitar saturación y respetar los mejores horarios en España. El arco se centra en la frenada perfecta, abordando errores comunes y setups, con predominio de la comunidad y alcance.",
+  "piezas": [
+    {
+      "id": "pmxy79rzr_3",
+      "dia": 4,
+      "hora": "10:00",
+      "tipo": "historia",
+      "objetivo": "",
+      "razon": "Historia interactiva con pregunta abierta sobre frenada para conectar con la comunidad.",
+      "tema": "Transferencia de pesos al frenar",
+      "formato": "mito vs realidad",
+      "gancho": "Si sueltas el freno demasiado pronto, tu coche no gira al entrar.",
+      "visual": "driver hand resting on sequential shifter in racing rig",
+      "escenas": [
+        {
+          "titulo": "Duda en curva",
+          "texto": "¿Te cuesta soltar el freno progresivamente al girar?",
+          "emoji": "",
+          "visual": "driver foot gently releasing brake pedal in simulator",
+          "visuales": [
+            "driver foot gently releasing brake pedal in simulator"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "objetivo",
+            "etiqueta": "duda"
+          }
+        }
+      ],
+      "cta": "Responde por mensaje directo",
+      "sticker": {
+        "tipo": "pregunta",
+        "texto": "¿Qué es lo que más te cuesta al frenar?",
+        "opciones": [],
+        "auto": true
+      },
+      "fondo": "ia",
+      "estilo": "animado",
+      "caption": "Frenar no sirve solo para perder velocidad, también carga peso sobre las ruedas delanteras. Si mantienes un poco de presión al girar, el coche entrará mucho más fácil a la curva. ¿Sueles soltar el freno de golpe antes del giro?",
+      "hashtags": "",
+      "audio": "voz_y_musica",
+      "voz": "",
+      "ritmo_voz": "",
+      "musica": "ambiental",
+      "guion": [
+        "Si sueltas el freno demasiado pronto, tu coche no gira al entrar.",
+        "Sueles soltar el freno del todo antes de empezar a girar el volante.",
+        "Al frenar, pasas todo el peso del coche hacia el eje delantero.",
+        "Ese peso extra aplasta las ruedas de delante y les da más agarre.",
+        "Mantén una pizca de freno al iniciar el giro para meter el morro.",
+        "Comenta si notas que el coche subvira al entrar en la curva."
+      ],
+      "beats": [
+        {
+          "t": "Si sueltas el freno demasiado pronto, tu coche no gira al entrar.",
+          "img": "side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, the right foot releasing the brake pedal too quickly. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no real road"
+        },
+        {
+          "t": "Sueles soltar el freno del todo antes de empezar a girar el volante.",
+          "img": "side view, side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, both feet resting off the brakes while the steering wheel starts to turn. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no real road"
+        },
+        {
+          "t": "Al frenar, pasas todo el peso del coche hacia el eje delantero.",
+          "img": "low angle, side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, the right foot forcefully pressing the brake pedal down. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no real road"
+        },
+        {
+          "t": "Ese peso extra aplasta las ruedas de delante y les da más agarre.",
+          "img": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, front tires gripping the track. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no real road"
+        },
+        {
+          "t": "Mantén una pizca de freno al iniciar el giro para meter el morro.",
+          "img": "top-down view, side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, the right foot maintaining slight pressure on the brake pedal. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no real road"
+        },
+        {
+          "t": "Comenta si notas que el coche subvira al entrar en la curva.",
+          "img": "medium shot of the driver in the sim racing rig smiling and nodding at the camera, wearing a black t-shirt; the person is Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no real road"
+        }
+      ],
+      "estilo_visual": "bright and sharp photography, vivid colors, no blur, high detail",
+      "visual_cierre": "driver hand resting on sequential shifter in racing rig",
+      "cierre_bio": "Tienes ejercicios guiados para entrenar esto en el enlace de la bio.",
+      "foto": "",
+      "anim": "slide",
+      "serie": "Mito o realidad",
+      "episodio": 16,
+      "look": 87,
+      "plantilla": 1535,
+      "layout": "faceless",
+      "stickers": [
+        "💬",
+        "🏁",
+        "🏎️"
+      ],
+      "nota": 8.0,
+      "persona": "Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood"
+    },
+    {
+      "id": "pmxy79rzr_4",
+      "dia": 6,
+      "hora": "11:00",
+      "tipo": "reel",
+      "objetivo": "",
+      "razon": "Cierre de semana con enfoque de valor y mención natural a la app y recursos de la academia.",
+      "tema": "Altura del coche",
+      "formato": "lista rápida",
+      "gancho": "Ir demasiado bajo en tu setup arruina tu agarre",
+      "visual": "mechanic hands adjusting car suspension setup on laptop",
+      "escenas": [
+        {
+          "titulo": "Revisa muelles",
+          "texto": "Unos muelles demasiado blandos hunden el morro y arruinan la frenada.",
+          "emoji": "",
+          "visual": "close-up of racing car suspension springs in garage",
+          "visuales": [
+            "close-up of racing car suspension springs in garage"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "checklist",
+            "items": [
+              "muelles",
+              "altura",
+              "rigidez"
+            ]
+          }
+        },
+        {
+          "titulo": "Equilibrio total",
+          "texto": "Combina la dureza correcta con tu estilo y gana estabilidad inmediata.",
+          "emoji": "",
+          "visual": "racing car accelerating out of corner on track",
+          "visuales": [
+            "racing car accelerating out of corner on track"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "velocimetro",
+            "valor": 90,
+            "etiqueta": "estabilidad"
+          }
+        },
+        {
+          "titulo": "Aprende más",
+          "texto": "Tienes guías completas y herramientas en nuestra plataforma para mejorar cada día.",
+          "emoji": "",
+          "visual": "driver looking at mobile app with racing data on screen",
+          "visuales": [
+            "driver looking at mobile app with racing data on screen"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "objetivo",
+            "etiqueta": "academia"
+          }
+        }
+      ],
+      "cta": "Entra al enlace en mi perfil para ver más",
+      "sticker": null,
+      "fondo": "ia",
+      "estilo": "animado",
+      "caption": "¿Tu coche roza en los pianos y pierdes el control?\n\n→ Sube un poco la altura si el coche roza demasiado al rodar\n→ Evita ir demasiado bajo para que el fondo no choque contra la pista\n→ Mantén la estabilidad pasando por baches sin perder el agarre en las curvas\n\n¿A qué altura sueles llevar tu coche en este circuito?",
+      "hashtags": "#simracing #simracingsetup #setup #simracingespana #lapriq",
+      "audio": "voz_y_musica",
+      "voz": "hombre",
+      "ritmo_voz": "energico",
+      "musica": "rock",
+      "guion": [
+        "Ir demasiado bajo en tu setup arruina el agarre al tocar el suelo.",
+        "Un centro de gravedad inferior ayuda, pero tocar el asfalto causa problemas.",
+        "Al pasar por baches o pianos fuertes, el fondo choca contra la pista.",
+        "Ese impacto hace que pierdas el control de golpe en plena curva.",
+        "Sube un poco la altura si notas que el coche roza demasiado.",
+        "Asi mantendras la estabilidad y evitaras sustos innecesarios en pista."
+      ],
+      "beats": [
+        {
+          "t": "Ir demasiado bajo en tu setup arruina el agarre al tocar el suelo.",
+          "img": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, man looking tense as the car bottoms out on the track; the person is Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no text on screens"
+        },
+        {
+          "t": "Un centro de gravedad inferior ayuda, pero tocar el asfalto causa problemas.",
+          "img": "medium shot of the man of front looking frustrated with a grimace while touching his forehead in front of the rig; the person is Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no text on screens"
+        },
+        {
+          "t": "Al pasar por baches o pianos fuertes, el fondo choca contra la pista.",
+          "img": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, sparks flying under the car as it hits a sharp bump. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no text on screens"
+        },
+        {
+          "t": "Ese impacto hace que pierdas el control de golpe en plena curva.",
+          "img": "side view, over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, the virtual car spinning out of control mid-corner. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no text on screens"
+        },
+        {
+          "t": "Sube un poco la altura si notas que el coche roza demasiado.",
+          "img": "close-up of the man's hands adjusting a rotary dial on the steering wheel carefully. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no text on screens"
+        },
+        {
+          "t": "Asi mantendras la estabilidad y evitaras sustos innecesarios en pista.",
+          "img": "medium shot of the man sitting comfortably in the rig, smiling confidently at the monitor displaying a smooth racing line; the person is Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no text on screens"
+        }
+      ],
+      "estilo_visual": "bright and sharp photography, vivid colors, clean lighting, no blur",
+      "visual_cierre": "driver smiling looking at mobile app with racing data on screen",
+      "cierre_bio": "Tienes herramientas en el enlace de la bio para mejorar tus reglajes.",
+      "foto": "",
+      "anim": "fade",
+      "serie": "Desafío de la semana",
+      "episodio": 5,
+      "look": 197,
+      "plantilla": 1267,
+      "layout": "faceless",
+      "stickers": [
+        "📱",
+        "⚡",
+        "🏁"
+      ],
+      "nota": 8.0,
+      "persona": "Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood"
+    }
+  ]
+}

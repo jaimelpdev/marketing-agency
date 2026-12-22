@@ -1571,12 +1571,18 @@
     "date": "2026-12-19",
     "source": "bolsa",
     "tipo": "historia",
-    "tema": "",
+    "tema": "Transferencia de pesos al frenar",
     "publishAt": "2026-12-22T09:00:00+01:00",
     "caption": "",
-    "media": [],
-    "status": "hueco",
-    "attempts": 0
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-22-03-historia/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "Si sueltas el freno demasiado pronto, tu coche no gira al entrar.",
+    "bolsa": "b-2026-12-22-03-historia",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-22-03-historia/cover.jpg",
+    "zernioPostId": "6b2a04910f8b7bb69089e47c"
   },
   {
     "id": "2026-12-16-04-reel",
@@ -1681,6 +1687,18 @@
     "revisada": true
   },
   {
+    "id": "2026-12-22-04-historia",
+    "date": "2026-12-22",
+    "source": "auto",
+    "tipo": "historia",
+    "tema": "",
+    "publishAt": "2026-12-26T10:00:00+01:00",
+    "caption": "",
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
+  },
+  {
     "id": "2026-12-20-01-carrusel",
     "date": "2026-12-20",
     "source": "auto",
@@ -1700,5 +1718,35 @@
     "attempts": 0,
     "gancho": "El error que cometes al dar gas en el vértice de curvas lentas",
     "zernioPostId": "6b275de9faad888d1d1e82e9"
+  },
+  {
+    "id": "2026-12-22-05-reel",
+    "date": "2026-12-22",
+    "source": "auto",
+    "tipo": "reel",
+    "tema": "Diferencial",
+    "publishAt": "2026-12-28T14:00:00+01:00",
+    "caption": "Subviraje al salir de las curvas: ajusta el diferencial\n\n→ Más bloqueo: mayor tracción al acelerar en la salida.\n→ Menos bloqueo: mejor giro pero la rueda interior puede patinar.\n→ Busca el punto exacto para salir rápido sin perder el control 🏁\n\n¿Llevas el diferencial muy abierto o muy cerrado en tus tandas?\n\n#simracing #simracingsetup #setup #simracingespana #lapriq",
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-20-03-reel/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "Si aceleras a fondo y el coche no gira, estás perdiendo tiempo.",
+    "bolsa": "b-2026-12-20-03-reel",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-20-03-reel/cover.jpg",
+    "zernioPostId": "6b2a0495a0c62c11ee4b271e"
+  },
+  {
+    "id": "2026-12-25-auto-historia",
+    "date": "2026-12-22",
+    "source": "bolsa",
+    "tipo": "historia",
+    "tema": "",
+    "publishAt": "2026-12-25T09:00:00+01:00",
+    "caption": "",
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
   }
 ]
