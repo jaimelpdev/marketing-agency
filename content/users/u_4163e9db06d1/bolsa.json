@@ -2232,7 +2232,7 @@
     "caption": "¿Frustrado al aprender una pista nueva en el simulador?\n\n→ Da vueltas tranquilas para entender el trazado.\n→ Divide la pista y trabaja cada sección por separado.\n→ Analiza la vuelta a bordo de otro piloto.\n\n¿Cuál es tu circuito más difícil en este momento?\n\n#simracing #simracingespana #trazada #pilotajevirtual #lapriq",
     "nota": 8.0,
     "created": "2026-12-19",
-    "status": "pendiente",
+    "status": "lista",
     "dir": 2,
     "veo": {
       "clips": [
@@ -2257,7 +2257,14 @@
       "musica": "chill",
       "hashtags": "#simracing #simracingespana #trazada #pilotajevirtual #lapriq",
       "estilo": "animado"
-    }
+    },
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-19-02-reel/video.mp4"
+    ],
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-19-02-reel/cover.jpg",
+    "fuente": "galeria+pexels",
+    "listo": "2026-12-22T12:43",
+    "revisada": true
   },
   {
     "id": "b-2026-12-19-03-historia",
