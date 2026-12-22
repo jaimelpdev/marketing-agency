@@ -1095,9 +1095,9 @@
    "origen": "lapriq-app",
    "k": "lapriq-aula-panel",
    "fecha": "2026-12-08",
-   "usos": 2,
+   "usos": 3,
    "revisado": true,
-   "ultimo": "2026-12-18T04:43"
+   "ultimo": "2026-12-22T12:43"
   },
   {
    "id": "lapriq-oficina-escena-0",
@@ -1770,10 +1770,10 @@
    "origen": "b-2026-12-20-01-reel",
    "k": 1,
    "fecha": "2026-12-20",
-   "usos": 2,
+   "usos": 3,
    "estilo": "animado",
    "revisado": true,
-   "ultimo": "2026-12-22T05:00"
+   "ultimo": "2026-12-22T12:42"
   },
   {
    "id": "b-2026-12-20-01-reel-2-0",
