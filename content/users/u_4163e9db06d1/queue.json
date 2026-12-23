@@ -1608,12 +1608,18 @@
     "date": "2026-12-18",
     "source": "auto",
     "tipo": "historia",
-    "tema": "",
+    "tema": "Entrada a boxes",
     "publishAt": "2026-12-23T11:00:00+01:00",
     "caption": "",
-    "media": [],
-    "status": "hueco",
-    "attempts": 0
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-23-02-historia/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "Si olvidas planificar la entrada al pit lane, regalas segundos vitales.",
+    "bolsa": "b-2026-12-23-02-historia",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-23-02-historia/cover.jpg",
+    "zernioPostId": "6b2b533b40aaab89e07a92a9"
   },
   {
     "id": "2026-12-17-01-carrusel",
@@ -1666,6 +1672,18 @@
     "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-17-01-reel/cover.jpg",
     "zernioPostId": "6b275df58cac6fe81bb45cff",
     "revisada": true
+  },
+  {
+    "id": "2026-12-25-auto-historia",
+    "date": "2026-12-22",
+    "source": "bolsa",
+    "tipo": "historia",
+    "tema": "",
+    "publishAt": "2026-12-25T09:00:00+01:00",
+    "caption": "",
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
   },
   {
     "id": "2026-12-21-03-reel",
@@ -1765,17 +1783,5 @@
       "hashtags": "#simracing #simracingsetup #setup #simracingespana #lapriq"
     },
     "revisada": true
-  },
-  {
-    "id": "2026-12-25-auto-historia",
-    "date": "2026-12-22",
-    "source": "bolsa",
-    "tipo": "historia",
-    "tema": "",
-    "publishAt": "2026-12-25T09:00:00+01:00",
-    "caption": "",
-    "media": [],
-    "status": "hueco",
-    "attempts": 0
   }
 ]
