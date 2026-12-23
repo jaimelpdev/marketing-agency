@@ -1,0 +1,67 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat ExtraBold,104,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,1,0,1,9,3,5,60,60,0,1
+Style: Hook,Montserrat ExtraBold,86,&H00000000,&H00000000,&H000AD6FF,&H000AD6FF,0,0,0,0,100,100,1,0,3,22,0,5,90,90,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:00.42,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}SI{\c&H00FFFFFF&\fscx100\fscy100} OLVIDAS
+Dialogue: 0,0:00:00.42,0:00:01.02,Cap,,0,0,0,,{\pos(540,1190)}SI {\c&H000AD6FF&\fscx108\fscy108}OLVIDAS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:01.02,0:00:01.83,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}PLANIFICAR{\c&H00FFFFFF&\fscx100\fscy100} LA
+Dialogue: 0,0:00:01.83,0:00:02.10,Cap,,0,0,0,,{\pos(540,1190)}PLANIFICAR {\c&H000AD6FF&\fscx108\fscy108}LA{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:02.10,0:00:02.71,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}ENTRADA{\c&H00FFFFFF&\fscx100\fscy100} AL PIT
+Dialogue: 0,0:00:02.71,0:00:02.97,Cap,,0,0,0,,{\pos(540,1190)}ENTRADA {\c&H000AD6FF&\fscx108\fscy108}AL{\c&H00FFFFFF&\fscx100\fscy100} PIT
+Dialogue: 0,0:00:02.97,0:00:03.31,Cap,,0,0,0,,{\pos(540,1190)}ENTRADA AL {\c&H000AD6FF&\fscx108\fscy108}PIT{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:03.31,0:00:03.71,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}LANE,{\c&H00FFFFFF&\fscx100\fscy100} REGALAS
+Dialogue: 0,0:00:03.71,0:00:04.32,Cap,,0,0,0,,{\pos(540,1190)}LANE, {\c&H000AD6FF&\fscx108\fscy108}REGALAS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:04.32,0:00:04.99,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}SEGUNDOS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:04.99,0:00:05.85,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}VITALES.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:06.05,0:00:06.50,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}ENTRAR{\c&H00FFFFFF&\fscx100\fscy100} AL PIT
+Dialogue: 0,0:00:06.50,0:00:06.73,Cap,,0,0,0,,{\pos(540,1190)}ENTRAR {\c&H000AD6FF&\fscx108\fscy108}AL{\c&H00FFFFFF&\fscx100\fscy100} PIT
+Dialogue: 0,0:00:06.73,0:00:07.01,Cap,,0,0,0,,{\pos(540,1190)}ENTRAR AL {\c&H000AD6FF&\fscx108\fscy108}PIT{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:07.01,0:00:07.35,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}LANE{\c&H00FFFFFF&\fscx100\fscy100} SIN
+Dialogue: 0,0:00:07.35,0:00:07.63,Cap,,0,0,0,,{\pos(540,1190)}LANE {\c&H000AD6FF&\fscx108\fscy108}SIN{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:07.63,0:00:08.31,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}PLANIFICAR{\c&H00FFFFFF&\fscx100\fscy100} TE
+Dialogue: 0,0:00:08.31,0:00:08.54,Cap,,0,0,0,,{\pos(540,1190)}PLANIFICAR {\c&H000AD6FF&\fscx108\fscy108}TE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:08.54,0:00:08.88,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}HACE{\c&H00FFFFFF&\fscx100\fscy100} PERDER
+Dialogue: 0,0:00:08.88,0:00:09.34,Cap,,0,0,0,,{\pos(540,1190)}HACE {\c&H000AD6FF&\fscx108\fscy108}PERDER{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:09.34,0:00:09.90,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}SEGUNDOS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:09.90,0:00:10.72,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}VALIOSOS.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:10.92,0:00:11.35,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}PRACTICA{\c&H00FFFFFF&\fscx100\fscy100} LA
+Dialogue: 0,0:00:11.35,0:00:11.52,Cap,,0,0,0,,{\pos(540,1190)}PRACTICA {\c&H000AD6FF&\fscx108\fscy108}LA{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:11.52,0:00:11.91,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}ENTRADA{\c&H00FFFFFF&\fscx100\fscy100} Y LA
+Dialogue: 0,0:00:11.91,0:00:12.03,Cap,,0,0,0,,{\pos(540,1190)}ENTRADA {\c&H000AD6FF&\fscx108\fscy108}Y{\c&H00FFFFFF&\fscx100\fscy100} LA
+Dialogue: 0,0:00:12.03,0:00:12.21,Cap,,0,0,0,,{\pos(540,1190)}ENTRADA Y {\c&H000AD6FF&\fscx108\fscy108}LA{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:12.21,0:00:12.55,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}SALIDA{\c&H00FFFFFF&\fscx100\fscy100} ACTIVANDO
+Dialogue: 0,0:00:12.55,0:00:13.02,Cap,,0,0,0,,{\pos(540,1190)}SALIDA {\c&H000AD6FF&\fscx108\fscy108}ACTIVANDO{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:13.02,0:00:13.19,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}EL{\c&H00FFFFFF&\fscx100\fscy100} LIMITADOR A
+Dialogue: 0,0:00:13.19,0:00:13.66,Cap,,0,0,0,,{\pos(540,1190)}EL {\c&H000AD6FF&\fscx108\fscy108}LIMITADOR{\c&H00FFFFFF&\fscx100\fscy100} A
+Dialogue: 0,0:00:13.66,0:00:13.79,Cap,,0,0,0,,{\pos(540,1190)}EL LIMITADOR {\c&H000AD6FF&\fscx108\fscy108}A{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:13.79,0:00:14.39,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}TIEMPO.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:14.59,0:00:14.97,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}PASARSE{\c&H00FFFFFF&\fscx100\fscy100} DE
+Dialogue: 0,0:00:14.97,0:00:15.14,Cap,,0,0,0,,{\pos(540,1190)}PASARSE {\c&H000AD6FF&\fscx108\fscy108}DE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:15.14,0:00:15.61,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}VELOCIDAD{\c&H00FFFFFF&\fscx100\fscy100} EN EL
+Dialogue: 0,0:00:15.61,0:00:15.78,Cap,,0,0,0,,{\pos(540,1190)}VELOCIDAD {\c&H000AD6FF&\fscx108\fscy108}EN{\c&H00FFFFFF&\fscx100\fscy100} EL
+Dialogue: 0,0:00:15.78,0:00:15.95,Cap,,0,0,0,,{\pos(540,1190)}VELOCIDAD EN {\c&H000AD6FF&\fscx108\fscy108}EL{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:15.95,0:00:16.16,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}PIT{\c&H00FFFFFF&\fscx100\fscy100} LANE CUESTA
+Dialogue: 0,0:00:16.16,0:00:16.42,Cap,,0,0,0,,{\pos(540,1190)}PIT {\c&H000AD6FF&\fscx108\fscy108}LANE{\c&H00FFFFFF&\fscx100\fscy100} CUESTA
+Dialogue: 0,0:00:16.42,0:00:16.76,Cap,,0,0,0,,{\pos(540,1190)}PIT LANE {\c&H000AD6FF&\fscx108\fscy108}CUESTA{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:16.76,0:00:16.97,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}UNA{\c&H00FFFFFF&\fscx100\fscy100} PENALIZACIÓN
+Dialogue: 0,0:00:16.97,0:00:17.57,Cap,,0,0,0,,{\pos(540,1190)}UNA {\c&H000AD6FF&\fscx108\fscy108}PENALIZACIÓN{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:17.57,0:00:18.16,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}SEGURA.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:18.36,0:00:18.81,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}RESPÓNDEME{\c&H00FFFFFF&\fscx100\fscy100} CON
+Dialogue: 0,0:00:18.81,0:00:19.01,Cap,,0,0,0,,{\pos(540,1190)}RESPÓNDEME {\c&H000AD6FF&\fscx108\fscy108}CON{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:19.01,0:00:19.16,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}LA{\c&H00FFFFFF&\fscx100\fscy100} CURVA DONDE
+Dialogue: 0,0:00:19.16,0:00:19.43,Cap,,0,0,0,,{\pos(540,1190)}LA {\c&H000AD6FF&\fscx108\fscy108}CURVA{\c&H00FFFFFF&\fscx100\fscy100} DONDE
+Dialogue: 0,0:00:19.43,0:00:19.69,Cap,,0,0,0,,{\pos(540,1190)}LA CURVA {\c&H000AD6FF&\fscx108\fscy108}DONDE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:19.69,0:00:19.89,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}MÁS{\c&H00FFFFFF&\fscx100\fscy100} TE CUESTA
+Dialogue: 0,0:00:19.89,0:00:20.04,Cap,,0,0,0,,{\pos(540,1190)}MÁS {\c&H000AD6FF&\fscx108\fscy108}TE{\c&H00FFFFFF&\fscx100\fscy100} CUESTA
+Dialogue: 0,0:00:20.04,0:00:20.34,Cap,,0,0,0,,{\pos(540,1190)}MÁS TE {\c&H000AD6FF&\fscx108\fscy108}CUESTA{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:20.34,0:00:20.90,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}FRENAR.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 1,0:00:00.00,0:00:02.60,Hook,,0,0,0,,{\pos(540,384)\fad(0,180)\fscx70\fscy70\t(0,160,\fscx108\fscy108)\t(160,260,\fscx100\fscy100)}SI OLVIDAS PLANIFICAR\NLA ENTRADA AL PIT LANE

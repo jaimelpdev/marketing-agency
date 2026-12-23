@@ -2,61 +2,6 @@
   "items": [
     {
       "date": "2026-11-27",
-      "tema": "¿El pedal de freno en la primera curva te hace perder tiempo?",
-      "formato": "historia",
-      "tipo": "historia",
-      "layout": "faceless",
-      "plantilla": 733,
-      "look": 197,
-      "serie": "Mito o realidad",
-      "objetivo": "comunidad"
-    },
-    {
-      "date": "2026-11-27",
-      "tema": "Errores comunes de setup que te hacen perder tiempo",
-      "formato": "top",
-      "tipo": "carrusel",
-      "layout": "cine",
-      "plantilla": 649,
-      "look": 72,
-      "serie": "",
-      "objetivo": ""
-    },
-    {
-      "date": "2026-11-27",
-      "tema": "Mito o realidad: ¿El pedal de freno de dos piezas es siempre mejor?",
-      "formato": "historia",
-      "tipo": "historia",
-      "layout": "faceless",
-      "plantilla": 1216,
-      "look": 206,
-      "serie": "Mito o realidad",
-      "objetivo": "comunidad"
-    },
-    {
-      "date": "2026-11-27",
-      "tema": "Cómo la app muestra telemetría en tiempo real para afinar la línea en la primera curva",
-      "formato": "reel",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 183,
-      "look": 149,
-      "serie": "Detrás de la app",
-      "objetivo": "alcance"
-    },
-    {
-      "date": "2026-11-27",
-      "tema": "Presión de neumáticos para mejorar la primera curva",
-      "formato": "POV",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 330,
-      "look": 39,
-      "serie": "",
-      "objetivo": "alcance"
-    },
-    {
-      "date": "2026-11-27",
       "tema": "Lento dentro, rápido fuera",
       "formato": "tarjeta",
       "tipo": "post",
@@ -109,12 +54,6 @@
       "look": 3,
       "serie": "",
       "objetivo": "confianza"
-    },
-    {
-      "date": "2026-11-29",
-      "tipo": "post",
-      "src": "red",
-      "tema": "[IG · ❤️5] ¿Por qué pierdes tiempo en las rectas? ⏱️ → Reduce la velocidad en la entrada de la curva. → Acelera antes para salir con más tracción. Guar"
     },
     {
       "date": "2026-11-30",
@@ -773,7 +712,7 @@
       "date": "2026-12-15",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️19 💬1] Demasiada caída negativa te quita agarre en curva y frena tu ritmo 🏎️ → Reduce la inclinación de la parte superior de la rueda para ganar tr"
+      "tema": "[IG · ❤️18 💬1] Demasiada caída negativa te quita agarre en curva y frena tu ritmo 🏎️ → Reduce la inclinación de la parte superior de la rueda para ganar tr"
     },
     {
       "date": "2026-12-16",
@@ -884,7 +823,7 @@
       "date": "2026-12-17",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️57 💬1] Errores con el cambio de marcha en simracing que arruinan tus tiempos → Compara las marchas que usas en cada curva con tu referencia exacta."
+      "tema": "[IG · ❤️56 💬1] Errores con el cambio de marcha en simracing que arruinan tus tiempos → Compara las marchas que usas en cada curva con tu referencia exacta."
     },
     {
       "date": "2026-12-17",
@@ -1128,7 +1067,7 @@
       "date": "2026-12-21",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️18 💬1] Velocidad mínima en el vértice: el secreto para bajar tus tiempos → Compara tu vuelta con la del piloto más rápido → Revisa la velocidad más"
+      "tema": "[IG · ❤️23 💬1] Velocidad mínima en el vértice: el secreto para bajar tus tiempos → Compara tu vuelta con la del piloto más rápido → Revisa la velocidad más"
     },
     {
       "date": "2026-12-21",
@@ -1170,6 +1109,23 @@
       "objetivo": "confianza"
     },
     {
+      "date": "2026-12-22",
+      "tema": "Pedal de freno",
+      "formato": "el error que todos cometen",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1679,
+      "look": 13,
+      "serie": "Tip rápido del día",
+      "objetivo": "alcance"
+    },
+    {
+      "date": "2026-12-22",
+      "tipo": "reel",
+      "src": "red",
+      "tema": "[IG · ❤️46 💬1] Pérdida de tracción en curva: el error al soltar el acelerador → Dosifica el acelerador de forma suave en lugar de cortar gas de golpe. → Ev"
+    },
+    {
       "date": "2026-12-23",
       "tema": "Practica una cosa cada vez",
       "formato": "mito vs realidad",
@@ -1188,6 +1144,17 @@
       "layout": "cine",
       "plantilla": 1721,
       "look": 92,
+      "serie": "",
+      "objetivo": ""
+    },
+    {
+      "date": "2026-12-23",
+      "tema": "Setup del coche",
+      "formato": "guía paso a paso",
+      "tipo": "carrusel",
+      "layout": "cine",
+      "plantilla": 1297,
+      "look": 123,
       "serie": "",
       "objetivo": ""
     },
@@ -1225,39 +1192,6 @@
       "objetivo": "comunidad"
     },
     {
-      "date": "2026-12-26",
-      "tema": "Vértice tardío",
-      "formato": "desafío comunitario",
-      "tipo": "carrusel",
-      "layout": "cine",
-      "plantilla": 508,
-      "look": 25,
-      "serie": "Desafío de la semana",
-      "objetivo": "comunidad"
-    },
-    {
-      "date": "2026-12-22",
-      "tema": "Pedal de freno",
-      "formato": "el error que todos cometen",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 1679,
-      "look": 13,
-      "serie": "Tip rápido del día",
-      "objetivo": "alcance"
-    },
-    {
-      "date": "2026-12-23",
-      "tema": "Setup del coche",
-      "formato": "guía paso a paso",
-      "tipo": "carrusel",
-      "layout": "cine",
-      "plantilla": 1297,
-      "look": 123,
-      "serie": "",
-      "objetivo": ""
-    },
-    {
       "date": "2026-12-25",
       "tema": "Telemetría",
       "formato": "detrás de las cámaras",
@@ -1266,6 +1200,17 @@
       "plantilla": 264,
       "look": 233,
       "serie": "Detrás de la app",
+      "objetivo": "comunidad"
+    },
+    {
+      "date": "2026-12-26",
+      "tema": "Vértice tardío",
+      "formato": "desafío comunitario",
+      "tipo": "carrusel",
+      "layout": "cine",
+      "plantilla": 508,
+      "look": 25,
+      "serie": "Desafío de la semana",
       "objetivo": "comunidad"
     },
     {
@@ -1289,6 +1234,61 @@
       "look": 197,
       "serie": "Desafío de la semana",
       "objetivo": ""
+    },
+    {
+      "date": "2026-12-23",
+      "tema": "Setup del coche",
+      "formato": "el error que todos cometen",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 382,
+      "look": 44,
+      "serie": "Tip rápido del día",
+      "objetivo": "comunidad"
+    },
+    {
+      "date": "2026-12-25",
+      "tema": "Setup del coche",
+      "formato": "guía paso a paso",
+      "tipo": "carrusel",
+      "layout": "cine",
+      "plantilla": 1431,
+      "look": 154,
+      "serie": "",
+      "objetivo": ""
+    },
+    {
+      "date": "2026-12-26",
+      "tema": "Trazada",
+      "formato": "mito o realidad",
+      "tipo": "historia",
+      "layout": "faceless",
+      "plantilla": 1673,
+      "look": 8,
+      "serie": "",
+      "objetivo": ""
+    },
+    {
+      "date": "2026-12-28",
+      "tema": "Frenada en línea recta",
+      "formato": "el error que todos cometen",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 640,
+      "look": 118,
+      "serie": "Detrás de la app",
+      "objetivo": "alcance"
+    },
+    {
+      "date": "2026-12-29",
+      "tema": "Vértice tardío",
+      "formato": "desafío comunitario",
+      "tipo": "carrusel",
+      "layout": "cine",
+      "plantilla": 1911,
+      "look": 228,
+      "serie": "Desafío de la semana",
+      "objetivo": "comunidad"
     }
   ]
 }
