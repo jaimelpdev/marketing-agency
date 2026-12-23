@@ -927,17 +927,17 @@
    ],
    "formula": "directo",
    "m": {
-    "views": 481,
-    "reach": 225,
-    "impressions": 481,
+    "views": 610,
+    "reach": 288,
+    "impressions": 610,
     "likes": 6,
     "comments": 1,
     "shares": 0,
-    "saves": 2,
+    "saves": 4,
     "follows": 0,
     "avg_watch": 0
    },
-   "medido": "2026-12-21T12:58:45.373078+00:00"
+   "medido": "2026-12-23T12:18:44.938459+00:00"
   },
   "6b1f733702d20a84200e2dce": {
    "fecha": "2026-12-14T14:00:00+01:00",
@@ -1106,7 +1106,8 @@
     "follows": 0,
     "avg_watch": 0
    },
-   "medido": "2026-12-19T09:31:54.417033+00:00"
+   "medido": "2026-12-23T12:18:44.938459+00:00",
+   "fija": true
   },
   "6b21e9e19e17a3551d8ecb70": {
    "fecha": "2026-12-22T14:00:00+01:00",
@@ -1312,7 +1313,7 @@
     "follows": 0,
     "avg_watch": 0
    },
-   "medido": "2026-12-21T12:58:45.373078+00:00"
+   "medido": "2026-12-23T12:18:44.938459+00:00"
   },
   "6b275df58cac6fe81bb45cff": {
    "fecha": "2026-12-24T14:00:00+01:00",
@@ -1355,7 +1356,19 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-22-03-historia/video.mp4"
    ],
    "bolsa": "b-2026-12-22-03-historia",
-   "formula": "directo"
+   "formula": "directo",
+   "m": {
+    "views": 432,
+    "reach": 350,
+    "impressions": 432,
+    "likes": 0,
+    "comments": 0,
+    "shares": 1,
+    "saves": 0,
+    "follows": 0,
+    "avg_watch": 0
+   },
+   "medido": "2026-12-23T12:18:44.938459+00:00"
   },
   "6b2a0495a0c62c11ee4b271e": {
    "fecha": "2026-12-28T14:00:00+01:00",
@@ -1367,8 +1380,19 @@
    ],
    "bolsa": "b-2026-12-20-03-reel",
    "formula": "directo"
+  },
+  "6b2b533b40aaab89e07a92a9": {
+   "fecha": "2026-12-23T11:00:00+01:00",
+   "tipo": "historia",
+   "tema": "Entrada a boxes",
+   "gancho": "Si olvidas planificar la entrada al pit lane, regalas segundos vitales.",
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-23-02-historia/video.mp4"
+   ],
+   "bolsa": "b-2026-12-23-02-historia",
+   "formula": "resultado concreto"
   }
  },
- "actualizado": "2026-12-23T04:24:20.259555+00:00",
+ "actualizado": "2026-12-23T12:18:44.938459+00:00",
  "ultimo_reciclado": "2026-12-12T05:24:54.328378+01:00"
 }
