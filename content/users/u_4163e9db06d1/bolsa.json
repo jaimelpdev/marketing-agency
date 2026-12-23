@@ -1859,7 +1859,7 @@
     "caption": "Neumáticos destrozados a mitad de carrera: el error al ir siempre al límite\n\n→ Rodar al noventa y cinco por ciento\n→ Guardar un pequeño margen de seguridad\n→ Mantener constancia vuelta a vuelta\n\n¿Tú eres de los que arriesgan en cada curva o prefieres guardar margen?\n\n#simracing #simracer #simracingespana #racingtips #lapriq",
     "nota": 8.0,
     "created": "2026-12-18",
-    "status": "pendiente",
+    "status": "descartada",
     "dir": 2,
     "veo": {
       "clips": [
@@ -1896,12 +1896,13 @@
       "2": 1,
       "3": 1
     },
-    "rehacer": [
-      0,
-      1,
-      2,
-      3
-    ]
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-18-01-reel/video.mp4"
+    ],
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-18-01-reel/cover.jpg",
+    "listo": "2026-12-23T19:37",
+    "revisada": true,
+    "motivo": "e) Texto legible inventado o logos de marcas reales grandes y visibles (aparece el logo de BMW claramente visible en el centro del volante en el fotograma 6)."
   },
   {
     "id": "b-2026-12-18-02-reel",
