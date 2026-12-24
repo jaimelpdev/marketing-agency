@@ -1,0 +1,27 @@
+name: ✨ Prueba del estudio (insertos animados)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "estudio/**"
+      - "scripts/estudio.py"
+
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dibujar un inserto de prueba
+        run: |
+          python3 -c "
+          import sys; sys.path.insert(0, 'scripts'); import estudio
+          r = estudio.render({'tipo': 'dato', 'desde': 0, 'hasta': 30, 'antes': '', 'despues': ' %', 'texto': 'al girar', 'estilo': 'noche'}, 2.8, 'prueba-inserto.mp4')
+          sys.exit(0 if r else 1)"
+          ffprobe -v error -show_entries format=duration -of csv=p=0 prueba-inserto.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: inserto
+          path: prueba-inserto.mp4

@@ -278,6 +278,11 @@ def assemble(user, bid, log=print):
         folder = daily.DOCS / "media" / uid / "bolsa" / bid
         if folder.exists():
             shutil.rmtree(folder)
+        try:  # a veces, una frase del medio se enseña con una escena animada por código (estudio.py)
+            import estudio
+            estudio.elegir(user, bid, b["tipo"], segs, log)
+        except Exception as e:  # noqa: BLE001
+            log(f"    ⚠ Insertos: {str(e)[:100]}")
         total, meta = veo.compose(segs, v.get("voz") or daily.VOICES["hombre"], v.get("ritmo") or "+8%", v.get("musica") or "energetica",
                                   folder / "video.mp4", log, music_free_only=b["tipo"] == "historia", hook=b.get("gancho", ""))
     import music_lib
@@ -324,6 +329,11 @@ def assemble_stock(user, bid, log=print):
         folder = daily.DOCS / "media" / uid / "bolsa" / bid
         if folder.exists():
             shutil.rmtree(folder)
+        try:  # a veces, una frase del medio se enseña con una escena animada por código (estudio.py)
+            import estudio
+            estudio.elegir(user, bid, b["tipo"], segs, log)
+        except Exception as e:  # noqa: BLE001
+            log(f"    ⚠ Insertos: {str(e)[:100]}")
         total, meta = veo.compose(segs, v.get("voz") or daily.VOICES["hombre"], v.get("ritmo") or "+8%", v.get("musica") or "energetica",
                                   folder / "video.mp4", log, music_free_only=b["tipo"] == "historia", hook=b.get("gancho", ""))
     import music_lib
@@ -424,6 +434,11 @@ def assemble_sin_pc(user, bid, log=print):
         folder = daily.DOCS / "media" / uid / "bolsa" / bid
         if folder.exists():
             shutil.rmtree(folder)
+        try:  # a veces, una frase del medio se enseña con una escena animada por código (estudio.py)
+            import estudio
+            estudio.elegir(user, bid, b["tipo"], segs, log)
+        except Exception as e:  # noqa: BLE001
+            log(f"    ⚠ Insertos: {str(e)[:100]}")
         total, meta = veo.compose(segs, v.get("voz") or daily.VOICES["hombre"], v.get("ritmo") or "+8%", v.get("musica") or "energetica",
                                   folder / "video.mp4", log, music_free_only=b["tipo"] == "historia", hook=b.get("gancho", ""))
     import music_lib
