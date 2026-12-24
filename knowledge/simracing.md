@@ -125,3 +125,9 @@ descripcion: Banco de conocimiento verificado de técnica y configuración en si
 - SENTIR EL DESLIZAMIENTO DEL NEUMÁTICO: el agarre máximo llega con un poco de deslizamiento, no con el coche totalmente pegado; los pilotos rápidos aprenden a notar en el volante y en el sonido ese punto justo antes de que el coche se vaya. Nivel: avanzado.
 - PRIMEROS DÍAS CON VOLANTE: al principio cuesta ir recto y el coche hace eses; es normal, porque se tiende a corregir demasiado. Movimientos pequeños y mirar lejos lo arreglan en pocas sesiones. Nivel: principiante.
 - EMPEZAR CON EL CAMBIO AUTOMÁTICO: para tus primeras sesiones puedes usar el cambio automático y centrarte en la trazada; cuando vayas cómodo, pasa a las levas para ganar control. Nivel: principiante.
+
+
+# Ampliado automáticamente (2026-12-24, revisado por un segundo experto)
+- UTILIZA EL MODO DE ASISTENCIA DE TRACCIÓN CON MODERACIÓN: Utiliza el control de tracción con moderación: este asistente evita que las ruedas patinen al acelerar, pero si se deja siempre activo impide aprender a dosificar el par motor; desactívalo progresivamente cuando sientas que el coche responde sin deslizamientos.
+- AJUSTA EL DEADZONE DEL VOLANTE PARA EVITAR RESALTOS: Ajusta la zona muerta del volante para evitar retrasos: una zona muerta demasiado amplia ralentiza la respuesta y provoca correcciones bruscas; reduce este margen hasta que el volante responda de forma inmediata a los pequeños giros.
+- CONFIGURA LA SENSIBILIDAD DEL PEDAL DE FRENO: Configura la sensibilidad del pedal de freno: una sensibilidad excesiva puede generar bloqueos inesperados, mientras que una muy baja obliga a ejercer demasiada fuerza; ajusta la curva de respuesta hasta encontrar una progresión suave que te permita modular la frenada con precisión.
