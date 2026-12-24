@@ -35,13 +35,13 @@
    "formato": "reel",
    "cuando": "lunes, miércoles y viernes",
    "descripcion": "Mostramos cómo la app ayuda a analizar telemetría, ajustar setups y mejorar tiempos en tiempo real",
-   "episodios": 12
+   "episodios": 13
   },
   {
    "nombre": "Desafío de la semana",
    "formato": "carrusel",
    "cuando": "sábado",
-   "descripcion": "Retamos a la comunidad a compartir su mejor setup o estrategia para un tema concreto; recopilamos respuestas y premiamos la creatividad",
+   "descripcion": "Retamos a la comunidad a compartir su mejor setup o estrategia para un tema concreto",
    "episodios": 5
   }
  ],
@@ -62,15 +62,12 @@
   "Jargon técnico sin explicación sencilla"
  ],
  "promesas_pendientes": [
-  "Lanzar encuesta en historias para que la comunidad vote el próximo tema de \"Tip rápido del día\"",
-  "Publicar los resultados de la encuesta y adaptar el siguiente reel al tema ganador",
   "Incluir al final de cada reel un motivo concreto para seguir la cuenta (p.ej. \"Mañana vemos otro tip de telemetría\")"
  ],
  "ideas": [
   "Crear reel de 15‑20 s con error común de frenada y solución práctica",
   "Publicar carrusel comparativo de setups de frenada bajo lluvia vs seco con enlaces a la app",
   "Añadir al cierre de cada reel una llamada suave a la app después del consejo",
-  "Realizar historia interactiva con encuesta rápida sobre qué aspecto de la frenada les cuesta más",
   "Producir mini‑tutorial de análisis de telemetría de frenada en tiempo real (serie Detrás de la app)"
  ],
  "tono_comunidad": "Energético, motivador y cercano; habla como un compañero de pista que celebra cada progreso y anima a compartir experiencias",
@@ -78,7 +75,6 @@
   "Alcanzar 1 300 seguidores en Instagram",
   "Publicar 12 reels de \"Tip rápido del día\" con >100 likes cada uno",
   "Obtener al menos 40 comentarios en stories \"Mito o realidad\" esta semana",
-  "Lanzar la encuesta en historias y publicar los resultados",
   "Mantener la tasa de engagement de reels por encima de 80"
  ],
  "metricas": {

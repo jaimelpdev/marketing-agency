@@ -147,7 +147,8 @@
    "formula": "directo",
    "media": [
     "media/u_4163e9db06d1/2026-11-28/2026-11-28-r005308-carrusel/01.jpg"
-   ]
+   ],
+   "anulada": true
   },
   "6b0d98ad6425fbde735d4c7f": {
    "fecha": "2026-12-05T13:00:00+01:00",
@@ -157,7 +158,8 @@
    "media": [
     "media/u_4163e9db06d1/2026-11-30/2026-11-30-01-carrusel/01.jpg"
    ],
-   "formula": "error común"
+   "formula": "error común",
+   "anulada": true
   },
   "6b0d98b06425fbde735d4c9a": {
    "fecha": "2026-12-06T19:15:00+01:00",
@@ -167,7 +169,8 @@
    "media": [
     "media/u_4163e9db06d1/2026-11-30/2026-11-30-02-post/01.jpg"
    ],
-   "formula": "directo"
+   "formula": "directo",
+   "anulada": true
   },
   "6b0db2d5467180a445c50667": {
    "fecha": "2026-12-04T13:30:00+01:00",
@@ -177,7 +180,8 @@
    "media": [
     "media/u_4163e9db06d1/2026-11-30/2026-11-30-01-carrusel/01.jpg"
    ],
-   "formula": "resultado concreto"
+   "formula": "resultado concreto",
+   "anulada": true
   },
   "6b0df87b2a30560ce909ccad": {
    "fecha": "2026-12-02T14:00:00+01:00",
@@ -187,7 +191,8 @@
    "media": [
     "media/u_4163e9db06d1/bolsa/b-2026-11-27-02-reel/video.mp4"
    ],
-   "formula": "error común"
+   "formula": "error común",
+   "anulada": true
   },
   "6b0df877441b9dc8e5560ea2": {
    "fecha": "2026-12-01T09:00:00+01:00",
@@ -221,7 +226,8 @@
    "media": [
     "media/u_4163e9db06d1/2026-11-30/2026-11-30-01-carrusel/01.jpg"
    ],
-   "formula": "directo"
+   "formula": "directo",
+   "anulada": true
   },
   "6b0e9c3af38ccb0c14448e57": {
    "fecha": "2026-12-05T13:30:00+01:00",
@@ -231,7 +237,8 @@
    "media": [
     "media/u_4163e9db06d1/2026-12-01/2026-12-01-01-carrusel/01.jpg"
    ],
-   "formula": "error común"
+   "formula": "error común",
+   "anulada": true
   },
   "6b0f1cb3325ca68566054daf": {
    "fecha": "2026-12-02T14:00:00+01:00",
@@ -243,7 +250,7 @@
     "media/u_4163e9db06d1/bolsa/b-2026-11-30-02-reel/video.mp4"
    ],
    "bolsa": "b-2026-11-30-02-reel",
-   "formula": "resultado concreto",
+   "formula": "error común",
    "m": {
     "views": 1704,
     "reach": 1378,
@@ -270,7 +277,8 @@
     "media/u_4163e9db06d1/bolsa/b-2026-11-30-04-reel/video.mp4"
    ],
    "bolsa": "b-2026-11-30-04-reel",
-   "formula": "error común"
+   "formula": "error común",
+   "anulada": true
   },
   "6b0f29e6514a194a34594ffd": {
    "fecha": "2026-12-05T13:30:00+01:00",
@@ -281,7 +289,8 @@
    "media": [
     "media/u_4163e9db06d1/2026-12-01/2026-12-01-r205824-carrusel/01.jpg"
    ],
-   "formula": "directo"
+   "formula": "directo",
+   "anulada": true
   },
   "6b0f5dd076bc3e30da337f2d": {
    "fecha": "2026-12-04T14:00:00+01:00",
@@ -319,7 +328,8 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-02-05-historia/video.mp4"
    ],
    "bolsa": "b-2026-12-02-05-historia",
-   "formula": "error común"
+   "formula": "error común",
+   "anulada": true
   },
   "6b0ff63796ead49b1f64db47": {
    "fecha": "2026-12-05T13:30:00+01:00",
@@ -427,7 +437,8 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-02-05-historia/video.mp4"
    ],
    "bolsa": "b-2026-12-02-05-historia",
-   "formula": "error común"
+   "formula": "error común",
+   "anulada": true
   },
   "6b139325e76989d0e7f13f94": {
    "fecha": "2026-12-07T20:30:00+01:00",
@@ -438,7 +449,8 @@
     "media/u_4163e9db06d1/bolsa/b-2026-11-30-03-reel/video.mp4"
    ],
    "bolsa": "b-2026-11-30-03-reel",
-   "formula": "error común"
+   "formula": "error común",
+   "anulada": true
   },
   "6b1392d84ada875ed98bfc01": {
    "fecha": "2026-12-06T14:00:00+01:00",
@@ -450,7 +462,8 @@
     "media/u_4163e9db06d1/bolsa/b-2026-11-27-04-reel/video.mp4"
    ],
    "bolsa": "b-2026-11-27-04-reel",
-   "formula": "nombra el simulador"
+   "formula": "nombra el simulador",
+   "anulada": true
   },
   "6b1469e4e777c6f2598fc494": {
    "fecha": "2026-12-06T14:00:00+01:00",
@@ -660,7 +673,7 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-08-02-reel/video.mp4"
    ],
    "bolsa": "b-2026-12-08-02-reel",
-   "formula": "resultado concreto",
+   "formula": "error común",
    "m": {
     "views": 1675,
     "reach": 1436,
@@ -685,7 +698,8 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-08-01-reel/video.mp4"
    ],
    "bolsa": "b-2026-12-08-01-reel",
-   "formula": "error común"
+   "formula": "error común",
+   "anulada": true
   },
   "6b1825976234a60a00d6d504": {
    "fecha": "2026-12-12T14:00:00+01:00",
@@ -767,7 +781,8 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-08-04-reel/video.mp4"
    ],
    "bolsa": "b-2026-12-08-04-reel",
-   "formula": "nombra el simulador"
+   "formula": "nombra el simulador",
+   "anulada": true
   },
   "6b1a2993d49021d0eb7a77f6": {
    "fecha": "2026-12-13T14:00:00+01:00",
@@ -804,7 +819,8 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-02-06-reel/video.mp4"
    ],
    "bolsa": "b-2026-12-02-06-reel",
-   "formula": "nombra el simulador"
+   "formula": "nombra el simulador",
+   "anulada": true
   },
   "6b1b7ecca230194455d85a54": {
    "fecha": "2026-12-17T13:30:00+01:00",
@@ -814,7 +830,8 @@
    "media": [
     "media/u_4163e9db06d1/2026-12-11/2026-12-11-01-carrusel/01.jpg"
    ],
-   "formula": "directo"
+   "formula": "directo",
+   "anulada": true
   },
   "6b1c7290e079e4abab5cba9e": {
    "fecha": "2026-12-12T12:00:00+01:00",
@@ -849,7 +866,7 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-12-02-historia/video.mp4"
    ],
    "bolsa": "b-2026-12-12-02-historia",
-   "formula": "resultado concreto",
+   "formula": "error común",
    "m": {
     "views": 222,
     "reach": 197,
@@ -871,7 +888,8 @@
    "media": [
     "media/u_4163e9db06d1/bolsa/b-2026-12-02-01-reel/video.mp4"
    ],
-   "formula": "directo"
+   "formula": "directo",
+   "anulada": true
   },
   "6b1cd29472f914202279fad8": {
    "fecha": "2026-12-18T14:00:00+01:00",
@@ -882,7 +900,8 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-06-01-reel/video.mp4"
    ],
    "bolsa": "b-2026-12-06-01-reel",
-   "formula": "nombra el simulador"
+   "formula": "nombra el simulador",
+   "anulada": true
   },
   "6b1daaa61496e568a8bec9ed": {
    "fecha": "2026-12-17T14:00:00+01:00",
@@ -894,7 +913,8 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-11-03-reel/video.mp4"
    ],
    "bolsa": "b-2026-12-11-03-reel",
-   "formula": "error común"
+   "formula": "error común",
+   "anulada": true
   },
   "6b1ef021f63f23e0254b3862": {
    "fecha": "2026-12-14T14:00:00+01:00",
@@ -905,7 +925,8 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-13-03-historia/video.mp4"
    ],
    "bolsa": "b-2026-12-13-03-historia",
-   "formula": "error común"
+   "formula": "error común",
+   "anulada": true
   },
   "6b1e21842ebca3e737a60f88": {
    "fecha": "2026-12-19T13:30:00+01:00",
@@ -915,7 +936,8 @@
    "media": [
     "media/u_4163e9db06d1/2026-12-13/2026-12-13-01-carrusel/01.jpg"
    ],
-   "formula": "directo"
+   "formula": "directo",
+   "anulada": true
   },
   "6b1f5eec1e1c2f5c29e25285": {
    "fecha": "2026-12-20T13:00:00+01:00",
@@ -1095,7 +1117,7 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-15-03-historia/video.mp4"
    ],
    "bolsa": "b-2026-12-15-03-historia",
-   "formula": "directo",
+   "formula": "error común",
    "m": {
     "views": 290,
     "reach": 241,
@@ -1119,7 +1141,7 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-16-01-reel/video.mp4"
    ],
    "bolsa": "b-2026-12-16-01-reel",
-   "formula": "directo",
+   "formula": "error común",
    "m": {
     "views": 7229,
     "reach": 6286,
@@ -1190,7 +1212,7 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-15-04-reel/video.mp4"
    ],
    "bolsa": "b-2026-12-15-04-reel",
-   "formula": "resultado concreto",
+   "formula": "error común",
    "m": {
     "views": 1603,
     "reach": 1212,
@@ -1214,7 +1236,7 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-17-03-historia/video.mp4"
    ],
    "bolsa": "b-2026-12-17-03-historia",
-   "formula": "resultado concreto",
+   "formula": "error común",
    "m": {
     "views": 312,
     "reach": 264,
@@ -1271,7 +1293,7 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-18-03-historia/video.mp4"
    ],
    "bolsa": "b-2026-12-18-03-historia",
-   "formula": "resultado concreto"
+   "formula": "error común"
   },
   "6b24b9b59aac60eb7b684024": {
    "fecha": "2026-12-19T14:00:00+01:00",
@@ -1282,7 +1304,8 @@
    "media": [
     "media/u_4163e9db06d1/2026-12-18/2026-12-18-01-carrusel/01.jpg"
    ],
-   "formula": "resultado concreto"
+   "formula": "resultado concreto",
+   "anulada": true
   },
   "6b260d629e117c4255c42ed8": {
    "fecha": "2026-12-19T13:00:00+01:00",
@@ -1338,7 +1361,7 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-17-01-reel/video.mp4"
    ],
    "bolsa": "b-2026-12-17-01-reel",
-   "formula": "directo"
+   "formula": "error común"
   },
   "6b275de9faad888d1d1e82e9": {
    "fecha": "2026-12-26T12:00:00+01:00",
@@ -1407,6 +1430,6 @@
    "formula": "resultado concreto"
   }
  },
- "actualizado": "2026-12-23T19:37:32.139434+00:00",
+ "actualizado": "2026-12-24T04:30:33.727635+00:00",
  "ultimo_reciclado": "2026-12-12T05:24:54.328378+01:00"
 }

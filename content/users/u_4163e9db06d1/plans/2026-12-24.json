@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-24",
+  "estrategia": "Planificamos 4 piezas para los próximos 7 días, intercalando días de descanso para mantener alta la atención y evitar la saturación. Nos centramos en la comunidad y el valor práctico mediante errores comunes y técnicas de pilotaje, usando reels y un carrusel.",
+  "piezas": [
+    {
+      "id": "pmy12idv8_3",
+      "dia": 6,
+      "hora": "14:00",
+      "tipo": "reel",
+      "objetivo": "conversion",
+      "razon": "Cerrar la semana con un recordatorio del valor de la app para analizar telemetría.",
+      "tema": "Ajuste del volante",
+      "formato": "detrás de las cámaras",
+      "gancho": "Si configuras mal la dirección, pierdes décimas en cada curva.",
+      "visual": "laptop screen showing complex telemetry graphs and racing lines in bright room",
+      "escenas": [
+        {
+          "titulo": "Compara tus trazas",
+          "texto": "Analiza dónde aplicas el *freno* tarde comparado con la vuelta rápida.",
+          "emoji": "",
+          "visual": "simracing driver analyzing telemetry data on tablet in bright simulator room",
+          "visuales": [
+            "simracing driver analyzing telemetry data on tablet in bright simulator room"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "comparacion",
+            "mal": "Frenar a ojo",
+            "bien": "Analizar datos"
+          }
+        },
+        {
+          "titulo": "Mejora continua",
+          "texto": "Nuestra app centraliza cada sesión para que bajes tus tiempos sin rodeos.",
+          "emoji": "",
+          "visual": "smartphone app displaying racing lap times and telemetry analysis on screen",
+          "visuales": [
+            "smartphone app displaying racing lap times and telemetry analysis on screen"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "objetivo",
+            "etiqueta": "Progreso real"
+          }
+        }
+      ],
+      "cta": "Accede a la app en el enlace de la bio",
+      "sticker": null,
+      "fondo": "ia",
+      "estilo": "animado",
+      "caption": "Ajuste del volante en simracing: elimina la zona muerta\n\n→ Reduce el margen del volante en la configuración para que responda de forma inmediata.\n→ Evita una dirección demasiado amplia que te haga perder décimas en cada curva.\n→ Nota el cambio al instante con giros más precisos y directos en la pista.\n\nLAPRIQ te ayuda a comprobar la respuesta exacta de tus periféricos.\nDescárgala gratis desde el enlace de la bio.\n✅ Funciona con volante, mando o teclado y con 20 simuladores",
+      "hashtags": "#simracing #volante #setup #simracingsetup #lapriq",
+      "audio": "voz_y_musica",
+      "voz": "hombre",
+      "ritmo_voz": "energico",
+      "musica": "energetica",
+      "guion": [
+        "Si configuras mal la dirección, pierdes décimas en cada curva.",
+        "El problema es una zona muerta demasiado amplia en tu configuración.",
+        "Reduce este margen hasta que el volante responda de forma inmediata.",
+        "Notarás el cambio al instante con giros más precisos y directos.",
+        "LAPRIQ te ayuda a comprobar la respuesta exacta de tus periféricos.",
+        "Descárgala gratis desde el enlace de la bio."
+      ],
+      "beats": [
+        {
+          "t": "Si configuras mal la dirección, pierdes décimas en cada curva.",
+          "img": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, a frustration expression reflected. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no text on screen"
+        },
+        {
+          "t": "El problema es una zona muerta demasiado amplia en tu configuración.",
+          "img": "medium shot of the man facing forward looking annoyed at the monitor while holding his head with one hand, inside the gaming room; the person is Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no text on screen"
+        },
+        {
+          "t": "Reduce este margen hasta que el volante responda de forma inmediata.",
+          "img": "close-up of the driver's hands on a sim racing steering wheel with buttons, mounted on an aluminium rig, turning the wheel precisely. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no text on screen"
+        },
+        {
+          "t": "Notarás el cambio al instante con giros más precisos y directos.",
+          "img": "close-up of hands firmly adjusting the steering wheel buttons on the aluminium rig with a focused expression. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no text on screen"
+        },
+        {
+          "t": "LAPRIQ te ayuda a comprobar la respuesta exacta de tus periféricos.",
+          "img": "medium shot of the man pointing at the big monitor showing telemetry graphs and color charts, smiling with satisfaction; the person is Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no text on screen"
+        },
+        {
+          "t": "Descárgala gratis desde el enlace de la bio.",
+          "img": "medium shot of the driver in the sim racing rig smiling and nodding at the camera, wearing a casual t-shirt; the person is Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no text on screen"
+        }
+      ],
+      "estilo_visual": "bright and sharp photography, vivid colors, highly detailed, professional lighting, no blur",
+      "visual_cierre": "modern smartphone showing simracing training app on screen with clean desk",
+      "cierre_bio": "Descárgala gratis desde el enlace de la bio.",
+      "foto": "",
+      "anim": "pop",
+      "serie": "Detrás de la app",
+      "episodio": 13,
+      "look": 149,
+      "plantilla": 665,
+      "layout": "faceless",
+      "stickers": [
+        "📱",
+        "⚡",
+        "🎯"
+      ],
+      "producto": true,
+      "producto_nombre": "LAPRIQ",
+      "captura_url": "https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/curvas.jpg",
+      "nota": 8.0,
+      "persona": "Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood"
+    }
+  ]
+}
