@@ -763,11 +763,11 @@ def plan_user(browser, user, key, force=False, redo=None):
                 'UNA sola pieza de tipo "'+r.tipo+'" para el dia 0 a las '+r.hora+'. Sustituye a otra pieza que no gustó (tema: "'+r.tema+'"): haz algo claramente distinto y mejor, con otro gancho y otro enfoque.'); }""",
                           {"tipo": redo["tipo"], "hora": hora, "tema": redo.get("tema", "")})
         temas_saber = brain.knowledge_topics(user)
-        usados = brain.used_topics(udir)
+        usados = brain.used_topics(udir, days=3650, cap=60)  # un consejo no se repite nunca, no solo en 3 semanas
         page.evaluate("t=>{window.__memText=t;}", brain.memory_text(mem, notas) + brain.best_examples(mem) + brain.learned(user) + brain._hooks(user) + (
             "\nTEMAS CON BASE VERIFICADA (los consejos de la semana deben salir de estos temas o de algo muy cercano; "
             "así no se inventa nada): " + "; ".join(temas_saber) if temas_saber else "") + (
-            "\nTEMAS YA TRATADOS EN LAS ÚLTIMAS 3 SEMANAS (no repitas ninguno ni lo reformules; elige otros de la lista verificada): "
+            "\nTEMAS YA TRATADOS (no repitas ninguno ni lo reformules; elige otros de la lista verificada): "
             + "; ".join(usados) if usados else "") +
             "\nVARIEDAD: como mucho 2 piezas de la semana sobre el mismo subtema; mezcla técnica de pilotaje, configuración del volante y los pedales, ajustes del coche y equipo." + brain.rotation_text(udir, user) +
             "\nESTRUCTURAS: varía cómo se cuenta cada pieza y no repitas la misma dos veces seguidas: error común y su arreglo, paso a paso, mito o realidad, "
