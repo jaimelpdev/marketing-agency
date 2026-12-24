@@ -81,6 +81,9 @@ MOTOR = re.compile(r"rac(?:e|ing)|track|circuit|pedal|simulat|motorsport|tire|ty
 FUERA = re.compile(r"ambulance|taxi|\bbus\b|truck|delivery|uber|police|tractor|bicycle|bike|horse|running|runner|athlet|office|kitchen|baby|wedding", re.I)
 
 
+SIM = re.compile(r"simulat|sim ?rac|gaming|video ?game|gamer|steering wheel|pedal|cockpit|monitor|screen|esport", re.I)  # mejor lo de simulador que un coche real
+
+
 def pick(cands, q, usados):
     """El candidato que mejor encaja: palabras de la búsqueda en su título, que sea del mundo del motor y no repetido."""
     words = set(re.findall(r"[a-z]{3,}", q.lower()))
@@ -91,7 +94,7 @@ def pick(cands, q, usados):
         slug = _slug(v)
         if FUERA.search(slug) or not MOTOR.search(slug):  # solo clips que se vean del mundo del motor
             continue
-        s = len(words & set(slug.split())) * 2 + (1 if 4 <= (v.get("duration") or 0) <= 30 else 0)
+        s = len(words & set(slug.split())) * 2 + (1 if 4 <= (v.get("duration") or 0) <= 30 else 0) + (3 if SIM.search(slug) else 0)
         if s > score:
             best, score = v, s
     return best
