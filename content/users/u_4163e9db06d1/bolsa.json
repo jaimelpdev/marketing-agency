@@ -1634,7 +1634,7 @@
     "caption": "Posición del volante en simracing: evita tapar los datos clave\n\n→ Ajusta la altura del aro para no ocultar la parte baja de la pantalla.\n→ Mantén la vista completamente despejada hacia el asfalto.\n→ Visualiza cada detalle de la pista sin forzar la vista.\n\n¿A qué altura llevas colocado tu volante en el simulador?\n\n#simracing #volante #simracingsetup #simracingespana #lapriq",
     "nota": 8.0,
     "created": "2026-12-18",
-    "status": "pendiente",
+    "status": "descartada",
     "dir": 2,
     "veo": {
       "clips": [
@@ -1670,11 +1670,22 @@
       "0": 1,
       "3": 1
     },
-    "rehacer": [
-      0,
-      2,
-      3
-    ]
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-18-02-reel/video.mp4"
+    ],
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-18-02-reel/cover.jpg",
+    "listo": "2026-12-24T19:20",
+    "prediccion": {
+      "gancho": 76,
+      "retencion": 78,
+      "viral": 72,
+      "motivo": "Aplica la fórmula comprobada de error común ('estás arruinando...') combinada con un ritmo ágil de cortes entre animación 3D y planos reales.",
+      "mejora": "Muestra visualmente una comparación gráfica en pantalla del 'antes y después' (visión tapada vs. despejada) para enfatizar el problema al instante.",
+      "v": 1,
+      "modelo": "gemini-3.6-flash"
+    },
+    "revisada": true,
+    "motivo": "f) Una persona distinta de la descrita, si se describe una (en el fotograma 3 aparece una persona real con pelo corto castaño en lugar del personaje animado Ker"
   },
   {
     "id": "b-2026-12-18-03-historia",
