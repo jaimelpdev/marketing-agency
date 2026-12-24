@@ -238,7 +238,9 @@ def summary(uid, have=None):
             "veo": {"clips": [{"t": c.get("t", "")[:300], "prompt": c.get("prompt", "")[:1400], "dur": c.get("dur", 8)} for c in b["veo"]["clips"]]}}
            for b in pend[:20]]
     out += [{"id": b["id"], "tipo": b["tipo"], "tema": b.get("tema", ""), "nota": b.get("nota"), "status": "lista",
-             **({"cover": b["cover"]} if b.get("cover") else {})} for b in lista[:20]]
+             **({"cover": b["cover"]} if b.get("cover") else {}),
+             **({"prediccion": {k: b["prediccion"].get(k) for k in ("viral", "gancho", "retencion", "mejora")}} if b.get("prediccion") else {})}
+            for b in lista[:20]]
     return out
 
 
