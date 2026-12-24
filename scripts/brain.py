@@ -502,8 +502,11 @@ def rotation_text(udir, user):
     sat = {k for k, c in cuenta.items() if k in nombre and c >= tope}
     llenas = [nombre[k] for k, c in sorted(cuenta.items(), key=lambda x: -x[1]) if k in sat]
     vacias = [nombre[k] for k, _, _ in FAMILIAS if cuenta.get(k, 0) == 0]
-    usados = " ".join(used_topics(udir)).lower()
-    sin_tocar = [t for t in knowledge_topics(user) if familia(t) not in sat
+    # «sin tratar» de verdad: contra TODO lo que ha salido o está en camino (no solo las últimas semanas) y contra los
+    # consejos ya usados; antes se ofrecían como nuevos Subviraje, Postura o FOV, que ya se habían publicado
+    usados = " ".join(used_topics(udir, days=3650, cap=None)).lower()
+    hechas = {_clave_entrada(e) for e in entradas_recientes(user)}
+    sin_tocar = [t for t in knowledge_topics(user) if familia(t) not in sat and _clave_entrada(t) not in hechas
                  and not any(w in usados for w in re.findall(r"\w{6,}", t.lower())[:2])]
     txt = "\nROTACIÓN DE TEMAS (obligatorio, por encima del arco de la semana y de lo que mejor funcionó):"
     txt += "\n- Reparto de lo publicado, programado y en la bolsa: " + (", ".join(f"{nombre.get(k, k)} {c}" for k, c in sorted(cuenta.items(), key=lambda x: -x[1])) or "nada aún") + "."
@@ -518,7 +521,7 @@ def rotation_text(udir, user):
     return txt
 
 
-def used_topics(udir, days=21):
+def used_topics(udir, days=21, cap=25):
     """Temas ya publicados o preparados en las últimas semanas (cola, bolsa e historial), para no repetirse."""
     lim = (datetime.now() - timedelta(days=days)).date().isoformat()
     out = []
@@ -537,7 +540,7 @@ def used_topics(udir, days=21):
         if k not in seen:
             seen.add(k)
             res.append(t)
-    return res[-25:]
+    return res[-cap:] if cap else res
 
 
 def after_plan(mem, pieces):
