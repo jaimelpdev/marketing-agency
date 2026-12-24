@@ -24,6 +24,7 @@ on:
 
 permissions:
   contents: write
+  actions: write  # para avisar a Kerbo en cuanto hay un reel montado esperándole
   pages: write
   id-token: write
 
@@ -108,6 +109,15 @@ jobs:
           git add -A content docs knowledge
           git diff --cached --quiet || git commit -m "🧠 Plan y contenido $(date -u +%F)"
           for i in 1 2 3 4 5; do git pull --rebase && git push && break; sleep 8; done
+
+      - name: Avisar a Kerbo si hay un reel montado esperándole
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if python scripts/kerbo_reel.py --hay; then
+            gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/kerbo-diario.yml/dispatches" -f ref=main && echo "🏎 Kerbo avisado"
+          fi
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4

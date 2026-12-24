@@ -117,5 +117,19 @@ def main():
             daily.log(f"⚠ Kerbo ({f.parent.name}): {e}")
 
 
+def hay_trabajo():
+    """¿Tiene Kerbo algo que hacer ya? (un reel montado que aún no ha presentado, y hoy no ha grabado ninguno)."""
+    hoy = datetime.now().date().isoformat()
+    for f in sorted((daily.CONTENT / "users").glob("*/kerbo.json")):
+        uid, estado = f.parent.name, daily.load_json(f, {})
+        if any(v.get("fecha") == hoy and v.get("estado") in ("hecho", "pendiente") for v in estado.values()):
+            continue
+        if any(b.get("status") == "lista" and b.get("tipo") == "reel" and b["id"] not in estado for b in bz.load(uid)):
+            return True
+    return False
+
+
 if __name__ == "__main__":
+    if "--hay" in sys.argv:
+        sys.exit(0 if hay_trabajo() else 1)
     main()
