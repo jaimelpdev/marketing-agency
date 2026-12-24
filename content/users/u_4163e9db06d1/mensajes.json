@@ -1,5 +1,7 @@
 {
  "palabra": "LAPRIQ",
  "producto": "LAPRIQ",
- "web": "https://lapriq.pages.dev/descargar/"
+ "web": "https://lapriq.pages.dev/descargar/",
+ "estado": "error",
+ "error": "nodes.10.config.delayMinutes is required"
 }
