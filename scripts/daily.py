@@ -1581,6 +1581,10 @@ def gen_image(prompt, seed, log=print):
                 return d
         except Exception as e:  # noqa: BLE001
             log(f"    ⚠ Galería: {str(e)[:100]}")
+    if (CUR.get("user") or {}).get("estilo_visual") == "animado" and "stylized 3D animation" not in str(prompt):
+        # la cuenta va en dibujo 3D (como Kerbo): nada de fotos realistas ni caras de personas reales en los carruseles
+        prompt = (str(prompt) + ", stylized 3D animation style like a modern animated film, soft colorful lighting, "
+                  "clean shapes, no photorealism, no realistic human faces, no people looking at the camera")
     d = gen_image_worker(prompt, seed, log) or gen_pollinations(prompt, seed, log)
     if not d:
         return d
