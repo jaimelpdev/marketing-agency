@@ -386,10 +386,19 @@ def assemble_sin_pc(user, bid, log=print):
                 except Exception as e:  # noqa: BLE001
                     log(f"    ⚠ Sin fotograma de partida ({str(e)[:80]})")
                 ctx = re.search(r"(The person is.*|Setting:.*)$", str(c.get("prompt", "")), re.S)
-                prompt_ia = (desc.rstrip(".") + ". " + (ctx.group(1) if ctx else ""))[:900]  # un solo plano: el modelo no sabe hacer cortes
+                animado = galeria._animado(user)
+                estilo = "Stylized 3D animated film shot, cartoon art style, vibrant colours, clearly not live action. " if animado else ""
+                # el estilo va delante: el prompt se recorta por el final y ahí estaba la coletilla del dibujo 3D
+                prompt_ia = (estilo + desc.rstrip(".") + ". " + (ctx.group(1) if ctx else ""))[:900]  # un solo plano: el modelo no sabe hacer cortes
                 raw = hf_video.generar(prompt_ia, img, Path(td) / f"raw{k}.mp4", 5, log) if hf_video.disponible() else None
                 if raw:
                     seg = hf_video.a_vertical(raw, Path(td) / f"c{k}.mp4", float(c.get("dur") or 8))
+                    if animado:  # el clip de IA también se queda en la galería animada (casi no tenía planos)
+                        try:
+                            galeria.guardar(user, f"{bid}-hf{k}", [{"prompt": desc + ". stylized 3D animation", "dur": 5, "t": frases_c[0] if frases_c else ""}],
+                                            [{"clip": seg}], log)
+                        except Exception as e:  # noqa: BLE001
+                            log(f"    ⚠ Galería: {str(e)[:100]}")
                     # el clip de IA (5-6 s) cubre la primera frase; el resto, con la galería o Pexels para no estirarlo
                     if len(frases_c) > 1:
                         segs.append({"clip": seg, "t": frases_c[0]})
