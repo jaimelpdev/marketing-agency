@@ -3,7 +3,7 @@ name: 🏎 Kerbo presenta el reel del día
 on:
   workflow_dispatch:
   schedule:
-    - cron: "17 5-17/2 * * *"   # cada 2 horas de día (UTC); hace como mucho uno al día
+    - cron: "47 */2 * * *"   # cada 2 horas, también de noche (UTC); hace como mucho uno al día
 
 permissions:
   contents: write

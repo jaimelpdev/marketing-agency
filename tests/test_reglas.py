@@ -230,5 +230,68 @@ class Confianza(unittest.TestCase):
             self.assertFalse(reglas.INVENTADO.search(todo) or reglas.PROMESA.search(todo), p["id"])
 
 
+class BolsaHuecos(unittest.TestCase):
+    """Huecos del calendario: historias con guiones de reel y el margen para que Kerbo presente el reel."""
+    def setUp(self):
+        import daily
+        import hf_video
+        import stock
+        self.td = tempfile.TemporaryDirectory()
+        self.daily, self.stock, self.hf = daily, stock, hf_video
+        self.orig = (daily.CONTENT, stock.fuente, hf_video.disponible, bolsa.assemble_sin_pc, bolsa.add_slots, bolsa.en_marcha)
+        daily.CONTENT = Path(self.td.name)
+        (daily.CONTENT / "users" / "u").mkdir(parents=True)
+        stock.fuente = lambda user, d: "pexels"
+        hf_video.disponible = lambda: False
+        bolsa.add_slots = lambda *a, **k: False
+        bolsa.en_marcha = lambda user, bid: False
+        self.montados = []
+
+        def montar(user, bid, log=print):
+            bl = bolsa.load("u")
+            b = next(x for x in bl if x["id"] == bid)
+            b.update({"status": "lista", "listo": datetime.now().isoformat(timespec="minutes"), "media": ["m.mp4"]})
+            bolsa.save("u", bl)
+            self.montados.append((bid, b["tipo"]))
+            return True
+        bolsa.assemble_sin_pc = montar
+
+    def tearDown(self):
+        (self.daily.CONTENT, self.stock.fuente, self.hf.disponible, bolsa.assemble_sin_pc, bolsa.add_slots, bolsa.en_marcha) = self.orig
+        self.td.cleanup()
+
+    def _b(self, bid, tipo, status="pendiente", **kw):
+        return {"id": bid, "tipo": tipo, "status": status, "tema": bid, "created": bid, "veo": {"clips": [{"t": "x"}]},
+                "beats": [{"t": "Si frenas tarde, pierdes tiempo."}], **kw}
+
+    def test_historia_con_guion_de_reel(self):
+        bolsa.save("u", [self._b("r1", "reel"), self._b("r2", "reel")])
+        when = (datetime.now(TZ) + timedelta(hours=5)).isoformat()
+        queue = [{"id": "h", "tipo": "historia", "status": "hueco", "publishAt": when}]
+        bolsa.fill({"id": "u"}, queue, TZ, log=lambda *a: None)
+        self.assertEqual(self.montados, [("r1", "historia")])
+        self.assertEqual(queue[0]["bolsa"], "r1")
+        self.assertEqual(next(b for b in bolsa.load("u") if b["id"] == "r1").get("caption"), "")
+
+    def test_no_se_queda_sin_reels(self):
+        bolsa.save("u", [self._b("r1", "reel")])  # con un solo guion de reel, no se gasta en una historia
+        when = (datetime.now(TZ) + timedelta(hours=5)).isoformat()
+        bolsa.fill({"id": "u"}, [{"id": "h", "tipo": "historia", "status": "hueco", "publishAt": when}], TZ, log=lambda *a: None)
+        self.assertEqual(self.montados, [])
+
+    def test_margen_para_kerbo(self):
+        (self.daily.CONTENT / "users" / "u" / "kerbo.json").write_text("{}")
+        listo = datetime.now().isoformat(timespec="minutes")
+        bolsa.save("u", [self._b("r1", "reel", "lista", listo=listo, media=["m.mp4"])])
+        lejos = (datetime.now(TZ) + timedelta(hours=20)).isoformat()
+        q = [{"id": "h", "tipo": "reel", "status": "hueco", "publishAt": lejos}]
+        bolsa.fill({"id": "u"}, q, TZ, log=lambda *a: None)
+        self.assertEqual(q[0]["status"], "hueco")  # recién montado y hueco lejano: espera a Kerbo
+        cerca = (datetime.now(TZ) + timedelta(hours=2)).isoformat()
+        q = [{"id": "h", "tipo": "reel", "status": "hueco", "publishAt": cerca}]
+        bolsa.fill({"id": "u"}, q, TZ, log=lambda *a: None)
+        self.assertEqual(q[0].get("bolsa"), "r1")  # hueco cercano: no se espera
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=1)
