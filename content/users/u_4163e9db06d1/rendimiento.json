@@ -1071,17 +1071,17 @@
    ],
    "formula": "pregunta",
    "m": {
-    "views": 366,
-    "reach": 158,
-    "impressions": 366,
-    "likes": 7,
+    "views": 527,
+    "reach": 228,
+    "impressions": 527,
+    "likes": 12,
     "comments": 1,
     "shares": 0,
-    "saves": 1,
+    "saves": 2,
     "follows": 1,
     "avg_watch": 0
    },
-   "medido": "2026-12-22T12:42:17.274920+00:00"
+   "medido": "2026-12-24T12:27:24.110401+00:00"
   },
   "6b211efb8a88eea763478544": {
    "fecha": "2026-12-18T20:30:00+01:00",
@@ -1259,7 +1259,19 @@
    "media": [
     "media/u_4163e9db06d1/2026-12-17/2026-12-17-01-carrusel/01.jpg"
    ],
-   "formula": "directo"
+   "formula": "directo",
+   "m": {
+    "views": 564,
+    "reach": 253,
+    "impressions": 564,
+    "likes": 14,
+    "comments": 1,
+    "shares": 2,
+    "saves": 5,
+    "follows": 0,
+    "avg_watch": 0
+   },
+   "medido": "2026-12-24T12:27:24.110401+00:00"
   },
   "6b236b565a51e69a475113ad": {
    "fecha": "2026-12-21T20:30:00+01:00",
@@ -1372,7 +1384,8 @@
    "media": [
     "media/u_4163e9db06d1/2026-12-20/2026-12-20-01-carrusel/01.jpg"
    ],
-   "formula": "error común"
+   "formula": "error común",
+   "anulada": true
   },
   "6b28aea6a2d8d651e2249e08": {
    "fecha": "2026-12-25T14:00:00+01:00",
@@ -1428,7 +1441,19 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-23-02-historia/video.mp4"
    ],
    "bolsa": "b-2026-12-23-02-historia",
-   "formula": "resultado concreto"
+   "formula": "resultado concreto",
+   "m": {
+    "views": 279,
+    "reach": 243,
+    "impressions": 279,
+    "likes": 0,
+    "comments": 2,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0,
+    "avg_watch": 0
+   },
+   "medido": "2026-12-24T12:27:24.110401+00:00"
   },
   "6b2ca4a0ea834fca173ba0c6": {
    "fecha": "2026-12-30T14:00:00+01:00",
@@ -1462,8 +1487,20 @@
    ],
    "bolsa": "b-2026-12-21-02-reel",
    "formula": "directo"
+  },
+  "6b2d0fb2d74ce7953ea0f882": {
+   "fecha": "2026-12-26T14:00:00+01:00",
+   "tipo": "reel",
+   "tema": "Pista",
+   "gancho": "Si buscas agarre desde la primera vuelta, estás tirando tu tiempo.",
+   "producto": true,
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-24-03-reel/video.mp4"
+   ],
+   "bolsa": "b-2026-12-24-03-reel",
+   "formula": "error común"
   }
  },
- "actualizado": "2026-12-24T08:33:01.108902+00:00",
+ "actualizado": "2026-12-24T12:27:36.235029+00:00",
  "ultimo_reciclado": "2026-12-12T05:24:54.328378+01:00"
 }

@@ -942,9 +942,9 @@
    "origen": "lapriq-app",
    "k": "lapriq-taller-escena",
    "fecha": "2026-12-08",
-   "usos": 1,
+   "usos": 2,
    "revisado": true,
-   "ultimo": "2026-12-15T05:36"
+   "ultimo": "2026-12-24T12:27"
   },
   {
    "id": "lapriq-taller-escena-2",
@@ -984,9 +984,9 @@
    "origen": "lapriq-app",
    "k": "lapriq-taller-panel",
    "fecha": "2026-12-08",
-   "usos": 2,
+   "usos": 3,
    "revisado": true,
-   "ultimo": "2026-12-17T11:43"
+   "ultimo": "2026-12-24T12:27"
   },
   {
    "id": "lapriq-taller-panel-2",
@@ -1012,9 +1012,9 @@
    "origen": "lapriq-app",
    "k": "lapriq-taller-panel",
    "fecha": "2026-12-08",
-   "usos": 6,
+   "usos": 7,
    "revisado": true,
-   "ultimo": "2026-12-20T09:32"
+   "ultimo": "2026-12-24T12:32"
   },
   {
    "id": "lapriq-aula-escena-0",
@@ -1845,10 +1845,10 @@
    "origen": "b-2026-12-18-01-reel",
    "k": 1,
    "fecha": "2026-12-23",
-   "usos": 2,
+   "usos": 3,
    "estilo": "animado",
    "revisado": true,
-   "ultimo": "2026-12-24T08:19"
+   "ultimo": "2026-12-24T12:27"
   },
   {
    "id": "b-2026-12-18-01-reel-1-1",
@@ -1890,10 +1890,10 @@
    "origen": "b-2026-12-18-01-reel",
    "k": 2,
    "fecha": "2026-12-23",
-   "usos": 2,
+   "usos": 3,
    "estilo": "animado",
    "revisado": true,
-   "ultimo": "2026-12-24T08:35"
+   "ultimo": "2026-12-24T12:32"
   },
   {
    "id": "b-2026-12-18-01-reel-3-0",
@@ -1922,6 +1922,21 @@
    "usos": 0,
    "estilo": "animado",
    "revisado": true
+  },
+  {
+   "id": "b-2026-12-22-04-reel-hf1-0-0",
+   "url": "https://github.com/jaimelpdev/marketing-agency/releases/download/galeria/u_4163e9db06d1-b-2026-12-22-04-reel-hf1-0.mp4",
+   "ini": 0.0,
+   "fin": 5.0,
+   "desc": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, sparks flying under the car as it hits a sharp bump. stylized 3D animation",
+   "t": "Al pasar por baches o pianos fuertes, el fondo choca contra la pista.",
+   "origen": "b-2026-12-22-04-reel-hf1",
+   "k": 0,
+   "fecha": "2026-12-24",
+   "usos": 2,
+   "estilo": "animado",
+   "revisado": true,
+   "ultimo": "2026-12-24T12:35"
   }
  ]
 }
