@@ -638,7 +638,7 @@ def fill(user, queue, tz, log=print):
                 pid_z = daily.zernio_schedule(user, h, {"tema": h.get("tema"), "hashtags": b["veo"].get("hashtags", "")}, tz)
                 if pid_z:
                     h["status"], h["zernioPostId"] = "scheduled", pid_z
-                    log(f"    📅 Programado en redes: {h['tipo']} · {h['publishAt']}")
+                    log(f"    📅 Programado en {', '.join(h.get('redes') or ['redes'])}: {h['tipo']} · {h['publishAt']}")
             except Exception as e:
                 log("    ✗ No se pudo programar en Zernio:", e)
                 h["status"], h["error"] = "failed", str(e)[:300]
