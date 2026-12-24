@@ -427,6 +427,7 @@ def zernio_schedule(user, item, piece, tz):
             platforms.append({"platform": "tiktok", "accountId": by["tiktok"]["id"], **({"platformSpecificData": {"videoMadeWithAi": True}} if ia else {})})
         if "youtube" in by:
             platforms.append({"platform": "youtube", "accountId": by["youtube"]["id"], **({"platformSpecificData": {"containsSyntheticMedia": True}} if ia else {})})
+    item["redes"] = [NET_SHORT.get(p["platform"], p["platform"]) for p in platforms]
     if not platforms:
         return None
     urls = [zernio_upload(DOCS / m) for m in item["media"]]
@@ -1148,7 +1149,7 @@ def plan_user(browser, user, key, force=False, redo=None):
                 if pid_z:
                     it["status"] = "scheduled"
                     it["zernioPostId"] = pid_z
-                    log(f"  📅 Programado en redes: {it['tipo']} · {it['publishAt']}")
+                    log(f"  📅 Programado en {', '.join(it.get('redes') or ['redes'])}: {it['tipo']} · {it['publishAt']}")
                 elif not (user.get("ig") or {}).get("connected"):
                     it["status"] = "expired"
                     it["error"] = "Ninguna red conectada admite este formato."
