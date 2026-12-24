@@ -313,5 +313,26 @@ class BancoConsejos(unittest.TestCase):
             finally:
                 brain._entradas_file = orig
 
+
+class TemasSinTratar(unittest.TestCase):
+    def test_no_ofrece_como_nuevo_lo_ya_publicado(self):
+        import json as _j
+        with tempfile.TemporaryDirectory() as td:
+            ud = Path(td)
+            (ud / "queue.json").write_text(_j.dumps([{"tema": "Subviraje en curvas", "publishAt": "2026-01-02T14:00:00+01:00", "status": "published"}]))
+            (ud / "bolsa.json").write_text("[]")
+            orig_k, orig_f = brain.knowledge_topics, brain._entradas_file
+            brain.knowledge_topics = lambda u: ["Subviraje (el morro no gira)", "Banderas", "Zona muerta del volante"]
+            (ud / "entradas.json").write_text(_j.dumps([{"d": "2026-01-01", "e": "ZONA MUERTA DEL VOLANTE"}]))
+            brain._entradas_file = lambda u: ud / "entradas.json"
+            try:
+                txt = brain.rotation_text(ud, {"id": "u"})
+            finally:
+                brain.knowledge_topics, brain._entradas_file = orig_k, orig_f
+            linea = [l for l in txt.splitlines() if "aún no se han tratado" in l][0]
+            self.assertIn("Banderas", linea)
+            self.assertNotIn("Subviraje", linea)
+            self.assertNotIn("Zona muerta", linea)
+
 if __name__ == "__main__":
     unittest.main(verbosity=1)
