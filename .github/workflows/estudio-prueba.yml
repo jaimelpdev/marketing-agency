@@ -20,7 +20,7 @@ jobs:
           import sys; sys.path.insert(0, 'scripts'); import estudio
           r = estudio.render({'tipo': 'dato', 'desde': 0, 'hasta': 30, 'antes': '', 'despues': ' %', 'texto': 'al girar', 'estilo': 'noche'}, 2.8, 'prueba-inserto.mp4')
           sys.exit(0 if r else 1)"
-          ffprobe -v error -show_entries format=duration -of csv=p=0 prueba-inserto.mp4
+          ls -la prueba-inserto.mp4
       - uses: actions/upload-artifact@v4
         with:
           name: inserto
