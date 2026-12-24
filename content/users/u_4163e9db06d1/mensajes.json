@@ -3,7 +3,6 @@
  "producto": "LAPRIQ",
  "web": "https://lapriq.pages.dev/descargar/",
  "estado": "activo",
- "error": "nodes.10.config.delayMinutes is required",
  "workflow": "6b2d6e7d3ebe5eb6ae625dec",
  "automatizacion": "6b2d6e7daa182fe170202efd",
  "avisos": null
