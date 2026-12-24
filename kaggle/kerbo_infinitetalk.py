@@ -32,8 +32,14 @@ inp = C / "input"; inp.mkdir(exist_ok=True)
 (inp / "voz.wav").write_bytes(base64.b64decode(DATA["wav"]))
 with wave.open(str(inp / "voz.wav")) as w:
     dur = w.getnframes() / w.getframerate()
-length = min(161, 4 * math.ceil((dur * 25 + 4) / 4) + 1)  # 4n+1 fotogramas a 25 fps, un poco más que la voz
-print("voz", round(dur, 2), "s → fotogramas", length, flush=True)
+total = 4 * math.ceil((dur * 25 + 4) / 4) + 1  # 4n+1 fotogramas a 25 fps, un poco más que la voz
+length = min(161, total)  # lo que cabe de una vez en la T4
+# si la voz es más larga, se alarga en tramos de hasta 81 fotogramas que siguen el movimiento de los 9 últimos
+tramos, hecho = [], length
+while hecho < total and len(tramos) < 3:
+    n = min(81, max(33, 4 * math.ceil((total - hecho + 9 - 1) / 4) + 1))
+    tramos.append(n); hecho += n - 9
+print("voz", round(dur, 2), "s → fotogramas", length, "+ tramos", tramos, flush=True)
 
 srv = subprocess.Popen([sys.executable, "main.py", "--listen", "127.0.0.1", "--port", "8188", "--lowvram"], cwd=C)
 for _ in range(180):
@@ -65,9 +71,27 @@ g = {
     "16": {"class_type": "RandomNoise", "inputs": {"noise_seed": 7}},
     "17": {"class_type": "SamplerCustomAdvanced", "inputs": {"noise": ["16", 0], "guider": ["14", 0], "sampler": ["13", 0], "sigmas": ["15", 0], "latent_image": ["12", 3]}},
     "18": {"class_type": "VAEDecode", "inputs": {"samples": ["17", 0], "vae": ["4", 0]}},
-    "19": {"class_type": "CreateVideo", "inputs": {"images": ["18", 0], "audio": ["7", 0], "fps": 25}},
-    "20": {"class_type": "SaveVideo", "inputs": {"video": ["19", 0], "filename_prefix": "kerbo", "format": "mp4", "codec": "h264"}},
 }
+fotos = ["18", 0]
+for i, n in enumerate(tramos):  # alargar: cada tramo continúa desde los últimos fotogramas del anterior
+    b = 100 + i * 10
+    g.update({
+        f"{b}": {"class_type": "WanInfiniteTalkToVideo", "inputs": {
+            "model": ["2", 0], "model_patch": ["5", 0], "positive": ["10", 0], "negative": ["11", 0], "vae": ["4", 0],
+            "audio_encoder_output_1": ["8", 0], "start_image": ["9", 0], "mode": "single_speaker", "previous_frames": fotos,
+            "width": DATA.get("w", 480), "height": DATA.get("h", 832), "length": n, "motion_frame_count": 9, "audio_scale": 1.0}},
+        f"{b+1}": {"class_type": "CFGGuider", "inputs": {"model": [f"{b}", 0], "positive": [f"{b}", 1], "negative": [f"{b}", 2], "cfg": 1.0}},
+        f"{b+2}": {"class_type": "BasicScheduler", "inputs": {"model": [f"{b}", 0], "scheduler": "normal", "steps": 6, "denoise": 1.0}},
+        f"{b+3}": {"class_type": "SamplerCustomAdvanced", "inputs": {"noise": ["16", 0], "guider": [f"{b+1}", 0], "sampler": ["13", 0], "sigmas": [f"{b+2}", 0], "latent_image": [f"{b}", 3]}},
+        f"{b+4}": {"class_type": "VAEDecode", "inputs": {"samples": [f"{b+3}", 0], "vae": ["4", 0]}},
+        f"{b+5}": {"class_type": "ImageFromBatch", "inputs": {"image": [f"{b+4}", 0], "batch_index": [f"{b}", 4], "length": 4096}},
+        f"{b+6}": {"class_type": "ImageBatch", "inputs": {"image1": fotos, "image2": [f"{b+5}", 0]}},
+    })
+    fotos = [f"{b+6}", 0]
+g.update({
+    "19": {"class_type": "CreateVideo", "inputs": {"images": fotos, "audio": ["7", 0], "fps": 25}},
+    "20": {"class_type": "SaveVideo", "inputs": {"video": ["19", 0], "filename_prefix": "kerbo", "format": "mp4", "codec": "h264"}},
+})
 req = urllib.request.Request("http://127.0.0.1:8188/prompt", data=json.dumps({"prompt": g}).encode(), headers={"Content-Type": "application/json"})
 try:
     pid = json.loads(urllib.request.urlopen(req).read())["prompt_id"]
