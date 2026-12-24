@@ -653,7 +653,14 @@ def plan_user(browser, user, key, force=False, redo=None):
                     if b.get("status") == "rehacer_guion":
                         b["status"], b["motivo"] = "descartada", (b.get("motivo") or "Tema repetido") + ": se ha escrito otro guion en su lugar."
                 bolsa.save(uid, bl)
+                import collections
+                pend = collections.Counter(x["tipo"] for x in bl if x.get("status") == "pendiente")
                 for k, b in enumerate(rehacer):
+                    if pend[b["tipo"]] >= (8 if b["tipo"] == "reel" else 5):
+                        # ya hay guiones de sobra de ese tipo: no se gasta otro consejo (no se repiten nunca) en reponerlo
+                        log(f"  🔁 Bolsa: guion retirado «{b.get('tema', '')}» ({b['tipo']}); no se repone, ya hay {pend[b['tipo']]} esperando")
+                        continue
+                    pend[b["tipo"]] += 1
                     if k:
                         time.sleep(25)  # repartir las peticiones a la IA (límite por minuto de Groq)
                     log(f"  🔁 Bolsa: guion retirado «{b.get('tema', '')}» ({b['tipo']}) → se escribe otro de un tema distinto")
@@ -734,6 +741,7 @@ def plan_user(browser, user, key, force=False, redo=None):
     init_js += ";window.__brandPhotos=" + json.dumps(brand_photos) + ";"
     faceless = str(((user.get("config") or {}).get("plan") or {}).get("estilo_video", "faceless")) != "clasico"
     init_js += f";window.__faceless={'true' if faceless else 'false'};"
+    init_js += f";window.__animado={'true' if user.get('estilo_visual') == 'animado' else 'false'};"
 
     CUR.update({"user": user, "key": key})
     page = browser.new_page(viewport={"width": 480, "height": 900})
@@ -1101,7 +1109,7 @@ def plan_user(browser, user, key, force=False, redo=None):
         hace_mes = now - timedelta(days=30)
         temas = {_t(k.get("tema")) for k in kept if k.get("tema")} | {
             _t(q.get("tema")) for q in queue if q.get("tema") and q.get("status") in ("published", "scheduled", "pending")
-            and q["id"] not in gone and hace_mes <= datetime.fromisoformat(q["publishAt"]) <= now}
+            and q.get("id") not in gone and q.get("publishAt") and hace_mes <= datetime.fromisoformat(q["publishAt"]) <= now}
         temas.discard("")
 
         def _clash(it):
@@ -1563,6 +1571,19 @@ def vertical_captura(data, W=1080, H=1350, arriba=0.05, margen=60):
         return out.read_bytes()
 
 
+ANIMADO = "stylized 3D animated film still, colorful soft lighting, clean shapes, "
+
+
+def estilo_imagen(prompt, user=None):
+    """Si la cuenta va en dibujo 3D (como Kerbo), las imágenes de los carruseles también: el estilo va DELANTE (el
+    prompt se recorta por el final) y se quitan las palabras que piden foto realista (FLUX entiende mal las negaciones)."""
+    u = user if user is not None else (CUR.get("user") or {})
+    if u.get("estilo_visual") != "animado" or str(prompt).startswith(ANIMADO):
+        return prompt
+    p = re.sub(r",?\s*\b(photo-?realistic|hyper-?realistic|realistic|vertical photo|photograph(y|ic)?|photo|DSLR|35mm|cinematic still)\b", "", str(prompt), flags=re.I)
+    return ANIMADO + re.sub(r"\s*,\s*,+", ",", p).strip(" ,")
+
+
 CUR = {}  # usuario que se está planificando (para que las imágenes puedan salir de su galería)
 
 
@@ -1582,10 +1603,7 @@ def gen_image(prompt, seed, log=print):
                 return d
         except Exception as e:  # noqa: BLE001
             log(f"    ⚠ Galería: {str(e)[:100]}")
-    if (CUR.get("user") or {}).get("estilo_visual") == "animado" and "stylized 3D animation" not in str(prompt):
-        # la cuenta va en dibujo 3D (como Kerbo): nada de fotos realistas ni caras de personas reales en los carruseles
-        prompt = (str(prompt) + ", stylized 3D animation style like a modern animated film, soft colorful lighting, "
-                  "clean shapes, no photorealism, no realistic human faces, no people looking at the camera")
+    prompt = estilo_imagen(prompt)
     d = gen_image_worker(prompt, seed, log) or gen_pollinations(prompt, seed, log)
     if not d:
         return d

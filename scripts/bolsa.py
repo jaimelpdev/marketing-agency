@@ -114,7 +114,15 @@ def add(user, pieces, today, log=print):
         clips = veo.plan_clips(p)
         if not clips:
             continue
-        if p["tipo"] == "reel" and sum(1 for x in bolsa if x.get("tipo") == "reel" and x.get("status") == "pendiente") >= 8:
+        _pend = lambda t: sum(1 for x in bolsa if x.get("tipo") == t and x.get("status") == "pendiente")  # noqa: E731
+        if p["tipo"] == "reel" and _pend("reel") >= 8 and _pend("historia") >= 6:
+            # sobran guiones de los dos tipos: este no entra y su consejo vuelve al banco para otro día
+            import brain
+            if p.get("entrada"):
+                brain.liberar_entrada(user, p["entrada"])
+            log(f"    ⏸ La bolsa ya va llena: «{p.get('tema', '')}» no entra (su consejo queda libre)")
+            continue
+        if p["tipo"] == "reel" and _pend("reel") >= 8:
             # sale un reel al día y la bolsa ya tiene de sobra; faltan historias: este guion (y su consejo, que ya
             # no se repetirá) sale como historia en lugar de quedarse semanas esperando
             p = {**p, "tipo": "historia"}
