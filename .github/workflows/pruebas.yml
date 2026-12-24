@@ -1,0 +1,23 @@
+name: 🧪 Pruebas
+
+on:
+  push:
+    branches: [main]
+    paths: ["scripts/**", "tests/**", "content/users/*/confianza.json", "content/users/*/producto.md"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  reglas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - run: python -m compileall -q scripts
+      - run: python tests/test_reglas.py
