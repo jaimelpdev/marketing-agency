@@ -56,7 +56,7 @@ def flujo(cuenta, perfil, palabra, nombre, web):
         {"id": "tag_i", "type": "add_tag", "config": {"tag": "nivel-inicio"}},
         {"id": "tag_m", "type": "add_tag", "config": {"tag": "nivel-medio"}},
         {"id": "tag_p", "type": "add_tag", "config": {"tag": "nivel-pro"}},
-        {"id": "espera", "type": "delay", "config": {"minutes": 1440}},
+        {"id": "espera", "type": "delay", "config": {"delayMinutes": 1440}},
         _msg("seguimiento", f"¡Hola otra vez! ¿Pudiste probar {nombre}?",
              [pb("Sí, ya la tengo", "YA"), pb("Me he atascado", "AYUDA"), pb("Aún no", "AUN_NO")]),
         {"id": "w2", "type": "wait_for_reply", "config": {"saveAs": "seguimiento", "timeoutMinutes": 2880}},
