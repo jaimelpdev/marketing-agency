@@ -293,5 +293,25 @@ class BolsaHuecos(unittest.TestCase):
         self.assertEqual(q[0].get("bolsa"), "r1")  # hueco cercano: no se espera
 
 
+
+class BancoConsejos(unittest.TestCase):
+    def test_guion_caducado_devuelve_su_consejo(self):
+        import tempfile, json as _j
+        import brain, bolsa
+        with tempfile.TemporaryDirectory() as td:
+            f = Path(td) / "entradas.json"
+            f.write_text(_j.dumps([{"d": "2026-11-01", "e": "ZONA MUERTA DEL VOLANTE"}, {"d": "2026-11-01", "e": "TRAIL BRAKING"}]))
+            orig = brain._entradas_file
+            brain._entradas_file = lambda u: f
+            try:
+                b = [{"id": "b-1", "status": "pendiente", "created": "2026-11-01", "entrada": "Zona muerta del volante"},
+                     {"id": "b-2", "status": "descartada", "created": "2026-11-01", "entrada": "TRAIL BRAKING"},
+                     {"id": "b-3", "status": "lista", "created": "2026-11-01", "entrada": "X"}]
+                quedan = bolsa.prune(b, "2026-12-24", {"id": "u"})
+                self.assertEqual([x["id"] for x in quedan], ["b-3"])
+                self.assertEqual([x["e"] for x in _j.loads(f.read_text())], ["TRAIL BRAKING"])
+            finally:
+                brain._entradas_file = orig
+
 if __name__ == "__main__":
     unittest.main(verbosity=1)

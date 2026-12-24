@@ -125,6 +125,7 @@ def add(user, pieces, today, log=print):
         caption = (str(p.get("caption", "")) + "\n\n" + str(p.get("hashtags", ""))).strip() if p["tipo"] != "historia" else ""
         bolsa.append({
             "id": bid, "tipo": p["tipo"], "tema": p.get("tema", ""), "gancho": p.get("gancho", ""),
+            **({"entrada": p["entrada"]} if p.get("entrada") else {}),
             "caption": caption[:2200], "nota": p.get("nota") or 6, "created": today, "status": "pendiente", "dir": DIRECCION,
             "veo": {"clips": clips,
                     "voz": daily.VOICES.get(p.get("voz") if p.get("voz") in ("mujer", "hombre") else "mujer"),
@@ -177,9 +178,15 @@ def redirect(user, key, log=print):
     return n
 
 
-def prune(bolsa, today):
+def prune(bolsa, today, user=None):
     lim = (datetime.fromisoformat(today) - timedelta(days=MAX_EDAD_DIAS)).date().isoformat()
-    return [b for b in bolsa if b.get("status") == "lista" or b.get("created", today) >= lim]
+    fuera = [b for b in bolsa if not (b.get("status") == "lista" or b.get("created", today) >= lim)]
+    if user:
+        import brain
+        for b in fuera:  # el consejo de un guion que nunca se publicó vuelve al banco
+            if b.get("entrada") and b.get("status") in ("pendiente", "fallo"):  # descartada = suele ser tema repetido: no vuelve
+                brain.liberar_entrada(user, b["entrada"])
+    return [b for b in bolsa if b not in fuera]
 
 
 def _proximos(uid, dias=3):

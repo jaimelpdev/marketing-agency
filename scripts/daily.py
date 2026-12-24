@@ -1281,7 +1281,7 @@ def fill_bolsa(user, queue=None):
         queue = load_json(qpath, [])
     tz = ZoneInfo(((user.get("config") or {}).get("plan") or {}).get("zona_horaria", "Europe/Madrid"))
     b = bolsa.load(uid)
-    pruned = bolsa.prune(b, datetime.now(tz).date().isoformat())
+    pruned = bolsa.prune(b, datetime.now(tz).date().isoformat(), user)
     if len(pruned) != len(b):
         bolsa.save(uid, pruned)
     changed = bolsa.fill(user, queue, tz, lambda *a: log(*a))
