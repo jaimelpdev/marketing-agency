@@ -126,7 +126,7 @@ Guarda tu **clave de acceso** (en Cuenta) para entrar desde otro dispositivo.
 
 ## 🎬 Modo Faceless (estilo principal de reels e historias)
 El estilo que más visitas da en vídeo corto sin cara: **imágenes generadas con IA a pantalla completa** (9:16) que cambian cada 2-3 segundos con movimiento suave de cámara, **voz narrando** de principio a fin con música baja de fondo, y **subtítulos grandes en el centro** palabra a palabra, con la palabra que se dice resaltada y contorno fuerte. Sin títulos, pegatinas, gráficos ni marcos.
-- **Guion:** narración continua de 25-45 s en segunda persona, con tono de quien quiere enseñar. Gancho en el primer segundo y medio, 90% de valor real del nicho y cierre invitando a seguir la cuenta. Solo 1 de cada 4 vídeos menciona el enlace del perfil, y de forma natural. Se mantiene la regla anti-inventos.
+- **Guion:** narración continua de 15-22 s en segunda persona, con tono de quien quiere enseñar. Gancho en el primer segundo y medio, 90% de valor real del nicho y cierre invitando a seguir la cuenta. Solo 1 de cada 4 vídeos menciona el enlace del perfil, y de forma natural. Se mantiene la regla anti-inventos.
 - **Imagen = lo que se dice:** la narración se trocea en frases y cada una lleva su propia imagen, que muestra literalmente lo que dice esa frase, con un estilo visual común (plano, luz, paleta) y las mismas personas, objetos y lugar en todo el vídeo. Sirve para cualquier negocio: una academia, una tienda o un hotel.
 - Se usa en todos los reels e historias; carruseles y posts siguen con su diseño, pero sus imágenes también pasan por el director de arte. Se cambia en **Ajustes → Estilo de vídeo: Faceless (recomendado) / Clásico**.
 - Con `POLLINATIONS_TOKEN` las imágenes se generan mucho más rápido (sin él, unos 15 s por imagen).
@@ -195,8 +195,21 @@ Instagram no deja que ningún programa ponga stickers interactivos de verdad (en
 - **Servicios gratuitos:** Groq, Pollinations y edge-tts son gratuitos con límites y pueden cambiar sus condiciones. Con muchas personas, el cupo de Groq se comparte entre todas.
 - **El repositorio es público** (lo exige Pages gratis): los vídeos y las colas de publicación son visibles, aunque de todos modos se van a publicar en Instagram.
 
+## 🛡 Confianza: que la gente se fíe y se descargue el producto
+- **Piezas de confianza** (`scripts/confianza.py`): cada 8 días, el carrusel del plan resuelve una duda sobre el producto (si es gratis, cómo se instala, qué pasa con los datos…). Los textos están en `content/users/<id>/confianza.json`, no los escribe la IA, y las imágenes son capturas reales de `producto.md`.
+- **Nada que haya dejado de ser verdad:** antes de usar un texto se lee la web del producto y se comprueba que las frases de `exige` siguen ahí. Si cambian el precio o la garantía, o la web no responde, ese texto no sale. Al cambiar la web, actualiza `confianza.json` y `producto.md`.
+- **Reels de producto:** uno de cada dos termina con la captura de la app y un rótulo comprobado («gratis para empezar, sin tarjeta»); si una función es de pago, se dice.
+- **Nada inventado:** `scripts/reglas.py` rechaza opiniones, número de usuarios, garantías de resultados, premios y «te paso la guía».
+- **Se mide:** `rendimiento.json` marca las piezas con `producto` y `confianza`.
+
+## 📏 Reglas que se cumplen siempre (`scripts/reglas.py`)
+Reels de 65 palabras como mucho (unos 22 s), uno al día y a las 14:00; el simulador solo se nombra dentro de un «si haces X, pierdes Y»; los reels sin producto cierran con «Sígueme para…». Los guiones de la bolsa que no cumplen se reescriben, dos por ejecución. Otra hora u otra prueba de horario: `"horas_prueba": ["14:00", "18:00"]` en `ajustes.json`.
+
+`seguidores.json` guarda los seguidores de cada día. En `rendimiento.json`, `"anulada": true` es una pieza que se quitó antes de publicarse: no cuenta.
+
 ## 🧪 Pruebas
 ```bash
+python tests/test_reglas.py               # reglas, confianza, calendario y medidas (sin internet, un segundo)
 cd worker && node test/worker.test.mjs   # servidor: cuentas, límites, Instagram, admin
 cd .. && pip install -r requirements.txt && python -m playwright install chromium
 python tests/run_mock.py                 # recorrido completo simulado: plan → vídeo con voz → publicación
@@ -205,7 +218,7 @@ python tests/run_mock.py                 # recorrido completo simulado: plan →
 
 ## Guionista e imágenes de calidad (FLUX)
 
-- **Guionista**: cada reel e historia faceless pasa por una llamada dedicada (`brain.write_script`) que reescribe la narración como una explicación útil de una sola idea (8-11 frases, 75-115 palabras; historias 4-6 frases), sin cifras inventadas ni venta. Después el director de arte pone una imagen a cada frase.
+- **Guionista**: cada reel e historia faceless pasa por una llamada dedicada (`brain.write_script`) que reescribe la narración como una explicación útil de una sola idea (5-7 frases, 65 palabras como mucho; historias 4-6 frases), sin cifras inventadas ni venta. Después el director de arte pone una imagen a cada frase.
 - **Imágenes**: el servidor (Cloudflare Worker) genera las imágenes con FLUX mediante Workers AI (`POST /admin/image`, gratis hasta 10.000 neuronas al día, de sobra para una semana de contenido). Hay que desplegar el worker una vez (`cd worker; npx wrangler deploy`) para activar el enlace `[ai]`. Si no está disponible, se usa el generador anónimo de reserva (peor calidad). Una clave `sk_…` de enter.pollinations.ai en `POLLINATIONS_TOKEN` también da FLUX.
 
 

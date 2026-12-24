@@ -32,6 +32,57 @@ def save(uid, bolsa):
     daily.save_json(_paths(uid)[1], bolsa)
 
 
+def final_app(user, captura, out):
+    """El final de un reel de producto: captura real de la app y, si sigue siendo verdad, el rótulo que quita dudas."""
+    import confianza
+    import veo
+    return {"clip": veo.image_clip(captura["url"], out), "t": captura["t"], "sello": confianza.sello(user), "fijo": True}
+
+
+def incumple(b):
+    """Lo que un guion de la bolsa incumple de las reglas de la cuenta (vacío = bien)."""
+    import reglas
+    if b.get("tipo") != "reel":
+        return []
+    v = b.get("veo") or {}
+    cap = (v.get("captura") or {}).get("t", "")
+    texto = " ".join([c.get("t", "") for c in v.get("clips") or []] + [cap])
+    out = []
+    n = len(texto.split())
+    if n > reglas.TOPE:
+        out.append(f"{n} palabras (máximo {reglas.MAX_PALABRAS})")
+    primera = re.split(r"(?<=[.!?])\s+", texto.strip())[0]
+    g = reglas.gancho_malo(b.get("gancho")) or reglas.gancho_malo(primera)
+    if g:
+        out.append("el gancho " + g)
+    if reglas.INVENTADO.search(texto + " " + str(b.get("caption", ""))) or reglas.PROMESA.search(texto + " " + str(b.get("caption", ""))):
+        out.append("afirma o promete algo que no se puede demostrar ni cumplir")
+    return out
+
+
+MAX_REHACER = 2  # guiones que se reescriben por ejecución (cada uno gasta cupo de la IA)
+
+
+def depurar(user, log=print):
+    """Marca para reescribir los guiones de reel aún sin clips que no cumplen las reglas. Pocos cada vez."""
+    uid = user["id"]
+    if "veo" not in user:  # sin saber qué clips hay subidos, mejor no tocar nada
+        return 0
+    bolsa = load(uid)
+    n = sum(1 for b in bolsa if b.get("status") == "rehacer_guion")
+    antes = n
+    malos = [(b, incumple(b)) for b in bolsa if b.get("status") == "pendiente" and not en_marcha(user, b["id"]) and not b.get("rehacer")]
+    for b, mal in sorted([x for x in malos if x[1]], key=lambda x: -len(x[1])):
+        if n >= MAX_REHACER:
+            break
+        b["status"], b["motivo"] = "rehacer_guion", "; ".join(mal)[:200]
+        n += 1
+        log(f"  📏 Guion a reescribir «{b.get('tema', '')}»: {b['motivo']}")
+    if n > antes:
+        save(uid, bolsa)
+    return n - antes
+
+
 def add(user, pieces, today, log=print):
     """Mete en la bolsa los guiones de vídeo del plan (con su lista de clips de Veo)."""
     import daily
@@ -40,6 +91,11 @@ def add(user, pieces, today, log=print):
     bolsa = load(uid)
     n = 0
     for k, p in enumerate(pieces):
+        import reglas
+        mal = reglas.fallos_guion(p, {"nombre": p.get("producto_nombre", "")} if p.get("producto") else None)
+        if mal:
+            log(f"    ✗ «{p.get('tema', '')}» no entra en la bolsa: {'; '.join(mal)}")
+            continue
         clips = veo.plan_clips(p)
         if not clips:
             continue
@@ -140,7 +196,7 @@ def summary(uid, have=None):
     lista = [b for b in bolsa if b.get("status") == "lista"]
     # prioridad: primero el tipo del que hay menos vídeos listos, luego la mejor nota y luego el más antiguo
     stock = {t: sum(1 for b in lista if b["tipo"] == t) for t in ("reel", "historia")}
-    pend.sort(key=lambda b: (stock.get(b["tipo"], 0), -float(b.get("nota") or 0), b.get("created", "")))
+    pend.sort(key=lambda b: (stock.get(b["tipo"], 0), len(incumple(b)), -float(b.get("nota") or 0), b.get("created", "")))
     pend = _variar(uid, pend)
     out = [{"id": b["id"], "tipo": b["tipo"], "tema": b.get("tema", ""), "nota": b.get("nota"), "status": "pendiente",
             **({"rehacer": b["rehacer"]} if b.get("rehacer") else {}),
@@ -180,7 +236,7 @@ def assemble(user, bid, log=print):
             log(f"    ⚠ Galería: {str(e)[:120]}")
         if v.get("captura"):  # el final del vídeo de producto: captura real de la app
             try:
-                segs.append({"clip": veo.image_clip(v["captura"]["url"], Path(td) / "captura.mp4"), "t": v["captura"]["t"]})
+                segs.append(final_app(user, v["captura"], Path(td) / "captura.mp4"))
                 log("    📸 Final con captura real de la app")
             except Exception as e:  # noqa: BLE001
                 log(f"    ⚠ No se pudo usar la captura ({e}); el vídeo acaba sin ella")
@@ -227,7 +283,7 @@ def assemble_stock(user, bid, log=print):
             return False
         if v.get("captura"):
             try:
-                segs.append({"clip": veo.image_clip(v["captura"]["url"], Path(td) / "captura.mp4"), "t": v["captura"]["t"]})
+                segs.append(final_app(user, v["captura"], Path(td) / "captura.mp4"))
             except Exception as e:  # noqa: BLE001
                 log(f"    ⚠ No se pudo usar la captura ({e})")
         folder = daily.DOCS / "media" / uid / "bolsa" / bid
@@ -318,7 +374,7 @@ def assemble_sin_pc(user, bid, log=print):
             return False
         if v.get("captura"):
             try:
-                segs.append({"clip": veo.image_clip(v["captura"]["url"], Path(td) / "captura.mp4"), "t": v["captura"]["t"]})
+                segs.append(final_app(user, v["captura"], Path(td) / "captura.mp4"))
             except Exception as e:  # noqa: BLE001
                 log(f"    ⚠ No se pudo usar la captura ({e})")
         folder = daily.DOCS / "media" / uid / "bolsa" / bid
@@ -340,7 +396,7 @@ def assemble_sin_pc(user, bid, log=print):
     return True
 
 
-HORA = {"reel": "19:30", "historia": "09:00"}
+HORA = {"reel": "14:00", "historia": "09:00"}
 
 
 def add_slots(queue, bolsa, now, tz, log=print, days=3, user=None):
@@ -386,6 +442,21 @@ def add_slots(queue, bolsa, now, tz, log=print, days=3, user=None):
             added = True
             log(f"  ➕ Hueco nuevo de {tipo} el {when.strftime('%d/%m %H:%M')} para un vídeo de Veo ya montado" if not de_archivo else f"  ➕ Hueco nuevo de {tipo} el {when.strftime('%d/%m %H:%M')} (se montará con vídeo de archivo)")
     return added
+
+
+def un_reel_al_dia(queue, now, tz, log=print):
+    """Quita los huecos de reel de un día que ya tiene otro reel (dos el mismo día se quitan vistas)."""
+    vistos, quitar = set(), []
+    fecha = lambda q: datetime.fromisoformat(q["publishAt"]).astimezone(tz)  # noqa: E731
+    futuros = [q for q in queue if q.get("tipo") == "reel" and q.get("status") in ("pending", "scheduled", "prueba", "esperando_veo", "hueco") and fecha(q) > now]
+    for q in sorted(futuros, key=lambda q: (q.get("status") == "hueco", q["publishAt"])):  # lo ya montado manda sobre los huecos
+        if fecha(q).date() in vistos and q.get("status") == "hueco":
+            quitar.append(q)
+        vistos.add(fecha(q).date())
+    for q in quitar:
+        queue.remove(q)
+        log(f"  ↷ Hueco de reel del {fecha(q).strftime('%d/%m %H:%M')} quitado: ese día ya hay otro reel")
+    return bool(quitar)
 
 
 MAX_REPETIR = 2  # cada clip se puede rechazar como mucho 2 veces; a la tercera se acepta (para no atascar la bolsa)
@@ -452,7 +523,8 @@ def fill(user, queue, tz, log=print):
     uid = user["id"]
     bolsa = load(uid)
     now = datetime.now(tz)
-    changed = add_slots(queue, bolsa, now, tz, log, user=user)
+    changed = un_reel_al_dia(queue, now, tz, log)
+    changed = add_slots(queue, bolsa, now, tz, log, user=user) or changed
     try:  # días sin el PC del dueño: los huecos de las próximas 30 h sin vídeo de Veo listo se montan con Pexels
         import stock
         for h in sorted([q for q in queue if q.get("status") == "hueco"], key=lambda q: q["publishAt"]):
@@ -494,7 +566,7 @@ def fill(user, queue, tz, log=print):
         kerbo = daily.load_json(daily.CONTENT / "users" / uid / "kerbo.json", {})
         cands = sorted([b for b in bolsa if b.get("status") == "lista" and b["tipo"] == h["tipo"]
                         and (kerbo.get(b["id"]) or {}).get("estado") != "pendiente"],  # mientras Kerbo graba su gancho, ese vídeo espera
-                       key=lambda b: (brain.familia(b.get("tema")) in cerca, -float(b.get("nota") or 0), b.get("listo", "")))
+                       key=lambda b: (brain.familia(b.get("tema")) in cerca, len(incumple(b)), -float(b.get("nota") or 0), b.get("listo", "")))
         if cands and brain.familia(cands[0].get("tema")) in cerca and when > now + timedelta(hours=30):
             continue  # solo hay vídeos del mismo tema que lo de alrededor: se espera a que haya otro (si no llega, sale este cerca de la hora)
         if not cands:
