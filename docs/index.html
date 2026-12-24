@@ -2070,6 +2070,10 @@ function renderSchedule() {
       if (nAll) { row.classList.add("clk"); row.addEventListener("click", () => toggleVeo(row, it)); }
       bb.appendChild(row);
     });
+    bol.filter(x => x.status === "lista" && x.prediccion).slice(0, 6).forEach(it => {
+      const p = it.prediccion;
+      bb.appendChild(el("div", { class: "qitem", title: p.mejora || "" }, [el("span", { class: "w", text: "🔮 " + p.viral }), el("span", { text: (TYPES[it.tipo] ? TYPES[it.tipo].icon + " " : "") + (it.tema || "") }), el("span", { class: "s", text: "gancho " + p.gancho + " · retención " + p.retencion }), el("span", { class: "s", style: "flex-basis:100%;opacity:.75", text: p.mejora ? "💡 " + p.mejora : "" })]));
+    });
     b.appendChild(el("div", { class: "sched" }, [el("h3", { text: "🎥 Bolsa de vídeos Veo" }), el("p", { style: "margin:0 0 8px;font-size:14px", text: lis + " vídeo(s) listos para los próximos huecos · " + pen.length + " guion(es) esperando clips. Cada día se generan los clips que da el cupo gratis y en cada hueco sale el mejor vídeo listo." }), bb]));
   }
   b.appendChild(el("div", { class: "sched" }, [el("h3", { text: "🤖 Piloto automático" + (HOST.plan.auto === false ? " (en pausa)" : "") }), nc ? el("div", { class: "busy-note", text: "📝 Creando " + (nc === 1 ? "la publicación" : nc + " publicaciones") + " que pediste en el chat…" }) : null, R.replan ? el("div", { class: "busy-note", text: "🔄 Rehaciendo la semana… estará lista en 20-40 minutos." }) : null, me.status.estrategia ? el("p", { style: "margin:0 0 8px;font-size:14px", text: me.status.estrategia }) : null, box]));
