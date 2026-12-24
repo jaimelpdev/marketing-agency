@@ -575,6 +575,14 @@ def reject_clips(user, bolsa, b, malos, log=print):
     log(f"    ↺ «{b.get('tema', '')}»: {len(malos)} clip(s) a repetir en Flow; se montará cuando estén")
 
 
+def _nota(b):
+    try:
+        import predictor
+        return predictor.nota(b)
+    except Exception:  # noqa: BLE001
+        return float(b.get("nota") or 0) * 10
+
+
 def fill(user, queue, tz, log=print):
     """Rellena los huecos de vídeo del calendario con los mejores vídeos ya montados de la bolsa.
     Los huecos cuya hora ya ha pasado sin vídeo se marcan como no publicados. Devuelve True si cambió algo."""
@@ -582,6 +590,12 @@ def fill(user, queue, tz, log=print):
     uid = user["id"]
     bolsa = load(uid)
     now = datetime.now(tz)
+    try:  # predictor propio: nota de gancho/retención/viral a los reels montados, para publicar primero el mejor
+        import predictor
+        if predictor.puntuar_bolsa(user, bolsa, log):
+            save(uid, bolsa)
+    except Exception as e:  # noqa: BLE001
+        log(f"    (predictor no disponible: {str(e)[:80]})")
     changed = un_reel_al_dia(queue, now, tz, log)
     changed = add_slots(queue, bolsa, now, tz, log, user=user) or changed
     try:  # días sin el PC del dueño: los huecos de las próximas 30 h sin vídeo de Veo listo se montan con Pexels
@@ -649,7 +663,7 @@ def fill(user, queue, tz, log=print):
             return reciente and when > now + timedelta(hours=3)
 
         cands = sorted([b for b in bolsa if b.get("status") == "lista" and b["tipo"] == h["tipo"] and not _espera_kerbo(b)],
-                       key=lambda b: (brain.familia(b.get("tema")) in cerca, len(incumple(b)), -float(b.get("nota") or 0), b.get("listo", "")))
+                       key=lambda b: (brain.familia(b.get("tema")) in cerca, len(incumple(b)), -_nota(b), b.get("listo", "")))
         if cands and brain.familia(cands[0].get("tema")) in cerca and when > now + timedelta(hours=30):
             continue  # solo hay vídeos del mismo tema que lo de alrededor: se espera a que haya otro (si no llega, sale este cerca de la hora)
         if not cands:
