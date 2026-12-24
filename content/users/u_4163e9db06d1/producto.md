@@ -1,6 +1,6 @@
 ---
 nombre: LAPRIQ
-cta: Descárgala gratis desde el enlace de la bio
+cta: Comenta LAPRIQ y te paso el enlace por privado
 capturas:
   - "https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/curvas.jpg => telemetría: las curvas de tu vuelta ordenadas de peor a mejor con el tiempo que pierdes en cada una y qué hacer en la peor (abres gas tarde, sube el pie derecho antes)"
   - "https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/curva_consejo.jpg => el consejo de una curva: abres gas tarde en la curva 2, llegas al 100 % de gas 115 m después de tu referencia, y qué hacer"
