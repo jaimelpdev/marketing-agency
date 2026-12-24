@@ -141,7 +141,8 @@ def render(escena, dura, out, log=print, tomas=8):
     guion = {"formato": "vertical", "fps": 30, "marca": "", **estilo, "escenas": [e]}
     (RAIZ / "material").mkdir(exist_ok=True)
     (RAIZ / "guion.js").write_text("window.GUION=" + json.dumps(guion, ensure_ascii=False) + ";\n", encoding="utf-8")
-    env = {**os.environ, **({"FONDO_OSCURO": "1"} if estilo.get("fondo") else {})}
+    env = {**os.environ, **({"FONDO_OSCURO": "1"} if estilo.get("fondo") else {}),
+           **({"SIN_GPU": "1"} if os.environ.get("CI") else {})}  # los servidores de GitHub no tienen tarjeta gráfica: WebGL por software
     if os.environ.get("CHROME_PATH") and not env.get("CHROME"):
         env["CHROME"] = os.environ["CHROME_PATH"]
     tmp = RAIZ / "_cache" / "inserto.mp4"
