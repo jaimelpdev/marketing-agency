@@ -453,10 +453,10 @@ FAMILIAS = [
     ("telemetría", "telemetría y análisis de vueltas", r"telemetr|compar\w* (tus |las )?vueltas|vuelta de referencia|repetici[oó]n"),
     ("frenada", "frenada y trail braking", r"fren|trail|abs\b"),
     ("acelerador", "acelerador, pesos y equilibrio del coche", r"aceler|transferencia|pesos?\b|subvir|sobrevir|marcha|suavidad|levantar el pie"),
-    ("trazada", "trazada, vértices y curvas", r"trazad|v[eé]rtice|curva|mira lejos|anticipaci[oó]n|pianos?\b|l[ií]nea de|referencia"),
-    ("equipo", "equipo y configuración (FFB, FOV, volante, postura)", r"ffb|force feedback|fov|campo de visi|pantalla|postura|rigidez|cockpit|volante|grados|c[eé]lula|pedales"),
-    ("setup", "setup del coche", r"setup|reglaje|ajustes? del coche|lluvia|seco"),
-    ("práctica", "práctica, constancia y mentalidad", r"constancia|consisten|pr[aá]ctic|reto|desaf[ií]o|ayudas|una cosa|empezar|carrera|errores comunes"),
+    ("trazada", "trazada, vértices y curvas", r"trazad|v[eé]rtice|curva|mira lejos|anticipaci[oó]n|pianos?\b|l[ií]nea de|referencia|chicane|pista nueva|aprender una pista"),
+    ("equipo", "equipo y configuración (FFB, FOV, volante, postura)", r"ffb|force feedback|fov|campo de visi|pantalla|postura|rigidez|cockpit|volante|grados|c[eé]lula|pedal"),
+    ("setup", "setup del coche", r"setup|reglaje|ajustes? del coche|lluvia|seco|muelle|amortigua|suspensi|diferencial|barras? estab|altura del coche|aerodin|aler[oó]n|ca[ií]da|convergencia"),
+    ("práctica", "práctica, constancia y mentalidad", r"constancia|consisten|pr[aá]ctic|reto|desaf[ií]o|ayudas|una cosa|empezar|carrera|errores comunes|tr[aá]fico|boxes|vuelta perfecta|la pista evoluciona|evoluci[oó]n de la pista"),
 ]
 
 
@@ -600,9 +600,9 @@ def producto(user):
 CUOTA_PRODUCTO = {"reel": 0.5, "carrusel": 0.34}  # parte de las piezas que termina enseñando el producto
 
 
-def cuenta_producto(udir, dias=14):
-    """{tipo: [piezas recientes o en camino, cuántas son de producto]}, para repartirlas sin saturar."""
-    lim = (datetime.now() - timedelta(days=dias)).date().isoformat()
+def cuenta_producto(udir):
+    """{tipo: [piezas en camino, cuántas son de producto]}, para repartirlas sin que salgan varias seguidas."""
+    hoy = datetime.now().date().isoformat()
     out = {t: [0, 0] for t in CUOTA_PRODUCTO}
     for name in ("queue.json", "bolsa.json"):
         try:
@@ -610,7 +610,7 @@ def cuenta_producto(udir, dias=14):
         except Exception:  # noqa: BLE001
             continue
         for x in filas:
-            if x.get("tipo") not in out or x.get("confianza") or str(x.get("publishAt") or x.get("created") or "")[:10] < lim:
+            if x.get("tipo") not in out or x.get("confianza") or (name == "queue.json" and str(x.get("publishAt") or "")[:10] < hoy):
                 continue
             if x.get("status") not in (("pending", "scheduled", "published") if name == "queue.json" else ("pendiente", "lista")):
                 continue
@@ -624,7 +624,9 @@ def toca_producto(cuenta, tipo):
     if tipo not in cuenta:
         return False
     n, p = cuenta[tipo]
-    si = (p + 1) / (n + 1) <= CUOTA_PRODUCTO[tipo]
+    ultima = cuenta.setdefault("ultima", {})
+    si = (p + 1) / (n + 1) <= CUOTA_PRODUCTO[tipo] and not ultima.get(tipo)  # nunca dos seguidas en el mismo plan
+    ultima[tipo] = si
     cuenta[tipo] = [n + 1, p + si]
     return si
 
@@ -949,6 +951,11 @@ Responde SOLO con JSON: {{"entrada":"la entrada del conocimiento que explicas (o
             previas = [b["t"] for b in piece["beats"]]
             review_script(piece, negocio, key, log, saber)
             reglas.cerrar(piece, prod, previas)  # si el revisor se ha llevado por delante el cierre, se repone
+            if piece["beats"][0]["t"] != previas[0]:  # el revisor corrigió el gancho: la portada tiene que decir lo mismo
+                piece["gancho"] = piece["beats"][0]["t"]
+            if prod and not story:
+                import confianza
+                confianza.poner_frase(user, piece, prod)
             acortar(piece, prod, key, log)
             mal = reglas.fallos_guion(piece, prod)
             if mal:
@@ -1261,6 +1268,8 @@ Responde SOLO con JSON: {{"caption":"…","hashtags":"#… #… #…"{', "cita_p
         if not motivos or intento == 2 and not bad and not any("producto" in m or "demostrar" in m for m in motivos) and 60 <= len(cap) <= 900:
             if prod:  # una duda resuelta, con un texto comprobado en la web del producto
                 import confianza
+                if piece.get("beats"):
+                    cap = confianza.frase_en_pie(user, cap, piece.get("tema"), prod)
                 extra_c = confianza.linea(user, sum(map(ord, str(piece.get("tema", "")))))
                 if extra_c:
                     cap += "\n" + extra_c

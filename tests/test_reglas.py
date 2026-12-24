@@ -203,6 +203,22 @@ class Confianza(unittest.TestCase):
         self.assertEqual(confianza.sello(JAIME), "")
         self.assertNotIn(confianza.siguiente(JAIME, [], self.now, lambda *a: None)["id"], ("instalar", "gratis"))
 
+    def test_frase_de_la_app(self):
+        for x in self.conf["frases_app"]:
+            for u in self.conf["webs"].values():
+                confianza.WEBS[u] += " " + confianza._plano(" ".join(f for v in x["exige"].values() for f in v))
+        for tema in ("Trail braking", "Vértice tardío", "Presión de neumáticos", "FOV", "Telemetría", "Diferencial", "Algo raro"):
+            texto, url = confianza.frase_app(JAIME, tema)
+            self.assertTrue(texto.startswith("LAPRIQ") and url.startswith("https://"), tema)
+        p = guion("Si frenas mal, pierdes la salida.", "Frena recto.", "Suelta poco a poco.", "LAPRIQ mide tus periféricos.", PROD["cta"] + ".")
+        self.assertTrue(confianza.poner_frase(JAIME, p, PROD))
+        self.assertEqual(len(p["beats"]), 5)
+        self.assertNotIn("periféricos", " ".join(p["guion"]))
+        self.assertEqual(reglas.fallos_guion(p, PROD), [])
+        cap = confianza.frase_en_pie(JAIME, "Frena mejor\n\nLapriq mide tus periféricos.\n" + PROD["cta"], "Frenada", PROD)
+        self.assertNotIn("periféricos", cap)
+        self.assertIn(PROD["cta"], cap)
+
     def test_textos(self):
         for p in self.conf["piezas"]:
             v = confianza.aplicar(JAIME, {}, p)

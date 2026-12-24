@@ -78,7 +78,22 @@ def depurar(user, log=print):
         b["status"], b["motivo"] = "rehacer_guion", "; ".join(mal)[:200]
         n += 1
         log(f"  📏 Guion a reescribir «{b.get('tema', '')}»: {b['motivo']}")
-    if n > antes:
+    import brain
+    import confianza
+    prod = brain.producto(user)
+    puestas = 0
+    for b in bolsa:  # guiones de producto aún sin montar: la frase de la app, comprobada y con su captura
+        cap = (b.get("veo") or {}).get("captura")
+        if not prod or not cap or b.get("status") != "pendiente" or b.get("tipo") != "reel":
+            continue
+        texto, url = confianza.frase_app(user, b.get("tema"))
+        if texto and url and not cap["t"].startswith(texto):
+            b["veo"]["captura"] = {"t": f"{texto} {prod['cta'].rstrip('.')}.", "url": url}
+            b["caption"] = confianza.frase_en_pie(user, b.get("caption", ""), b.get("tema"), prod)
+            puestas += 1
+    if puestas:
+        log(f"  🛡 {puestas} guion(es) de la bolsa con la frase de la app comprobada")
+    if n > antes or puestas:
         save(uid, bolsa)
     return n - antes
 
