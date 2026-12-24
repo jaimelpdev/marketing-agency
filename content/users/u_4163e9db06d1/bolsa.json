@@ -2218,7 +2218,16 @@
     "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-22-04-reel/cover.jpg",
     "fuente": "ia-hf+galeria+pexels",
     "listo": "2026-12-24T12:32",
-    "revisada": true
+    "revisada": true,
+    "prediccion": {
+      "gancho": 65,
+      "retencion": 72,
+      "viral": 61,
+      "motivo": "El texto plantea un problema claro de conducción, pero empezar con una captura estática de menú resta impacto visual en los primeros segundos.",
+      "mejora": "Arranca directamente con el coche trompeando o perdiendo el control al tocar un piano antes de enseñar el menú del setup.",
+      "v": 1,
+      "modelo": "gemini-3.5-flash"
+    }
   },
   {
     "id": "b-2026-12-23-01-reel",
