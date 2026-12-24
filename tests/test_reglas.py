@@ -357,5 +357,34 @@ class BolsaLlena(unittest.TestCase):
             finally:
                 daily.CONTENT, veo.plan_clips, rg.fallos_guion, brain._entradas_file = orig
 
+
+class Insertos(unittest.TestCase):
+    def test_elige_del_guion_y_nunca_gancho_ni_final(self):
+        import estudio, shutil as _sh
+        orig = _sh.which
+        estudio.shutil.which = lambda x: "/usr/bin/node"
+        try:
+            marcados = 0
+            for k in range(60):
+                segs = [{"t": "Si frenas tarde pierdes la curva."}, {"t": "Baja la presión un 30 % al girar"},
+                        {"t": "Frena, suelta y gira antes"}, {"t": "Sígueme para más."}]
+                if estudio.elegir({"id": "u-test"}, f"b-{k}", "reel", segs, lambda *a: None):
+                    marcados += 1
+                    con = [i for i, x in enumerate(segs) if x.get("inserto")]
+                    self.assertEqual(len(con), 1)
+                    self.assertNotIn(con[0], (0, 3))
+                    e = segs[con[0]]["inserto"]
+                    self.assertIn(e["estilo"], estudio.ESTILOS)
+                    if e["tipo"] == "dato":
+                        self.assertEqual(e["hasta"], 30)
+            self.assertTrue(10 < marcados < 50)  # solo en parte de los reels
+        finally:
+            estudio.shutil.which = orig
+
+    def test_no_inventa(self):
+        import estudio
+        self.assertIsNone(estudio._dato("El neumático trabaja mejor caliente"))
+        self.assertIsNone(estudio._verbos("Frena con calma"))
+
 if __name__ == "__main__":
     unittest.main(verbosity=1)

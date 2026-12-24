@@ -4,3 +4,7 @@ __pycache__/
 local/config.json
 local/.venv/
 local/gpu_worker.log
+estudio/node_modules/
+estudio/_cache/
+estudio/material/
+estudio/guion.js

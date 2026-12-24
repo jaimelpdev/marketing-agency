@@ -200,14 +200,26 @@ def compose(segments, voice, rate, mood, out, log=print, music_free_only=False, 
         else:
             words = daily.tts(texts[i], voice, rate, mp3, fallback="es-ES-ElviraNeural")
         speech = daily.probe_duration(mp3)
-        cd = daily.probe_duration(s["clip"])
         L = speech + 0.45  # cada clip dura lo que su frase: ni huecos ni cortes
-        segs.append({"clip": s["clip"], "mp3": mp3, "words": words, "start": t0, "cd": cd, "L": L, "sello": s.get("sello") or "", "fijo": s.get("fijo")})
+        clip, fijo, sin_subs = s["clip"], s.get("fijo"), False
+        if s.get("inserto"):  # escena animada por código que enseña lo que dice la frase (ver estudio.py)
+            try:
+                import estudio
+                hecho = estudio.render(s["inserto"], L, tmp / f"inserto{i}.mp4", log)
+                if hecho:
+                    clip, fijo, sin_subs = hecho, True, True
+            except Exception as e:  # noqa: BLE001
+                log(f"    ⚠ Inserto no disponible ({str(e)[:100]}); va el clip normal")
+        cd = daily.probe_duration(clip)
+        segs.append({"clip": clip, "mp3": mp3, "words": words, "start": t0, "cd": cd, "L": L, "sello": s.get("sello") or "", "fijo": fijo,
+                     "sin_subs": sin_subs})
         t0 += L
     total = t0
 
     ev = []
     for s in segs:
+        if s.get("sin_subs"):  # el inserto ya escribe la frase en grande
+            continue
         ws = [(s["start"] + 0.15 + a, d, w) for a, d, w in s["words"] if w.strip()]
         # trozos de hasta 3 palabras y ~16 letras: así nunca se salen de la pantalla («NEUMÁTICOS TRASEROS. NOTAR» se cortaba)
         groups, cur = [], []
