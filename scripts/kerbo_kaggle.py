@@ -43,7 +43,7 @@ def _kaggle(*args, check=True):
     return (r.stdout or "") + (r.stderr or "")
 
 
-def hablar(imagen, wav, out, log=print, prompt=None, espera_max=110 * 60):
+def hablar(imagen, wav, out, log=print, prompt=None, espera_max=170 * 60):
     if not disponible():
         log("  Kaggle no configurado (faltan KAGGLE_USERNAME / KAGGLE_KEY)")
         return None

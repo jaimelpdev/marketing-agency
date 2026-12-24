@@ -16,7 +16,7 @@ import bolsa as bz  # noqa: E402
 import daily  # noqa: E402
 import kerbo_kaggle  # noqa: E402
 
-MAX_GANCHO = 6.4  # s: lo que cabe en un tramo de InfiniteTalk (161 fotogramas a 25 fps)
+MAX_GANCHO = 9.2  # s: un tramo de InfiniteTalk (161 fotogramas a 25 fps) + uno de alargue de 81 (72 nuevos)
 RETRATO = daily.CONTENT / "avatar" / "kerbo-2.jpg"
 
 
@@ -60,8 +60,8 @@ def procesar(uid, log=print):
     tz = daily.ZoneInfo("Europe/Madrid") if hasattr(daily, "ZoneInfo") else None
     now = datetime.now(tz) if tz else datetime.now().astimezone()
     huecos = sorted(datetime.fromisoformat(q["publishAt"]) for q in queue if q.get("tipo") == "reel" and q.get("status") == "hueco")
-    if huecos and huecos[0] - now < timedelta(hours=2, minutes=30):
-        log(f"· {uid}: el próximo hueco de reel es en menos de 2 h 30: no se bloquea ningún vídeo")
+    if huecos and huecos[0] - now < timedelta(hours=3, minutes=30):
+        log(f"· {uid}: el próximo hueco de reel es en menos de 3 h 30: no se bloquea ningún vídeo")
         return
     bolsa = bz.load(uid)
     cands = []

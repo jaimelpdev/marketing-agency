@@ -16,7 +16,7 @@ jobs:
   kerbo:
     runs-on: ubuntu-latest
     environment: github-pages
-    timeout-minutes: 180
+    timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
         with:
