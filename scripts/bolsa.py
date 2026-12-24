@@ -550,6 +550,18 @@ def fill(user, queue, tz, log=print):
             if sum(1 for b in bolsa if b.get("status") == "lista" and b["tipo"] == h["tipo"]) > ocupados:
                 continue
             pend_h = [e for e in summary(uid) if e.get("tipo") == h["tipo"] and e.get("status") == "pendiente"]
+            if not pend_h and h["tipo"] == "historia":
+                # sin guiones de historia en la bolsa (y suelen sobrar de reel): uno de reel sale como historia antes
+                # que dejar el hueco sin publicar
+                bl = load(uid)
+                sobra = sorted([b for b in bl if b.get("tipo") == "reel" and b.get("status") == "pendiente" and not en_marcha(user, b["id"])],
+                               key=lambda b: b.get("created", ""))
+                if len(sobra) >= 2:
+                    b = sobra[0]
+                    b.update({"tipo": "historia", "de_reel": True, "caption": ""})
+                    save(uid, bl)
+                    log(f"  🔁 Sin guiones de historia: «{b.get('tema', '')}» (guion de reel) saldrá como historia")
+                    pend_h = [e for e in summary(uid) if e.get("tipo") == "historia" and e.get("status") == "pendiente"]
             pend_h.sort(key=lambda e: en_marcha(user, e["id"]))  # los que Flow/la gráfica ya están haciendo, solo si no hay otro
             for e in pend_h:
                 if assemble_sin_pc(user, e["id"], log):
@@ -579,8 +591,20 @@ def fill(user, queue, tz, log=print):
         cerca = {brain.familia(q.get("tema")) for q in queue if q is not h and q.get("tema") and q.get("status") in ("pending", "scheduled", "prueba", "published")
                  and abs((datetime.fromisoformat(q["publishAt"]) - when).total_seconds()) < 2 * 86400}
         kerbo = daily.load_json(daily.CONTENT / "users" / uid / "kerbo.json", {})
-        cands = sorted([b for b in bolsa if b.get("status") == "lista" and b["tipo"] == h["tipo"]
-                        and (kerbo.get(b["id"]) or {}).get("estado") != "pendiente"],  # mientras Kerbo graba su gancho, ese vídeo espera
+        def _espera_kerbo(b):
+            """Kerbo presenta un reel al día (lo graba en Kaggle, ~1,5 h): un reel recién montado se deja unas horas en
+            la bolsa para que le dé tiempo, si su hueco no es inminente; mientras lo graba, espera siempre."""
+            if (kerbo.get(b["id"]) or {}).get("estado") == "pendiente":
+                return True
+            if not (daily.CONTENT / "users" / uid / "kerbo.json").exists() or b["id"] in kerbo or b["tipo"] != "reel":
+                return False
+            try:
+                reciente = datetime.fromisoformat(b.get("listo", "")).replace(tzinfo=None) > datetime.now() - timedelta(hours=4)
+            except ValueError:
+                reciente = False
+            return reciente and when > now + timedelta(hours=3)
+
+        cands = sorted([b for b in bolsa if b.get("status") == "lista" and b["tipo"] == h["tipo"] and not _espera_kerbo(b)],
                        key=lambda b: (brain.familia(b.get("tema")) in cerca, len(incumple(b)), -float(b.get("nota") or 0), b.get("listo", "")))
         if cands and brain.familia(cands[0].get("tema")) in cerca and when > now + timedelta(hours=30):
             continue  # solo hay vídeos del mismo tema que lo de alrededor: se espera a que haya otro (si no llega, sale este cerca de la hora)
