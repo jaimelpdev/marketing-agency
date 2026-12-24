@@ -816,6 +816,24 @@ def guardar_entrada(user, entrada):
         pass
 
 
+def liberar_entrada(user, entrada):
+    """Un guion que nunca llegó a publicarse (caducó en la bolsa o se descartó) devuelve su consejo al banco:
+    si no, ese consejo se perdería para siempre sin que nadie lo haya visto."""
+    f, k = _entradas_file(user), _clave_entrada(entrada)
+    if not k:
+        return False
+    try:
+        xs = json.loads(f.read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        return False
+    for i in range(len(xs) - 1, -1, -1):  # solo la última vez que se apuntó
+        if _clave_entrada(xs[i].get("e", "")) == k:
+            del xs[i]
+            f.write_text(json.dumps(xs, ensure_ascii=False, indent=1), encoding="utf-8")
+            return True
+    return False
+
+
 SEGUIR = reglas.SEGUIR
 
 
@@ -947,6 +965,7 @@ Responde SOLO con JSON: {{"entrada":"la entrada del conocimiento que explicas (o
                 log(f"    📚 Basado en: {str(j['entrada'])[:90]}")
                 USED.setdefault(user.get("id"), []).append(str(j["entrada"]).split(":")[0][:60])
                 guardar_entrada(user, j["entrada"])
+                piece["entrada"] = str(j["entrada"]).split(":")[0].strip()[:60]
             best_hook(piece, user, key, log, saber)
             previas = [b["t"] for b in piece["beats"]]
             review_script(piece, negocio, key, log, saber)
