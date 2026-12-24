@@ -1096,7 +1096,12 @@ def plan_user(browser, user, key, force=False, redo=None):
         def _t(x):
             return re.sub(r"[^a-z0-9ñ]", "", str(x or "").lower())
 
-        temas = {_t(k.get("tema")) for k in kept if k.get("tema")}
+        # ni un tema que ya salió en el último mes (p. ej. «Vértice tardío» en carrusel el 19 y otra vez el 26)
+        hace_mes = now - timedelta(days=30)
+        temas = {_t(k.get("tema")) for k in kept if k.get("tema")} | {
+            _t(q.get("tema")) for q in queue if q.get("tema") and q.get("status") in ("published", "scheduled", "pending")
+            and q["id"] not in gone and hace_mes <= datetime.fromisoformat(q["publishAt"]) <= now}
+        temas.discard("")
 
         def _clash(it):
             g = "historia" if it["tipo"] == "historia" else "feed"

@@ -114,6 +114,11 @@ def add(user, pieces, today, log=print):
         clips = veo.plan_clips(p)
         if not clips:
             continue
+        if p["tipo"] == "reel" and sum(1 for x in bolsa if x.get("tipo") == "reel" and x.get("status") == "pendiente") >= 8:
+            # sale un reel al día y la bolsa ya tiene de sobra; faltan historias: este guion (y su consejo, que ya
+            # no se repetirá) sale como historia en lugar de quedarse semanas esperando
+            p = {**p, "tipo": "historia"}
+            log(f"    🔁 Ya hay muchos reels esperando: «{p.get('tema', '')}» entra como historia")
         _, captura = veo.split_producto(p)
         seq = 1 + max([int(x["id"].split("-")[4]) for x in bolsa if x["id"].startswith(f"b-{today}-")] or [0])
         bid = f"b-{today}-{seq:02d}-{p['tipo']}"
