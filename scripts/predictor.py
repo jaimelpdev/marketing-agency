@@ -86,6 +86,7 @@ def puntuar(user, video, tema="", log=print):
             res = {k: max(0, min(100, int(float(j.get(k, 0))))) for k in ("gancho", "retencion", "viral")}
             res.update({"motivo": str(j.get("motivo", ""))[:200], "mejora": str(j.get("mejora", ""))[:200], "v": VERSION, "modelo": model})
             return res
+        log("    (predictor: ningún modelo de Gemini respondió)")
     except Exception as e:  # noqa: BLE001
         log(f"    (predictor: {str(e)[:100]})")
     return None
