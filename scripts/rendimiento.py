@@ -15,7 +15,7 @@ SIMS = r"iracing|\bacc\b|assetto|lmu|le mans ultimate|\bf1 ?2\d|gran turismo|\bg
 FORMULAS = [  # (tipo, patrón): gana el primero que coincide
     ("nadie te cuenta", r"nadie te|nadie (?:lo )?cuenta|nadie habla|el secreto|truco que"),
     ("mito", r"\bmito\b|no es verdad|mentira|crees que|te han dicho|aunque parezca|en realidad"),
-    ("error común", r"\berror\b|\bfallo\b|\bmal\b|equivoc|pierdes|perder|deja de|no hagas|evita|cuidado"),
+    ("error común", r"\berror\b|\bfallo\b|\bmal\b|equivoc|pierdes|perder|deja de|no hagas|evita|cuidado|\bsi\b.*(?:regalando|tirando|arruina|destroza)"),
     ("pregunta", r"\?"),
     ("nombra el simulador", SIMS),
     ("resultado concreto", r"\d|más rápido|décima|segundo|gana|mejora|consigue|vuelta"),
@@ -115,10 +115,16 @@ def update(user, queue, api, log=print, now=None):
         rec = posts.setdefault(zid, {})
         hook = str(it.get("gancho") or "").strip()
         rec.update({"fecha": when.isoformat(), "tipo": it.get("tipo"), "tema": str(it.get("tema") or "")[:140],
-                    **({"gancho": hook[:160]} if hook else {}), **({"producto": True} if it.get("producto") else {}),
+                    **({"gancho": hook[:160]} if hook else {}), **({"producto": True} if it.get("producto") else {}), **({"confianza": it["confianza"]} if it.get("confianza") else {}),
                     **({"media": it["media"][:1]} if it.get("media") else {}),
                     **({"bolsa": it["bolsa"]} if it.get("bolsa") else {})})
+    vivos = {it.get("zernioPostId") for it in queue if it.get("status") in ("scheduled", "published")}
+    for zid, rec in posts.items():
         rec["formula"] = formula(rec.get("gancho") or rec.get("tema"))
+        if rec.get("m") or zid in vivos:
+            rec.pop("anulada", None)
+        else:  # se sustituyó o se quitó antes de salir: ni cuenta como publicada ni gasta consultas
+            rec["anulada"] = True
     hechas = 0
     for zid, rec in sorted(posts.items(), key=lambda kv: kv[1].get("fecha", ""), reverse=True):
         try:
@@ -126,7 +132,7 @@ def update(user, queue, api, log=print, now=None):
         except Exception:  # noqa: BLE001
             continue
         age = now - when
-        if age < timedelta(hours=24) or age > timedelta(days=30) or rec.get("fija"):
+        if age < timedelta(hours=24) or age > timedelta(days=30) or rec.get("fija") or rec.get("anulada"):
             continue
         last = rec.get("medido")
         if last:
@@ -180,9 +186,22 @@ def stats(user):
     ranked = sorted(posts, key=_score, reverse=True)
     fmt = lambda r: {"gancho": r.get("gancho") or r.get("tema"), "vistas": _score(r), "interaccion": _eng(r), "formula": NOMBRES.get(r.get("formula"), r.get("formula"))}
     prod = [r for r in posts if r.get("producto")]
+    resto = [r for r in posts if not r.get("producto")]
+    mediana = lambda v: sorted(map(_score, v))[len(v) // 2]  # noqa: E731
     return {"reels_medidos": len(posts), "mediana_vistas": med, "por_formula": formulas,
             "mejores": [fmt(r) for r in ranked[:3]], "peores": [fmt(r) for r in ranked[-3:]] if len(ranked) >= 6 else [],
-            **({"producto_vs_resto": round((sum(map(_score, prod)) / len(prod)) / med, 2)} if prod and med else {})}
+            **({"producto": {"n": len(prod), "mediana": mediana(prod), "resto_n": len(resto), "resto_mediana": mediana(resto)}} if len(prod) >= 3 and len(resto) >= 3 else {})}
+
+
+def confianza_stats(user):
+    """Cómo van las piezas de confianza (dudas sobre el producto) frente al resto de carruseles: alcance y guardados."""
+    filas = [r for r in load(user).get("posts", {}).values() if r.get("m") and r.get("tipo") == "carrusel"]
+    media = lambda v, k: round(sum(x["m"].get(k) or 0 for x in v) / len(v))  # noqa: E731
+    out = {}
+    for k, v in (("confianza", [r for r in filas if r.get("confianza")]), ("resto", [r for r in filas if not r.get("confianza")])):
+        if v:
+            out[k] = {"n": len(v), "alcance": media(v, "reach"), "guardados": media(v, "saves")}
+    return out
 
 
 def hooks_text(user):
@@ -201,12 +220,19 @@ def hooks_text(user):
         lines.append(f"  · ✅ «{str(r['gancho'])[:110]}» → {r['vistas']} vistas")
     for r in s["peores"]:
         lines.append(f"  · ❌ «{str(r['gancho'])[:110]}» → {r['vistas']} vistas")
+    p = s.get("producto")
+    if p:
+        lines.append(f"  · Reels que terminan con el producto: mediana de {p['mediana']} vistas ({p['n']}); el resto, {p['resto_mediana']} ({p['resto_n']})")
+    c = confianza_stats(user)
+    if c.get("confianza"):
+        lines.append("  · Carruseles de dudas sobre el producto: " + "; ".join(f"{k}, {v['alcance']} de alcance y {v['guardados']} guardados de media ({v['n']})" for k, v in c.items()))
     lines.append("  Usa más los tipos de gancho que están por encima de la mediana y varía el resto; nunca copies un gancho entero.")
     return "\n".join(lines)
 
 
-# ---------------------------------------------------------------- horario de los reels (prueba A/B)
-HORAS_PRUEBA = ["14:00", "20:30"]
+# ---------------------------------------------------------------- horario de los reels
+# La prueba de 14:00 contra 20:30 acabó el 21/12/2026: ganaron las 14:00. Para probar otra vez, "horas_prueba": ["14:00", "18:00"] en ajustes.json.
+HORAS_PRUEBA = ["14:00"]
 ASIGNADAS = {}  # reels a los que ya se ha puesto hora en esta ejecución
 
 
@@ -241,6 +267,8 @@ def hora_reel(user, tz, queue=(), now=None):
     """A qué hora sale el próximo reel: primero se prueban las franjas por igual (3 reels medidos en cada una);
     luego gana la de más visualizaciones (mediana), y 1 de cada 4 reels sigue probando la otra."""
     cands = _horas(user)
+    if len(cands) == 1:
+        return cands[0]
     now = now or datetime.now(tz)
     medidos = por_hora(user, tz)
     futuros = {c: 0 for c in cands}
@@ -265,7 +293,7 @@ def horas_text(user, tz):
     if sum(len(v) for v in m.values()) < 2:
         return ""
     parts = [f"{c} → {round(sum(v) / len(v))} vistas de media ({len(v)} reels)" for c, v in m.items() if v]
-    return "\n- HORA DE LOS REELS (prueba en curso): " + " · ".join(parts)
+    return "\n- HORA DE LOS REELS" + (" (prueba en curso)" if len(m) > 1 else " (fija)") + ": " + " · ".join(parts)
 
 
 # ---------------------------------------------------------------- reciclar el mejor reel como historia

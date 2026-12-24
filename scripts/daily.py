@@ -615,6 +615,8 @@ def plan_user(browser, user, key, force=False, redo=None):
     try:  # 📈 cuántas visualizaciones tuvo cada pieza publicada (para aprender qué ganchos funcionan)
         import rendimiento
         rendimiento.update(user, queue, api, lambda *a: log(*a))
+        import seguidores
+        seguidores.update(user, api, lambda *a: log(*a))
         prune_media(user["id"], queue, lambda *a: log(*a))
         rc = rendimiento.reciclar(user, queue, tz, DOCS) if user.get("social") else None
         if rc:  # el mejor reel reciente, otra vez como historia
@@ -640,18 +642,19 @@ def plan_user(browser, user, key, force=False, redo=None):
         if bolsa.redirect(user, key, lambda *a: log(*a)):
             log("  🎯 Bolsa: planos de Veo actualizados")
         fill_bolsa(user, queue)
-        if not (force or redo):  # guiones de la bolsa marcados como repetidos: se descartan y se escribe otro del mismo tipo
+        if not (force or redo):  # guiones de la bolsa repetidos o que no cumplen las reglas: se descartan y se escribe otro del mismo tipo
+            bolsa.depurar(user, lambda *a: log(*a))
             rehacer = [b for b in bolsa.load(uid) if b.get("status") == "rehacer_guion"]
             if rehacer:
                 bl = bolsa.load(uid)
                 for b in bl:
                     if b.get("status") == "rehacer_guion":
-                        b["status"], b["motivo"] = "descartada", "Tema repetido: se ha escrito otro guion en su lugar."
+                        b["status"], b["motivo"] = "descartada", (b.get("motivo") or "Tema repetido") + ": se ha escrito otro guion en su lugar."
                 bolsa.save(uid, bl)
                 for k, b in enumerate(rehacer):
                     if k:
                         time.sleep(25)  # repartir las peticiones a la IA (límite por minuto de Groq)
-                    log(f"  🔁 Bolsa: guion repetido «{b.get('tema', '')}» ({b['tipo']}) → se escribe otro de un tema distinto")
+                    log(f"  🔁 Bolsa: guion retirado «{b.get('tema', '')}» ({b['tipo']}) → se escribe otro de un tema distinto")
                     try:
                         plan_user(browser, user, key, redo={"id": b["id"], "tipo": b["tipo"], "tema": b.get("tema", ""), "a_bolsa": True,
                                                             "publishAt": (now + timedelta(days=2)).replace(hour=14, minute=0).isoformat()})
@@ -813,12 +816,27 @@ def plan_user(browser, user, key, force=False, redo=None):
         log("  Estrategia:", page.evaluate("S.today.estrategia"))
         # 🎨 director de arte: cada frase de los vídeos faceless con una imagen concreta del mundo del negocio
         vids = page.evaluate("JSON.parse(JSON.stringify(S.today.videos))")
-        # 🛒 piezas de producto: 1 de cada 3 reels/carruseles termina con lo que hace la app y dónde descargarla
+        # 🛒 piezas de producto (cuota en brain.CUOTA_PRODUCTO): el reel o carrusel termina con lo que hace la app y dónde descargarla
         _prod = brain.producto(user)
         if _prod:
-            cand = [vp for vp in vids if vp.get("tipo") in ("reel", "carrusel")]
-            for k, vp in enumerate(cand):
-                if k % 3 == 1 or (len(cand) <= 2 and k == len(cand) - 1):
+            # 🛡 pieza de confianza: cada pocos días, un carrusel que resuelve una duda sobre el producto (textos ya comprobados)
+            hueco_c = next((k for k, vp in enumerate(vids) if vp.get("tipo") == "carrusel"), None)
+            if hueco_c is None and "carrusel" in allowed:
+                hueco_c = next((k for k, vp in enumerate(vids) if vp.get("tipo") == "post"), None)
+            if hueco_c is not None and not redo:
+                try:
+                    import confianza
+                    pz = confianza.siguiente(user, queue, now, lambda *a: log(*a))
+                    if pz:
+                        confianza.aplicar(user, vids[hueco_c], pz)
+                        page.evaluate("a=>{Object.assign(S.today.videos[a[0]],a[1]);}", [hueco_c, vids[hueco_c]])
+                        log(f"    🛡 Pieza de confianza: «{pz['tema']}»")
+                except Exception as e:  # noqa: BLE001
+                    log("    ⚠ Sin pieza de confianza:", str(e)[:150])
+            cand = [vp for vp in vids if vp.get("tipo") in ("reel", "carrusel") and not vp.get("confianza")]
+            cuenta = brain.cuenta_producto(udir)
+            for vp in cand:
+                if brain.toca_producto(cuenta, vp["tipo"]):
                     vp["producto"] = True
                     vp["producto_nombre"] = _prod["nombre"]
                     vp["captura_url"] = brain.captura_para(_prod, str(vp.get("tema", "")) + " " + str(vp.get("gancho", "")))
@@ -826,6 +844,8 @@ def plan_user(browser, user, key, force=False, redo=None):
                                   [vids.index(vp), {k: vp[k] for k in ("producto", "producto_nombre", "captura_url")}])
                     log(f"    🛒 Pieza de producto: {vp['tipo']} «{vp.get('tema', '')}»")
         for vi, vp in enumerate(vids):
+            if vp.get("confianza"):
+                continue  # textos e imágenes ya puestos: la IA no los toca
             if vp.get("layout") == "faceless" and TYPES_VIDEO(vp):
                 if brain.write_script(vp, user, key, lambda *a: log(*a)):
                     page.evaluate("a=>{const p=S.today.videos[a[0]];p.beats=a[1];p.guion=a[1].map(b=>b.t);p.cierre_bio=a[2]||p.cierre_bio;if(a[3])p.caption=a[3];if(a[4])p.tema=a[4];if(a[5])p.gancho=a[5];}", [vi, vp["beats"], vp.get("cierre_bio", ""), vp.get("caption", ""), vp.get("tema", ""), vp.get("gancho", "")])
@@ -857,7 +877,7 @@ def plan_user(browser, user, key, force=False, redo=None):
                     log(f"    📸 Captura de la app en la diapositiva {caps[0][0] + 1}")
         # 🏷 pies de foto: por pieza, a partir de lo que de verdad dice (guion o diapositivas ya escritos)
         for vi, vp in enumerate(vids):
-            if vp.get("tipo") != "historia" and brain.write_caption(vp, user, key, lambda *a: log(*a)):
+            if vp.get("tipo") != "historia" and not vp.get("confianza") and brain.write_caption(vp, user, key, lambda *a: log(*a)):
                 page.evaluate("a=>{const p=S.today.videos[a[0]];p.caption=a[1];p.hashtags=a[2];}", [vi, vp["caption"], vp.get("hashtags", "")])
         # 🎥 modo «Veo obligatorio»: los vídeos no se renderizan con imágenes; van a la bolsa y el calendario guarda su hueco
         huecos, bolsa_pieces = [], []
@@ -1009,7 +1029,7 @@ def plan_user(browser, user, key, force=False, redo=None):
                 "caption": caption[:2200], "media": media, "status": "pending" if (user.get("social") or (user.get("ig") or {}).get("connected")) else "prueba", "attempts": 0,
                 **({"cover": str((folder / "cover.jpg").relative_to(DOCS))} if (folder / "cover.jpg").exists() else {}),
                 **({"veo": veo_plan} if veo_plan else {}),
-                **({"producto": True} if p.get("producto") else {}), **({"gancho": str(p.get("gancho"))[:140]} if p.get("gancho") else {}),
+                **({"producto": True} if p.get("producto") else {}), **({"confianza": p["confianza"]} if p.get("confianza") else {}), **({"gancho": str(p.get("gancho"))[:140]} if p.get("gancho") else {}),
             })
         for h in huecos:  # el hueco: tipo y hora; el vídeo lo pone luego la bolsa (el mejor que esté listo)
             hora_h = h["hora"]
@@ -1082,6 +1102,18 @@ def plan_user(browser, user, key, force=False, redo=None):
             log(f"  ↷ {len(new_items) - len(pares)} pieza(s) nuevas movidas fuera: ese día ya hay algo que se queda")
         new_items = [a for a, _ in pares]
         pieces = [b for _, b in pares if b is not None]
+    if not redo:  # lo nuevo tampoco puede chocar entre sí: como mucho un reel al día
+        dias_reel, fuera = set(), set()
+        for it in new_items:
+            d = datetime.fromisoformat(it["publishAt"]).astimezone(tz).date()
+            if it["tipo"] == "reel":
+                if d in dias_reel:
+                    fuera.add(it["id"])
+                dias_reel.add(d)
+        if fuera:
+            log(f"  ↷ {len(fuera)} reel(s) fuera: como mucho uno al día")
+            pares = [(it, pc) for it, pc in zip(new_items, pieces + [None] * (len(new_items) - len(pieces))) if it["id"] not in fuera]
+            new_items, pieces = [a for a, _ in pares], [b for _, b in pares if b is not None]
     veo_modo = str(plan_conf.get("veo_modo", "si_hay"))
     for it in new_items:
         if veo_modo == "obligatorio" and it.get("veo") and it.get("status") == "pending":
@@ -1489,7 +1521,7 @@ def gen_captura(url):
     return "data:image/jpeg;base64," + base64.b64encode(vertical_captura(r.content)).decode()
 
 
-def vertical_captura(data, W=1080, H=1350):
+def vertical_captura(data, W=1080, H=1350, arriba=0.05, margen=60):
     """Una captura apaisada, en vertical: entera y nítida arriba, sobre un fondo desenfocado de ella misma
     (abajo queda sitio para el texto de la diapositiva)."""
     with tempfile.TemporaryDirectory() as td:
@@ -1506,7 +1538,7 @@ def vertical_captura(data, W=1080, H=1350):
             pass
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-filter_complex",
                         f"[0]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=30:3,eq=brightness=-0.25[bg];"
-                        f"[0]scale='min({W - 60},iw*{int(H * 0.42)}/ih)':-2{fix}[fg];[bg][fg]overlay=(W-w)/2:H*0.05,format=yuvj420p",
+                        f"[0]scale='min({W - margen},iw*{int(H * 0.42)}/ih)':-2{fix}[fg];[bg][fg]overlay=(W-w)/2:H*{arriba},format=yuvj420p",
                         "-frames:v", "1", "-q:v", "3", str(out)], check=True)
         return out.read_bytes()
 

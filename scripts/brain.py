@@ -14,6 +14,7 @@ import re
 import time
 from datetime import datetime, timedelta
 
+import reglas
 import requests
 
 GROQ = os.environ.get("GROQ_API_BASE", "https://api.groq.com/openai/v1").rstrip("/")
@@ -32,9 +33,20 @@ DEFAULT = {
 def load(path):
     try:
         m = json.loads(path.read_text(encoding="utf-8"))
-        return {**DEFAULT, **m}
+        return limpiar({**DEFAULT, **m})
     except Exception:
         return dict(DEFAULT)
+
+
+def limpiar(mem):
+    """Fuera de la memoria lo que la agencia no puede cumplir sola: premios, regalos y encuestas con resultados."""
+    mal = lambda t: reglas.PROMESA.search(str(t)) or re.search(r"encuesta", str(t), re.I)  # noqa: E731
+    for s in mem.get("series") or []:
+        partes = re.split(r"(?<=[.;])\s+", str(s.get("descripcion", "")))
+        s["descripcion"] = " ".join(x for x in partes if not mal(x)).strip().rstrip(";") or "Pregunta a la comunidad cómo lo hace, sin premios ni promesas."
+    for k in ("promesas_pendientes", "ideas", "hitos"):
+        mem[k] = [x for x in mem.get(k) or [] if not mal(x)]
+    return mem
 
 
 def save(path, mem):
@@ -291,7 +303,7 @@ MEMORIA ANTERIOR DE LA AGENCIA
 
 RESULTADOS REALES EN LAS REDES (engagement = me gusta + 3 × comentarios)
 {json.dumps({k: v for k, v in met.items() if k != 'todas'}, ensure_ascii=False)[:3000] or '(aún sin datos)'}
-{learned(user)}{_hooks(user)}
+{learned(user)}{_hooks(user)}{_seguidores(user)}
 
 LO PUBLICADO Y PROGRAMADO (más reciente al final)
 {chr(10).join(past) or '(nada todavía)'}
@@ -307,7 +319,8 @@ CÓMO PIENSAS
 4b. Si en RESULTADOS REALES pone "(aún sin datos)", NO hay nada publicado todavía: no escribas aprendizajes sobre resultados (alcance, comentarios, horas que funcionan…), ni hitos con cifras de seguidores o visualizaciones, ni retos o desafíos con participación de usuarios. "aprendizajes" debe ir vacío salvo lo que digan las notas del dueño.
 7. Define el arco de la semana: un PILAR amplio (por ejemplo "frenar mejor", "configurar el volante", "elegir y ajustar el equipo") que conecte piezas sobre temas DISTINTOS dentro de él; nunca una semana entera sobre un único detalle. El pilar NO puede ser de la misma familia que el de la semana anterior ({_prev_fam}) y debe ser de una familia poco tratada; frenada y telemetría NO pueden ser pilar dos semanas seguidas aunque sean lo que mejor funciona: lo que se copia de las mejores publicaciones es el estilo, no el tema. Ninguna serie puede centrarse en una sola familia (por ejemplo, una serie de la app debe enseñar cosas distintas: setup, presiones, FFB, comparar vueltas…).
 REPARTO DE TEMAS RECIENTE (por familias): {_reparto} El "porque" solo puede apoyarse en RESULTADOS REALES (cita qué publicación funcionó) o en las notas del dueño; si no hay datos, di que se elige por variedad. Nunca escribas "los datos muestran…" sin datos reales.
-8. Copia lo que ya funciona: mira las MEJORES y PEORES publicaciones reales y di en "aprendizajes" qué tienen en común las mejores (tipo de consejo, si nombran el simulador o el equipo, si es un ajuste concreto, cómo empieza el gancho) y qué tienen las peores. La semana debe parecerse a las mejores.
+8. Copia lo que ya funciona: mira las MEJORES y PEORES publicaciones reales y di en "aprendizajes" qué tienen en común las mejores (tipo de consejo, si es un ajuste concreto, cómo empieza el gancho, cuánto dura) y qué tienen las peores. La semana debe parecerse a las mejores.
+10. CONFIANZA: el objetivo de negocio es que la gente se fíe y se descargue el producto. Eso se gana enseñando bien el oficio, mostrando el producto tal como es (también lo que no hace o lo que es de pago) y resolviendo dudas (si es gratis, cómo se instala, qué pasa con los datos). La agencia publica sola una pieza de dudas cada pocos días: no propongas otra igual.
 9. Ni retos con premios, ni colaboraciones, ni sorteos, ni encuestas con promesas que la agencia no puede cumplir sola.
 
 Responde SOLO con JSON válido:
@@ -350,6 +363,7 @@ Responde SOLO con JSON válido:
         out["hitos"] = [h for h in out.get("hitos", []) if not re.search(r"\d", h)]
         if "seguidor" not in own:
             out["series"] = [x for x in out.get("series", []) if not re.search(r"seguidor|comunidad env|vuestr|tus setups", x["nombre"] + " " + x["descripcion"], re.I)]
+    limpiar(out)
     now = datetime.now().isoformat(timespec="seconds")
     try:
         out["semana"] = max(1, (datetime.now() - datetime.fromisoformat(mem.get("creada") or now)).days // 7 + 1)
@@ -403,13 +417,21 @@ def _hooks(user):
         return ""
 
 
+def _seguidores(user):
+    try:
+        import seguidores
+        return seguidores.texto(user)
+    except Exception:  # noqa: BLE001
+        return ""
+
+
 def learned(user):
     """Lo que el análisis semanal ha aprendido con datos reales de esta cuenta (aprendizajes_agencia.md)."""
     f = Path(__file__).resolve().parent.parent / "content" / "users" / str(user.get("id", "")) / "aprendizajes_agencia.md"
     if not f.exists():
         return ""
     txt = re.sub(r"^---.*?---\s*", "", f.read_text(encoding="utf-8"), flags=re.S).strip()
-    return ("\n- LO QUE HA APRENDIDO LA AGENCIA CON LOS DATOS REALES DE ESTA CUENTA (síguelo):\n" + txt[:2500]) if txt else ""
+    return ("\n- LO QUE HA APRENDIDO LA AGENCIA CON LOS DATOS REALES DE ESTA CUENTA (síguelo; si otra parte de este encargo lo contradice, manda esto):\n" + txt[:9000]) if txt else ""
 
 
 def best_examples(mem, n=4):
@@ -419,7 +441,7 @@ def best_examples(mem, n=4):
     worst = [f"{b.get('tipo', '')} ({b.get('eng', 0)}): «{str(b.get('tema', ''))[:90]}»" for b in (met.get("peores") or [])[:3]]
     if not best:
         return ""
-    return ("\n- LO QUE MEJOR HA FUNCIONADO DE VERDAD en esta cuenta (imita su ESTILO —consejo concreto, gancho directo, a menudo un simulador concreto— pero NO su tema: el tema lo decide la rotación de familias):\n"
+    return ("\n- LO QUE MEJOR HA FUNCIONADO DE VERDAD en esta cuenta (imita su ESTILO —consejo concreto y un error reconocible en el gancho— pero NO su tema: el tema lo decide la rotación de familias):\n"
             + "\n".join("  · " + x for x in best)
             + ("\n- Lo que peor funcionó (no lo imites):\n" + "\n".join("  · " + x for x in worst) if worst else ""))
 
@@ -575,6 +597,38 @@ def producto(user):
     return {"nombre": get("nombre"), "cta": get("cta"), "texto": body, "capturas": caps}
 
 
+CUOTA_PRODUCTO = {"reel": 0.5, "carrusel": 0.34}  # parte de las piezas que termina enseñando el producto
+
+
+def cuenta_producto(udir, dias=14):
+    """{tipo: [piezas recientes o en camino, cuántas son de producto]}, para repartirlas sin saturar."""
+    lim = (datetime.now() - timedelta(days=dias)).date().isoformat()
+    out = {t: [0, 0] for t in CUOTA_PRODUCTO}
+    for name in ("queue.json", "bolsa.json"):
+        try:
+            filas = json.loads((udir / name).read_text(encoding="utf-8"))
+        except Exception:  # noqa: BLE001
+            continue
+        for x in filas:
+            if x.get("tipo") not in out or x.get("confianza") or str(x.get("publishAt") or x.get("created") or "")[:10] < lim:
+                continue
+            if x.get("status") not in (("pending", "scheduled", "published") if name == "queue.json" else ("pendiente", "lista")):
+                continue
+            out[x["tipo"]][0] += 1
+            out[x["tipo"]][1] += bool(x.get("producto") or (x.get("veo") or {}).get("captura"))
+    return out
+
+
+def toca_producto(cuenta, tipo):
+    """True si a esta pieza le toca terminar con el producto (y la apunta en la cuenta)."""
+    if tipo not in cuenta:
+        return False
+    n, p = cuenta[tipo]
+    si = (p + 1) / (n + 1) <= CUOTA_PRODUCTO[tipo]
+    cuenta[tipo] = [n + 1, p + si]
+    return si
+
+
 def captura_para(prod, texto):
     """La captura del producto que mejor encaja con un texto (por palabras en común); la primera si ninguna."""
     if not prod or not prod.get("capturas"):
@@ -600,7 +654,7 @@ def knowledge_for(user, cap=11000):
         parts.insert(0, "# Del dueño del negocio\n" + own[:4000])
     prod = producto(user)
     if prod:
-        parts.insert(0, f"# El producto del negocio ({prod['nombre']}): lo ÚNICO que se puede decir de él\n" + prod["texto"][:2500])
+        parts.insert(0, f"# El producto del negocio ({prod['nombre']}): lo ÚNICO que se puede decir de él\n" + prod["texto"][:4500])
     return "\n\n".join(parts)[:cap] if cap else "\n\n".join(parts)
 
 
@@ -619,8 +673,8 @@ def saber_para(user, texto, n=22, sin_usar=True):
     for marca in ("# El producto del negocio", "# Del dueño del negocio"):
         m = re.search(re.escape(marca) + r".*?(?=\n# |\Z)", full, re.S)
         if m:
-            extra += m.group(0)[:2600] + "\n\n"
-    return (extra + "# Consejos verificados\n" + "\n".join(libres[:n]))[:9000] if libres else extra
+            extra += m.group(0)[:4600] + "\n\n"
+    return (extra + "# Consejos verificados\n" + "\n".join(libres[:n]))[:11000] if libres else extra
 
 
 def knowledge_topics(user):
@@ -649,8 +703,8 @@ def best_hook(piece, user, key, log=print, saber=""):
 Primera frase actual (el gancho): «{beats[0].get('t', '')}»
 {best_examples(mem)}{_hooks(user)}
 
-1) Escribe 6 ganchos ALTERNATIVOS para la primera frase, cada uno con una fórmula distinta: error común ("Si haces X, pierdes…"), pregunta directa, resultado concreto, mito que se rompe, "nadie te cuenta…", y uno que nombre el simulador si el consejo vale tal cual en él.
-2) Reglas para todos: de 6 a 13 palabras, español de España, tuteo, sin cifras inventadas, sin saludar, sin "¿Sabías que", y que enlace de forma natural con la SEGUNDA frase del guion: «{beats[1].get('t', '')}».
+1) Escribe 6 ganchos ALTERNATIVOS para la primera frase, cada uno con una fórmula distinta: error común ("Si haces X, pierdes…"), pregunta directa, resultado concreto, mito que se rompe, "nadie te cuenta…", y otro error común distinto del primero.
+2) Reglas para todos: de 6 a 12 palabras, sin nombrar el simulador (solo se admite dentro de un "si haces X, pierdes Y"), español de España, tuteo, sin cifras inventadas, sin saludar, sin "¿Sabías que", y que enlace de forma natural con la SEGUNDA frase del guion: «{beats[1].get('t', '')}».
 3) Juzga los 6 y el actual como lo haría alguien del sector deslizando el dedo: ¿se queda a mirar? Elige el mejor (puede ser el actual).
 
 Responde SOLO con JSON: {{"ganchos":["…"],"mejor":"el texto exacto del mejor","es_el_actual":true|false,"por_que":"breve"}}"""
@@ -662,7 +716,12 @@ Responde SOLO con JSON: {{"ganchos":["…"],"mejor":"el texto exacto del mejor",
     best = de_voseo(str(j.get("mejor") or "").strip().strip('"«»'))
     n = len(best.split())
     nums = [x for x in re.findall(r"\d+(?:[.,]\d+)?", best) if x not in guion and x not in (saber or "")]
-    if j.get("es_el_actual") or not (5 <= n <= 14) or nums or best.lower() == str(beats[0].get("t", "")).lower():
+    antes = str(beats[0].get("t", ""))
+    malo = reglas.gancho_malo(best)
+    if malo:
+        log(f"    🪝 Gancho «{best}» descartado: {malo}")
+    largo = piece.get("tipo") == "reel" and n > len(antes.split()) and reglas.palabras(piece) - len(antes.split()) + n > reglas.MAX_PALABRAS
+    if j.get("es_el_actual") or malo or largo or not (5 <= n <= 14) or nums or best.lower() == antes.lower():
         log("    🪝 Gancho: se queda el actual")
         return False
     log(f"    🪝 Gancho nuevo: «{best}» (antes: «{beats[0].get('t', '')}») — {str(j.get('por_que', ''))[:80]}")
@@ -691,7 +750,8 @@ Comprueba cada frase como lo haría un profesional del sector:
 - ¿Es técnicamente correcta y un buen consejo? Si es falsa, dudosa o puede llevar a error, reescríbela con un consejo correcto sobre lo mismo.
 - ¿Contiene cifras, tiempos, porcentajes, estudios, nombres, funciones del negocio u ofertas que no estén en NEGOCIO? Quítalos (explica la idea sin número).
 - ¿Hay relleno vacío o una frase que no aporta? Mejórala con algo concreto y útil.
-- Mantén el mismo número de frases, el orden, el tono, el tuteo en español de España y una longitud parecida por frase (6-14 palabras).
+- Mantén el mismo número de frases, el orden, el tono, el tuteo en español de España y una longitud parecida por frase (6-14 palabras). El guion entero no puede quedar más largo que ahora.
+- No toques la última frase salvo que sea falsa: es la llamada a la acción.
 - Revisa también el texto de la publicación con las mismas reglas.
 
 Por último, puntúa de 1 a 10 el vídeo YA CORREGIDO como pieza para publicar (gancho que para el scroll, utilidad real, claridad); sé exigente: 8+ solo si de verdad destaca.
@@ -754,7 +814,36 @@ def guardar_entrada(user, entrada):
         pass
 
 
-SEGUIR = re.compile(r"s[ií]gue(?:me|nos)\b|\bsigue (?:a |nuestra |la |mi )?(?:cuenta|perfil|canal|para m[aá]s)|\bseguir (?:la |nuestra |mi )?(?:cuenta|perfil)|dale a seguir|hazte seguidor", re.I)
+SEGUIR = reglas.SEGUIR
+
+
+def acortar(piece, prod, key, log=print):
+    """Si tras las correcciones el reel se pasa de palabras, se pide una versión más corta que diga lo mismo."""
+    n = reglas.palabras(piece)
+    if piece.get("tipo") != "reel" or n <= reglas.MAX_PALABRAS:
+        return False
+    fr = [b["t"] for b in piece["beats"]]
+    fijas = 2 if prod else 1  # el final (producto y descarga, o «sígueme para…») no se toca
+    prompt = f"""Acorta este guion de vídeo a {reglas.MAX_PALABRAS - 3} palabras como mucho EN TOTAL. Ahora tiene {n}.
+""" + "\n".join(f"{k + 1}. {x}" for k, x in enumerate(fr)) + f"""
+- Deja iguales la primera frase y las {fijas} últimas.
+- Quita lo que se repite o no hace falta; junta frases si ayuda. No añadas nada ni cambies el consejo técnico.
+- Español de España, tuteo, frases completas.
+Responde SOLO con JSON: {{"frases":["…"]}}"""
+    try:
+        j = writer_json(prompt, key, log)
+    except Exception as e:  # noqa: BLE001
+        log(f"    ⚠ No se pudo acortar: {e}")
+        return False
+    new = [de_voseo(re.sub(r"\s+", " ", str(x)).strip()) for x in (j.get("frases") or []) if str(x).strip()]
+    if len(new) < 4 or not 35 <= sum(len(x.split()) for x in new) <= reglas.MAX_PALABRAS or any(d not in " ".join(fr) for d in re.findall(r"\d+", " ".join(new))):
+        log("    ⚠ La versión corta no vale; se queda la que había")
+        return False
+    new[0], new[-fijas:] = fr[0], fr[-fijas:]
+    piece["beats"] = [{"t": x[:220], "img": ""} for x in new]
+    piece["guion"] = new
+    log(f"    ✂ Guion acortado: de {n} a {reglas.palabras(piece)} palabras")
+    return True
 
 
 def write_script(piece, user, key, log=print):
@@ -762,7 +851,7 @@ def write_script(piece, user, key, log=print):
     frase a frase, con la duración que toca. Una llamada dedicada por vídeo da mucho mejor guion
     que pedir toda la semana de golpe."""
     story = piece.get("tipo") == "historia"
-    nmin, nmax, wmin, wmax = (4, 6, 38, 65) if story else (6, 8, 45, 70)  # reels de ~17-26 s: la gente veía solo ~10 s de los de 35-40 s
+    nmin, nmax, wmin, wmax = (4, 6, 38, 65) if story else (5, 7, 42, reglas.MAX_PALABRAS)  # reels de 22 s como mucho: los más largos retienen bastante menos
     prod = producto(user) if piece.get("producto") else None
     marca = ((user.get("config") or {}).get("marca") or {})
     negocio = json.dumps({k: marca.get(k) for k in ("name", "about", "aud", "pillars", "tone") if marca.get(k)}, ensure_ascii=False)[:1500]
@@ -779,17 +868,17 @@ CONOCIMIENTO VERIFICADO DEL SECTOR (tu base técnica: el consejo tiene que salir
 {saber}
 """ if saber else "") + f"""
 CÓMO TIENE QUE SER
-0a. No menciones circuitos, curvas, coches ni pilotos concretos (nada de "en Eau Rouge"): el consejo vale para cualquier pista. SÍ puedes nombrar el simulador (iRacing, ACC, Assetto Corsa, Le Mans Ultimate, Gran Turismo, F1) en el gancho si el consejo vale tal cual en él: es lo que mejor funciona en esta cuenta.
+0a. No menciones circuitos, curvas, coches ni pilotos concretos (nada de "en Eau Rouge"): el consejo vale para cualquier pista. Tampoco empieces nombrando el simulador ("En iRacing, haz esto…"): esos ganchos son los que menos retienen en esta cuenta. Solo vale dentro de un error con su coste ("En ACC, si haces X, pierdes Y").
 0b. PROHIBIDO basarte en estas entradas, porque ya se han usado (un consejo no se repite nunca): {', '.join(dict.fromkeys(USED.get(user.get('id'), []) + entradas_recientes(user))) or 'ninguna todavía'}. Elige una entrada DISTINTA de todas ellas (si el tema solo tiene esas, cambia el tema y el gancho a otra entrada que no esté en la lista).\n0d. Explícalo al nivel del consejo («Nivel:» en el conocimiento): para principiantes, sencillo y sin jerga; para avanzados, sin explicar lo básico.\n0c. Habla SOLO del tema: no metas la frenada si el tema no es de frenada (por ejemplo, un vídeo de telemetría puede hablar del acelerador, del volante o de los sectores, no siempre de dónde frenas).
 0. Si hay CONOCIMIENTO VERIFICADO: elige UNA entrada concreta que corresponda al TEMA. Si el tema no está cubierto o contradice el conocimiento, elige la entrada más cercana y cambia el tema y el gancho para que encajen. Todo lo técnico del vídeo sale de esa entrada (puedes explicarla con tus palabras y con ejemplos, nunca añadir afirmaciones técnicas nuevas).
 1. UNA sola idea por vídeo, explicada de principio a fin: gancho → por qué pasa → qué hacer exactamente (pasos concretos que el espectador puede aplicar hoy) → qué nota cuando lo hace bien → cierre.
 2. Entre {nmin} y {nmax} frases y entre {wmin} y {wmax} palabras en total. Cada frase de 6 a 14 palabras, una idea y UNA imagen posible por frase (algo que se pueda ver: una acción, un objeto, un lugar).
-3. Primera frase: gancho que atrapa en un segundo (error común, pregunta directa o "nadie te cuenta esto"). Sin saludar ni presentarte.
+3. Primera frase: gancho que atrapa en un segundo, casi siempre el error que comete quien mira y lo que le cuesta ("Si haces X, estás perdiendo Y"). Sin saludar ni presentarte.
 3b. RETENCIÓN (lo que más cuenta en Instagram es que lo vean entero): la segunda frase va directa al grano y promete lo que se va a ver ("y se arregla cambiando una sola cosa"), sin contexto ni introducción. Cada frase avanza: ninguna repite lo dicho con otras palabras. Deja la solución concreta para la segunda mitad, para que haya un motivo para quedarse.
 4. Habla de tú, como un amigo que sabe del tema. Lenguaje llano; si usas un término técnico, lo explicas en la misma frase. Nada de frases vacías ("es muy importante", "marca la diferencia") ni relleno.
-5. Nada de vender: ni precios, ni ofertas, ni "apúntate". """ + ("""ES UNA HISTORIA: solo la ven quienes YA siguen la cuenta, así que la última frase NO pide seguir la cuenta. Termina invitando a responder a la historia con algo concreto y fácil ("respóndeme con la curva donde más te pasa") o a mirar el último reel del perfil si trata el mismo tema.""" if story else """La última frase cierra el círculo del gancho (vuelve a la idea del principio, ya resuelta) y en pocas palabras invita a seguir la cuenta para más consejos así.""") + (f"""
-5b. ESTE VÍDEO ES DE PRODUCTO: el consejo se enseña igual de bien, pero la PENÚLTIMA frase empieza por "{prod['nombre']}" y dice qué función CONCRETA de las que pone EL PRODUCTO te ayuda justo con este consejo (por ejemplo "{prod['nombre']} te dice en qué curva sueltas el freno de golpe"), sin exagerar ni prometer resultados. La ÚLTIMA frase es exactamente: "{prod['cta']}." (esto sustituye a la regla 5).""" if prod else "") + f"""
-6. NO inventes cifras, porcentajes, tiempos, estudios, testimonios ni nombres. Si no estás seguro de un número, explica la idea sin número ("un poco antes", "con menos fuerza").
+5. Nada de vender: ni precios, ni ofertas, ni "apúntate". """ + ("""ES UNA HISTORIA: solo la ven quienes YA siguen la cuenta, así que la última frase NO pide seguir la cuenta. Termina invitando a responder a la historia con algo concreto y fácil ("respóndeme con la curva donde más te pasa") o a mirar el último reel del perfil si trata el mismo tema.""" if story else """La última frase es corta, empieza por "Sígueme para" y da un motivo concreto que tenga que ver con este tema ("Sígueme para frenar mejor en cada curva"); nada de "para más consejos".""") + (f"""
+5b. ESTE VÍDEO ES DE PRODUCTO: el consejo se enseña igual de bien, pero la PENÚLTIMA frase empieza por "{prod['nombre']}" y dice qué función CONCRETA de las que pone EL PRODUCTO te ayuda justo con este consejo (por ejemplo "{prod['nombre']} te dice en qué curva sueltas el freno de golpe"), sin exagerar ni prometer resultados. Elige, si encaja, una función del plan gratis; si la función es de pago, dilo ("en el plan PRO"). El consejo se entiende y se puede aplicar entero SIN la app: la app solo ayuda a verlo en tus propias vueltas. La ÚLTIMA frase es exactamente: "{prod['cta']}." (esto sustituye a la regla 5).""" if prod else "") + f"""
+6. NO inventes cifras, porcentajes, tiempos, estudios, opiniones de usuarios, número de descargas, testimonios ni nombres, ni prometas regalos, guías o premios. Si no estás seguro de un número, explica la idea sin número ("un poco antes", "con menos fuerza").
 6b. NO inventes funciones, apps, herramientas, IA ni servicios del negocio: del negocio solo puedes decir lo que pone en NEGOCIO. Si el tema o el borrador hablan de algo que NEGOCIO no menciona, reconviértelo en un consejo práctico del oficio sobre ese mismo asunto (qué hacer tú, paso a paso) sin atribuírselo al negocio.
 6c. Español de España: tuteo, NUNCA voseo (prohibido "aplicás", "tenés", "podés", "sabés", "querés", "mirá"…), vocabulario peninsular (coche, no carro; neumático, no llanta; conducir, no manejar).
 7. Sin emojis, hashtags, comillas ni @usuarios. Números pequeños con letra.
@@ -798,7 +887,7 @@ CÓMO TIENE QUE SER
 
 Responde SOLO con JSON: {{"entrada":"la entrada del conocimiento que explicas (o vacío)","tema":"tema final, corto","gancho":"gancho final (sin cifras)","frases":["…", …],"cierre_bio":"…","caption":"…"}}"""
     extra = ""
-    for _ in range(3):
+    for intento in range(4):
         try:
             j = writer_json(base + extra, key, log)
         except Exception as e:
@@ -828,11 +917,19 @@ Responde SOLO con JSON: {{"entrada":"la entrada del conocimiento que explicas (o
             continue
         if prod and prod["cta"] and prod["cta"].lower()[:20] not in fr[-1].lower():
             fr.append(prod["cta"].rstrip(".") + ".")
+        words = sum(len(x.split()) for x in fr)
+        if not story:  # reglas de la cuenta: duración, gancho y cierre
+            mal = reglas.fallos_guion({"tipo": "reel", "beats": [{"t": x} for x in fr]}, prod)
+            if words > reglas.MAX_PALABRAS and not any("palabras" in m for m in mal):
+                mal.append(f"{words} palabras (máximo {reglas.MAX_PALABRAS})")
+            if mal and intento < 3:
+                extra = "\n\nTu respuesta anterior no cumplía: " + "; ".join(mal) + ". Corrígelo sin cambiar el consejo."
+                continue
+        elif reglas.INVENTADO.search(" ".join(fr)) or reglas.PROMESA.search(" ".join(fr)):
+            extra = "\n\nTu respuesta anterior afirmaba o prometía algo que no se puede demostrar ni cumplir. Quítalo."
+            continue
         if nmin - 1 <= len(fr) <= nmax + 3 and words >= wmin - 8:
-            old = piece.get("beats") or []
             bio = str(j.get("cierre_bio") or piece.get("cierre_bio") or "").strip()
-            if bio and old and not prod and piece.get("cierre_bio") and old[-1].get("t") == piece.get("cierre_bio"):
-                fr[-1] = bio  # a este vídeo le tocaba cerrar con el enlace del perfil
             piece["beats"] = [{"t": de_voseo(x)[:220], "img": ""} for x in fr[:14]]
             piece["guion"] = [b["t"] for b in piece["beats"]]
             if bio:
@@ -849,7 +946,13 @@ Responde SOLO con JSON: {{"entrada":"la entrada del conocimiento que explicas (o
                 USED.setdefault(user.get("id"), []).append(str(j["entrada"]).split(":")[0][:60])
                 guardar_entrada(user, j["entrada"])
             best_hook(piece, user, key, log, saber)
+            previas = [b["t"] for b in piece["beats"]]
             review_script(piece, negocio, key, log, saber)
+            reglas.cerrar(piece, prod, previas)  # si el revisor se ha llevado por delante el cierre, se repone
+            acortar(piece, prod, key, log)
+            mal = reglas.fallos_guion(piece, prod)
+            if mal:
+                log(f"    ⚠ El guion aún incumple: {'; '.join(mal)}")
             return True
         extra = f"\n\nTu respuesta anterior tenía {len(fr)} frases y {words} palabras: NO cumple. Escribe entre {nmin} y {nmax} frases y al menos {wmin} palabras."
     log("    ⚠ Guionista: no cumplió las reglas; se mantiene el original")
@@ -953,6 +1056,7 @@ Responde SOLO con JSON: {"entrada":"la entrada del conocimiento que explicas","t
         hype = [e["titulo"] for e in es if re.search(r"\b(duplica|triplica|multiplica|x2|definitiv)", e["titulo"] + " " + e["texto"], re.I)]
         hype += [e["titulo"] for e in es if CIRCUITOS.search(e["titulo"] + " " + e["texto"] + " " + str(j.get("tema", "")))]
         relleno += hype
+        relleno += [e["titulo"] for e in es if reglas.INVENTADO.search(e["titulo"] + " " + e["texto"]) or reglas.PROMESA.search(e["titulo"] + " " + e["texto"])]
         _usadas = {_clave_entrada(e) for e in USED.get(user.get("id"), []) + entradas_recientes(user)}
         if saber and j.get("entrada") and _clave_entrada(j["entrada"]) in _usadas:
             prompt += f"\n\nLa entrada «{str(j['entrada'])[:60]}» ya se usó: un consejo no se repite nunca. Elige otra entrada que no esté en la lista de prohibidas."
@@ -1069,7 +1173,7 @@ PIE DE FOTO:
 {cap}
 
 LO QUE DICE LA PUBLICACIÓN: {contenido[:1500]}
-{("LO ÚNICO QUE HACE EL PRODUCTO: " + prod["texto"][:1500]) if prod else ""}
+{("LO ÚNICO QUE HACE EL PRODUCTO: " + prod["texto"][:4500]) if prod else ""}
 CONOCIMIENTO VERIFICADO DEL SECTOR:
 {(saber or "")[:5000]}
 
@@ -1111,7 +1215,7 @@ NEGOCIO: {negocio}
 TEMA: {piece.get('tema', '')}
 {("GANCHO DEL VÍDEO (lo primero que se oye; NO lo repitas igual en la línea 1): " + gancho) if gancho else ""}
 LO QUE DICE LA PUBLICACIÓN: {contenido[:1500]}
-{("EL PRODUCTO (lo único que puedes decir de él): " + prod["texto"][:1500]) if prod else ""}
+{("EL PRODUCTO (lo único que puedes decir de él): " + prod["texto"][:4500]) if prod else ""}
 
 ESTRUCTURA (con saltos de línea)
 1. Línea 1 (40-90 caracteres): lo único que se ve antes de «más», así que tiene que hacer pulsar. Nombra el problema o el resultado con las palabras que alguien buscaría en Instagram (la maniobra, la parte del coche, el simulador si lo hay). Ejemplos de forma: "Si bloqueas al frenar, el fallo está en cómo sueltas el pedal" · "Subviraje en curvas lentas: casi siempre es la entrada". No empieces con "¿Sabías que", "Descubre", "En este vídeo" ni "Aprende".
@@ -1144,6 +1248,8 @@ Responde SOLO con JSON: {{"caption":"…","hashtags":"#… #… #…"{', "cita_p
             motivos.append("la línea 1 empieza con una fórmula prohibida")
         if gancho and _overlap(first, gancho) > 0.8:
             motivos.append("la línea 1 repite el gancho del vídeo")
+        if reglas.INVENTADO.search(cap) or reglas.PROMESA.search(cap):
+            motivos.append("afirma o promete algo que no se puede demostrar ni cumplir")
         if not prod and re.search(r"link en (la )?bio|sígueme para", cap, re.I):
             motivos.append("llamada a la acción prohibida")
         if prod and not _prod_line_ok(j.get("cita_producto"), prod):
@@ -1152,7 +1258,12 @@ Responde SOLO con JSON: {{"caption":"…","hashtags":"#… #… #…"{', "cita_p
             ok, fallos = review_caption(cap, contenido, prod, saber, key, log)
             if not ok and fallos and intento < 2:
                 motivos.extend(fallos)
-        if not motivos or intento == 2 and not bad and not any("producto" in m for m in motivos) and 60 <= len(cap) <= 900:
+        if not motivos or intento == 2 and not bad and not any("producto" in m or "demostrar" in m for m in motivos) and 60 <= len(cap) <= 900:
+            if prod:  # una duda resuelta, con un texto comprobado en la web del producto
+                import confianza
+                extra_c = confianza.linea(user, sum(map(ord, str(piece.get("tema", "")))))
+                if extra_c:
+                    cap += "\n" + extra_c
             piece["caption"] = cap
             tags = _tags(j.get("hashtags"), marca.get("name") or (prod or {}).get("nombre") or (producto(user) or {}).get("nombre"), pool)
             if tags:

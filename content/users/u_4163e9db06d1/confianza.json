@@ -1,0 +1,259 @@
+{
+ "_nota": "Piezas de confianza de LAPRIQ. Todo sale de lapriq.pages.dev (comprobado el 24/12/2026). Antes de usar cada una, la agencia vuelve a leer la web y comprueba que las frases de «exige» siguen ahí; si no, no la publica.",
+ "cada_dias": 8,
+ "webs": {
+  "inicio": "https://lapriq.pages.dev/",
+  "descargar": "https://lapriq.pages.dev/descargar/",
+  "privacidad": "https://lapriq.pages.dev/legal/privacidad/"
+ },
+ "sello": {
+  "texto": "GRATIS PARA EMPEZAR|SIN TARJETA · WINDOWS",
+  "exige": {
+   "descargar": [
+    "Gratis para empezar, sin tarjeta"
+   ]
+  }
+ },
+ "lineas": [
+  {
+   "texto": "✅ Gratis para empezar y sin tarjeta · Windows 10 y 11",
+   "exige": {
+    "descargar": [
+     "Gratis para empezar, sin tarjeta",
+     "Windows 10 y 11"
+    ]
+   }
+  },
+  {
+   "texto": "✅ Plan gratis para siempre: 1 simulador y el análisis de tu última vuelta",
+   "exige": {
+    "inicio": [
+     "0 € siempre",
+     "1 simulador",
+     "Análisis de la última vuelta"
+    ]
+   }
+  },
+  {
+   "texto": "✅ Funciona con volante, mando o teclado y con 20 simuladores",
+   "exige": {
+    "inicio": [
+     "Funciona igual con volante, mando o teclado",
+     "20 simuladores"
+    ]
+   }
+  }
+ ],
+ "piezas": [
+  {
+   "id": "gratis",
+   "tema": "Qué incluye gratis LAPRIQ y qué no",
+   "gancho": "¿LAPRIQ es gratis de verdad?",
+   "portada": "box_telemetria.jpg",
+   "exige": {
+    "inicio": [
+     "0 € siempre",
+     "1 simulador",
+     "Análisis de la última vuelta",
+     "Mes 1 del programa",
+     "Setup predeterminado por circuito",
+     "Coach de voz en tiempo real en pista",
+     "15 días de garantía"
+    ],
+    "descargar": [
+     "Gratis para empezar, sin tarjeta"
+    ]
+   },
+   "escenas": [
+    {
+     "titulo": "Lo que cuesta empezar",
+     "texto": "Nada: el plan Rookie son 0 € para siempre y no pide tarjeta.",
+     "captura": "box.jpg"
+    },
+    {
+     "titulo": "Lo que entra gratis",
+     "texto": "Un simulador, el análisis de tu última vuelta, el mes 1 del programa y los retos semanales.",
+     "captura": "curvas.jpg"
+    },
+    {
+     "titulo": "Lo que es de pago",
+     "texto": "El coach de voz en tiempo real, el programa completo y usar más simuladores.",
+     "captura": "aula.jpg"
+    },
+    {
+     "titulo": "Si algún día pagas",
+     "texto": "Cancelas cuando quieras y tienes 15 días de garantía en el primer cobro.",
+     "captura": "estrategia.jpg"
+    }
+   ],
+   "caption": "Qué incluye gratis LAPRIQ y qué es de pago, sin letra pequeña\n\n→ Gratis para siempre: un simulador, el análisis de tu última vuelta, el mes 1 del programa y los retos semanales.\n→ De pago: el coach de voz en tiempo real, el programa completo y más simuladores.\n→ Para empezar no pide tarjeta.\n\nEl enlace está en el perfil. ¿Con qué simulador la probarías?",
+   "hashtags": "#simracing #simracer #telemetria #lapriq"
+  },
+  {
+   "id": "primera-vuelta",
+   "tema": "Qué te enseña LAPRIQ de una vuelta real",
+   "gancho": "Esto es lo que ves de tu vuelta en LAPRIQ",
+   "portada": "repeticion_cenital.jpg",
+   "exige": {
+    "inicio": [
+     "Análisis de la última vuelta",
+     "Repetición 3D",
+     "lee la telemetría de tu simulador"
+    ]
+   },
+   "escenas": [
+    {
+     "titulo": "Tus curvas, ordenadas",
+     "texto": "De peor a mejor. En esta vuelta, la curva 2 era la que más tiempo perdía.",
+     "captura": "curvas.jpg"
+    },
+    {
+     "titulo": "Por qué lo pierdes",
+     "texto": "Aquí el gas llegaba al 100 % 115 metros después que en la vuelta de referencia.",
+     "captura": "curva_consejo.jpg"
+    },
+    {
+     "titulo": "Qué hacer",
+     "texto": "Subir el pie derecho antes, a medida que abres el volante, y dejar correr el coche.",
+     "captura": "telemetria_vuelta.jpg"
+    },
+    {
+     "titulo": "Y verlo en pista",
+     "texto": "La repetición 3D pone tu mejor vuelta como fantasma para comparar.",
+     "captura": "repeticion_cenital.jpg"
+    }
+   ],
+   "caption": "Telemetría de una vuelta real, explicada curva a curva\n\n→ La curva 2 era la peor: el gas llegaba al 100 % 115 metros más tarde que en la referencia.\n→ El arreglo: subir el pie derecho antes, a medida que abres el volante.\n\nSon capturas reales de LAPRIQ. El plan gratis analiza tu última vuelta: el enlace está en el perfil. ¿En qué curva crees que pierdes más tú?",
+   "hashtags": "#simracing #simracer #telemetria #lapriq"
+  },
+  {
+   "id": "instalar",
+   "tema": "Cómo instalar LAPRIQ paso a paso",
+   "gancho": "Instala LAPRIQ sin sustos",
+   "portada": "box.jpg",
+   "exige": {
+    "descargar": [
+     "LAPRIQ-Setup.exe",
+     "no lleva firma digital de pago",
+     "Ejecutar de todas formas",
+     "página oficial de versiones en GitHub",
+     "sin permisos de administrador"
+    ]
+   },
+   "escenas": [
+    {
+     "titulo": "Descárgala",
+     "texto": "Desde la web oficial, en el enlace del perfil. El archivo se llama LAPRIQ-Setup.exe.",
+     "captura": "box.jpg"
+    },
+    {
+     "titulo": "Windows te avisará",
+     "texto": "Avisa con los programas sin certificado de firma de pago, y el nuestro aún no lo lleva.",
+     "captura": "muro.jpg"
+    },
+    {
+     "titulo": "Cómo seguir",
+     "texto": "Si la bajaste de la web oficial: «Más información» y «Ejecutar de todas formas».",
+     "captura": "box_taller.jpg"
+    },
+    {
+     "titulo": "Crea tu cuenta",
+     "texto": "Gratis y sin tarjeta. Se instala sin permisos de administrador.",
+     "captura": "box_aula.jpg"
+    },
+    {
+     "titulo": "Sal a pista",
+     "texto": "Abre tu simulador: la app lo detecta sola y te dice si hay que activar algo.",
+     "captura": "telemetria_vuelta.jpg"
+    }
+   ],
+   "caption": "Cómo instalar LAPRIQ en Windows, con el aviso azul incluido\n\n→ Descárgala solo desde la web oficial, en el enlace del perfil.\n→ Windows avisa porque el instalador aún no lleva un certificado de firma de pago. Pulsa «Más información» y «Ejecutar de todas formas».\n→ Crea tu cuenta, abre tu simulador y sal a pista.\n\nGuárdalo para cuando estés en el PC. ¿Te atascas en algún paso? Pregunta en los comentarios.",
+   "hashtags": "#simracing #simracer #telemetria #lapriq"
+  },
+  {
+   "id": "datos",
+   "tema": "Qué hace LAPRIQ con tus datos",
+   "gancho": "¿Qué pasa con tus vueltas en LAPRIQ?",
+   "portada": "box_telemetria.jpg",
+   "exige": {
+    "inicio": [
+     "Tus vueltas y tu telemetría se quedan en tu PC",
+     "se comparte sin tu nombre",
+     "lo puedes quitar"
+    ],
+    "privacidad": [
+     "Tus vueltas, tu telemetría y tus setups se quedan en tu PC",
+     "nosotros no los vemos ni los guardamos"
+    ]
+   },
+   "escenas": [
+    {
+     "titulo": "Se quedan en tu PC",
+     "texto": "Tus vueltas, tu telemetría y tus setups no se suben.",
+     "captura": "telemetria_vuelta.jpg"
+    },
+    {
+     "titulo": "Lo que sí se envía",
+     "texto": "Tu cuenta, tu progreso y tu mejor vuelta de cada circuito, sin tu nombre, para poder comparar.",
+     "captura": "curvas.jpg"
+    },
+    {
+     "titulo": "Tú decides",
+     "texto": "Compartir esa mejor vuelta se puede quitar cuando quieras.",
+     "captura": "box.jpg"
+    },
+    {
+     "titulo": "Si pagas un plan",
+     "texto": "La tarjeta la trata Stripe: LAPRIQ no la ve ni la guarda.",
+     "captura": "muro.jpg"
+    }
+   ],
+   "caption": "Qué hace LAPRIQ con tu telemetría y tus datos\n\n→ Tus vueltas, tu telemetría y tus setups se quedan en tu PC.\n→ Al servidor van tu cuenta, tu progreso y tu mejor vuelta de cada circuito, sin tu nombre; compartirla se puede quitar.\n→ Si pagas un plan, la tarjeta la trata Stripe.\n\nLa política completa está en la web, en el enlace del perfil. ¿Qué más te gustaría saber?",
+   "hashtags": "#simracing #simracer #telemetria #lapriq"
+  },
+  {
+   "id": "compatible",
+   "tema": "Con qué simuladores y equipo funciona LAPRIQ",
+   "gancho": "¿Funciona LAPRIQ con tu simulador?",
+   "portada": "box_taller.jpg",
+   "exige": {
+    "inicio": [
+     "20 simuladores",
+     "Funciona igual con volante, mando o teclado",
+     "la app lo detecta sola",
+     "Está hecha para no estorbar",
+     "La app es para Windows 10 y 11"
+    ]
+   },
+   "escenas": [
+    {
+     "titulo": "20 simuladores",
+     "texto": "iRacing, ACC, Assetto Corsa, F1 25, Le Mans Ultimate, Gran Turismo 7, EA WRC y más.",
+     "captura": "aula.jpg"
+    },
+    {
+     "titulo": "Sin volante también",
+     "texto": "Lee la telemetría del juego, así que vale volante, mando o teclado.",
+     "captura": "preparacion.jpg"
+    },
+    {
+     "titulo": "Casi nada que configurar",
+     "texto": "Abres el juego, sales a pista y la app lo detecta sola.",
+     "captura": "muro.jpg"
+    },
+    {
+     "titulo": "¿Y el rendimiento?",
+     "texto": "Mientras ruedas baja su prioridad y deja de dibujar el box 3D.",
+     "captura": "box.jpg"
+    },
+    {
+     "titulo": "Lo que no hay",
+     "texto": "App para Mac o móvil. La telemetría se lee solo en Windows 10 y 11.",
+     "captura": "box_taller.jpg"
+    }
+   ],
+   "caption": "Simuladores compatibles con LAPRIQ y lo que necesitas para usarla\n\n→ Funciona con 20 simuladores, y con volante, mando o teclado.\n→ Hace falta un PC con Windows 10 u 11.\n→ Abres el juego, sales a pista y la app lo detecta.\n\nLa lista completa está en la web, en el enlace del perfil. ¿Cuál usas tú?",
+   "hashtags": "#simracing #simracer #telemetria #lapriq"
+  }
+ ]
+}

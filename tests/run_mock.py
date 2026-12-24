@@ -173,6 +173,15 @@ os.environ["OPENVERSE_API"] = "http://127.0.0.1:8765/ov"
 os.environ["GROQ_API_BASE"] = "http://127.0.0.1:8765/groq"
 # acelerar Pollinations en la prueba
 os.environ["POLLINATIONS_TOKEN"] = "x"
+# piezas de confianza: los textos y capturas de verdad, con la web del producto simulada
+import confianza  # noqa: E402
+ana = work / "content/users/u_ana"
+ana.mkdir(parents=True, exist_ok=True)
+for f in ("producto.md", "confianza.json"):
+    (ana / f).write_text((REPO / "content/users/u_4163e9db06d1" / f).read_text(encoding="utf-8").replace("https://jaimelpdev.github.io/marketing-agency", "http://127.0.0.1:8765"), encoding="utf-8")
+_c = json.loads((ana / "confianza.json").read_text(encoding="utf-8"))
+for w, u in _c["webs"].items():
+    confianza.WEBS[u] = confianza._plano(" ".join(t for x in _c["piezas"] + _c["lineas"] + [_c["sello"]] for t in x["exige"].get(w, [])))
 daily.main()
 
 qpath = work / "content/users/u_ana/queue.json"
@@ -191,13 +200,22 @@ assert "u_ana" in STATUS and STATUS["u_ana"]["queue"], "la app recibe el estado"
 posts = [c["body"] for c in zcalls if c["path"] == "/posts"]
 print("\nPUBLICACIONES PROGRAMADAS EN ZERNIO:")
 for pb in posts:
-    print("  ", pb["scheduledFor"], [p["platform"] + ("(story)" if p.get("platformSpecificData") else "") for p in pb["platforms"]], [m["type"] for m in pb["mediaItems"]], "· yt:", pb.get("title", "-"))
+    print("  ", pb["scheduledFor"], [p["platform"] + ("(story)" if (p.get("platformSpecificData") or {}).get("contentType") == "story" else "") for p in pb["platforms"]], [m["type"] for m in pb["mediaItems"]], "· yt:", pb.get("title", "-"))
 print("  archivos subidos:", len(uploads), [u[2] for u in uploads][:5])
 assert posts and all(q["status"] == "scheduled" for q in queue), [q["status"] for q in queue]
 reel = next(pb for pb in posts if len(pb["platforms"]) == 3)
 assert {p["platform"] for p in reel["platforms"]} == {"instagram", "tiktok", "youtube"} and reel["tiktokSettings"]["media_type"] == "video"
-story = next(pb for pb in posts if any(p.get("platformSpecificData") for p in pb["platforms"]))
+story = next(pb for pb in posts if any((p.get("platformSpecificData") or {}).get("contentType") == "story" for p in pb["platforms"]))
 assert story["content"] == "" and len(story["platforms"]) == 1
+conf = [q for q in queue if q.get("confianza")]
+assert len(conf) == 1 and conf[0]["tipo"] == "carrusel" and conf[0]["confianza"] == _c["piezas"][0]["id"], "el carrusel de la semana resuelve una duda"
+assert conf[0]["caption"].startswith(_c["piezas"][0]["caption"][:60]), "con su texto, sin pasar por la IA"
+_out = Path(tempfile.gettempdir()) / "confianza_mock"
+shutil.rmtree(_out, ignore_errors=True)
+_out.mkdir()
+for m in conf[0]["media"]:
+    shutil.copy(work / "docs" / m, _out)
+print("🛡 CONFIANZA:", conf[0]["tema"], "·", len(conf[0]["media"]), "diapositivas")
 import publish  # noqa: E402
 publish.main()  # no debe tocar las piezas ya programadas en Zernio
 final = json.loads(qpath.read_text())

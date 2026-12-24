@@ -85,7 +85,7 @@ def main():
         print(f"▶ {user.get('name')}: reescribiendo pies de foto")
         hechos = 0
         for it in queue:
-            if it.get("tipo") == "historia" or it.get("status") not in ("pending", "scheduled") or not it.get("caption"):
+            if it.get("tipo") == "historia" or it.get("confianza") or it.get("status") not in ("pending", "scheduled") or not it.get("caption"):
                 continue
             if datetime.fromisoformat(it["publishAt"]) <= now + timedelta(minutes=40):
                 continue

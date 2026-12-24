@@ -1,0 +1,218 @@
+"""Pruebas rápidas y sin internet de las reglas de la agencia.  Uso: python tests/test_reglas.py"""
+import json
+import sys
+import tempfile
+import unittest
+from datetime import datetime, timedelta
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+REPO = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(REPO / "scripts"))
+import bolsa  # noqa: E402
+import brain  # noqa: E402
+import confianza  # noqa: E402
+import reglas  # noqa: E402
+import rendimiento  # noqa: E402
+import seguidores  # noqa: E402
+
+TZ = ZoneInfo("Europe/Madrid")
+PROD = {"nombre": "LAPRIQ", "cta": "Descárgala gratis desde el enlace de la bio"}
+JAIME = {"id": "u_4163e9db06d1"}
+
+
+def guion(*frases, tipo="reel", tema="Frenada"):
+    return {"tipo": tipo, "tema": tema, "beats": [{"t": f, "img": ""} for f in frases]}
+
+
+class Reglas(unittest.TestCase):
+    def test_gancho_simulador(self):
+        self.assertTrue(reglas.gancho_malo("En iRacing, haz esto para salir mejor"))
+        self.assertTrue(reglas.gancho_malo("En Assetto Corsa, tu campo de visión te hace frenar tarde"))
+        self.assertFalse(reglas.gancho_malo("En ACC, si atacas el vértice temprano, pierdes velocidad"))
+        self.assertFalse(reglas.gancho_malo("Si cortas gas de golpe, estás regalando el control"))
+
+    def test_nada_inventado(self):
+        for t in ("Miles de pilotos ya la usan", "Con 4,8 estrellas", "Recomendada por profesionales", "Resultados garantizados"):
+            self.assertTrue(reglas.INVENTADO.search(t), t)
+        for t in ("Tiene 15 días de garantía", "Los pilotos ya saben frenar tarde", "Funciona con 20 simuladores"):
+            self.assertFalse(reglas.INVENTADO.search(t), t)
+        self.assertTrue(reglas.PROMESA.search("Comenta FRENO y te paso la guía"))
+        self.assertFalse(reglas.PROMESA.search("La clase premium de neumático"))
+
+    def test_guion(self):
+        ok = guion("Si frenas tarde, pierdes la salida.", "Frena antes y suelta poco a poco.", "Notarás que el morro entra solo.", "Sígueme para frenar mejor en cada curva.")
+        self.assertEqual(reglas.fallos_guion(ok), [])
+        self.assertTrue(reglas.fallos_guion(guion(*["palabra " * 20] * 4)))
+        self.assertTrue(reglas.fallos_guion(ok, PROD))
+        self.assertEqual(reglas.fallos_guion(guion("Frena antes.", "Respóndeme con tu curva.", tipo="historia")), [])
+
+    def test_cerrar(self):
+        p = guion("Si frenas tarde, pierdes la salida.", "Frena antes.", "Tienes el enlace en mi perfil.")
+        reglas.cerrar(p)
+        self.assertEqual(p["beats"][-1]["t"], "Sígueme para frenar mejor en cada curva.")
+        self.assertEqual(len(p["beats"]), 3)
+        q = guion("Si frenas tarde, pierdes la salida.", "Frena antes.", "La academia te lo enseña.", "Descárgala gratis desde el enlace de la bio.")
+        reglas.cerrar(q, PROD, ["x", "LAPRIQ te enseña en qué curva pierdes tiempo.", PROD["cta"]])
+        self.assertIn("LAPRIQ", q["beats"][-2]["t"])
+        self.assertEqual(reglas.fallos_guion(q, PROD), [])
+
+    def test_memoria_sin_promesas(self):
+        m = brain.limpiar({"series": [{"nombre": "Desafío", "descripcion": "Comparte tu setup; recopilamos respuestas y premiamos la creatividad"}],
+                           "promesas_pendientes": ["Lanzar encuesta en historias"], "ideas": ["Reel de frenada"], "hitos": []})
+        self.assertNotIn("premia", m["series"][0]["descripcion"])
+        self.assertEqual((m["promesas_pendientes"], m["ideas"]), ([], ["Reel de frenada"]))
+
+    def test_cuota_producto(self):
+        c = {"reel": [0, 0], "carrusel": [0, 0]}
+        self.assertEqual(sum(brain.toca_producto(c, "reel") for _ in range(10)), 5)
+        self.assertFalse(brain.toca_producto(c, "historia"))
+
+    def test_aprendizajes_enteros(self):
+        f = REPO / "content/users/u_4163e9db06d1/aprendizajes_agencia.md"
+        self.assertIn(f.read_text(encoding="utf-8").strip()[-60:], brain.learned(JAIME))
+
+
+class Guionista(unittest.TestCase):
+    """El guionista con una IA simulada: primero incumple, luego cumple, y el revisor estropea el cierre."""
+
+    def setUp(self):
+        self.orig = {k: getattr(brain, k) for k in ("writer_json", "guardar_entrada", "saber_para", "entradas_recientes")}
+        brain.guardar_entrada = lambda *a: None
+        brain.saber_para = lambda *a, **k: ""
+        brain.entradas_recientes = lambda *a, **k: []
+        self.pedidos = []
+
+    def tearDown(self):
+        for k, v in self.orig.items():
+            setattr(brain, k, v)
+
+    def escribir(self, respuestas, revisor, producto=False, corta=None):
+        cola = list(respuestas)
+
+        def ia(prompt, *a, **k):
+            self.pedidos.append(prompt)
+            if prompt.startswith("Eres guionista"):
+                return {"tema": "Frenada en recta", "gancho": "x", "frases": cola.pop(0)}
+            if prompt.startswith("Este es el guion"):
+                return {"mejor": "En iRacing, frena siempre de esta manera tan fácil", "es_el_actual": False}
+            if prompt.startswith("Acorta"):
+                return {"frases": corta or []}
+            return {"frases": revisor, "caption": "", "nota": 8}
+        brain.writer_json = ia
+        p = {"tipo": "reel", "tema": "Frenada", "producto": producto}
+        self.assertTrue(brain.write_script(p, JAIME, "", lambda *a: None))
+        return p
+
+    BIEN = ["Si frenas girando, pierdes agarre delante en cada curva.", "Se arregla cambiando solo el orden de las cosas.", "Frena primero con el volante recto y el pedal firme.",
+            "Suelta el freno poco a poco mientras empiezas a girar.", "Notarás que el morro entra solo y sin arrastrarse.", "Sígueme para frenar mejor en cada curva."]
+
+    def test_reel_normal(self):
+        largo = ["Si frenas girando, pierdes agarre delante en cada curva."] + ["Esta frase sobra y alarga el vídeo sin contar nada nuevo de verdad."] * 6
+        p = self.escribir([largo, self.BIEN], self.BIEN[:-1] + ["Tienes más consejos en el enlace de mi perfil."])
+        self.assertIn("no cumplía", self.pedidos[1])
+        self.assertEqual(p["beats"][0]["t"], self.BIEN[0])  # el gancho que nombra el simulador se descarta
+        self.assertTrue(p["beats"][-1]["t"].startswith("Sígueme para"))
+        self.assertEqual(reglas.fallos_guion(p), [])
+
+    def test_reel_producto(self):
+        fr = self.BIEN[:-1] + ["LAPRIQ te dice en qué curva frenas tarde.", "Descárgala gratis desde el enlace de la bio."]
+        p = self.escribir([fr], self.BIEN[:-1] + ["La academia te dice en qué curva frenas tarde.", "Descárgala gratis desde el enlace de la bio."], producto=True)
+        self.assertIn("LAPRIQ", p["beats"][-2]["t"])
+        self.assertLessEqual(reglas.palabras(p), reglas.MAX_PALABRAS)
+
+    def test_se_acorta(self):
+        gordo = [self.BIEN[0]] + [x + " Y esto de aquí es relleno que sobra." for x in self.BIEN[1:-1]] + [self.BIEN[-1]]
+        p = self.escribir([self.BIEN], gordo, corta=self.BIEN)
+        self.assertLessEqual(reglas.palabras(p), reglas.MAX_PALABRAS)
+
+
+class Calendario(unittest.TestCase):
+    def test_hora(self):
+        for n in range(6):
+            self.assertEqual(rendimiento.hora_reel({"id": "nadie"}, TZ, [{}] * n), "14:00")
+
+    def test_un_reel_al_dia(self):
+        now = datetime(2026, 12, 24, 1, 0, tzinfo=TZ)
+        q = [{"tipo": "reel", "status": s, "publishAt": (now + timedelta(days=d, hours=h)).isoformat()}
+             for s, d, h in (("hueco", 1, 5), ("scheduled", 1, 13), ("hueco", 2, 13), ("hueco", 2, 15))]
+        self.assertTrue(bolsa.un_reel_al_dia(q, now, TZ, lambda *a: None))
+        self.assertEqual([x["status"] for x in q], ["scheduled", "hueco"])
+
+
+class Medidas(unittest.TestCase):
+    def setUp(self):
+        self.td = tempfile.TemporaryDirectory()
+        self.roots = rendimiento.ROOT, seguidores.ROOT, confianza.ROOT
+        rendimiento.ROOT = seguidores.ROOT = confianza.ROOT = Path(self.td.name)
+
+    def tearDown(self):
+        rendimiento.ROOT, seguidores.ROOT, confianza.ROOT = self.roots
+        self.td.cleanup()
+
+    def test_anuladas(self):
+        now = datetime(2026, 12, 24, 12, tzinfo=TZ)
+        d = Path(self.td.name) / "content/users/u"
+        d.mkdir(parents=True)
+        fecha = (now - timedelta(days=4)).isoformat()
+        (d / "rendimiento.json").write_text(json.dumps({"posts": {"quitada": {"fecha": fecha, "tipo": "reel", "tema": "x"}}}))
+        pedidas = []
+
+        def api(m, p, b):
+            pedidas.append(b["path"])
+            return {"analytics": {"views": 100, "reach": 90}}
+        led = rendimiento.update({"id": "u"}, [{"zernioPostId": "viva", "status": "scheduled", "publishAt": fecha, "tipo": "carrusel", "confianza": "gratis"}], api, lambda *a: None, now)
+        self.assertTrue(led["posts"]["quitada"]["anulada"])
+        self.assertEqual(led["posts"]["viva"]["confianza"], "gratis")
+        self.assertEqual(led["posts"]["viva"]["m"]["views"], 100)
+        self.assertFalse([p for p in pedidas if "quitada" in p])
+        self.assertEqual(rendimiento.confianza_stats({"id": "u"})["confianza"]["alcance"], 90)
+
+    def test_seguidores(self):
+        user = {"id": "u", "social": [{"id": "a1", "platform": "instagram"}]}
+        filas = [{"date": f"2026-12-{d:02d}", "followers": 2580 + d} for d in range(1, 21)]
+        seguidores.update(user, lambda *a: {"stats": {"a1": filas}}, lambda *a: None)
+        self.assertEqual(seguidores.ganados(user), (2600, 7))
+        self.assertIn("2600", seguidores.texto(user))
+
+        def falla(*a):
+            raise RuntimeError("403")
+        self.assertEqual(len(seguidores.update(user, falla, lambda *a: None)["dias"]), 20)
+
+
+class Confianza(unittest.TestCase):
+    def setUp(self):
+        self.conf = confianza.load(JAIME)
+        self.now = datetime(2026, 12, 24, 1, 0, tzinfo=TZ)
+        confianza.WEBS.clear()
+        for w, u in self.conf["webs"].items():  # la web simulada dice todo lo que se le exige
+            confianza.WEBS[u] = confianza._plano(" ".join(f for x in self.conf["piezas"] + self.conf["lineas"] + [self.conf["sello"]] for f in x["exige"].get(w, [])))
+
+    def test_rotacion_y_descanso(self):
+        q, vistas = [], []
+        for k in range(len(self.conf["piezas"])):
+            now = self.now + timedelta(days=9 * k)
+            p = confianza.siguiente(JAIME, q, now)
+            vistas.append(p["id"])
+            q.append({"confianza": p["id"], "status": "scheduled", "publishAt": now.isoformat()})
+            self.assertIsNone(confianza.siguiente(JAIME, q, now + timedelta(days=2)))
+        self.assertEqual(sorted(vistas), sorted(p["id"] for p in self.conf["piezas"]))
+
+    def test_web_cambiada(self):
+        confianza.WEBS[self.conf["webs"]["descargar"]] = "ahora cuesta 5 euros"
+        self.assertEqual(confianza.sello(JAIME), "")
+        self.assertNotIn(confianza.siguiente(JAIME, [], self.now, lambda *a: None)["id"], ("instalar", "gratis"))
+
+    def test_textos(self):
+        for p in self.conf["piezas"]:
+            v = confianza.aplicar(JAIME, {}, p)
+            self.assertTrue(4 <= len(v["escenas"]) <= 6)
+            for e in v["escenas"]:
+                self.assertTrue(e["visual"].startswith("CAPTURA https://"), (p["id"], e["titulo"]))
+                self.assertLessEqual(len(e["texto"]), 110)
+            todo = json.dumps(p, ensure_ascii=False)
+            self.assertFalse(reglas.INVENTADO.search(todo) or reglas.PROMESA.search(todo), p["id"])
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=1)

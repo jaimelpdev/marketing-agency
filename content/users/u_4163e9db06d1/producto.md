@@ -19,6 +19,9 @@ capturas:
   - "https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/box_telemetria.jpg => la sala de telemetría del box 3D de LAPRIQ con tu última vuelta en la pantalla"
 ---
 LAPRIQ es una academia de simracing para PC (Windows 10 u 11). Se descarga gratis desde lapriq.pages.dev (el enlace de la bio).
+- Gratis para siempre (plan Rookie, sin tarjeta): 1 simulador, análisis de tu última vuelta, mes 1 del programa, setup predeterminado por circuito y retos semanales.
+- De pago (dilo siempre que lo nombres): voz del ingeniero, comparar vueltas con otros pilotos y setup a tu medida (desde el plan PADDOCK); coach de voz en tiempo real en pista, programa completo e historial por curva (plan PRO). Se cancelan cuando quieras y tienen 15 días de garantía en el primer cobro.
+- Tus vueltas, tu telemetría y tus setups se quedan en tu PC; al servidor van tu cuenta, tu progreso y tu mejor vuelta de cada circuito sin tu nombre, y compartirla se puede quitar.
 - Lee la telemetría del simulador mientras conduces y te habla por una radio de equipo, como un ingeniero de carreras.
 - Voces de radio: un Instructor que te da consejos curva a curva antes de las curvas donde fallas, un Ingeniero (tiempos por vuelta y diferencias en carrera), un Spotter (avisa de coches a tu lado) y una voz de Estrategia (paradas y neumáticos).
 - Análisis de telemetría: desglosa la frenada, la velocidad en curva, el acelerador y el volante de cada curva, comparados con tu vuelta de referencia.
@@ -31,4 +34,4 @@ LAPRIQ es una academia de simracing para PC (Windows 10 u 11). Se descarga grati
 - Comunidad: retos semanales y comparar tus vueltas con las de otros pilotos.
 - Funciona con 20 simuladores: F1 25 y F1 24, iRacing, ACC, Assetto Corsa, Le Mans Ultimate, rFactor 2, Automobilista 2, Gran Turismo 7, Forza, RaceRoom, EA WRC, DiRT Rally 2.0, BeamNG y más.
 - No hace falta volante: funciona con volante, mando o teclado.
-- Plan Rookie gratis para siempre (1 simulador, análisis de la última vuelta, primer mes del programa). Hay planes de pago con más cosas (PRO: entrenador por voz en tiempo real en pista, programa completo e historial completo de cada curva).
+- La app detecta sola el simulador al salir a pista; en algunos hay que activar la telemetría una vez y ella dice cómo.

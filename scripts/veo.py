@@ -166,10 +166,10 @@ def image_clip(url, out, dur=9.0):
     r = requests.get(url, timeout=60, headers={"user-agent": "Mozilla/5.0 agencia"})
     r.raise_for_status()
     img = Path(out).with_suffix(".jpg")
-    img.write_bytes(daily.vertical_captura(r.content, W, H))
+    img.write_bytes(daily.vertical_captura(r.content, W, H, arriba=0.13, margen=110))  # por debajo de los botones de Instagram y con aire a los lados
     frames = int(dur * FPS)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", str(img), "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo",
-                    "-filter_complex", f"[0]scale={W * 2}:{H * 2},zoompan=z='min(1+0.0008*on,1.08)':x='iw/2-(iw/zoom/2)':y='ih/3-(ih/zoom/3)':d={frames}:s={W}x{H}:fps={FPS},format=yuv420p[v]",
+                    "-filter_complex", f"[0]scale={W * 2}:{H * 2},zoompan=z='min(1+0.0003*on,1.05)':x='iw/2-(iw/zoom/2)':y='ih/3-(ih/zoom/3)':d={frames}:s={W}x{H}:fps={FPS},format=yuv420p[v]",
                     "-map", "[v]", "-map", "1:a", "-t", f"{dur:.2f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "aac", "-shortest", str(out)], check=True)
     return out
 
@@ -202,7 +202,7 @@ def compose(segments, voice, rate, mood, out, log=print, music_free_only=False, 
         speech = daily.probe_duration(mp3)
         cd = daily.probe_duration(s["clip"])
         L = speech + 0.45  # cada clip dura lo que su frase: ni huecos ni cortes
-        segs.append({"clip": s["clip"], "mp3": mp3, "words": words, "start": t0, "cd": cd, "L": L})
+        segs.append({"clip": s["clip"], "mp3": mp3, "words": words, "start": t0, "cd": cd, "L": L, "sello": s.get("sello") or "", "fijo": s.get("fijo")})
         t0 += L
     total = t0
 
@@ -238,6 +238,10 @@ def compose(segments, voice, rate, mood, out, log=print, music_free_only=False, 
             h = " ".join(ws[:cut]) + "\\N" + " ".join(ws[cut:])
         hend = min(2.6, segs[0]["L"] if segs else 2.6)
         ev.append(f"Dialogue: 1,{_ts(0)},{_ts(hend)},Hook,,0,0,0,,{{\\pos({W // 2},{int(H * 0.2)})\\fad(0,180)\\fscx70\\fscy70\\t(0,160,\\fscx108\\fscy108)\\t(160,260,\\fscx100\\fscy100)}}{h}")
+    for s in segs:  # rótulo fijo bajo los subtítulos mientras se ve la app («gratis para empezar, sin tarjeta»)
+        if s["sello"]:
+            txt = "\\N".join(x.strip().replace("{", "(").replace("}", ")") for x in s["sello"].split("|"))
+            ev.append(f"Dialogue: 1,{_ts(s['start'] + 0.2)},{_ts(s['start'] + s['L'])},Hook,,0,0,0,,{{\\pos({W // 2},{int(H * 0.755)})\\fs54\\fad(200,0)}}{txt}")
     ass = tmp / "subs.ass"
     ass.write_text(f"""[Script Info]
 ScriptType: v4.00+
@@ -281,7 +285,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         f = min(1.35, max(0.8, s["L"] / s["cd"]))  # el clip se ajusta a lo que dura la frase: sus planos caen con lo que se dice
         parts.append(f"[{i}:v]scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},setsar=1,"
                      f"setpts=(PTS-STARTPTS)*{f:.4f},fps={FPS},tpad=stop_mode=clone:stop_duration=10,trim=0:{s['L']:.3f},setpts=PTS-STARTPTS[r{i}]")
-        cuts = _subcuts(s)
+        cuts = [] if s.get("fijo") else _subcuts(s)  # la captura de la app no se recorta: tiene que poder leerse
         if cuts:  # cortes de encuadre: plano normal y acercado (1,15x, centrado un poco arriba, donde suele estar la cara)
             b = [0.0] + cuts + [s["L"]]
             k = len(b) - 1
@@ -315,7 +319,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                 parts.append(f"[w{j}]adelay={int(t * 1000)}:all=1[wd{j}]")
             parts.append("".join(f"[wd{j}]" for j in range(len(times))) + f"amix=inputs={len(times)}:normalize=0[whs]")
             mixin += "[whs]"
-        if hook and "Hook," in "\n".join(ev):
+        if hook and len(hook.split()) <= 9:
             parts.append(f"[{2 * n + 2}:a]adelay=40:all=1[pp]")
             mixin += "[pp]"
     k_in = mixin.count("[")
