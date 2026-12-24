@@ -101,6 +101,43 @@ def aplicar(user, piece, pieza):
     return piece
 
 
+def frase_app(user, tema):
+    """(frase, captura) con lo que hace la app para ese tema. Está escrita y comprobada: la IA se inventaba funciones."""
+    import brain
+    conf = load(user)
+    fam = brain.familia(tema)
+    filas = conf.get("frases_app") or []
+    for x in [x for x in filas if fam in x["familias"]] + [x for x in filas if "otros" in x["familias"]]:
+        if not faltan(conf, x.get("exige")):
+            return x["texto"], url_captura(user, x["captura"])
+    return "", ""
+
+
+def poner_frase(user, piece, prod):
+    """Cambia la frase del producto de un guion por la comprobada, con la captura que la enseña."""
+    texto, url = frase_app(user, piece.get("tema"))
+    bs = piece.get("beats") or []
+    if not texto or not url or len(bs) < 4:
+        return False
+    es_cta = lambda t: prod["cta"].lower()[:20] in t.lower()  # noqa: E731
+    cuerpo = [b for k, b in enumerate(bs) if not (k >= len(bs) - 3 and (es_cta(b["t"]) or prod["nombre"].lower() in b["t"].lower()))]
+    piece["beats"] = cuerpo + [{"t": texto, "img": ""}, {"t": prod["cta"].rstrip(".") + ".", "img": ""}]
+    piece["guion"] = [b["t"] for b in piece["beats"]]
+    piece["captura_url"] = url
+    return True
+
+
+def frase_en_pie(user, cap, tema, prod):
+    """Lo mismo en el pie de foto: la línea que habla de la app, por la comprobada."""
+    texto, _ = frase_app(user, tema)
+    lineas = str(cap).split("\n")
+    for k, x in enumerate(lineas[1:], 1):
+        if texto and re.match(re.escape(prod["nombre"]) + r"\b", x.strip(), re.I) and prod["cta"].lower()[:20] not in x.lower():
+            lineas[k] = texto
+            break
+    return "\n".join(lineas)
+
+
 def linea(user, n=0):
     """Una línea verificada para el pie de las piezas de producto (rota entre las que siguen siendo verdad)."""
     conf = load(user)

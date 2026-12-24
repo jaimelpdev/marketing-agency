@@ -255,5 +255,97 @@
    "caption": "Simuladores compatibles con LAPRIQ y lo que necesitas para usarla\n\n→ Funciona con 20 simuladores, y con volante, mando o teclado.\n→ Hace falta un PC con Windows 10 u 11.\n→ Abres el juego, sales a pista y la app lo detecta.\n\nLa lista completa está en la web, en el enlace del perfil. ¿Cuál usas tú?",
    "hashtags": "#simracing #simracer #telemetria #lapriq"
   }
+ ],
+ "frases_app": [
+  {
+   "familias": [
+    "frenada"
+   ],
+   "texto": "LAPRIQ te enseña en qué curvas frenas pronto o tarde.",
+   "captura": "curvas.jpg",
+   "exige": {
+    "inicio": [
+     "Análisis de la última vuelta",
+     "si frenas pronto, tarde"
+    ]
+   }
+  },
+  {
+   "familias": [
+    "acelerador"
+   ],
+   "texto": "LAPRIQ te enseña en qué curvas abres gas tarde.",
+   "captura": "curva_consejo.jpg",
+   "exige": {
+    "inicio": [
+     "Análisis de la última vuelta",
+     "cuándo llegas al cien por cien"
+    ]
+   }
+  },
+  {
+   "familias": [
+    "trazada"
+   ],
+   "texto": "LAPRIQ ordena tus curvas de peor a mejor.",
+   "captura": "curvas.jpg",
+   "exige": {
+    "inicio": [
+     "Análisis de la última vuelta"
+    ]
+   }
+  },
+  {
+   "familias": [
+    "setup",
+    "neumáticos"
+   ],
+   "texto": "LAPRIQ te da gratis un setup de partida por circuito.",
+   "captura": "taller.jpg",
+   "exige": {
+    "inicio": [
+     "Setup predeterminado por circuito"
+    ]
+   }
+  },
+  {
+   "familias": [
+    "equipo"
+   ],
+   "texto": "LAPRIQ funciona igual con volante, mando o teclado.",
+   "captura": "telemetria_vuelta.jpg",
+   "exige": {
+    "inicio": [
+     "Análisis de la última vuelta",
+     "Funciona igual con volante, mando o teclado"
+    ]
+   }
+  },
+  {
+   "familias": [
+    "práctica"
+   ],
+   "texto": "LAPRIQ te da objetivos en pista, y el primer mes es gratis.",
+   "captura": "aula.jpg",
+   "exige": {
+    "inicio": [
+     "Mes 1 del programa",
+     "objetivos en pista"
+    ]
+   }
+  },
+  {
+   "familias": [
+    "telemetría",
+    "otros"
+   ],
+   "texto": "LAPRIQ analiza gratis tu última vuelta, curva a curva.",
+   "captura": "telemetria_vuelta.jpg",
+   "exige": {
+    "inicio": [
+     "Análisis de la última vuelta"
+    ]
+   }
+  }
  ]
 }

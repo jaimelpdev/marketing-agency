@@ -641,9 +641,10 @@ def plan_user(browser, user, key, force=False, redo=None):
         user["estilo_visual"] = _aj.get("estilo_visual", "")
         if bolsa.redirect(user, key, lambda *a: log(*a)):
             log("  🎯 Bolsa: planos de Veo actualizados")
+        if not (force or redo):  # antes de montar nada: que ningún guion salga incumpliendo las reglas
+            bolsa.depurar(user, lambda *a: log(*a))
         fill_bolsa(user, queue)
         if not (force or redo):  # guiones de la bolsa repetidos o que no cumplen las reglas: se descartan y se escribe otro del mismo tipo
-            bolsa.depurar(user, lambda *a: log(*a))
             rehacer = [b for b in bolsa.load(uid) if b.get("status") == "rehacer_guion"]
             if rehacer:
                 bl = bolsa.load(uid)
@@ -673,7 +674,12 @@ def plan_user(browser, user, key, force=False, redo=None):
             stock_b = _C(b["tipo"] for b in _bo.load(user["id"]) if b.get("status") in ("pendiente", "lista"))
         except Exception:  # noqa: BLE001
             stock_b = {"reel": 9, "historia": 9}
-        if modo == "smart" and future and stock_b.get("historia", 0) >= 2 and stock_b.get("reel", 0) >= 3:
+        try:  # si toca una pieza de confianza, también se planifica: sale dentro de un plan
+            import confianza
+            toca_conf = bool("carrusel" in (plan_conf.get("formatos") or ["carrusel"]) and confianza.siguiente(user, queue, now, lambda *a: log(*a)))
+        except Exception:  # noqa: BLE001
+            toca_conf = False
+        if modo == "smart" and future and not toca_conf and stock_b.get("historia", 0) >= 2 and stock_b.get("reel", 0) >= 3:
             log(f"  Plan en marcha ({len(future)} piezas más allá de mañana). Hoy no hace falta planificar.")
             think_only(user, key, queue)
             return False
@@ -822,7 +828,7 @@ def plan_user(browser, user, key, force=False, redo=None):
             # 🛡 pieza de confianza: cada pocos días, un carrusel que resuelve una duda sobre el producto (textos ya comprobados)
             hueco_c = next((k for k, vp in enumerate(vids) if vp.get("tipo") == "carrusel"), None)
             if hueco_c is None and "carrusel" in allowed:
-                hueco_c = next((k for k, vp in enumerate(vids) if vp.get("tipo") == "post"), None)
+                hueco_c = next((k for k, vp in enumerate(vids) if vp.get("tipo") == "post"), len(vids) - 1 if vids else None)
             if hueco_c is not None and not redo:
                 try:
                     import confianza
@@ -1097,7 +1103,15 @@ def plan_user(browser, user, key, force=False, redo=None):
             d = datetime.fromisoformat(it["publishAt"]).astimezone(tz).date()
             mismo_dia = any(("historia" if k["tipo"] == "historia" else "feed") == g and datetime.fromisoformat(k["publishAt"]).astimezone(tz).date() == d for k in kept)
             return mismo_dia or (bool(it.get("tema")) and _t(it.get("tema")) in temas)  # ni el mismo tema que algo ya programado
-        pares = [(it, pc) for it, pc in zip(new_items, pieces + [None] * (len(new_items) - len(pieces))) if not _clash(it)]
+        for it in new_items:  # la pieza de confianza no se pierde: si su día está ocupado, pasa al primer día libre
+            if it.get("confianza"):
+                for d in range(1, 13):
+                    if not _clash(it):
+                        break
+                    it["publishAt"] = (datetime.fromisoformat(it["publishAt"]).astimezone(tz) + timedelta(days=1)).isoformat()
+                log(f"  🛡 La pieza de confianza sale el {datetime.fromisoformat(it['publishAt']).strftime('%d/%m %H:%M')}")
+                kept = kept + [it] if not _clash(it) else kept
+        pares = [(it, pc) for it, pc in zip(new_items, pieces + [None] * (len(new_items) - len(pieces))) if it in kept or not _clash(it)]
         if len(pares) < len(new_items):
             log(f"  ↷ {len(new_items) - len(pares)} pieza(s) nuevas movidas fuera: ese día ya hay algo que se queda")
         new_items = [a for a, _ in pares]

@@ -196,9 +196,9 @@ Instagram no deja que ningún programa ponga stickers interactivos de verdad (en
 - **El repositorio es público** (lo exige Pages gratis): los vídeos y las colas de publicación son visibles, aunque de todos modos se van a publicar en Instagram.
 
 ## 🛡 Confianza: que la gente se fíe y se descargue el producto
-- **Piezas de confianza** (`scripts/confianza.py`): cada 8 días, el carrusel del plan resuelve una duda sobre el producto (si es gratis, cómo se instala, qué pasa con los datos…). Los textos están en `content/users/<id>/confianza.json`, no los escribe la IA, y las imágenes son capturas reales de `producto.md`.
+- **Piezas de confianza** (`scripts/confianza.py`): cada 8 días o más, un carrusel del plan resuelve una duda sobre el producto (si es gratis, cómo se instala, qué pasa con los datos…). Los textos están en `content/users/<id>/confianza.json`, no los escribe la IA, y las imágenes son capturas reales de `producto.md`.
 - **Nada que haya dejado de ser verdad:** antes de usar un texto se lee la web del producto y se comprueba que las frases de `exige` siguen ahí. Si cambian el precio o la garantía, o la web no responde, ese texto no sale. Al cambiar la web, actualiza `confianza.json` y `producto.md`.
-- **Reels de producto:** uno de cada dos termina con la captura de la app y un rótulo comprobado («gratis para empezar, sin tarjeta»); si una función es de pago, se dice.
+- **Reels de producto:** hasta la mitad terminan con la captura de la app y un rótulo comprobado («gratis para empezar, sin tarjeta»). La frase sobre la app también está escrita en `confianza.json` (`frases_app`, una por tema): la IA se inventaba funciones.
 - **Nada inventado:** `scripts/reglas.py` rechaza opiniones, número de usuarios, garantías de resultados, premios y «te paso la guía».
 - **Se mide:** `rendimiento.json` marca las piezas con `producto` y `confianza`.
 
