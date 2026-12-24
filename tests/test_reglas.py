@@ -334,5 +334,28 @@ class TemasSinTratar(unittest.TestCase):
             self.assertNotIn("Subviraje", linea)
             self.assertNotIn("Zona muerta", linea)
 
+
+class BolsaLlena(unittest.TestCase):
+    def test_bolsa_llena_no_gasta_consejos(self):
+        import daily, veo, reglas as rg
+        with tempfile.TemporaryDirectory() as td:
+            orig = (daily.CONTENT, veo.plan_clips, rg.fallos_guion, brain._entradas_file)
+            daily.CONTENT = Path(td)
+            (Path(td) / "users" / "u").mkdir(parents=True)
+            f = Path(td) / "entradas.json"
+            f.write_text(json.dumps([{"d": "2026-12-24", "e": "BANDERAS"}]))
+            brain._entradas_file = lambda u: f
+            veo.plan_clips = lambda p: [{"t": "x"}]
+            rg.fallos_guion = lambda *a, **k: []
+            try:
+                bl = [{"id": f"b-2026-12-1{i}-01-reel", "tipo": "reel", "status": "pendiente"} for i in range(8)] + \
+                     [{"id": f"b-2026-12-2{i}-01-historia", "tipo": "historia", "status": "pendiente"} for i in range(6)]
+                bolsa.save("u", bl)
+                bolsa.add({"id": "u"}, [{"tipo": "reel", "tema": "Banderas", "entrada": "BANDERAS", "beats": []}], "2026-12-24", lambda *a: None)
+                self.assertFalse(any(x.get("tema") == "Banderas" for x in bolsa.load("u")))
+                self.assertEqual(json.loads(f.read_text()), [])
+            finally:
+                daily.CONTENT, veo.plan_clips, rg.fallos_guion, brain._entradas_file = orig
+
 if __name__ == "__main__":
     unittest.main(verbosity=1)
