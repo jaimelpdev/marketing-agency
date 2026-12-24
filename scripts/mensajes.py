@@ -125,6 +125,7 @@ def main():
             _z("POST", f"/workflows/{wid}/activate")
             a = _z("POST", "/comment-automations", automatizacion(ig["id"], user["zernioProfileId"], palabra, nombre, wid))
             aid = (a.get("automation") or a).get("id") or (a.get("automation") or a).get("_id")
+            cfg.pop("error", None)
             cfg.update({"estado": "activo", "workflow": wid, "automatizacion": aid, "avisos": a.get("warnings")})
             daily.log(f"✅ Comenta {palabra}: conversación {wid} y automatización {aid} activas")
             _cta_producto(uid, palabra)
