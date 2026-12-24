@@ -1885,5 +1885,17 @@
    "IG"
   ],
   "zernioPostId": "6b2d2e36c3762490b72a0d63"
+ },
+ {
+  "id": "2026-12-25-auto-reel-2",
+  "date": "2026-12-24",
+  "source": "auto",
+  "tipo": "reel",
+  "tema": "",
+  "publishAt": "2026-12-25T14:00:00+01:00",
+  "media": [],
+  "status": "hueco",
+  "attempts": 0,
+  "caption": ""
  }
 ]
