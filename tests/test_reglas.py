@@ -386,5 +386,11 @@ class Insertos(unittest.TestCase):
         self.assertIsNone(estudio._dato("El neumático trabaja mejor caliente"))
         self.assertIsNone(estudio._verbos("Frena con calma"))
 
+
+class PromesasFalsas(unittest.TestCase):
+    def test_enlace_no_es_de_consejos(self):
+        self.assertTrue(reglas.PROMESA.search("Tienes más consejos para mejorar tus tiempos en el enlace de mi perfil"))
+        self.assertFalse(reglas.PROMESA.search("Comenta LAPRIQ y te paso el enlace por privado"))
+
 if __name__ == "__main__":
     unittest.main(verbosity=1)

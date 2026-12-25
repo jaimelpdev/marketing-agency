@@ -14,7 +14,8 @@ INVENTADO = re.compile(r"(?:miles|cientos|millones|decenas) de (?:pilotos|usuari
                        r"|(?:nuestros|los) (?:usuarios|clientes) (?:dicen|opinan|mejoran|ya)|(?:cinco|5|4[.,]\d) estrellas|recomendad[oa] por|la mejor app|n[uú]mero (?:uno|1)\b"
                        r"|garantizad|te garantiz|resultados asegurados|oferta limitada|[uú]ltimas plazas|solo hoy", re.I)
 # promesas que la agencia no puede cumplir sola
-PROMESA = re.compile(r"\bpremi(?:o|os|a|amos|ar|aremos)\b|sorteo|regal(?:o|amos)|te (?:paso|mando|env[ií]o) (?:la|el|una|un) (?:gu[ií]a|pdf|plantilla|setup)", re.I)
+PROMESA = re.compile(r"\bpremi(?:o|os|a|amos|ar|aremos)\b|sorteo|regal(?:o|amos)|te (?:paso|mando|env[ií]o) (?:la|el|una|un) (?:gu[ií]a|pdf|plantilla|setup)"
+                     r"|(?:m[aá]s|otros) (?:consejos|trucos|v[ií]deos)[^.]{0,40}\b(?:enlace|bio)\b", re.I)  # el enlace lleva a la app, no a más consejos
 
 MOTIVOS = {"neumáticos": "aprender a cuidar los neumáticos", "telemetría": "entender lo que dicen tus vueltas", "frenada": "frenar mejor en cada curva",
            "acelerador": "salir mejor de cada curva", "trazada": "trazar mejor cada curva", "equipo": "ajustar bien tu equipo",
