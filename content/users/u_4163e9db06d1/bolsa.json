@@ -2238,7 +2238,8 @@
       "mejora": "Arranca directamente con el coche trompeando o perdiendo el control al tocar un piano antes de enseñar el menú del setup.",
       "v": 1,
       "modelo": "gemini-3.5-flash"
-    }
+    },
+    "voz_ok": true
   },
   {
     "id": "b-2026-12-23-01-reel",

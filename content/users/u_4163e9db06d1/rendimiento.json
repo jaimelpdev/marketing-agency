@@ -1251,7 +1251,8 @@
     "follows": 0,
     "avg_watch": 0
    },
-   "medido": "2026-12-21T12:58:45.373078+00:00"
+   "medido": "2026-12-25T12:13:31.299013+00:00",
+   "fija": true
   },
   "6b2369f174de9ce83db7a2ab": {
    "fecha": "2026-12-23T13:00:00+01:00",
@@ -1422,7 +1423,7 @@
     "follows": 0,
     "avg_watch": 0
    },
-   "medido": "2026-12-23T12:18:44.938459+00:00"
+   "medido": "2026-12-25T12:13:31.299013+00:00"
   },
   "6b2a0495a0c62c11ee4b271e": {
    "fecha": "2026-12-28T14:00:00+01:00",
@@ -1523,8 +1524,31 @@
    ],
    "bolsa": "b-2026-12-20-01-reel",
    "formula": "error común"
+  },
+  "6b2df0c0a4d8388c8e223433": {
+   "fecha": "2026-12-26T10:00:00+01:00",
+   "tipo": "historia",
+   "tema": "Defender la posición",
+   "gancho": "Si defiendes haciendo dos trazadas, estás regalando la posición.",
+   "producto": true,
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-24-06-historia/video.mp4"
+   ],
+   "bolsa": "b-2026-12-24-06-historia",
+   "formula": "error común"
+  },
+  "6b2df63499a4276bf4e44f6e": {
+   "fecha": "2026-12-29T14:00:00+01:00",
+   "tipo": "carrusel",
+   "tema": "Qué incluye gratis LAPRIQ y qué no",
+   "gancho": "¿LAPRIQ es gratis de verdad?",
+   "confianza": "gratis",
+   "media": [
+    "media/u_4163e9db06d1/2026-12-25/2026-12-25-01-carrusel/01.jpg"
+   ],
+   "formula": "pregunta"
   }
  },
- "actualizado": "2026-12-25T04:24:50.556545+00:00",
+ "actualizado": "2026-12-25T12:13:31.299013+00:00",
  "ultimo_reciclado": "2026-12-12T05:24:54.328378+01:00"
 }
