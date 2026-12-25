@@ -1,0 +1,84 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat ExtraBold,104,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,1,0,1,9,3,5,60,60,0,1
+Style: Hook,Montserrat ExtraBold,86,&H00000000,&H00000000,&H000AD6FF,&H000AD6FF,0,0,0,0,100,100,1,0,3,22,0,5,90,90,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:00.32,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}SI{\c&H00FFFFFF&\fscx100\fscy100} BUSCAS EL
+Dialogue: 0,0:00:00.32,0:00:00.65,Cap,,0,0,0,,{\pos(540,1190)}SI {\c&H000AD6FF&\fscx108\fscy108}BUSCAS{\c&H00FFFFFF&\fscx100\fscy100} EL
+Dialogue: 0,0:00:00.65,0:00:00.82,Cap,,0,0,0,,{\pos(540,1190)}SI BUSCAS {\c&H000AD6FF&\fscx108\fscy108}EL{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:00.82,0:00:01.16,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}AGARRE{\c&H00FFFFFF&\fscx100\fscy100} MÁXIMO
+Dialogue: 0,0:00:01.16,0:00:01.49,Cap,,0,0,0,,{\pos(540,1190)}AGARRE {\c&H000AD6FF&\fscx108\fscy108}MÁXIMO{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:01.49,0:00:01.95,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}HUNDIENDO{\c&H00FFFFFF&\fscx100\fscy100} EL
+Dialogue: 0,0:00:01.95,0:00:02.12,Cap,,0,0,0,,{\pos(540,1190)}HUNDIENDO {\c&H000AD6FF&\fscx108\fscy108}EL{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:02.12,0:00:02.42,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}COCHE,{\c&H00FFFFFF&\fscx100\fscy100} ESTÁS
+Dialogue: 0,0:00:02.42,0:00:02.71,Cap,,0,0,0,,{\pos(540,1190)}COCHE, {\c&H000AD6FF&\fscx108\fscy108}ESTÁS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:02.71,0:00:03.17,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}PERDIENDO{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:03.17,0:00:03.55,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}DÉCIMAS.{\c&H00FFFFFF&\fscx100\fscy100} EL
+Dialogue: 0,0:00:03.55,0:00:03.71,Cap,,0,0,0,,{\pos(540,1190)}DÉCIMAS. {\c&H000AD6FF&\fscx108\fscy108}EL{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:03.71,0:00:04.05,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}AGARRE{\c&H00FFFFFF&\fscx100\fscy100} MÁXIMO
+Dialogue: 0,0:00:04.05,0:00:04.39,Cap,,0,0,0,,{\pos(540,1190)}AGARRE {\c&H000AD6FF&\fscx108\fscy108}MÁXIMO{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:04.39,0:00:04.68,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}LLEGA{\c&H00FFFFFF&\fscx100\fscy100} CON UN
+Dialogue: 0,0:00:04.68,0:00:04.89,Cap,,0,0,0,,{\pos(540,1190)}LLEGA {\c&H000AD6FF&\fscx108\fscy108}CON{\c&H00FFFFFF&\fscx100\fscy100} UN
+Dialogue: 0,0:00:04.89,0:00:05.06,Cap,,0,0,0,,{\pos(540,1190)}LLEGA CON {\c&H000AD6FF&\fscx108\fscy108}UN{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:05.06,0:00:05.44,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}PEQUEÑO{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:05.44,0:00:06.06,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}DESLIZAMIENTO{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:06.06,0:00:06.57,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}CONTROLADO{\c&H00FFFFFF&\fscx100\fscy100} EN
+Dialogue: 0,0:00:06.57,0:00:06.74,Cap,,0,0,0,,{\pos(540,1190)}CONTROLADO {\c&H000AD6FF&\fscx108\fscy108}EN{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:06.74,0:00:07.28,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}PISTA.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:07.48,0:00:07.67,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}LOS{\c&H00FFFFFF&\fscx100\fscy100} PILOTOS
+Dialogue: 0,0:00:07.67,0:00:08.02,Cap,,0,0,0,,{\pos(540,1190)}LOS {\c&H000AD6FF&\fscx108\fscy108}PILOTOS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:08.02,0:00:08.38,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}RÁPIDOS{\c&H00FFFFFF&\fscx100\fscy100} NOTAN
+Dialogue: 0,0:00:08.38,0:00:08.65,Cap,,0,0,0,,{\pos(540,1190)}RÁPIDOS {\c&H000AD6FF&\fscx108\fscy108}NOTAN{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:08.65,0:00:08.84,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}ESE{\c&H00FFFFFF&\fscx100\fscy100} LÍMITE EN
+Dialogue: 0,0:00:08.84,0:00:09.16,Cap,,0,0,0,,{\pos(540,1190)}ESE {\c&H000AD6FF&\fscx108\fscy108}LÍMITE{\c&H00FFFFFF&\fscx100\fscy100} EN
+Dialogue: 0,0:00:09.16,0:00:09.31,Cap,,0,0,0,,{\pos(540,1190)}ESE LÍMITE {\c&H000AD6FF&\fscx108\fscy108}EN{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:09.31,0:00:09.47,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}EL{\c&H00FFFFFF&\fscx100\fscy100} VOLANTE Y
+Dialogue: 0,0:00:09.47,0:00:09.82,Cap,,0,0,0,,{\pos(540,1190)}EL {\c&H000AD6FF&\fscx108\fscy108}VOLANTE{\c&H00FFFFFF&\fscx100\fscy100} Y
+Dialogue: 0,0:00:09.82,0:00:09.94,Cap,,0,0,0,,{\pos(540,1190)}EL VOLANTE {\c&H000AD6FF&\fscx108\fscy108}Y{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:09.94,0:00:10.09,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}EN{\c&H00FFFFFF&\fscx100\fscy100} EL SONIDO.
+Dialogue: 0,0:00:10.09,0:00:10.25,Cap,,0,0,0,,{\pos(540,1190)}EN {\c&H000AD6FF&\fscx108\fscy108}EL{\c&H00FFFFFF&\fscx100\fscy100} SONIDO.
+Dialogue: 0,0:00:10.25,0:00:10.56,Cap,,0,0,0,,{\pos(540,1190)}EN EL {\c&H000AD6FF&\fscx108\fscy108}SONIDO.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:10.56,0:00:10.87,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}PRESTA{\c&H00FFFFFF&\fscx100\fscy100} ATENCIÓN
+Dialogue: 0,0:00:10.87,0:00:11.26,Cap,,0,0,0,,{\pos(540,1190)}PRESTA {\c&H000AD6FF&\fscx108\fscy108}ATENCIÓN{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:11.26,0:00:11.42,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}AL{\c&H00FFFFFF&\fscx100\fscy100} CHIRRIDO DE
+Dialogue: 0,0:00:11.42,0:00:11.81,Cap,,0,0,0,,{\pos(540,1190)}AL {\c&H000AD6FF&\fscx108\fscy108}CHIRRIDO{\c&H00FFFFFF&\fscx100\fscy100} DE
+Dialogue: 0,0:00:11.81,0:00:11.97,Cap,,0,0,0,,{\pos(540,1190)}AL CHIRRIDO {\c&H000AD6FF&\fscx108\fscy108}DE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:11.97,0:00:12.16,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}LAS{\c&H00FFFFFF&\fscx100\fscy100} RUEDAS ANTES
+Dialogue: 0,0:00:12.16,0:00:12.47,Cap,,0,0,0,,{\pos(540,1190)}LAS {\c&H000AD6FF&\fscx108\fscy108}RUEDAS{\c&H00FFFFFF&\fscx100\fscy100} ANTES
+Dialogue: 0,0:00:12.47,0:00:12.75,Cap,,0,0,0,,{\pos(540,1190)}LAS RUEDAS {\c&H000AD6FF&\fscx108\fscy108}ANTES{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:12.75,0:00:12.90,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}DE{\c&H00FFFFFF&\fscx100\fscy100} PERDER EL
+Dialogue: 0,0:00:12.90,0:00:13.22,Cap,,0,0,0,,{\pos(540,1190)}DE {\c&H000AD6FF&\fscx108\fscy108}PERDER{\c&H00FFFFFF&\fscx100\fscy100} EL
+Dialogue: 0,0:00:13.22,0:00:13.37,Cap,,0,0,0,,{\pos(540,1190)}DE PERDER {\c&H000AD6FF&\fscx108\fscy108}EL{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:13.37,0:00:13.97,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}CONTROL.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:14.17,0:00:14.38,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}ESE{\c&H00FFFFFF&\fscx100\fscy100} PUNTO JUSTO
+Dialogue: 0,0:00:14.38,0:00:14.67,Cap,,0,0,0,,{\pos(540,1190)}ESE {\c&H000AD6FF&\fscx108\fscy108}PUNTO{\c&H00FFFFFF&\fscx100\fscy100} JUSTO
+Dialogue: 0,0:00:14.67,0:00:14.96,Cap,,0,0,0,,{\pos(540,1190)}ESE PUNTO {\c&H000AD6FF&\fscx108\fscy108}JUSTO{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:14.96,0:00:15.24,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}ANTES{\c&H00FFFFFF&\fscx100\fscy100} DE IRSE
+Dialogue: 0,0:00:15.24,0:00:15.41,Cap,,0,0,0,,{\pos(540,1190)}ANTES {\c&H000AD6FF&\fscx108\fscy108}DE{\c&H00FFFFFF&\fscx100\fscy100} IRSE
+Dialogue: 0,0:00:15.41,0:00:15.66,Cap,,0,0,0,,{\pos(540,1190)}ANTES DE {\c&H000AD6FF&\fscx108\fscy108}IRSE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:15.66,0:00:15.82,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}TE{\c&H00FFFFFF&\fscx100\fscy100} INDICA QUE
+Dialogue: 0,0:00:15.82,0:00:16.15,Cap,,0,0,0,,{\pos(540,1190)}TE {\c&H000AD6FF&\fscx108\fscy108}INDICA{\c&H00FFFFFF&\fscx100\fscy100} QUE
+Dialogue: 0,0:00:16.15,0:00:16.36,Cap,,0,0,0,,{\pos(540,1190)}TE INDICA {\c&H000AD6FF&\fscx108\fscy108}QUE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:16.36,0:00:16.77,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}EXPRIMES{\c&H00FFFFFF&\fscx100\fscy100} LA
+Dialogue: 0,0:00:16.77,0:00:16.94,Cap,,0,0,0,,{\pos(540,1190)}EXPRIMES {\c&H000AD6FF&\fscx108\fscy108}LA{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:16.94,0:00:17.22,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}CURVA.{\c&H00FFFFFF&\fscx100\fscy100} GUARDA
+Dialogue: 0,0:00:17.22,0:00:17.55,Cap,,0,0,0,,{\pos(540,1190)}CURVA. {\c&H000AD6FF&\fscx108\fscy108}GUARDA{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:17.55,0:00:17.80,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}ESTE{\c&H00FFFFFF&\fscx100\fscy100} CONSEJO Y
+Dialogue: 0,0:00:17.80,0:00:18.17,Cap,,0,0,0,,{\pos(540,1190)}ESTE {\c&H000AD6FF&\fscx108\fscy108}CONSEJO{\c&H00FFFFFF&\fscx100\fscy100} Y
+Dialogue: 0,0:00:18.17,0:00:18.30,Cap,,0,0,0,,{\pos(540,1190)}ESTE CONSEJO {\c&H000AD6FF&\fscx108\fscy108}Y{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:18.30,0:00:18.71,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}SÍGUENOS{\c&H00FFFFFF&\fscx100\fscy100} PARA
+Dialogue: 0,0:00:18.71,0:00:18.96,Cap,,0,0,0,,{\pos(540,1190)}SÍGUENOS {\c&H000AD6FF&\fscx108\fscy108}PARA{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:18.96,0:00:19.33,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}MEJORAR{\c&H00FFFFFF&\fscx100\fscy100} TUS
+Dialogue: 0,0:00:19.33,0:00:19.53,Cap,,0,0,0,,{\pos(540,1190)}MEJORAR {\c&H000AD6FF&\fscx108\fscy108}TUS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:19.53,0:00:19.90,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}TIEMPOS{\c&H00FFFFFF&\fscx100\fscy100} EN
+Dialogue: 0,0:00:19.90,0:00:20.07,Cap,,0,0,0,,{\pos(540,1190)}TIEMPOS {\c&H000AD6FF&\fscx108\fscy108}EN{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:20.07,0:00:20.61,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}PISTA.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 1,0:00:00.00,0:00:02.60,Hook,,0,0,0,,{\pos(540,384)\fad(0,180)\fscx70\fscy70\t(0,160,\fscx108\fscy108)\t(160,260,\fscx100\fscy100)}SI BUSCAS EL AGARRE\NMÁXIMO HUNDIENDO EL COCHE
