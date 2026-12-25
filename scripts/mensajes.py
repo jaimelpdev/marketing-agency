@@ -16,7 +16,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 import daily  # noqa: E402
 
-CTA = "Comenta {palabra} y te paso el enlace por privado"
+CTA = "Comenta {palabra} y te paso el enlace"
 
 
 def _z(method, path, body=None):
