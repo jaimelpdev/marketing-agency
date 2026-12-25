@@ -1,0 +1,24 @@
+name: 👂 Escuchar vídeos
+
+on:
+  workflow_dispatch:
+    inputs:
+      rutas:
+        description: "Rutas de los vídeos (relativas a docs/), separadas por espacios"
+        required: true
+
+jobs:
+  escuchar:
+    runs-on: ubuntu-latest
+    environment: github-pages
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+      - run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/transcribir.py ${{ inputs.rutas }}
