@@ -145,3 +145,37 @@ def calibrar(uid, n=8, log=print):
 if __name__ == "__main__":
     import sys
     calibrar(sys.argv[1] if len(sys.argv) > 1 else "u_4163e9db06d1", int(sys.argv[2]) if len(sys.argv) > 2 else 8)
+
+
+def revisar_voz(user, bolsa, log=print, maximo=4):
+    """Escucha los vídeos ya montados antes de ponerlos en el calendario: si la voz dice algo que no está en el guion
+    (Gemini a veces lee las instrucciones en voz alta o se inventa una frase), el vídeo se vuelve a montar."""
+    import daily
+    import voz
+    import transcribir
+    hechos = cambio = 0
+    for b in bolsa:
+        if hechos >= maximo:
+            break
+        if b.get("status") != "lista" or b.get("voz_ok") or b.get("tipo") not in ("reel", "historia"):
+            continue
+        guion = " ".join([str(c.get("t", "")) for c in (b.get("veo") or {}).get("clips", [])] + [str(((b.get("veo") or {}).get("captura") or {}).get("t", ""))])
+        v = daily.DOCS / "media" / user["id"] / "bolsa" / b["id"] / "video.mp4"
+        if not guion.strip() or not v.exists():
+            continue
+        hechos += 1
+        oido = transcribir.transcribir(v)
+        if oido.startswith("(sin"):
+            continue
+        esperado, lista = voz._norm(guion), voz._norm(oido)
+        ok = sum(1 for w in esperado if w in set(lista)) / max(1, len(esperado))
+        sobran = [w for w in lista if w not in set(esperado)]
+        if ok >= 0.75 and len(sobran) <= max(4, 0.15 * len(esperado)):
+            b["voz_ok"] = True
+            continue
+        log(f"    👂 «{b.get('tema', '')}»: la voz no dice el guion ({ok:.0%}, {len(sobran)} palabras de más: «{oido[:90]}»); se vuelve a montar")
+        b["status"] = "pendiente"
+        for k in ("listo", "media", "fuente", "prediccion"):
+            b.pop(k, None)
+        cambio += 1
+    return hechos
