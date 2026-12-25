@@ -1,50 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-29",
-      "tema": "Subviraje: cómo detectarlo y corregirlo en 3 pasos",
-      "formato": "post",
-      "tipo": "post",
-      "layout": "tarjeta",
-      "plantilla": 443,
-      "look": 3,
-      "serie": "",
-      "objetivo": "confianza"
-    },
-    {
-      "date": "2026-11-30",
-      "tema": "Guía paso a paso para configurar el coche para la primera curva",
-      "formato": "carrusel",
-      "tipo": "carrusel",
-      "layout": "cine",
-      "plantilla": 527,
-      "look": 161,
-      "serie": "",
-      "objetivo": "comunidad"
-    },
-    {
-      "date": "2026-11-30",
-      "tema": "Elige el próximo tip rápido del día",
-      "formato": "historia",
-      "tipo": "historia",
-      "layout": "faceless",
-      "plantilla": 1492,
-      "look": 113,
-      "serie": "",
-      "objetivo": "comunidad"
-    },
-    {
-      "date": "2026-11-30",
-      "tema": "Analiza tu línea de salida con la app en tiempo real",
-      "formato": "reel",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 1838,
-      "look": 223,
-      "serie": "Detrás de la app",
-      "objetivo": ""
-    },
-    {
       "date": "2026-11-30",
       "tema": "Trail braking en la primera curva (ACC)",
       "formato": "lista rápida",
@@ -164,12 +120,6 @@
       "look": 218,
       "serie": "Detrás de la app",
       "objetivo": "alcance"
-    },
-    {
-      "date": "2026-12-02",
-      "tipo": "reel",
-      "src": "red",
-      "tema": "[IG · ❤️23 💬3] Punto de frenada en simracing: clava el sitio exacto. → Compara tu vuelta con una referencia para ver dónde pierdes velocidad. → El análisis"
     },
     {
       "date": "2026-12-03",
@@ -1017,7 +967,7 @@
       "date": "2026-12-21",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️23 💬1] Velocidad mínima en el vértice: el secreto para bajar tus tiempos → Compara tu vuelta con la del piloto más rápido → Revisa la velocidad más"
+      "tema": "[IG · ❤️24 💬1] Velocidad mínima en el vértice: el secreto para bajar tus tiempos → Compara tu vuelta con la del piloto más rápido → Revisa la velocidad más"
     },
     {
       "date": "2026-12-21",
@@ -1073,7 +1023,7 @@
       "date": "2026-12-22",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️74 💬1] Pérdida de tracción en curva: el error al soltar el acelerador → Dosifica el acelerador de forma suave en lugar de cortar gas de golpe. → Ev"
+      "tema": "[IG · ❤️79 💬1] Pérdida de tracción en curva: el error al soltar el acelerador → Dosifica el acelerador de forma suave en lugar de cortar gas de golpe. → Ev"
     },
     {
       "date": "2026-12-23",
@@ -1142,6 +1092,23 @@
       "objetivo": "alcance"
     },
     {
+      "date": "2026-12-24",
+      "tema": "Trazada",
+      "formato": "el error que todos cometen",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1389,
+      "look": 75,
+      "serie": "",
+      "objetivo": "comunidad"
+    },
+    {
+      "date": "2026-12-24",
+      "tipo": "reel",
+      "src": "red",
+      "tema": "[IG · ❤️2 💬1] LAPRIQ 1.4 ya está aquí 🏁 → Repetición 3D con muchos circuitos y su trazado real, y coches rehechos. → Trompos y golpes que se ven de verdad"
+    },
+    {
       "date": "2026-12-25",
       "tema": "Telemetría",
       "formato": "detrás de las cámaras",
@@ -1208,6 +1175,17 @@
       "objetivo": ""
     },
     {
+      "date": "2026-12-26",
+      "tema": "Postura",
+      "formato": "lista rápida",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 134,
+      "look": 185,
+      "serie": "Tip rápido del día",
+      "objetivo": "confianza"
+    },
+    {
       "date": "2026-12-28",
       "tema": "Setup del coche",
       "formato": "lista rápida",
@@ -1230,39 +1208,6 @@
       "objetivo": "alcance"
     },
     {
-      "date": "2026-12-29",
-      "tema": "Vértice tardío",
-      "formato": "desafío comunitario",
-      "tipo": "carrusel",
-      "layout": "cine",
-      "plantilla": 1911,
-      "look": 228,
-      "serie": "Desafío de la semana",
-      "objetivo": "comunidad"
-    },
-    {
-      "date": "2026-12-24",
-      "tema": "Trazada",
-      "formato": "el error que todos cometen",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 1389,
-      "look": 75,
-      "serie": "",
-      "objetivo": "comunidad"
-    },
-    {
-      "date": "2026-12-26",
-      "tema": "Postura",
-      "formato": "lista rápida",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 134,
-      "look": 185,
-      "serie": "Tip rápido del día",
-      "objetivo": "confianza"
-    },
-    {
       "date": "2026-12-28",
       "tema": "Setup del coche",
       "formato": "guía paso a paso",
@@ -1274,6 +1219,17 @@
       "objetivo": ""
     },
     {
+      "date": "2026-12-29",
+      "tema": "Vértice tardío",
+      "formato": "desafío comunitario",
+      "tipo": "carrusel",
+      "layout": "cine",
+      "plantilla": 1911,
+      "look": 228,
+      "serie": "Desafío de la semana",
+      "objetivo": "comunidad"
+    },
+    {
       "date": "2026-12-30",
       "tema": "Telemetría",
       "formato": "detrás de las cámaras",
@@ -1283,6 +1239,61 @@
       "look": 149,
       "serie": "Detrás de la app",
       "objetivo": "conversion"
+    },
+    {
+      "date": "2026-12-25",
+      "tema": "Frenada en línea recta",
+      "formato": "el error que todos cometen",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 92,
+      "look": 106,
+      "serie": "",
+      "objetivo": "alcance"
+    },
+    {
+      "date": "2026-12-26",
+      "tema": "Telemetría",
+      "formato": "detrás de las cámaras",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1141,
+      "look": 216,
+      "serie": "Detrás de la app",
+      "objetivo": "comunidad"
+    },
+    {
+      "date": "2026-12-28",
+      "tema": "Setup del coche",
+      "formato": "guía paso a paso",
+      "tipo": "carrusel",
+      "layout": "clasico",
+      "plantilla": 2190,
+      "look": 70,
+      "serie": "",
+      "objetivo": ""
+    },
+    {
+      "date": "2026-12-30",
+      "tema": "Pedal de freno",
+      "formato": "mito vs realidad",
+      "tipo": "historia",
+      "layout": "faceless",
+      "plantilla": 935,
+      "look": 180,
+      "serie": "Mito o realidad",
+      "objetivo": ""
+    },
+    {
+      "date": "2026-12-31",
+      "tema": "Vértice tardío",
+      "formato": "desafío comunitario",
+      "tipo": "carrusel",
+      "layout": "cine",
+      "plantilla": 1953,
+      "look": 34,
+      "serie": "Desafío de la semana",
+      "objetivo": "comunidad"
     }
   ]
 }

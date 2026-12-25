@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-25",
+  "estrategia": "Planificamos 5 piezas equilibradas para los próximos 7 días, descansando el lunes y el jueves para mantener la frecuencia óptima. Combinamos técnica de pilotaje, setup y comunidad con un enfoque en la retención y el valor práctico.",
+  "piezas": [
+    {
+      "id": "pmy2hsct0_2",
+      "dia": 3,
+      "hora": "14:00",
+      "tipo": "carrusel",
+      "objetivo": "confianza",
+      "razon": "Aportar valor en setup de coche para guardar.",
+      "tema": "Qué incluye gratis LAPRIQ y qué no",
+      "formato": "guía paso a paso",
+      "gancho": "¿LAPRIQ es gratis de verdad?",
+      "visual": "CAPTURA https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/box_telemetria.jpg",
+      "escenas": [
+        {
+          "titulo": "Lo que cuesta empezar",
+          "texto": "Nada: el plan Rookie son 0 € para siempre y no pide tarjeta.",
+          "emoji": "",
+          "visual": "CAPTURA https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/box.jpg",
+          "visuales": [],
+          "foto": "",
+          "grafico": null
+        },
+        {
+          "titulo": "Lo que entra gratis",
+          "texto": "Un simulador, el análisis de tu última vuelta, el mes 1 del programa y los retos semanales.",
+          "emoji": "",
+          "visual": "CAPTURA https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/curvas.jpg",
+          "visuales": [],
+          "foto": "",
+          "grafico": null
+        },
+        {
+          "titulo": "Lo que es de pago",
+          "texto": "El coach de voz en tiempo real, el programa completo y usar más simuladores.",
+          "emoji": "",
+          "visual": "CAPTURA https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/aula.jpg",
+          "visuales": [],
+          "foto": "",
+          "grafico": null
+        },
+        {
+          "titulo": "Si algún día pagas",
+          "texto": "Cancelas cuando quieras y tienes 15 días de garantía en el primer cobro.",
+          "emoji": "",
+          "visual": "CAPTURA https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/estrategia.jpg",
+          "visuales": [],
+          "foto": "",
+          "grafico": null
+        }
+      ],
+      "cta": "Enlace en el perfil",
+      "sticker": null,
+      "fondo": "ia",
+      "estilo": "racing",
+      "caption": "Qué incluye gratis LAPRIQ y qué es de pago, sin letra pequeña\n\n→ Gratis para siempre: un simulador, el análisis de tu última vuelta, el mes 1 del programa y los retos semanales.\n→ De pago: el coach de voz en tiempo real, el programa completo y más simuladores.\n→ Para empezar no pide tarjeta.\n\nEl enlace está en el perfil. ¿Con qué simulador la probarías?",
+      "hashtags": "#simracing #simracer #telemetria #lapriq",
+      "audio": "solo_musica",
+      "voz": "hombre",
+      "ritmo_voz": "normal",
+      "musica": "ambiental",
+      "guion": [],
+      "beats": [],
+      "estilo_visual": "cinematic 35mm photo, bright natural light, vivid colors",
+      "visual_cierre": "sports car cornering on racing track",
+      "cierre_bio": "",
+      "foto": "",
+      "anim": "pop",
+      "serie": "",
+      "episodio": 0,
+      "look": 70,
+      "plantilla": 2190,
+      "layout": "cine",
+      "stickers": [],
+      "confianza": "gratis"
+    },
+    {
+      "id": "pmy2hsct0_3",
+      "dia": 5,
+      "hora": "10:00",
+      "tipo": "historia",
+      "objetivo": "",
+      "razon": "Desmitificar creencias con la serie Mito o realidad.",
+      "tema": "Reinicio de vuelta",
+      "formato": "mito vs realidad",
+      "gancho": "Si sigues conduciendo tras un fallo grave, estás arruinando tu práctica.",
+      "visual": "foot pressing racing simulator pedal firmly",
+      "escenas": [
+        {
+          "titulo": "Mito habitual",
+          "texto": "Más fuerza siempre es mejor en la frenada.",
+          "emoji": "",
+          "visual": "driver foot on brake pedal inside cockpit",
+          "visuales": [
+            "driver foot on brake pedal inside cockpit"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "velocimetro",
+            "valor": 80,
+            "etiqueta": "presión"
+          }
+        }
+      ],
+      "cta": "Responde a la pregunta",
+      "sticker": {
+        "tipo": "pregunta",
+        "texto": "¿Cuánto tardaste en dominar el freno con el pie izquierdo?",
+        "opciones": [],
+        "auto": true
+      },
+      "fondo": "ia",
+      "estilo": "animado",
+      "caption": "No pierdas tiempo intentando salvar una vuelta rota. Pulsa el botón de reinicio y empieza de nuevo limpio. ¿Cuánto tardas en reiniciar tras un golpe?",
+      "hashtags": "",
+      "audio": "voz_y_musica",
+      "voz": "hombre",
+      "ritmo_voz": "normal",
+      "musica": "hiphop",
+      "guion": [
+        "Si sigues conduciendo tras un fallo grave, estás arruinando tu práctica.",
+        "El error es continuar una vuelta mala y reforzar malos hábitos.",
+        "Usa el modo de reinicio de vuelta para corregir errores graves.",
+        "Así vuelves a intentarlo al instante sin perder valioso tiempo.",
+        "Dime en qué curva sueles cometer más errores al pilotar."
+      ],
+      "beats": [
+        {
+          "t": "Si sigues conduciendo tras un fallo grave, estás arruinando tu práctica.",
+          "img": "wide shot of a mid-30s man with short brown hair, wearing a black casual t-shirt, sitting slumped in an aluminium sim racing rig inside a bright home gaming room, looking frustrated at a big monitor showing a racing game, not a real car interior; the person is Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no blurry visuals, no text"
+        },
+        {
+          "t": "El error es continuar una vuelta mala y reforzar malos hábitos.",
+          "img": "medium shot of a mid-30s man with short brown hair, wearing a black casual t-shirt, sitting in an aluminium sim racing rig inside a bright home gaming room, looking at the camera with an annoyed expression, not a real car interior; the person is Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no blurry visuals, no text"
+        },
+        {
+          "t": "Usa el modo de reinicio de vuelta para corregir errores graves.",
+          "img": "over-the-shoulder view of a mid-30s man with short brown hair, wearing a black casual t-shirt, looking at a big monitor showing a racing game from the cockpit camera inside a bright home gaming room, pressing a button on the steering wheel to restart, not a real car interior; the person is Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no blurry visuals, no text"
+        },
+        {
+          "t": "Así vuelves a intentarlo al instante sin perder valioso tiempo.",
+          "img": "close-up of hands of a mid-30s man wearing a black casual t-shirt, quickly pressing a reset button on a racing steering wheel mounted on an aluminium sim racing rig inside a bright home gaming room, not a real car interior. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no blurry visuals, no text"
+        },
+        {
+          "t": "Dime en qué curva sueles cometer más errores al pilotar.",
+          "img": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, inside a bright home gaming room, not a real car interior. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no blurry visuals, no text"
+        }
+      ],
+      "estilo_visual": "bright and crisp photography, vivid colors, sharp focus, professional lighting",
+      "visual_cierre": "racing simulator cockpit interior view",
+      "cierre_bio": "Para mejorar tus tiempos desde cero, prueba nuestra academia gratis en el enlace de la bio.",
+      "foto": "",
+      "anim": "slide",
+      "serie": "Mito o realidad",
+      "episodio": 17,
+      "look": 180,
+      "plantilla": 935,
+      "layout": "faceless",
+      "stickers": [
+        "🤔",
+        "🏁",
+        "💡"
+      ],
+      "entrada": "USAR EL MODO DE REINICIO DE VUELTA PARA CORREGIR ERRORES GRA",
+      "nota": 8.0,
+      "persona": "Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood"
+    }
+  ]
+}
