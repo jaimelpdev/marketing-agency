@@ -594,7 +594,7 @@ def fill(user, queue, tz, log=print):
     now = datetime.now(tz)
     try:  # predictor propio: nota de gancho/retención/viral a los reels montados, para publicar primero el mejor
         import predictor
-        if predictor.puntuar_bolsa(user, bolsa, log):
+        if predictor.revisar_voz(user, bolsa, log) + predictor.puntuar_bolsa(user, bolsa, log):
             save(uid, bolsa)
     except Exception as e:  # noqa: BLE001
         log(f"    (predictor no disponible: {str(e)[:80]})")
