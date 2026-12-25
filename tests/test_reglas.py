@@ -116,8 +116,9 @@ class Guionista(unittest.TestCase):
         self.assertEqual(reglas.fallos_guion(p), [])
 
     def test_reel_producto(self):
-        fr = self.BIEN[:-1] + ["LAPRIQ te dice en qué curva frenas tarde.", "Descárgala gratis desde el enlace de la bio."]
-        p = self.escribir([fr], self.BIEN[:-1] + ["La academia te dice en qué curva frenas tarde.", "Descárgala gratis desde el enlace de la bio."], producto=True)
+        cta = brain.producto(JAIME)["cta"].rstrip(".") + "."  # la llamada real del producto (cambia con «Comenta LAPRIQ»)
+        fr = self.BIEN[:-1] + ["LAPRIQ te dice en qué curva frenas tarde.", cta]
+        p = self.escribir([fr], self.BIEN[:-1] + ["La academia te dice en qué curva frenas tarde.", cta], producto=True, corta=fr)
         self.assertIn("LAPRIQ", p["beats"][-2]["t"])
         self.assertLessEqual(reglas.palabras(p), reglas.MAX_PALABRAS)
 
