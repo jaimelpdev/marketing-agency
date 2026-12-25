@@ -2330,7 +2330,7 @@
     "caption": "Derrapar en simracing: cómo encontrar el límite del neumático\n\n→ Busca el chirrido de las ruedas en el volante\n→ Controla ese pequeño deslizamiento en pista\n→ Exprime la curva justo antes de perder el control\n\n¿Tú notas el límite del coche en el volante?\n\n#simracing #simracer #simracingespana #pilotajevirtual #lapriq",
     "nota": 8.0,
     "created": "2026-12-23",
-    "status": "pendiente",
+    "status": "lista",
     "dir": 2,
     "veo": {
       "clips": [
@@ -2354,7 +2354,24 @@
       "ritmo": "+16%",
       "musica": "energetica",
       "hashtags": "#simracing #simracer #simracingespana #pilotajevirtual #lapriq"
-    }
+    },
+    "intentos": {},
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-23-03-reel/video.mp4"
+    ],
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-23-03-reel/cover.jpg",
+    "listo": "2026-12-25T19:20",
+    "voz_ok": true,
+    "prediccion": {
+      "gancho": 71,
+      "retencion": 68,
+      "viral": 60,
+      "motivo": "Aplica la fórmula probada de 'error común + consecuencia' con un formato visual animado vistoso, aunque la frase inicial es algo ambigua.",
+      "mejora": "Sustituye la voz sintética por una voz humana con emoción y haz el gancho verbal más preciso (ej. 'pisando a fondo').",
+      "v": 1,
+      "modelo": "gemini-3.5-flash"
+    },
+    "revisada": true
   },
   {
     "id": "b-2026-12-24-01-reel",
@@ -2387,7 +2404,9 @@
         "t": "LAPRIQ ordena tus curvas de peor a mejor. Descárgala gratis desde el enlace de la bio.",
         "url": "https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/curvas.jpg"
       }
-    }
+    },
+    "intentos": {},
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-24-01-reel/cover.jpg"
   },
   {
     "id": "b-2026-12-24-02-reel",
@@ -2600,7 +2619,13 @@
         "t": "LAPRIQ analiza gratis tu última vuelta, curva a curva. Descárgala gratis desde el enlace de la bio.",
         "url": "https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/telemetria_vuelta.jpg"
       }
-    }
+    },
+    "intentos": {
+      "1": 1
+    },
+    "rehacer": [
+      1
+    ]
   },
   {
     "id": "b-2026-12-24-08-reel",
