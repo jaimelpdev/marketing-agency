@@ -1681,6 +1681,26 @@
     "revisada": true
   },
   {
+    "id": "lanzamiento-lapriq-1-4",
+    "date": "2026-12-24",
+    "source": "lanzamiento",
+    "tipo": "reel",
+    "tema": "LAPRIQ 1.4",
+    "publishAt": "2026-12-24T15:50:00+01:00",
+    "media": [
+      "media/u_4163e9db06d1/lanzamiento/lapriq-1-4/video.mp4"
+    ],
+    "caption": "LAPRIQ 1.4 ya está aquí 🏁\n\n→ Repetición 3D con muchos circuitos y su trazado real, y coches rehechos.\n→ Trompos y golpes que se ven de verdad, y el análisis te dice por qué han pasado.\n→ HUD nuevo: luces de cambio, traza de pedales, radar y cuenta atrás de la frenada.\n→ Aula con tu siguiente paso y lecciones de una en una.\n→ Voces más naturales y «Explícame esta curva».\n→ Sesión de ejemplo si acabas de empezar.\n\nDescárgala gratis desde el enlace de la bio.\n✅ Gratis para empezar y sin tarjeta · Windows 10 y 11\n\n#simracing #simracer #lapriq #telemetria #racingtips",
+    "status": "scheduled",
+    "attempts": 0,
+    "producto": true,
+    "cover": "media/u_4163e9db06d1/lanzamiento/lapriq-1-4/cover.jpg",
+    "redes": [
+      "IG"
+    ],
+    "zernioPostId": "6b2d2e36c3762490b72a0d63"
+  },
+  {
     "id": "2026-12-25-auto-historia",
     "date": "2026-12-22",
     "source": "bolsa",
@@ -1720,16 +1740,49 @@
     "motivo": "sustituido por el lanzamiento «LAPRIQ 1.4»"
   },
   {
+    "id": "2026-12-25-auto-reel-2",
+    "date": "2026-12-24",
+    "source": "auto",
+    "tipo": "reel",
+    "tema": "Trail braking por fases",
+    "publishAt": "2026-12-25T14:00:00+01:00",
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-20-01-reel/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "caption": "Frenar tarde arruina tu trazada y te hace perder décimas\n\n→ Domina primero la frenada en recta de forma totalmente recta.\n→ Suelta el pedal con mucha suavidad antes de empezar a girar.\n→ Alarga la suelta hacia el interior para ganar estabilidad.\n\n¿Tú sueltas el freno progresivamente o de golpe?\n\n#simracing #trailbraking #frenada #trazada #lapriq",
+    "gancho": "Cometer este error de frenada te arruina la entrada a curva.",
+    "bolsa": "b-2026-12-20-01-reel",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-20-01-reel/cover.jpg",
+    "redes": [
+      "IG"
+    ],
+    "zernioPostId": "6b2d2fef05ebf7ffd5b1af2e",
+    "revisada": true
+  },
+  {
     "id": "2026-12-22-04-historia",
     "date": "2026-12-22",
     "source": "auto",
     "tipo": "historia",
-    "tema": "",
+    "tema": "Defender la posición",
     "publishAt": "2026-12-26T10:00:00+01:00",
     "caption": "",
-    "media": [],
-    "status": "hueco",
-    "attempts": 0
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-24-06-historia/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "Si defiendes haciendo dos trazadas, estás regalando la posición.",
+    "producto": true,
+    "bolsa": "b-2026-12-24-06-historia",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-24-06-historia/cover.jpg",
+    "redes": [
+      "IG"
+    ],
+    "zernioPostId": "6b2df0c0a4d8388c8e223433",
+    "revisada": true
   },
   {
     "id": "2026-12-20-01-carrusel",
@@ -1754,12 +1807,59 @@
     "motivo": "Tema repetido (Vértice tardío ya salió el 19) e imagen fotorrealista; aprobado por Jaime"
   },
   {
+    "id": "2026-12-26-auto-reel",
+    "date": "2026-12-24",
+    "source": "bolsa",
+    "tipo": "reel",
+    "tema": "Pista",
+    "publishAt": "2026-12-26T14:00:00+01:00",
+    "caption": "Evolución de la pista en simracing: el agarre cambia sin avisar\n\n→ Espera al final de la sesión para buscar tu mejor tiempo por vuelta.\n→ La goma depositada en el asfalto modifica la adherencia en cada curva.\n→ Analiza los cambios para adaptarte rápido a las condiciones.\n\nLAPRIQ analiza gratis tu última vuelta, curva a curva.\nDescárgala gratis desde el enlace de la bio.\n✅ Gratis para empezar y sin tarjeta · Windows 10 y 11\n\n#simracing #simracer #telemetria #racingtips #lapriq",
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-24-03-reel/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "Si buscas agarre desde la primera vuelta, estás tirando tu tiempo.",
+    "producto": true,
+    "bolsa": "b-2026-12-24-03-reel",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-24-03-reel/cover.jpg",
+    "redes": [
+      "IG"
+    ],
+    "zernioPostId": "6b2d0fb2d74ce7953ea0f882",
+    "revisada": true
+  },
+  {
+    "id": "2026-12-27-auto-historia",
+    "date": "2026-12-24",
+    "source": "bolsa",
+    "tipo": "historia",
+    "tema": "",
+    "publishAt": "2026-12-27T09:00:00+01:00",
+    "caption": "",
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
+  },
+  {
     "id": "2026-12-27-auto-reel",
     "date": "2026-12-24",
     "source": "bolsa",
     "tipo": "reel",
     "tema": "",
     "publishAt": "2026-12-27T14:00:00+01:00",
+    "caption": "",
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
+  },
+  {
+    "id": "2026-12-28-auto-historia",
+    "date": "2026-12-25",
+    "source": "bolsa",
+    "tipo": "historia",
+    "tema": "",
+    "publishAt": "2026-12-28T09:00:00+01:00",
     "caption": "",
     "media": [],
     "status": "hueco",
@@ -1813,6 +1913,43 @@
     "revisada": true
   },
   {
+    "id": "2026-12-25-01-carrusel",
+    "date": "2026-12-25",
+    "source": "auto",
+    "tipo": "carrusel",
+    "tema": "Qué incluye gratis LAPRIQ y qué no",
+    "publishAt": "2026-12-29T14:00:00+01:00",
+    "caption": "Qué incluye gratis LAPRIQ y qué es de pago, sin letra pequeña\n\n→ Gratis para siempre: un simulador, el análisis de tu última vuelta, el mes 1 del programa y los retos semanales.\n→ De pago: el coach de voz en tiempo real, el programa completo y más simuladores.\n→ Para empezar no pide tarjeta.\n\nEl enlace está en el perfil. ¿Con qué simulador la probarías?\n\n#simracing #simracer #telemetria #lapriq",
+    "media": [
+      "media/u_4163e9db06d1/2026-12-25/2026-12-25-01-carrusel/01.jpg",
+      "media/u_4163e9db06d1/2026-12-25/2026-12-25-01-carrusel/02.jpg",
+      "media/u_4163e9db06d1/2026-12-25/2026-12-25-01-carrusel/03.jpg",
+      "media/u_4163e9db06d1/2026-12-25/2026-12-25-01-carrusel/04.jpg",
+      "media/u_4163e9db06d1/2026-12-25/2026-12-25-01-carrusel/05.jpg",
+      "media/u_4163e9db06d1/2026-12-25/2026-12-25-01-carrusel/06.jpg"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "confianza": "gratis",
+    "gancho": "¿LAPRIQ es gratis de verdad?",
+    "redes": [
+      "IG"
+    ],
+    "zernioPostId": "6b2df63499a4276bf4e44f6e"
+  },
+  {
+    "id": "2026-12-25-04-historia",
+    "date": "2026-12-25",
+    "source": "auto",
+    "tipo": "historia",
+    "tema": "",
+    "publishAt": "2026-12-30T10:00:00+01:00",
+    "caption": "",
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
+  },
+  {
     "id": "2026-12-24-04-reel",
     "date": "2026-12-24",
     "source": "auto",
@@ -1829,83 +1966,6 @@
     "bolsa": "b-2026-12-19-02-reel",
     "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-19-02-reel/cover.jpg",
     "zernioPostId": "6b2ca4a0ea834fca173ba0c6",
-    "revisada": true
-  },
-  {
-    "id": "2026-12-27-auto-historia",
-    "date": "2026-12-24",
-    "source": "bolsa",
-    "tipo": "historia",
-    "tema": "",
-    "publishAt": "2026-12-27T09:00:00+01:00",
-    "caption": "",
-    "media": [],
-    "status": "hueco",
-    "attempts": 0
-  },
-  {
-    "id": "2026-12-26-auto-reel",
-    "date": "2026-12-24",
-    "source": "bolsa",
-    "tipo": "reel",
-    "tema": "Pista",
-    "publishAt": "2026-12-26T14:00:00+01:00",
-    "caption": "Evolución de la pista en simracing: el agarre cambia sin avisar\n\n→ Espera al final de la sesión para buscar tu mejor tiempo por vuelta.\n→ La goma depositada en el asfalto modifica la adherencia en cada curva.\n→ Analiza los cambios para adaptarte rápido a las condiciones.\n\nLAPRIQ analiza gratis tu última vuelta, curva a curva.\nDescárgala gratis desde el enlace de la bio.\n✅ Gratis para empezar y sin tarjeta · Windows 10 y 11\n\n#simracing #simracer #telemetria #racingtips #lapriq",
-    "media": [
-      "media/u_4163e9db06d1/bolsa/b-2026-12-24-03-reel/video.mp4"
-    ],
-    "status": "scheduled",
-    "attempts": 0,
-    "gancho": "Si buscas agarre desde la primera vuelta, estás tirando tu tiempo.",
-    "producto": true,
-    "bolsa": "b-2026-12-24-03-reel",
-    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-24-03-reel/cover.jpg",
-    "redes": [
-      "IG"
-    ],
-    "zernioPostId": "6b2d0fb2d74ce7953ea0f882",
-    "revisada": true
-  },
-  {
-    "id": "lanzamiento-lapriq-1-4",
-    "date": "2026-12-24",
-    "source": "lanzamiento",
-    "tipo": "reel",
-    "tema": "LAPRIQ 1.4",
-    "publishAt": "2026-12-24T15:50:00+01:00",
-    "media": [
-      "media/u_4163e9db06d1/lanzamiento/lapriq-1-4/video.mp4"
-    ],
-    "caption": "LAPRIQ 1.4 ya está aquí 🏁\n\n→ Repetición 3D con muchos circuitos y su trazado real, y coches rehechos.\n→ Trompos y golpes que se ven de verdad, y el análisis te dice por qué han pasado.\n→ HUD nuevo: luces de cambio, traza de pedales, radar y cuenta atrás de la frenada.\n→ Aula con tu siguiente paso y lecciones de una en una.\n→ Voces más naturales y «Explícame esta curva».\n→ Sesión de ejemplo si acabas de empezar.\n\nDescárgala gratis desde el enlace de la bio.\n✅ Gratis para empezar y sin tarjeta · Windows 10 y 11\n\n#simracing #simracer #lapriq #telemetria #racingtips",
-    "status": "scheduled",
-    "attempts": 0,
-    "producto": true,
-    "cover": "media/u_4163e9db06d1/lanzamiento/lapriq-1-4/cover.jpg",
-    "redes": [
-      "IG"
-    ],
-    "zernioPostId": "6b2d2e36c3762490b72a0d63"
-  },
-  {
-    "id": "2026-12-25-auto-reel-2",
-    "date": "2026-12-24",
-    "source": "auto",
-    "tipo": "reel",
-    "tema": "Trail braking por fases",
-    "publishAt": "2026-12-25T14:00:00+01:00",
-    "media": [
-      "media/u_4163e9db06d1/bolsa/b-2026-12-20-01-reel/video.mp4"
-    ],
-    "status": "scheduled",
-    "attempts": 0,
-    "caption": "Frenar tarde arruina tu trazada y te hace perder décimas\n\n→ Domina primero la frenada en recta de forma totalmente recta.\n→ Suelta el pedal con mucha suavidad antes de empezar a girar.\n→ Alarga la suelta hacia el interior para ganar estabilidad.\n\n¿Tú sueltas el freno progresivamente o de golpe?\n\n#simracing #trailbraking #frenada #trazada #lapriq",
-    "gancho": "Cometer este error de frenada te arruina la entrada a curva.",
-    "bolsa": "b-2026-12-20-01-reel",
-    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-20-01-reel/cover.jpg",
-    "redes": [
-      "IG"
-    ],
-    "zernioPostId": "6b2d2fef05ebf7ffd5b1af2e",
     "revisada": true
   }
 ]
