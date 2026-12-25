@@ -186,13 +186,18 @@ def _dice_lo_escrito(wav, guion, log):
             if rr.status_code != 200:
                 continue
             txt = "".join(p.get("text", "") for p in rr.json()["candidates"][0]["content"]["parts"])
-            esperado, oido = _norm(guion), set(_norm(txt))
+            esperado, lista_oido = _norm(guion), _norm(txt)
+            oido = set(lista_oido)
             if not esperado:
                 return True
             ok = sum(1 for w in esperado if w in oido) / len(esperado)
-            if ok < 0.6:
-                log(f"    🔎 Transcripción: «{txt[:120]}» ({ok:.0%} del guion)")
-            return ok >= 0.6
+            # al revés también: Gemini a veces se inventa frases enteras antes o después del guion
+            # («Recuerda darle color a la parte de abajo…», «Punto 1… Punto 2…») y con eso la toma sigue diciendo el guion
+            sobran = [w for w in lista_oido if w not in set(esperado)]
+            mucho = len(sobran) > max(3, 0.15 * len(esperado))
+            if ok < 0.6 or mucho:
+                log(f"    🔎 Transcripción: «{txt[:140]}» ({ok:.0%} del guion, {len(sobran)} palabras de más)")
+            return ok >= 0.6 and not mucho
     except Exception as e:  # noqa: BLE001
         log(f"    (no pude comprobar el idioma de la voz: {str(e)[:80]})")
     return True
