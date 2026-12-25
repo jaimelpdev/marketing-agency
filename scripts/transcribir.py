@@ -24,7 +24,12 @@ def transcribir(video):
                                                         {"inlineData": {"mimeType": "audio/mpeg", "data": data}}]}],
                                 "generationConfig": {"temperature": 0}})
         if r.status_code == 200:
-            return "".join(p.get("text", "") for p in r.json()["candidates"][0]["content"]["parts"]).strip()
+            try:
+                return "".join(p.get("text", "") for p in r.json()["candidates"][0]["content"]["parts"]).strip()
+            except Exception:  # noqa: BLE001
+                print("   ", model, str(r.json())[:300])
+        else:
+            print("   ", model, r.status_code, r.text[:200])
     return "(sin transcripción)"
 
 
