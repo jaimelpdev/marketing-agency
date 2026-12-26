@@ -1,0 +1,69 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat ExtraBold,104,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,1,0,1,9,3,5,60,60,0,1
+Style: Hook,Montserrat ExtraBold,86,&H00000000,&H00000000,&H000AD6FF,&H000AD6FF,0,0,0,0,100,100,1,0,3,22,0,5,90,90,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:00.38,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}SI{\c&H00FFFFFF&\fscx100\fscy100} SALES A
+Dialogue: 0,0:00:00.38,0:00:00.77,Cap,,0,0,0,,{\pos(540,1190)}SI {\c&H000AD6FF&\fscx108\fscy108}SALES{\c&H00FFFFFF&\fscx100\fscy100} A
+Dialogue: 0,0:00:00.77,0:00:00.94,Cap,,0,0,0,,{\pos(540,1190)}SI SALES {\c&H000AD6FF&\fscx108\fscy108}A{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:00.94,0:00:01.33,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}PISTA{\c&H00FFFFFF&\fscx100\fscy100} SIN MIRAR
+Dialogue: 0,0:00:01.33,0:00:01.61,Cap,,0,0,0,,{\pos(540,1190)}PISTA {\c&H000AD6FF&\fscx108\fscy108}SIN{\c&H00FFFFFF&\fscx100\fscy100} MIRAR
+Dialogue: 0,0:00:01.61,0:00:02.00,Cap,,0,0,0,,{\pos(540,1190)}PISTA SIN {\c&H000AD6FF&\fscx108\fscy108}MIRAR{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:02.00,0:00:02.29,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}LAS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:02.29,0:00:03.07,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}TEMPERATURAS,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:03.07,0:00:03.69,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}REGALARÁS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:03.69,0:00:04.45,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}DÉCIMAS.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:04.65,0:00:04.97,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}EL{\c&H00FFFFFF&\fscx100\fscy100} ERROR TÍPICO
+Dialogue: 0,0:00:04.97,0:00:05.54,Cap,,0,0,0,,{\pos(540,1190)}EL {\c&H000AD6FF&\fscx108\fscy108}ERROR{\c&H00FFFFFF&\fscx100\fscy100} TÍPICO
+Dialogue: 0,0:00:05.54,0:00:06.19,Cap,,0,0,0,,{\pos(540,1190)}EL ERROR {\c&H000AD6FF&\fscx108\fscy108}TÍPICO{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:06.19,0:00:06.51,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}ES{\c&H00FFFFFF&\fscx100\fscy100} INICIAR SIN
+Dialogue: 0,0:00:06.51,0:00:07.24,Cap,,0,0,0,,{\pos(540,1190)}ES {\c&H000AD6FF&\fscx108\fscy108}INICIAR{\c&H00FFFFFF&\fscx100\fscy100} SIN
+Dialogue: 0,0:00:07.24,0:00:07.64,Cap,,0,0,0,,{\pos(540,1190)}ES INICIAR {\c&H000AD6FF&\fscx108\fscy108}SIN{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:07.64,0:00:08.45,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}OBSERVAR{\c&H00FFFFFF&\fscx100\fscy100} EL MAPA
+Dialogue: 0,0:00:08.45,0:00:08.78,Cap,,0,0,0,,{\pos(540,1190)}OBSERVAR {\c&H000AD6FF&\fscx108\fscy108}EL{\c&H00FFFFFF&\fscx100\fscy100} MAPA
+Dialogue: 0,0:00:08.78,0:00:09.26,Cap,,0,0,0,,{\pos(540,1190)}OBSERVAR EL {\c&H000AD6FF&\fscx108\fscy108}MAPA{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:09.26,0:00:09.59,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}DE{\c&H00FFFFFF&\fscx100\fscy100} CALOR.
+Dialogue: 0,0:00:09.59,0:00:10.41,Cap,,0,0,0,,{\pos(540,1190)}DE {\c&H000AD6FF&\fscx108\fscy108}CALOR.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:10.61,0:00:10.99,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}REVISA{\c&H00FFFFFF&\fscx100\fscy100} LAS
+Dialogue: 0,0:00:10.99,0:00:11.23,Cap,,0,0,0,,{\pos(540,1190)}REVISA {\c&H000AD6FF&\fscx108\fscy108}LAS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:11.23,0:00:11.89,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}TEMPERATURAS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:11.89,0:00:12.23,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}ANTES{\c&H00FFFFFF&\fscx100\fscy100} DE
+Dialogue: 0,0:00:12.23,0:00:12.42,Cap,,0,0,0,,{\pos(540,1190)}ANTES {\c&H000AD6FF&\fscx108\fscy108}DE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:12.42,0:00:12.89,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}ARRANCAR{\c&H00FFFFFF&\fscx100\fscy100} TU
+Dialogue: 0,0:00:12.89,0:00:13.08,Cap,,0,0,0,,{\pos(540,1190)}ARRANCAR {\c&H000AD6FF&\fscx108\fscy108}TU{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:13.08,0:00:13.72,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}SESIÓN.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:13.92,0:00:14.44,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}IDENTIFICA{\c&H00FFFFFF&\fscx100\fscy100} ZONAS
+Dialogue: 0,0:00:14.44,0:00:14.74,Cap,,0,0,0,,{\pos(540,1190)}IDENTIFICA {\c&H000AD6FF&\fscx108\fscy108}ZONAS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:14.74,0:00:15.05,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}FRÍAS{\c&H00FFFFFF&\fscx100\fscy100} PARA
+Dialogue: 0,0:00:15.05,0:00:15.31,Cap,,0,0,0,,{\pos(540,1190)}FRÍAS {\c&H000AD6FF&\fscx108\fscy108}PARA{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:15.31,0:00:15.70,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}AJUSTAR{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:15.70,0:00:16.18,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}PRESIONES{\c&H00FFFFFF&\fscx100\fscy100} Y
+Dialogue: 0,0:00:16.18,0:00:16.31,Cap,,0,0,0,,{\pos(540,1190)}PRESIONES {\c&H000AD6FF&\fscx108\fscy108}Y{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:16.31,0:00:16.66,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}EVITAR{\c&H00FFFFFF&\fscx100\fscy100} FALLOS.
+Dialogue: 0,0:00:16.66,0:00:17.26,Cap,,0,0,0,,{\pos(540,1190)}EVITAR {\c&H000AD6FF&\fscx108\fscy108}FALLOS.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:17.46,0:00:17.60,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}LAPRIQ{\c&H00FFFFFF&\fscx100\fscy100} ANALIZA
+Dialogue: 0,0:00:17.60,0:00:17.76,Cap,,0,0,0,,{\pos(540,1190)}LAPRIQ {\c&H000AD6FF&\fscx108\fscy108}ANALIZA{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:17.76,0:00:17.91,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}GRATIS{\c&H00FFFFFF&\fscx100\fscy100} TU ÚLTIMA
+Dialogue: 0,0:00:17.91,0:00:17.98,Cap,,0,0,0,,{\pos(540,1190)}GRATIS {\c&H000AD6FF&\fscx108\fscy108}TU{\c&H00FFFFFF&\fscx100\fscy100} ÚLTIMA
+Dialogue: 0,0:00:17.98,0:00:18.13,Cap,,0,0,0,,{\pos(540,1190)}GRATIS TU {\c&H000AD6FF&\fscx108\fscy108}ÚLTIMA{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:18.13,0:00:18.27,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}VUELTA,{\c&H00FFFFFF&\fscx100\fscy100} CURVA A
+Dialogue: 0,0:00:18.27,0:00:18.40,Cap,,0,0,0,,{\pos(540,1190)}VUELTA, {\c&H000AD6FF&\fscx108\fscy108}CURVA{\c&H00FFFFFF&\fscx100\fscy100} A
+Dialogue: 0,0:00:18.40,0:00:18.45,Cap,,0,0,0,,{\pos(540,1190)}VUELTA, CURVA {\c&H000AD6FF&\fscx108\fscy108}A{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:18.45,0:00:18.58,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}CURVA.{\c&H00FFFFFF&\fscx100\fscy100} COMENTA
+Dialogue: 0,0:00:18.58,0:00:18.74,Cap,,0,0,0,,{\pos(540,1190)}CURVA. {\c&H000AD6FF&\fscx108\fscy108}COMENTA{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:18.74,0:00:18.88,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}LAPRIQ{\c&H00FFFFFF&\fscx100\fscy100} Y TE
+Dialogue: 0,0:00:18.88,0:00:18.94,Cap,,0,0,0,,{\pos(540,1190)}LAPRIQ {\c&H000AD6FF&\fscx108\fscy108}Y{\c&H00FFFFFF&\fscx100\fscy100} TE
+Dialogue: 0,0:00:18.94,0:00:19.01,Cap,,0,0,0,,{\pos(540,1190)}LAPRIQ Y {\c&H000AD6FF&\fscx108\fscy108}TE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:19.01,0:00:19.12,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}PASO{\c&H00FFFFFF&\fscx100\fscy100} EL ENLACE.
+Dialogue: 0,0:00:19.12,0:00:19.19,Cap,,0,0,0,,{\pos(540,1190)}PASO {\c&H000AD6FF&\fscx108\fscy108}EL{\c&H00FFFFFF&\fscx100\fscy100} ENLACE.
+Dialogue: 0,0:00:19.19,0:00:19.59,Cap,,0,0,0,,{\pos(540,1190)}PASO EL {\c&H000AD6FF&\fscx108\fscy108}ENLACE.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 1,0:00:00.00,0:00:02.60,Hook,,0,0,0,,{\pos(540,384)\fad(0,180)\fscx70\fscy70\t(0,160,\fscx108\fscy108)\t(160,260,\fscx100\fscy100)}SI SALES A PISTA SIN\NMIRAR LAS TEMPERATURAS
+Dialogue: 1,0:00:17.51,0:00:19.64,Hook,,0,0,0,,{\pos(540,1449)\fs54\fad(200,0)}GRATIS PARA EMPEZAR\NSIN TARJETA · WINDOWS

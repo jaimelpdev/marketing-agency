@@ -1012,9 +1012,9 @@
    "origen": "lapriq-app",
    "k": "lapriq-taller-panel",
    "fecha": "2026-12-08",
-   "usos": 8,
+   "usos": 9,
    "revisado": true,
-   "ultimo": "2026-12-26T08:34"
+   "ultimo": "2026-12-26T11:29"
   },
   {
    "id": "lapriq-aula-escena-0",
@@ -1845,10 +1845,10 @@
    "origen": "b-2026-12-18-01-reel",
    "k": 1,
    "fecha": "2026-12-23",
-   "usos": 5,
+   "usos": 6,
    "estilo": "animado",
    "revisado": true,
-   "ultimo": "2026-12-26T04:29"
+   "ultimo": "2026-12-26T11:29"
   },
   {
    "id": "b-2026-12-18-01-reel-1-1",
@@ -2218,9 +2218,10 @@
    "origen": "b-2026-12-24-02-reel-hf0",
    "k": 0,
    "fecha": "2026-12-26",
-   "usos": 0,
+   "usos": 1,
    "estilo": "animado",
-   "revisado": true
+   "revisado": true,
+   "ultimo": "2026-12-26T11:29"
   },
   {
    "id": "b-2026-12-24-02-reel-hf1-0-0",
