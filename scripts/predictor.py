@@ -167,6 +167,16 @@ def revisar_voz(user, bolsa, log=print, maximo=4):
         oido = transcribir.transcribir(v)
         if oido.startswith("(sin"):
             continue
+        oido = re.sub(r"\d{1,2}:\d{2}(?:\s*-\s*\d{1,2}:\d{2})?", " ", oido)  # tiempos que a veces añade
+        raro = re.findall(r"\[([^\]]{1,80})\]", oido)  # sílabas o palabras sin sentido que ha oído
+        oido = re.sub(r"\[[^\]]*\]", " ", oido)
+        if raro:
+            log(f"    👂 «{b.get('tema', '')}»: se oye algo raro ({'; '.join(raro)[:90]}); se vuelve a montar")
+            b["status"] = "pendiente"
+            for k in ("listo", "media", "fuente", "prediccion"):
+                b.pop(k, None)
+            cambio += 1
+            continue
         esperado, lista = voz._norm(guion), voz._norm(oido)
         ok = sum(1 for w in esperado if w in set(lista)) / max(1, len(esperado))
         sobran = [w for w in lista if w not in set(esperado)]
