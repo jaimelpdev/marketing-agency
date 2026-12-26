@@ -2505,13 +2505,13 @@
   },
   {
     "id": "b-2026-12-24-04-reel",
-    "tipo": "reel",
+    "tipo": "historia",
     "tema": "Sensibilidad del pedal",
     "gancho": "Una mala sensibilidad en el freno te hace perder precisión y tacto.",
-    "caption": "Bloqueas ruedas al frenar: el tacto del pedal no es lineal.\n\n→ Ajusta la curva de respuesta con cuidado para ganar precisión.\n→ Busca una progresión suave que te permita modular mejor.\n\nLAPRIQ funciona igual con volante, mando o teclado.\nDescárgala gratis desde el enlace de la bio.\n✅ Gratis para empezar y sin tarjeta · Windows 10 y 11\n\n#simracing #frenada #pedales #simracingespana #lapriq",
+    "caption": "",
     "nota": 8.0,
     "created": "2026-12-24",
-    "status": "pendiente",
+    "status": "usada",
     "dir": 2,
     "veo": {
       "clips": [
@@ -2534,7 +2534,16 @@
         "t": "LAPRIQ funciona igual con volante, mando o teclado. Descárgala gratis desde el enlace de la bio.",
         "url": "https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/telemetria_vuelta.jpg"
       }
-    }
+    },
+    "de_reel": true,
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-24-04-reel/cover.jpg",
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-24-04-reel/video.mp4"
+    ],
+    "fuente": "galeria+pexels",
+    "listo": "2026-12-26T11:50",
+    "voz_ok": true,
+    "usada": "2026-12-27-auto-historia"
   },
   {
     "id": "b-2026-12-24-05-reel",
@@ -2617,7 +2626,7 @@
     "caption": "",
     "nota": 8.0,
     "created": "2026-12-24",
-    "status": "usada",
+    "status": "descartada",
     "dir": 2,
     "veo": {
       "clips": [
@@ -2653,7 +2662,8 @@
     "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-24-07-historia/cover.jpg",
     "fuente": "galeria+pexels",
     "listo": "2026-12-26T11:38",
-    "usada": "2026-12-27-auto-historia"
+    "usada": "2026-12-27-auto-historia",
+    "motivo": "Rehecho a petición del dueño"
   },
   {
     "id": "b-2026-12-24-08-reel",
