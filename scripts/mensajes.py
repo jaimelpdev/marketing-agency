@@ -17,6 +17,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 import daily  # noqa: E402
 
 CTA = "Comenta {palabra} y te paso el enlace"
+VERSION = 2  # sube al cambiar los textos: la agencia actualiza el flujo que ya está activo
 
 
 def _z(method, path, body=None):
@@ -45,13 +46,13 @@ def flujo(cuenta, perfil, palabra, nombre, web):
             {"id": "medio", "variable": "postback.payload", "operator": "equals", "value": "NIVEL_MEDIO"},
             {"id": "pro", "variable": "postback.payload", "operator": "equals", "value": "NIVEL_PRO"}]}},
         _msg("m_inicio", "Consejo para empezar: frena en recta y suelta el freno poco a poco al girar. Si giras con el freno a fondo, "
-             f"el coche no entra.\n\n{nombre} te guía desde cero con una sesión de ejemplo, gratis y sin tarjeta (Windows 10 y 11):",
+             f"el coche no entra.\n\n{nombre} te guía desde cero con una sesión de ejemplo, gratis y sin tarjeta (Windows 10 y 11).\n\nAl instalar, Windows te enseñará un aviso azul porque la app es nueva y no lleva firma de pago: toca «Más información» y luego «Ejecutar de todas formas». Se descarga de la página oficial de versiones en GitHub y no pide permisos de administrador. Aquí la tienes:",
              [url("Descargar gratis")]),
         _msg("m_medio", "Consejo: en las curvas lentas, no cortes gas de golpe a la salida; dosifícalo y la trasera no se te irá.\n\n"
-             f"{nombre} analiza cada vuelta curva a curva y te dice dónde pierdes tiempo. Gratis para empezar:",
+             f"{nombre} analiza cada vuelta curva a curva y te dice dónde pierdes tiempo. Gratis para empezar.\n\nAl instalar, Windows te enseñará un aviso azul porque la app es nueva y no lleva firma de pago: toca «Más información» y luego «Ejecutar de todas formas». Se descarga de la página oficial de versiones en GitHub y no pide permisos de administrador. Aquí la tienes:",
              [url("Descargar gratis")]),
         _msg("m_pro", "Consejo: compara tu velocidad mínima en cada vértice con tu mejor vuelta; ahí suelen estar las décimas.\n\n"
-             f"{nombre} lee la telemetría del simulador y te lo explica curva a curva. Gratis para empezar:",
+             f"{nombre} lee la telemetría del simulador y te lo explica curva a curva. Gratis para empezar.\n\nAl instalar, Windows te enseñará un aviso azul porque la app es nueva y no lleva firma de pago: toca «Más información» y luego «Ejecutar de todas formas». Se descarga de la página oficial de versiones en GitHub y no pide permisos de administrador. Aquí la tienes:",
              [url("Descargar gratis")]),
         {"id": "tag_i", "type": "add_tag", "config": {"tag": "nivel-inicio"}},
         {"id": "tag_m", "type": "add_tag", "config": {"tag": "nivel-medio"}},
@@ -65,7 +66,9 @@ def flujo(cuenta, perfil, palabra, nombre, web):
             {"id": "ayuda", "variable": "postback.payload", "operator": "equals", "value": "AYUDA"}]}},
         _msg("m_ya", "¡Bien! 🏎 Un truco: al acabar una vuelta, pregúntale «Explícame esta curva» y te dice qué cambiar. "
              "Y si quieres más consejos así, en el perfil subo uno cada día."),
-        _msg("m_ayuda", "Vaya 😅 Cuéntame en un mensaje qué te ha pasado (en qué paso te has quedado) y lo miramos."),
+        _msg("m_ayuda", "Vaya 😅 Lo más común: si Windows enseña un aviso azul, toca «Más información» → «Ejecutar de todas formas» "
+             "(sale porque la app es nueva y no lleva firma de pago). Necesitas Windows 10 u 11 de 64 bits y unos 300 MB libres.\n\n"
+             "Si no es eso, cuéntame en un mensaje en qué paso te has quedado y lo miramos."),
         {"id": "w3", "type": "wait_for_reply", "config": {"saveAs": "problema", "timeoutMinutes": 2880}},
         {"id": "tag_ayuda", "type": "add_tag", "config": {"tag": "necesita-ayuda"}},
         _msg("m_gracias", "¡Gracias! Lo he apuntado y te respondo por aquí en cuanto pueda."),
@@ -107,7 +110,7 @@ def main():
     usuarios = None
     for f in sorted((daily.CONTENT / "users").glob("*/mensajes.json")):
         uid, cfg = f.parent.name, json.loads(f.read_text(encoding="utf-8"))
-        if cfg.get("estado") == "activo":
+        if cfg.get("estado") == "activo" and cfg.get("version", 1) >= VERSION:
             continue
         if usuarios is None:
             usuarios = {u["id"]: u for u in daily.api("GET", "/admin/users").get("users", [])}
@@ -119,6 +122,22 @@ def main():
             continue
         palabra, nombre = cfg.get("palabra", "LAPRIQ"), cfg.get("producto", "LAPRIQ")
         web = cfg.get("web", "https://lapriq.pages.dev/descargar/")
+        if cfg.get("estado") == "activo" and cfg.get("workflow"):  # ya funciona: solo se cambian los textos
+            try:
+                wid = cfg["workflow"]
+                cuerpo = flujo(ig["id"], user["zernioProfileId"], palabra, nombre, web)
+                try:
+                    _z("POST", f"/workflows/{wid}/pause")
+                except Exception:  # noqa: BLE001
+                    pass
+                _z("PUT", f"/workflows/{wid}", {k: cuerpo[k] for k in ("name", "nodes", "edges")})
+                _z("POST", f"/workflows/{wid}/activate")
+                cfg.update({"version": VERSION})
+                daily.log(f"✅ Conversación {wid} actualizada (versión {VERSION})")
+            except Exception as e:  # noqa: BLE001
+                daily.log(f"✗ No se pudo actualizar la conversación: {str(e)[:300]}")
+            f.write_text(json.dumps(cfg, ensure_ascii=False, indent=1), encoding="utf-8")
+            continue
         try:
             w = _z("POST", "/workflows", flujo(ig["id"], user["zernioProfileId"], palabra, nombre, web))
             wid = (w.get("workflow") or w).get("id") or (w.get("workflow") or w).get("_id")
@@ -126,7 +145,7 @@ def main():
             a = _z("POST", "/comment-automations", automatizacion(ig["id"], user["zernioProfileId"], palabra, nombre, wid))
             aid = (a.get("automation") or a).get("id") or (a.get("automation") or a).get("_id")
             cfg.pop("error", None)
-            cfg.update({"estado": "activo", "workflow": wid, "automatizacion": aid, "avisos": a.get("warnings")})
+            cfg.update({"estado": "activo", "version": VERSION, "workflow": wid, "automatizacion": aid, "avisos": a.get("warnings")})
             daily.log(f"✅ Comenta {palabra}: conversación {wid} y automatización {aid} activas")
             _cta_producto(uid, palabra)
         except Exception as e:  # noqa: BLE001
