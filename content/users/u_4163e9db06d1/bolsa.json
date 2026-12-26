@@ -2674,7 +2674,7 @@
     "caption": "Ajuste de la caja de cambios: cómo clavar los desarrollos\n\n→ Ajusta las marchas según cada circuito y recta.\n→ Busca que la marcha más alta llegue casi al corte al final.\n→ Mantén siempre el motor en su mejor zona de empuje.\n\nLAPRIQ analiza gratis tu última vuelta, curva a curva.\nDescárgala gratis desde el enlace de la bio.\n✅ Funciona con volante, mando o teclado y con 20 simuladores\n\n#simracing #setup #simracingsetup #simracingespana #lapriq",
     "nota": 8.0,
     "created": "2026-12-24",
-    "status": "pendiente",
+    "status": "lista",
     "dir": 2,
     "veo": {
       "clips": [
@@ -2697,7 +2697,24 @@
         "t": "LAPRIQ analiza gratis tu última vuelta, curva a curva. Descárgala gratis desde el enlace de la bio.",
         "url": "https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/telemetria_vuelta.jpg"
       }
-    }
+    },
+    "intentos": {},
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-24-08-reel/video.mp4"
+    ],
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-24-08-reel/cover.jpg",
+    "listo": "2026-12-26T19:19",
+    "voz_ok": true,
+    "prediccion": {
+      "gancho": 64,
+      "retencion": 66,
+      "viral": 42,
+      "motivo": "Utiliza la estructura de error común que suele funcionar, pero la estética de animación 3D le resta dinamismo real y el cierre es demasiado publicitario.",
+      "mejora": "Sustituye la animación 3D por gameplay real o telemetría en pista y ofrece un valor más técnico antes de introducir la app.",
+      "v": 1,
+      "modelo": "gemini-3.5-flash"
+    },
+    "revisada": true
   },
   {
     "id": "b-2026-12-25-01-reel",
