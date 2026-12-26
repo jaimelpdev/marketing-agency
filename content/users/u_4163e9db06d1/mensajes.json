@@ -3,7 +3,8 @@
  "producto": "LAPRIQ",
  "web": "https://lapriq.pages.dev/descargar/",
  "estado": "activo",
- "workflow": "6b2d6e7d3ebe5eb6ae625dec",
- "automatizacion": "6b2d6e7daa182fe170202efd",
- "avisos": null
+ "workflow": "6b2f80e79fa6a696fea1613f",
+ "automatizacion": "6b2f80e8cd9cf6e41c8d0b3a",
+ "avisos": null,
+ "version": 2
 }
