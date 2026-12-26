@@ -2237,6 +2237,63 @@
    "estilo": "animado",
    "revisado": true,
    "malo": "El juego en el monitor muestra una vista trasera del coche en lugar de la vista desde la cabina (cockpit camera) pedida"
+  },
+  {
+   "id": "b-2026-12-24-08-reel-0-0",
+   "url": "https://github.com/jaimelpdev/marketing-agency/releases/download/galeria/u_4163e9db06d1-b-2026-12-24-08-reel-0.mp4",
+   "ini": 0.0,
+   "fin": 4.0,
+   "desc": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, driver's hands gripping the steering wheel too tightly in frustration",
+   "t": "Si acortas mal las marchas, pierdes velocidad en cada recta. Se soluciona ajustando los desarrollos según cada circuito y recta.",
+   "origen": "b-2026-12-24-08-reel",
+   "k": 0,
+   "fecha": "2026-12-26",
+   "usos": 0,
+   "estilo": "animado",
+   "revisado": true
+  },
+  {
+   "id": "b-2026-12-24-08-reel-0-1",
+   "url": "https://github.com/jaimelpdev/marketing-agency/releases/download/galeria/u_4163e9db06d1-b-2026-12-24-08-reel-0.mp4",
+   "ini": 4.0,
+   "fin": 8.0,
+   "desc": "side view, over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, driver adjusting the sequential gear shifter smoothly",
+   "t": "Si acortas mal las marchas, pierdes velocidad en cada recta. Se soluciona ajustando los desarrollos según cada circuito y recta.",
+   "origen": "b-2026-12-24-08-reel",
+   "k": 0,
+   "fecha": "2026-12-26",
+   "usos": 0,
+   "estilo": "animado",
+   "revisado": true
+  },
+  {
+   "id": "b-2026-12-24-08-reel-1-0",
+   "url": "https://github.com/jaimelpdev/marketing-agency/releases/download/galeria/u_4163e9db06d1-b-2026-12-24-08-reel-1.mp4",
+   "ini": 0.0,
+   "fin": 4.0,
+   "desc": "close-up of hands on a high-end steering wheel with shift paddles, adjusting settings on a digital dashboard with colorful rev lights. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no blurry visuals, no text",
+   "t": "Busca que la marcha más alta llegue casi al corte al final. Asi mantienes siempre el motor en su mejor zona de empuje.",
+   "origen": "b-2026-12-24-08-reel",
+   "k": 1,
+   "fecha": "2026-12-26",
+   "usos": 0,
+   "estilo": "animado",
+   "revisado": true,
+   "malo": "Aparece una cara (parte de la cabeza de la persona) cuando el prompt indicaba 'no face'."
+  },
+  {
+   "id": "b-2026-12-24-08-reel-1-1",
+   "url": "https://github.com/jaimelpdev/marketing-agency/releases/download/galeria/u_4163e9db06d1-b-2026-12-24-08-reel-1.mp4",
+   "ini": 4.0,
+   "fin": 8.0,
+   "desc": "extreme close-up of the driver's feet pressing the accelerator pedal precisely, showing smooth and controlled movement. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no blurry visuals, no text",
+   "t": "Busca que la marcha más alta llegue casi al corte al final. Asi mantienes siempre el motor en su mejor zona de empuje.",
+   "origen": "b-2026-12-24-08-reel",
+   "k": 1,
+   "fecha": "2026-12-26",
+   "usos": 0,
+   "estilo": "animado",
+   "revisado": true
   }
  ]
 }
