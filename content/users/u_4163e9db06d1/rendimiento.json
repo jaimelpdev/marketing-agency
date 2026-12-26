@@ -1458,7 +1458,7 @@
     "follows": 0,
     "avg_watch": 0
    },
-   "medido": "2026-12-24T12:27:24.110401+00:00"
+   "medido": "2026-12-26T11:42:11.050889+00:00"
   },
   "6b2ca4a0ea834fca173ba0c6": {
    "fecha": "2026-12-30T14:00:00+01:00",
@@ -1469,7 +1469,8 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-19-02-reel/video.mp4"
    ],
    "bolsa": "b-2026-12-19-02-reel",
-   "formula": "error común"
+   "formula": "error común",
+   "anulada": true
   },
   "6b2cd800f7a771f66546fc3c": {
    "fecha": "2026-12-24T10:00:00+01:00",
@@ -1491,7 +1492,19 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-21-02-reel/video.mp4"
    ],
    "bolsa": "b-2026-12-21-02-reel",
-   "formula": "directo"
+   "formula": "directo",
+   "m": {
+    "views": 8,
+    "reach": 0,
+    "impressions": 8,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0,
+    "avg_watch": 0
+   },
+   "medido": "2026-12-26T11:42:11.050889+00:00"
   },
   "6b2d0fb2d74ce7953ea0f882": {
    "fecha": "2026-12-26T14:00:00+01:00",
@@ -1503,7 +1516,8 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-24-03-reel/video.mp4"
    ],
    "bolsa": "b-2026-12-24-03-reel",
-   "formula": "error común"
+   "formula": "error común",
+   "anulada": true
   },
   "6b2d2e36c3762490b72a0d63": {
    "fecha": "2026-12-24T15:50:00+01:00",
@@ -1561,8 +1575,53 @@
     "media/u_4163e9db06d1/2026-12-25/2026-12-25-01-carrusel/01.jpg"
    ],
    "formula": "pregunta"
+  },
+  "6b2f7d41b99e625393622e32": {
+   "fecha": "2026-12-26T14:00:00+01:00",
+   "tipo": "reel",
+   "tema": "Altura del coche",
+   "gancho": "Ir demasiado bajo en tu setup arruina tu agarre",
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-22-04-reel/video.mp4"
+   ],
+   "bolsa": "b-2026-12-22-04-reel",
+   "formula": "directo"
+  },
+  "6b2fa72edf787169ca1d5b6c": {
+   "fecha": "2026-12-27T09:00:00+01:00",
+   "tipo": "historia",
+   "tema": "Objetivo por sesión",
+   "gancho": "Si entras a pista sin un plan, quemas horas dando vueltas inútiles.",
+   "producto": true,
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-24-07-historia/video.mp4"
+   ],
+   "bolsa": "b-2026-12-24-07-historia",
+   "formula": "resultado concreto"
+  },
+  "6b2f4298c3501e45184c6e3c": {
+   "fecha": "2026-12-27T14:00:00+01:00",
+   "tipo": "reel",
+   "tema": "Sentir el deslizamiento del neumático",
+   "gancho": "Si buscas el agarre máximo hundiendo el coche, estás perdiendo décimas.",
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-23-03-reel/video.mp4"
+   ],
+   "bolsa": "b-2026-12-23-03-reel",
+   "formula": "resultado concreto"
+  },
+  "6b2f7d44727b65e16c3f0390": {
+   "fecha": "2026-12-31T14:00:00+01:00",
+   "tipo": "historia",
+   "tema": "Suspensión en lluvia",
+   "gancho": "Si mantienes la misma dureza en mojado, pierdes segundos por vuelta.",
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-26-03-historia/video.mp4"
+   ],
+   "bolsa": "b-2026-12-26-03-historia",
+   "formula": "error común"
   }
  },
- "actualizado": "2026-12-26T04:25:00.243035+00:00",
+ "actualizado": "2026-12-26T11:42:11.050889+00:00",
  "ultimo_reciclado": "2026-12-12T05:24:54.328378+01:00"
 }
