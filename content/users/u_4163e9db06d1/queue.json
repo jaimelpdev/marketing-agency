@@ -1862,17 +1862,16 @@
       "musica": "hiphop",
       "hashtags": ""
     },
-    "tema": "Objetivo por sesión",
+    "tema": "Sensibilidad del pedal",
     "caption": "",
     "media": [
-      "media/u_4163e9db06d1/bolsa/b-2026-12-24-07-historia/video.mp4"
+      "media/u_4163e9db06d1/bolsa/b-2026-12-24-04-reel/video.mp4"
     ],
-    "gancho": "Si entras a pista sin un plan, quemas horas dando vueltas inútiles.",
+    "gancho": "Una mala sensibilidad en el freno te hace perder precisión y tacto.",
     "producto": true,
-    "bolsa": "b-2026-12-24-07-historia",
-    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-24-07-historia/cover.jpg",
-    "zernioPostId": "6b2fa72edf787169ca1d5b6c",
-    "revisada": true
+    "bolsa": "b-2026-12-24-04-reel",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-24-04-reel/cover.jpg",
+    "zernioPostId": "6b2faa2407b62c0337297c3b"
   },
   {
     "id": "2026-12-27-auto-reel",
