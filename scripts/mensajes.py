@@ -122,22 +122,7 @@ def main():
             continue
         palabra, nombre = cfg.get("palabra", "LAPRIQ"), cfg.get("producto", "LAPRIQ")
         web = cfg.get("web", "https://lapriq.pages.dev/descargar/")
-        if cfg.get("estado") == "activo" and cfg.get("workflow"):  # ya funciona: solo se cambian los textos
-            try:
-                wid = cfg["workflow"]
-                cuerpo = flujo(ig["id"], user["zernioProfileId"], palabra, nombre, web)
-                try:
-                    _z("POST", f"/workflows/{wid}/pause")
-                except Exception:  # noqa: BLE001
-                    pass
-                _z("PUT", f"/workflows/{wid}", {k: cuerpo[k] for k in ("name", "nodes", "edges")})
-                _z("POST", f"/workflows/{wid}/activate")
-                cfg.update({"version": VERSION})
-                daily.log(f"✅ Conversación {wid} actualizada (versión {VERSION})")
-            except Exception as e:  # noqa: BLE001
-                daily.log(f"✗ No se pudo actualizar la conversación: {str(e)[:300]}")
-            f.write_text(json.dumps(cfg, ensure_ascii=False, indent=1), encoding="utf-8")
-            continue
+        viejo = {k: cfg.get(k) for k in ("workflow", "automatizacion")} if cfg.get("estado") == "activo" else {}
         try:
             w = _z("POST", "/workflows", flujo(ig["id"], user["zernioProfileId"], palabra, nombre, web))
             wid = (w.get("workflow") or w).get("id") or (w.get("workflow") or w).get("_id")
@@ -145,12 +130,21 @@ def main():
             a = _z("POST", "/comment-automations", automatizacion(ig["id"], user["zernioProfileId"], palabra, nombre, wid))
             aid = (a.get("automation") or a).get("id") or (a.get("automation") or a).get("_id")
             cfg.pop("error", None)
+            # versión nueva de los textos: Zernio no deja editar un flujo, así que el nuevo sustituye al anterior
+            for ruta in ([f"/comment-automations/{viejo['automatizacion']}"] if viejo.get("automatizacion") else []) + \
+                        ([f"/workflows/{viejo['workflow']}"] if viejo.get("workflow") else []):
+                try:
+                    if ruta.startswith("/workflows/"):
+                        _z("POST", ruta + "/pause")
+                    _z("DELETE", ruta)
+                except Exception as e:  # noqa: BLE001
+                    daily.log(f"  (no se pudo retirar {ruta}: {str(e)[:120]})")
             cfg.update({"estado": "activo", "version": VERSION, "workflow": wid, "automatizacion": aid, "avisos": a.get("warnings")})
             daily.log(f"✅ Comenta {palabra}: conversación {wid} y automatización {aid} activas")
             _cta_producto(uid, palabra)
         except Exception as e:  # noqa: BLE001
             msg = str(e)
-            cfg.update({"estado": "error", "error": msg[:400]})
+            cfg.update({"error": msg[:400]} if viejo.get("workflow") else {"estado": "error", "error": msg[:400]})  # la que funcionaba sigue
             daily.log(f"✗ No se pudo activar «Comenta {palabra}»: {msg[:300]}")
             if "INBOX_REQUIRED" in msg:
                 daily.log("  → Zernio pide la bandeja de mensajes (Inbox) en tu plan para esto.")
