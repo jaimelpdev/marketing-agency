@@ -90,43 +90,6 @@
    "hashtags": "#simracing #simracer #telemetria #lapriq"
   },
   {
-   "id": "primera-vuelta",
-   "tema": "Qué te enseña LAPRIQ de una vuelta real",
-   "gancho": "Esto es lo que ves de tu vuelta en LAPRIQ",
-   "portada": "repeticion_cenital.jpg",
-   "exige": {
-    "inicio": [
-     "Análisis de la última vuelta",
-     "Repetición 3D",
-     "lee la telemetría de tu simulador"
-    ]
-   },
-   "escenas": [
-    {
-     "titulo": "Tus curvas, ordenadas",
-     "texto": "De peor a mejor. En esta vuelta, la curva 2 era la que más tiempo perdía.",
-     "captura": "curvas.jpg"
-    },
-    {
-     "titulo": "Por qué lo pierdes",
-     "texto": "Aquí el gas llegaba al 100 % 115 metros después que en la vuelta de referencia.",
-     "captura": "curva_consejo.jpg"
-    },
-    {
-     "titulo": "Qué hacer",
-     "texto": "Subir el pie derecho antes, a medida que abres el volante, y dejar correr el coche.",
-     "captura": "telemetria_vuelta.jpg"
-    },
-    {
-     "titulo": "Y verlo en pista",
-     "texto": "La repetición 3D pone tu mejor vuelta como fantasma para comparar.",
-     "captura": "repeticion_cenital.jpg"
-    }
-   ],
-   "caption": "Telemetría de una vuelta real, explicada curva a curva\n\n→ La curva 2 era la peor: el gas llegaba al 100 % 115 metros más tarde que en la referencia.\n→ El arreglo: subir el pie derecho antes, a medida que abres el volante.\n\nSon capturas reales de LAPRIQ. El plan gratis analiza tu última vuelta: el enlace está en el perfil. ¿En qué curva crees que pierdes más tú?",
-   "hashtags": "#simracing #simracer #telemetria #lapriq"
-  },
-  {
    "id": "instalar",
    "tema": "Cómo instalar LAPRIQ paso a paso",
    "gancho": "Instala LAPRIQ sin sustos",
@@ -168,6 +131,43 @@
     }
    ],
    "caption": "Cómo instalar LAPRIQ en Windows, con el aviso azul incluido\n\n→ Descárgala solo desde la web oficial, en el enlace del perfil.\n→ Windows avisa porque el instalador aún no lleva un certificado de firma de pago. Pulsa «Más información» y «Ejecutar de todas formas».\n→ Crea tu cuenta, abre tu simulador y sal a pista.\n\nGuárdalo para cuando estés en el PC. ¿Te atascas en algún paso? Pregunta en los comentarios.",
+   "hashtags": "#simracing #simracer #telemetria #lapriq"
+  },
+  {
+   "id": "primera-vuelta",
+   "tema": "Qué te enseña LAPRIQ de una vuelta real",
+   "gancho": "Esto es lo que ves de tu vuelta en LAPRIQ",
+   "portada": "repeticion_cenital.jpg",
+   "exige": {
+    "inicio": [
+     "Análisis de la última vuelta",
+     "Repetición 3D",
+     "lee la telemetría de tu simulador"
+    ]
+   },
+   "escenas": [
+    {
+     "titulo": "Tus curvas, ordenadas",
+     "texto": "De peor a mejor. En esta vuelta, la curva 2 era la que más tiempo perdía.",
+     "captura": "curvas.jpg"
+    },
+    {
+     "titulo": "Por qué lo pierdes",
+     "texto": "Aquí el gas llegaba al 100 % 115 metros después que en la vuelta de referencia.",
+     "captura": "curva_consejo.jpg"
+    },
+    {
+     "titulo": "Qué hacer",
+     "texto": "Subir el pie derecho antes, a medida que abres el volante, y dejar correr el coche.",
+     "captura": "telemetria_vuelta.jpg"
+    },
+    {
+     "titulo": "Y verlo en pista",
+     "texto": "La repetición 3D pone tu mejor vuelta como fantasma para comparar.",
+     "captura": "repeticion_cenital.jpg"
+    }
+   ],
+   "caption": "Telemetría de una vuelta real, explicada curva a curva\n\n→ La curva 2 era la peor: el gas llegaba al 100 % 115 metros más tarde que en la referencia.\n→ El arreglo: subir el pie derecho antes, a medida que abres el volante.\n\nSon capturas reales de LAPRIQ. El plan gratis analiza tu última vuelta: el enlace está en el perfil. ¿En qué curva crees que pierdes más tú?",
    "hashtags": "#simracing #simracer #telemetria #lapriq"
   },
   {
