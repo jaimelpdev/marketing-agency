@@ -255,7 +255,7 @@ class BolsaHuecos(unittest.TestCase):
         def montar(user, bid, log=print):
             bl = bolsa.load("u")
             b = next(x for x in bl if x["id"] == bid)
-            b.update({"status": "lista", "listo": datetime.now().isoformat(timespec="minutes"), "media": ["m.mp4"]})
+            b.update({"status": "lista", "listo": datetime.now().isoformat(timespec="minutes"), "media": ["m.mp4"], "voz_ok": True})
             bolsa.save("u", bl)
             self.montados.append((bid, b["tipo"]))
             return True

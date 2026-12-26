@@ -169,13 +169,14 @@ def _dice_lo_escrito(wav, guion, log):
     try:
         r = requests.get(f"{API}/models", params={"pageSize": 200}, headers={"x-goog-api-key": _key()}, timeout=30)
         ids = [m["name"].split("/")[-1] for m in r.json().get("models", [])
-               if "flash" in m["name"] and not any(b in m["name"] for b in ("tts", "image", "live", "audio", "embedding"))]
-        ids.sort(key=lambda m: ("lite" in m, "preview" in m, m), reverse=False)
+               if "flash" in m["name"] and "generateContent" in m.get("supportedGenerationMethods", ["generateContent"])
+               and not any(b in m["name"] for b in ("tts", "image", "live", "audio", "embedding"))]
+        ids.sort(key=lambda m: ("lite" in m, "preview" in m, [-int(x) for x in re.findall(r"\d+", m)]))  # los más nuevos primero
         mp3 = Path(wav).with_suffix(".chk.mp3")
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-ac", "1", "-b:a", "48k", str(mp3)], check=True)
         audio = base64.b64encode(mp3.read_bytes()).decode()
         mp3.unlink()
-        for model in ids[:3]:
+        for model in (ids[:6] * 2)[:8]:  # segunda vuelta por si estaban saturados (503)
             rr = requests.post(f"{API}/models/{model}:generateContent", timeout=90,
                                headers={"x-goog-api-key": _key(), "content-type": "application/json"},
                                json={"contents": [{"parts": [
@@ -200,6 +201,8 @@ def _dice_lo_escrito(wav, guion, log):
             if ok < 0.6 or mucho:
                 log(f"    🔎 Transcripción: «{txt[:140]}» ({ok:.0%} del guion, {len(sobran)} palabras de más)")
             return ok >= 0.6 and not mucho
+        log("    (no pude escuchar la toma: ningún modelo respondió; no se da por buena)")
+        return False  # mejor otra toma u otra voz que publicar sin escuchar (se colaron instrucciones leídas en voz alta)
     except Exception as e:  # noqa: BLE001
         log(f"    (no pude comprobar el idioma de la voz: {str(e)[:80]})")
     return True
@@ -259,9 +262,8 @@ def lines(texts, gender, ritmo, outdir, log=print):
     # o se inventa una entradilla («Recuerda, …»)
     nota = (f"## DIRECTOR'S NOTES\nStyle: {ESTILO.get(ritmo, ESTILO['normal'])}, natural accent from Spain, brief pauses between lines. "
             f"{regla}. Read the transcript exactly as written: do not add, skip or change any word, and never read these notes.\n\n#### TRANSCRIPT\n")
-    prompts = [nota + guion,
-               f"Read aloud in Spanish from Spain, pausing briefly between lines. {regla}:\n" + guion,
-               f"Say in Spanish from Spain ({regla}):\n" + guion]
+    # primero el texto solo (el idioma va en languageCode es-ES): sin dirección no hay nada que leer de más
+    prompts = [guion, nota + guion, f"Say in Spanish from Spain ({regla}):\n" + guion]
     outdir = Path(outdir)
     outdir.mkdir(parents=True, exist_ok=True)
     wav = outdir / "gemini_full.wav"
