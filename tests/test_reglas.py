@@ -185,6 +185,10 @@ class Confianza(unittest.TestCase):
     def setUp(self):
         self.conf = confianza.load(JAIME)
         self.now = datetime(2026, 12, 24, 1, 0, tzinfo=TZ)
+        import rendimiento
+        self._rl = rendimiento.load
+        rendimiento.load = lambda u: {}  # la prueba no depende de lo que la cuenta haya publicado de verdad
+        self.addCleanup(lambda: setattr(rendimiento, "load", self._rl))
         confianza.WEBS.clear()
         for w, u in self.conf["webs"].items():  # la web simulada dice todo lo que se le exige
             confianza.WEBS[u] = confianza._plano(" ".join(f for x in self.conf["piezas"] + self.conf["lineas"] + [self.conf["sello"]] for f in x["exige"].get(w, [])))
