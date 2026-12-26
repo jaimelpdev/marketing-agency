@@ -2448,7 +2448,9 @@
     ],
     "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-24-02-reel/cover.jpg",
     "fuente": "ia-hf",
-    "listo": "2026-12-26T08:47"
+    "listo": "2026-12-26T08:47",
+    "voz_ok": true,
+    "revisada": true
   },
   {
     "id": "b-2026-12-24-03-reel",
@@ -2750,7 +2752,7 @@
     "caption": "",
     "nota": 8.0,
     "created": "2026-12-25",
-    "status": "usada",
+    "status": "descartada",
     "dir": 2,
     "veo": {
       "clips": [
@@ -2781,7 +2783,8 @@
     "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-25-03-historia/cover.jpg",
     "fuente": "ia-hf+galeria+pexels",
     "listo": "2026-12-26T04:29",
-    "usada": "2026-12-27-auto-historia"
+    "usada": "2026-12-27-auto-historia",
+    "motivo": "Rehecho a petición del dueño"
   },
   {
     "id": "b-2026-12-26-01-reel",
@@ -2827,7 +2830,7 @@
     "caption": "",
     "nota": 9.0,
     "created": "2026-12-26",
-    "status": "pendiente",
+    "status": "usada",
     "dir": 2,
     "veo": {
       "clips": [
@@ -2850,7 +2853,15 @@
         "t": "LAPRIQ analiza gratis tu última vuelta, curva a curva. Comenta LAPRIQ y te paso el enlace.",
         "url": "https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/telemetria_vuelta.jpg"
       }
-    }
+    },
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-26-02-historia/video.mp4"
+    ],
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-26-02-historia/cover.jpg",
+    "fuente": "galeria+pexels",
+    "listo": "2026-12-26T11:30",
+    "voz_ok": true,
+    "usada": "2026-12-27-auto-historia"
   },
   {
     "id": "b-2026-12-26-03-historia",
