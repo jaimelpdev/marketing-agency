@@ -1,0 +1,77 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat ExtraBold,104,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,1,0,1,9,3,5,60,60,0,1
+Style: Hook,Montserrat ExtraBold,86,&H00000000,&H00000000,&H000AD6FF,&H000AD6FF,0,0,0,0,100,100,1,0,3,22,0,5,90,90,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:00.35,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}SI{\c&H00FFFFFF&\fscx100\fscy100} MANTIENES LA
+Dialogue: 0,0:00:00.35,0:00:00.92,Cap,,0,0,0,,{\pos(540,1190)}SI {\c&H000AD6FF&\fscx108\fscy108}MANTIENES{\c&H00FFFFFF&\fscx100\fscy100} LA
+Dialogue: 0,0:00:00.92,0:00:01.12,Cap,,0,0,0,,{\pos(540,1190)}SI MANTIENES {\c&H000AD6FF&\fscx108\fscy108}LA{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:01.12,0:00:01.48,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}MISMA{\c&H00FFFFFF&\fscx100\fscy100} DUREZA EN
+Dialogue: 0,0:00:01.48,0:00:01.88,Cap,,0,0,0,,{\pos(540,1190)}MISMA {\c&H000AD6FF&\fscx108\fscy108}DUREZA{\c&H00FFFFFF&\fscx100\fscy100} EN
+Dialogue: 0,0:00:01.88,0:00:02.09,Cap,,0,0,0,,{\pos(540,1190)}MISMA DUREZA {\c&H000AD6FF&\fscx108\fscy108}EN{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:02.09,0:00:02.50,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}MOJADO,{\c&H00FFFFFF&\fscx100\fscy100} PIERDES
+Dialogue: 0,0:00:02.50,0:00:02.96,Cap,,0,0,0,,{\pos(540,1190)}MOJADO, {\c&H000AD6FF&\fscx108\fscy108}PIERDES{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:02.96,0:00:03.47,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}SEGUNDOS{\c&H00FFFFFF&\fscx100\fscy100} POR
+Dialogue: 0,0:00:03.47,0:00:03.72,Cap,,0,0,0,,{\pos(540,1190)}SEGUNDOS {\c&H000AD6FF&\fscx108\fscy108}POR{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:03.72,0:00:04.38,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}VUELTA.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:04.58,0:00:04.75,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}EL{\c&H00FFFFFF&\fscx100\fscy100} SECRETO PARA
+Dialogue: 0,0:00:04.75,0:00:05.14,Cap,,0,0,0,,{\pos(540,1190)}EL {\c&H000AD6FF&\fscx108\fscy108}SECRETO{\c&H00FFFFFF&\fscx100\fscy100} PARA
+Dialogue: 0,0:00:05.14,0:00:05.40,Cap,,0,0,0,,{\pos(540,1190)}EL SECRETO {\c&H000AD6FF&\fscx108\fscy108}PARA{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:05.40,0:00:05.83,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}MANTENER{\c&H00FFFFFF&\fscx100\fscy100} EL
+Dialogue: 0,0:00:05.83,0:00:06.00,Cap,,0,0,0,,{\pos(540,1190)}MANTENER {\c&H000AD6FF&\fscx108\fscy108}EL{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:06.00,0:00:06.34,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}AGARRE{\c&H00FFFFFF&\fscx100\fscy100} ES
+Dialogue: 0,0:00:06.34,0:00:06.51,Cap,,0,0,0,,{\pos(540,1190)}AGARRE {\c&H000AD6FF&\fscx108\fscy108}ES{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:06.51,0:00:06.90,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}ADAPTAR{\c&H00FFFFFF&\fscx100\fscy100} LOS
+Dialogue: 0,0:00:06.90,0:00:07.12,Cap,,0,0,0,,{\pos(540,1190)}ADAPTAR {\c&H000AD6FF&\fscx108\fscy108}LOS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:07.12,0:00:07.80,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}AMORTIGUADORES{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:07.80,0:00:07.98,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}AL{\c&H00FFFFFF&\fscx100\fscy100} ASFALTO.
+Dialogue: 0,0:00:07.98,0:00:08.61,Cap,,0,0,0,,{\pos(540,1190)}AL {\c&H000AD6FF&\fscx108\fscy108}ASFALTO.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:08.81,0:00:09.05,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}BAJA{\c&H00FFFFFF&\fscx100\fscy100} LA DUREZA
+Dialogue: 0,0:00:09.05,0:00:09.20,Cap,,0,0,0,,{\pos(540,1190)}BAJA {\c&H000AD6FF&\fscx108\fscy108}LA{\c&H00FFFFFF&\fscx100\fscy100} DUREZA
+Dialogue: 0,0:00:09.20,0:00:09.51,Cap,,0,0,0,,{\pos(540,1190)}BAJA LA {\c&H000AD6FF&\fscx108\fscy108}DUREZA{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:09.51,0:00:09.66,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}DE{\c&H00FFFFFF&\fscx100\fscy100} LA SUSPENSIÓN
+Dialogue: 0,0:00:09.66,0:00:09.81,Cap,,0,0,0,,{\pos(540,1190)}DE {\c&H000AD6FF&\fscx108\fscy108}LA{\c&H00FFFFFF&\fscx100\fscy100} SUSPENSIÓN
+Dialogue: 0,0:00:09.81,0:00:10.28,Cap,,0,0,0,,{\pos(540,1190)}DE LA {\c&H000AD6FF&\fscx108\fscy108}SUSPENSIÓN{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:10.28,0:00:10.39,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}Y{\c&H00FFFFFF&\fscx100\fscy100} AJUSTA LA
+Dialogue: 0,0:00:10.39,0:00:10.70,Cap,,0,0,0,,{\pos(540,1190)}Y {\c&H000AD6FF&\fscx108\fscy108}AJUSTA{\c&H00FFFFFF&\fscx100\fscy100} LA
+Dialogue: 0,0:00:10.70,0:00:10.85,Cap,,0,0,0,,{\pos(540,1190)}Y AJUSTA {\c&H000AD6FF&\fscx108\fscy108}LA{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:10.85,0:00:11.16,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}ALTURA{\c&H00FFFFFF&\fscx100\fscy100} CUANDO
+Dialogue: 0,0:00:11.16,0:00:11.47,Cap,,0,0,0,,{\pos(540,1190)}ALTURA {\c&H000AD6FF&\fscx108\fscy108}CUANDO{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:11.47,0:00:11.85,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}APAREZCA{\c&H00FFFFFF&\fscx100\fscy100} EL
+Dialogue: 0,0:00:11.85,0:00:12.01,Cap,,0,0,0,,{\pos(540,1190)}APAREZCA {\c&H000AD6FF&\fscx108\fscy108}EL{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:12.01,0:00:12.49,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}AGUA.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:12.69,0:00:13.05,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}NOTARÁS{\c&H00FFFFFF&\fscx100\fscy100} EL COCHE
+Dialogue: 0,0:00:13.05,0:00:13.21,Cap,,0,0,0,,{\pos(540,1190)}NOTARÁS {\c&H000AD6FF&\fscx108\fscy108}EL{\c&H00FFFFFF&\fscx100\fscy100} COCHE
+Dialogue: 0,0:00:13.21,0:00:13.49,Cap,,0,0,0,,{\pos(540,1190)}NOTARÁS EL {\c&H000AD6FF&\fscx108\fscy108}COCHE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:13.49,0:00:13.77,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}MUCHO{\c&H00FFFFFF&\fscx100\fscy100} MÁS
+Dialogue: 0,0:00:13.77,0:00:13.97,Cap,,0,0,0,,{\pos(540,1190)}MUCHO {\c&H000AD6FF&\fscx108\fscy108}MÁS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:13.97,0:00:14.33,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}ESTABLE{\c&H00FFFFFF&\fscx100\fscy100} Y CON
+Dialogue: 0,0:00:14.33,0:00:14.45,Cap,,0,0,0,,{\pos(540,1190)}ESTABLE {\c&H000AD6FF&\fscx108\fscy108}Y{\c&H00FFFFFF&\fscx100\fscy100} CON
+Dialogue: 0,0:00:14.45,0:00:14.65,Cap,,0,0,0,,{\pos(540,1190)}ESTABLE Y {\c&H000AD6FF&\fscx108\fscy108}CON{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:14.65,0:00:15.06,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}TRACCIÓN{\c&H00FFFFFF&\fscx100\fscy100} EN CADA
+Dialogue: 0,0:00:15.06,0:00:15.22,Cap,,0,0,0,,{\pos(540,1190)}TRACCIÓN {\c&H000AD6FF&\fscx108\fscy108}EN{\c&H00FFFFFF&\fscx100\fscy100} CADA
+Dialogue: 0,0:00:15.22,0:00:15.46,Cap,,0,0,0,,{\pos(540,1190)}TRACCIÓN EN {\c&H000AD6FF&\fscx108\fscy108}CADA{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:15.46,0:00:15.78,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}SALIDA{\c&H00FFFFFF&\fscx100\fscy100} DE CURVA.
+Dialogue: 0,0:00:15.78,0:00:15.94,Cap,,0,0,0,,{\pos(540,1190)}SALIDA {\c&H000AD6FF&\fscx108\fscy108}DE{\c&H00FFFFFF&\fscx100\fscy100} CURVA.
+Dialogue: 0,0:00:15.94,0:00:16.47,Cap,,0,0,0,,{\pos(540,1190)}SALIDA DE {\c&H000AD6FF&\fscx108\fscy108}CURVA.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:16.67,0:00:17.13,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}RESPÓNDEME{\c&H00FFFFFF&\fscx100\fscy100} CON
+Dialogue: 0,0:00:17.13,0:00:17.32,Cap,,0,0,0,,{\pos(540,1190)}RESPÓNDEME {\c&H000AD6FF&\fscx108\fscy108}CON{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:17.32,0:00:17.47,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}LA{\c&H00FFFFFF&\fscx100\fscy100} CURVA DONDE
+Dialogue: 0,0:00:17.47,0:00:17.74,Cap,,0,0,0,,{\pos(540,1190)}LA {\c&H000AD6FF&\fscx108\fscy108}CURVA{\c&H00FFFFFF&\fscx100\fscy100} DONDE
+Dialogue: 0,0:00:17.74,0:00:18.01,Cap,,0,0,0,,{\pos(540,1190)}LA CURVA {\c&H000AD6FF&\fscx108\fscy108}DONDE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:18.01,0:00:18.20,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}MÁS{\c&H00FFFFFF&\fscx100\fscy100} TE CUESTA
+Dialogue: 0,0:00:18.20,0:00:18.35,Cap,,0,0,0,,{\pos(540,1190)}MÁS {\c&H000AD6FF&\fscx108\fscy108}TE{\c&H00FFFFFF&\fscx100\fscy100} CUESTA
+Dialogue: 0,0:00:18.35,0:00:18.66,Cap,,0,0,0,,{\pos(540,1190)}MÁS TE {\c&H000AD6FF&\fscx108\fscy108}CUESTA{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:18.66,0:00:18.93,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}RODAR{\c&H00FFFFFF&\fscx100\fscy100} CON SUELO
+Dialogue: 0,0:00:18.93,0:00:19.12,Cap,,0,0,0,,{\pos(540,1190)}RODAR {\c&H000AD6FF&\fscx108\fscy108}CON{\c&H00FFFFFF&\fscx100\fscy100} SUELO
+Dialogue: 0,0:00:19.12,0:00:19.39,Cap,,0,0,0,,{\pos(540,1190)}RODAR CON {\c&H000AD6FF&\fscx108\fscy108}SUELO{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:19.39,0:00:19.94,Cap,,0,0,0,,{\pos(540,1190)}{\c&H000AD6FF&\fscx108\fscy108}MOJADO.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 1,0:00:00.00,0:00:02.60,Hook,,0,0,0,,{\pos(540,384)\fad(0,180)\fscx70\fscy70\t(0,160,\fscx108\fscy108)\t(160,260,\fscx100\fscy100)}SI MANTIENES LA MISMA\NDUREZA EN MOJADO
