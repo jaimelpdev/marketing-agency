@@ -2330,7 +2330,7 @@
     "caption": "Derrapar en simracing: cómo encontrar el límite del neumático\n\n→ Busca el chirrido de las ruedas en el volante\n→ Controla ese pequeño deslizamiento en pista\n→ Exprime la curva justo antes de perder el control\n\n¿Tú notas el límite del coche en el volante?\n\n#simracing #simracer #simracingespana #pilotajevirtual #lapriq",
     "nota": 8.0,
     "created": "2026-12-23",
-    "status": "lista",
+    "status": "usada",
     "dir": 2,
     "veo": {
       "clips": [
@@ -2371,7 +2371,8 @@
       "v": 1,
       "modelo": "gemini-3.5-flash"
     },
-    "revisada": true
+    "revisada": true,
+    "usada": "2026-12-27-auto-reel"
   },
   {
     "id": "b-2026-12-24-01-reel",
@@ -2740,7 +2741,7 @@
     "caption": "",
     "nota": 8.0,
     "created": "2026-12-25",
-    "status": "pendiente",
+    "status": "usada",
     "dir": 2,
     "veo": {
       "clips": [
@@ -2763,6 +2764,117 @@
       "voz": "es-ES-AlvaroNeural",
       "ritmo": "+8%",
       "musica": "hiphop",
+      "hashtags": ""
+    },
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-25-03-historia/video.mp4"
+    ],
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-25-03-historia/cover.jpg",
+    "fuente": "ia-hf+galeria+pexels",
+    "listo": "2026-12-26T04:29",
+    "usada": "2026-12-27-auto-historia"
+  },
+  {
+    "id": "b-2026-12-26-01-reel",
+    "tipo": "reel",
+    "tema": "Ritmo de calentamiento",
+    "gancho": "Si aceleras a fondo desde el inicio, provocas un desgaste prematuro",
+    "entrada": "ESTABLECER UN RITMO DE CALENTAMIENTO PROGRESIVO",
+    "caption": "Neumáticos fríos en simracing: por qué arruinas la goma en la salida\n\n→ Da vueltas suaves al inicio para cuidar la temperatura.\n→ Sube el ritmo poco a poco para lograr el agarre óptimo.\n→ Evita el desgaste prematuro y aguanta toda la tanda.\n\n¿Tú calientas con calma o sales a tope desde el semáforo?\n\n#simracing #simracer #simracingespana #pilotajevirtual #lapriq",
+    "nota": 8.0,
+    "created": "2026-12-26",
+    "status": "pendiente",
+    "dir": 2,
+    "veo": {
+      "clips": [
+        {
+          "t": "Si aceleras a fondo desde el inicio, provocas un desgaste prematuro. Esto arruina la goma antes de tiempo y pierdes segundos valiosos.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, pressing the throttle pedal aggressively. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry details, no text. Shot 2 (4-8 s): medium shot of the driver in front of the rig with a frustrated expression and head shaking, realizing tire wear. The person is always the same: Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no blurry details, no text. smooth natural camera movement, vertical 9:16 video, stylized 3D animation in the style of a modern animated feature film, the same cartoon art style in every shot, vibrant colours, soft studio lighting, clean shapes, clearly not live action, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sli",
+          "dur": 8
+        },
+        {
+          "t": "Comienza la sesión dando vueltas suaves para cuidar la temperatura. Aumenta la velocidad poco a poco para alcanzar el agarre óptimo.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): over-the-shoulder view of the big monitor showing the game from the cockpit camera, driving slowly around a corner with smooth steering input. Shot 2 (4-8 s): over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no blurry details, no text. smooth natural camera movement, vertical 9:16 video, stylized 3D animation in the style of a modern animated feature film, the same cartoon art style in every shot, vibrant colours, soft studio lighting, clean shapes, clearly not live action, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        },
+        {
+          "t": "Así los neumáticos soportan mejor la tanda sin sobrecargarse. Sígueme para bajar tus tiempos de pista con cada sesión.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): close-up of the driver's feet on the sim racing pedal set, applying gentle and controlled pressure on the pedals. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry details, no text. Shot 2 (4-8 s): medium shot of the driver in the sim racing rig smiling and nodding at the camera. The person is always the same: Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no blurry details, no text. smooth natural camera movement, vertical 9:16 video, stylized 3D animation in the style of a modern animated feature film, the same cartoon art style in every shot, vibrant colours, soft studio lighting, clean shapes, clearly not live action, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        }
+      ],
+      "voz": "es-ES-AlvaroNeural",
+      "ritmo": "+16%",
+      "musica": "energetica",
+      "hashtags": "#simracing #simracer #simracingespana #pilotajevirtual #lapriq"
+    }
+  },
+  {
+    "id": "b-2026-12-26-02-historia",
+    "tipo": "historia",
+    "tema": "Mapa de calentamiento",
+    "gancho": "Si sales a pista sin mirar las temperaturas, regalarás décimas.",
+    "entrada": "USAR EL MAPA DE CALENTAMIENTO",
+    "caption": "",
+    "nota": 9.0,
+    "created": "2026-12-26",
+    "status": "pendiente",
+    "dir": 2,
+    "veo": {
+      "clips": [
+        {
+          "t": "Si sales a pista sin mirar las temperaturas, regalarás décimas. El error típico es iniciar sin observar el mapa de calor.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): wide shot of a 30-year-old man with short brown hair wearing a black t-shirt sitting in an aluminium sim racing rig with bucket seat inside a bright home gaming room, looking concerned at a big monitor showing a racing track. Shot 2 (4-8 s): medium shot of the man of front looking at the camera with a worried expression, hands on his lap, inside a bright home gaming room. The person is always the same: Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no real track, no text on screens. smooth natural camera movement, vertical 9:16 video, stylized 3D animation in the style of a modern animated feature film, the same cartoon art style in every shot, vibrant colours, soft studio lighting, clean shapes, clearly not live action, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        },
+        {
+          "t": "Revisa las temperaturas antes de arrancar tu sesión. Identifica zonas frías para ajustar presiones y evitar fallos.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): over-the-shoulder view of the man looking intently at the big monitor showing a colorful heat map on the racing track, inside a bright home gaming room. Shot 2 (4-8 s): close-up of hands adjusting the steering wheel buttons inside the bright home gaming room, the big monitor showing telemetry data graphs. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no real track, no text on screens. The person is always the same: Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no real track, no text on screens. smooth natural camera movement, vertical 9:16 video, stylized 3D animation in the style of a modern animated feature film, the same cartoon art style in every shot, vibrant colours, soft studio lighting, clean shapes, clearly not live action, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along th",
+          "dur": 8
+        }
+      ],
+      "voz": "es-ES-AlvaroNeural",
+      "ritmo": "+8%",
+      "musica": "ambiental",
+      "hashtags": "#simracing #simracingespana #telemetria #trazada #lapriq",
+      "captura": {
+        "t": "LAPRIQ analiza gratis tu última vuelta, curva a curva. Comenta LAPRIQ y te paso el enlace.",
+        "url": "https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/telemetria_vuelta.jpg"
+      }
+    }
+  },
+  {
+    "id": "b-2026-12-26-03-historia",
+    "tipo": "historia",
+    "tema": "Suspensión en lluvia",
+    "gancho": "Si mantienes la misma dureza en mojado, pierdes segundos por vuelta.",
+    "entrada": "OPTIMIZAR EL SETUP DE SUSPENSIÓN PARA CAMBIOS DE SUPERFICIE",
+    "caption": "",
+    "nota": 8.0,
+    "created": "2026-12-26",
+    "status": "pendiente",
+    "dir": 2,
+    "veo": {
+      "clips": [
+        {
+          "t": "Si mantienes la misma dureza en mojado, pierdes segundos por vuelta. El secreto para mantener el agarre es adaptar los amortiguadores al asfalto.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): wide shot of a mid-30s man with short brown hair, wearing a black casual t-shirt, sitting in an aluminium sim racing rig inside a bright home gaming room, looking frustrated at the monitor. Shot 2 (4-8 s): over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, soft rain effects on track. The person is always the same: Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no real road, no text. smooth natural camera movement, vertical 9:16 video, stylized 3D animation in the style of a modern animated feature film, the same cartoon art style in every shot, vibrant colours, soft studio lighting, clean shapes, clearly not live action, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or ",
+          "dur": 8
+        },
+        {
+          "t": "Baja la dureza de la suspensión y ajusta la altura cuando aparezca el agua.",
+          "prompt": "close-up of hands adjusting suspension settings on a high-end sim racing steering wheel, bright home gaming room background. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no real road, no text. The person is always the same: Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no real road, no text. smooth natural camera movement, vertical 9:16 video, stylized 3D animation in the style of a modern animated feature film, the same cartoon art style in every shot, vibrant colours, soft studio lighting, clean shapes, clearly not live action, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 6
+        },
+        {
+          "t": "Notarás el coche mucho más estable y con tracción en cada salida de curva. Respóndeme con la curva donde más te cuesta rodar con suelo mojado.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): side view, over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, smooth racing line in wet asphalt. Shot 2 (4-8 s): low angle, over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, driver waiting calmly at a wet corner. The person is always the same: Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no real road, no text. smooth natural camera movement, vertical 9:16 video, stylized 3D animation in the style of a modern animated feature film, the same cartoon art style in every shot, vibrant colours, soft studio lighting, clean shapes, clearly not live action, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the ",
+          "dur": 8
+        }
+      ],
+      "voz": "es-ES-ElviraNeural",
+      "ritmo": "+8%",
+      "musica": "chill",
       "hashtags": ""
     }
   }

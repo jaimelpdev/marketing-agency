@@ -1081,9 +1081,9 @@
    "origen": "lapriq-app",
    "k": "lapriq-aula-panel",
    "fecha": "2026-12-08",
-   "usos": 5,
+   "usos": 6,
    "revisado": true,
-   "ultimo": "2026-12-22T04:41"
+   "ultimo": "2026-12-26T04:27"
   },
   {
    "id": "lapriq-aula-panel-2",
@@ -1725,10 +1725,10 @@
    "origen": "b-2026-12-20-01-reel",
    "k": 0,
    "fecha": "2026-12-20",
-   "usos": 7,
+   "usos": 8,
    "estilo": "animado",
    "revisado": true,
-   "ultimo": "2026-12-25T04:30"
+   "ultimo": "2026-12-26T04:44"
   },
   {
    "id": "b-2026-12-20-01-reel-0-1",
@@ -1740,10 +1740,10 @@
    "origen": "b-2026-12-20-01-reel",
    "k": 0,
    "fecha": "2026-12-20",
-   "usos": 9,
+   "usos": 10,
    "estilo": "animado",
    "revisado": true,
-   "ultimo": "2026-12-25T04:32"
+   "ultimo": "2026-12-26T04:29"
   },
   {
    "id": "b-2026-12-20-01-reel-1-0",
@@ -1755,10 +1755,10 @@
    "origen": "b-2026-12-20-01-reel",
    "k": 1,
    "fecha": "2026-12-20",
-   "usos": 5,
+   "usos": 6,
    "estilo": "animado",
    "revisado": true,
-   "ultimo": "2026-12-25T04:44"
+   "ultimo": "2026-12-26T04:29"
   },
   {
    "id": "b-2026-12-20-01-reel-1-1",
@@ -1830,10 +1830,10 @@
    "origen": "b-2026-12-18-01-reel",
    "k": 0,
    "fecha": "2026-12-23",
-   "usos": 2,
+   "usos": 3,
    "estilo": "animado",
    "revisado": true,
-   "ultimo": "2026-12-24T08:29"
+   "ultimo": "2026-12-26T04:40"
   },
   {
    "id": "b-2026-12-18-01-reel-1-0",
@@ -1845,10 +1845,10 @@
    "origen": "b-2026-12-18-01-reel",
    "k": 1,
    "fecha": "2026-12-23",
-   "usos": 4,
+   "usos": 5,
    "estilo": "animado",
    "revisado": true,
-   "ultimo": "2026-12-25T04:27"
+   "ultimo": "2026-12-26T04:29"
   },
   {
    "id": "b-2026-12-18-01-reel-1-1",
@@ -1934,10 +1934,10 @@
    "origen": "b-2026-12-22-04-reel-hf1",
    "k": 0,
    "fecha": "2026-12-24",
-   "usos": 3,
+   "usos": 4,
    "estilo": "animado",
    "revisado": true,
-   "ultimo": "2026-12-25T04:24"
+   "ultimo": "2026-12-26T04:29"
   },
   {
    "id": "b-2026-12-18-02-reel-0-0",
@@ -1994,10 +1994,10 @@
    "origen": "b-2026-12-18-02-reel",
    "k": 1,
    "fecha": "2026-12-24",
-   "usos": 1,
+   "usos": 2,
    "estilo": "animado",
    "revisado": true,
-   "ultimo": "2026-12-25T04:32"
+   "ultimo": "2026-12-26T04:42"
   },
   {
    "id": "b-2026-12-18-02-reel-2-0",
@@ -2039,10 +2039,10 @@
    "origen": "b-2026-12-18-02-reel",
    "k": 3,
    "fecha": "2026-12-24",
-   "usos": 1,
+   "usos": 2,
    "estilo": "animado",
    "revisado": true,
-   "ultimo": "2026-12-25T04:32"
+   "ultimo": "2026-12-26T04:25"
   },
   {
    "id": "b-2026-12-24-01-reel-0-0",
@@ -2144,9 +2144,10 @@
    "origen": "b-2026-12-23-03-reel",
    "k": 1,
    "fecha": "2026-12-25",
-   "usos": 0,
+   "usos": 1,
    "estilo": "animado",
-   "revisado": true
+   "revisado": true,
+   "ultimo": "2026-12-26T04:29"
   },
   {
    "id": "b-2026-12-23-03-reel-2-0",
@@ -2176,6 +2177,21 @@
    "usos": 0,
    "estilo": "animado",
    "revisado": true
+  },
+  {
+   "id": "b-2026-12-25-03-historia-hf1-0-0",
+   "url": "https://github.com/jaimelpdev/marketing-agency/releases/download/galeria/u_4163e9db06d1-b-2026-12-25-03-historia-hf1-0.mp4",
+   "ini": 0.0,
+   "fin": 5.0,
+   "desc": "over-the-shoulder view of a mid-30s man with short brown hair, wearing a black casual t-shirt, looking at a big monitor showing a racing game from the cockpit camera inside a bright home gaming room, pressing a button on the steering wheel to restart, not a real car interior. stylized 3D animation",
+   "t": "Usa el modo de reinicio de vuelta para corregir errores graves.",
+   "origen": "b-2026-12-25-03-historia-hf1",
+   "k": 0,
+   "fecha": "2026-12-26",
+   "usos": 0,
+   "estilo": "animado",
+   "revisado": true,
+   "malo": "f) Una persona distinta de la descrita, si se describe una. (Se describe pelo castaño corto y camiseta negra, y aparece con pelo oscuro rizado/abundante y sudad"
   }
  ]
 }

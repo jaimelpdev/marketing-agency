@@ -1,13 +1,13 @@
 {
  "version": 1,
  "creada": "2026-11-18T17:28:47",
- "actualizada": "2026-12-20T04:24:49",
- "semana": 5,
+ "actualizada": "2026-12-26T04:29:19",
+ "semana": 6,
  "fase": "comunidad",
  "objetivo_mes": "Fomentar la interacción y consolidar la comunidad alrededor de la academia, ofreciendo contenido práctico y retos que inviten a la participación",
  "arco_semana": {
-  "tema": "Frenada perfecta: cómo distribuir la presión y evitar pérdidas de tiempo",
-  "porque": "Los reels sobre frenada (p.ej. 2026-12-04 y 2026-12-11) obtuvieron la mayor retención y engagement, demostrando que la audiencia valora consejos concretos que corrigen errores de frenada y mejoran los tiempos"
+  "tema": "Estrategias de carrera",
+  "porque": "Los reels de error común sobre frenada mostraron alta retención, pero la audiencia también valora la planificación de vueltas; diversificar al pilar de estrategias de carrera mantiene el engagement y evita saturar el tema de frenada"
  },
  "mezcla": {
   "alcance": 15,
@@ -28,7 +28,7 @@
    "formato": "historia",
    "cuando": "viernes",
    "descripcion": "Desmitificamos creencias comunes del simracing con datos y ejemplos claros",
-   "episodios": 17
+   "episodios": 18
   },
   {
    "nombre": "Detrás de la app",
@@ -46,18 +46,19 @@
   }
  ],
  "aprendizajes": [
-  "Los reels de 17‑22 s con guion de 4‑5 frases retienen ~42 % y generan más vistas; los de >26 s pierden retención significativamente",
-  "Abrir con un error común (p.ej. \"En Assetto Corsa, si abusas del freno al entrar, pierdes velocidad\") es el gancho con mayor retención y compartidos",
-  "Nombrar el simulador al inicio («En [simulador]…») aumenta vistas y retención; evitar afirmaciones genéricas sin referencia al simulador",
-  "Cerrar el reel con una mención suave a la app después del consejo mantiene el engagement; los reels que terminan con una llamada directa a descargar la app reducen retención",
-  "Publicar reels a las 14:00 maximiza vistas (≈1.5 k medianas); evitar horarios de 20:30 y 21:00"
+  "Reels de 22 s o menos con 4‑5 frases retienen ~41 % y generan más vistas",
+  "Gancho de error concreto («Si haces X, pierdes Y») duplica la retención frente a afirmaciones genéricas",
+  "Nombrar el simulador dentro del error (p.ej. «En ACC, si…») aumenta vistas; solo nombrar el simulador sin error reduce retención",
+  "Mencionar la app al final del consejo aporta +10 % de vistas sin afectar retención",
+  "Publicar a las 14:00 sigue siendo la hora con mayor mediana de vistas",
+  "Reels que piden seguir con un motivo concreto generan más seguidores netos"
  ],
  "que_evitar": [
   "Reels >22 s o sin guion de 4‑5 frases",
   "Gancho sin error concreto ni referencia al simulador",
-  "Llamadas a la acción de venta directa al inicio o sin aportar valor",
+  "Llamadas a la acción de venta directa al inicio",
   "Carruseles de bajo valor percibido o sin comparativas paso a paso",
-  "Repetir el mismo pilar de contenido dos semanas seguidas (p.ej. telemetría)",
+  "Repetir el mismo pilar de contenido dos semanas seguidas",
   "Publicar a las 20:30 o 21:00",
   "Jargon técnico sin explicación sencilla"
  ],
@@ -65,26 +66,33 @@
   "Incluir al final de cada reel un motivo concreto para seguir la cuenta (p.ej. \"Mañana vemos otro tip de telemetría\")"
  ],
  "ideas": [
-  "Crear reel de 15‑20 s con error común de frenada y solución práctica",
-  "Publicar carrusel comparativo de setups de frenada bajo lluvia vs seco con enlaces a la app",
-  "Añadir al cierre de cada reel una llamada suave a la app después del consejo",
-  "Producir mini‑tutorial de análisis de telemetría de frenada en tiempo real (serie Detrás de la app)"
+  "Crear reel de 15‑20 s con error común de gestión de combustible en carrera y solución práctica",
+  "Publicar carrusel comparativo de estrategias de pit‑stop bajo diferentes condiciones con enlaces a la app",
+  "Añadir al cierre de cada reel una mención suave a la app después del consejo",
+  "Producir mini‑tutorial de planificación de líneas de carrera usando la telemetría (serie Detrás de la app)"
  ],
  "tono_comunidad": "Energético, motivador y cercano; habla como un compañero de pista que celebra cada progreso y anima a compartir experiencias",
  "hitos": [
   "Alcanzar 1 300 seguidores en Instagram",
   "Publicar 12 reels de \"Tip rápido del día\" con >100 likes cada uno",
   "Obtener al menos 40 comentarios en stories \"Mito o realidad\" esta semana",
-  "Mantener la tasa de engagement de reels por encima de 80"
+  "Mantener la tasa de engagement de reels por encima de 80 %"
  ],
  "metricas": {
   "publicaciones_medidas": 25,
   "media_por_formato": {
-   "carrusel": 11.0,
-   "reel": 31.7,
-   "post": 5.0
+   "reel": 30.9,
+   "carrusel": 14.8
   },
   "mejores": [
+   {
+    "tipo": "reel",
+    "date": "2026-12-22",
+    "eng": 86,
+    "likes": 83,
+    "com": 1,
+    "tema": "Pérdida de tracción en curva: el error al soltar el acelerador → Dosifica el acelerador de forma suave en luga"
+   },
    {
     "tipo": "reel",
     "date": "2026-12-04",
@@ -92,14 +100,6 @@
     "likes": 77,
     "com": 3,
     "tema": "¿Perdón velocidad al frenar en Assetto Corsa? → Aplica toda la presión al principio de la frenada en línea rec"
-   },
-   {
-    "tipo": "reel",
-    "date": "2026-11-26",
-    "eng": 77,
-    "likes": 77,
-    "com": 0,
-    "tema": "En ACC y Spa, la lluvia vuelve resbaladiza la goma acumulada. Prueba una trazada alternativa, frena antes y co"
    },
    {
     "tipo": "reel",
@@ -119,14 +119,30 @@
    },
    {
     "tipo": "reel",
-    "date": "2026-11-28",
-    "eng": 44,
-    "likes": 38,
-    "com": 2,
-    "tema": "Si tus neumáticos se pasan de presión, pierdes agarre y el coche desliza. → No mires las presiones en frío por"
+    "date": "2026-12-25",
+    "eng": 33,
+    "likes": 30,
+    "com": 1,
+    "tema": "Frenar tarde arruina tu trazada y te hace perder décimas → Domina primero la frenada en recta de forma totalme"
    }
   ],
   "peores": [
+   {
+    "tipo": "carrusel",
+    "date": "2026-12-19",
+    "eng": 9,
+    "likes": 6,
+    "com": 1,
+    "tema": "Vértice tardío en simracing: la clave para ganar velocidad a la salida → Prepara el adelantamiento antes salie"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-12-24",
+    "eng": 6,
+    "likes": 3,
+    "com": 1,
+    "tema": "LAPRIQ 1.4 ya está aquí 🏁 → Repetición 3D con muchos circuitos y su trazado real, y coches rehechos. → Trompos"
+   },
    {
     "tipo": "reel",
     "date": "2026-12-14",
@@ -134,39 +150,87 @@
     "likes": 3,
     "com": 1,
     "tema": "Force feedback saturado: pierdes la pista del asfalto 🏎️ → Reduce la ganancia del force feedback hasta que el "
-   },
-   {
-    "tipo": "carrusel",
-    "date": "2026-11-30",
-    "eng": 6,
-    "likes": 6,
-    "com": 0,
-    "tema": "¿Perdiendo tiempo en pista? Evita estos fallos de setup. → Frenar antes de la recta corta la tracción. → Demas"
-   },
-   {
-    "tipo": "post",
-    "date": "2026-11-29",
-    "eng": 5,
-    "likes": 5,
-    "com": 0,
-    "tema": "¿Por qué pierdes tiempo en las rectas? ⏱️ → Reduce la velocidad en la entrada de la curva. → Acelera antes par"
    }
   ],
   "todas": [
    {
+    "tipo": "reel",
+    "date": "2026-12-25",
+    "eng": 33,
+    "likes": 30,
+    "com": 1,
+    "tema": "Frenar tarde arruina tu trazada y te hace perder décimas → Domina primero la frenada en recta de forma totalme"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-12-24",
+    "eng": 6,
+    "likes": 3,
+    "com": 1,
+    "tema": "LAPRIQ 1.4 ya está aquí 🏁 → Repetición 3D con muchos circuitos y su trazado real, y coches rehechos. → Trompos"
+   },
+   {
+    "tipo": "carrusel",
+    "date": "2026-12-23",
+    "eng": 22,
+    "likes": 19,
+    "com": 1,
+    "tema": "Subviraje en curvas lentas: el fallo está en la suelta del freno → Evita soltar el freno de golpe al girar par"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-12-22",
+    "eng": 86,
+    "likes": 83,
+    "com": 1,
+    "tema": "Pérdida de tracción en curva: el error al soltar el acelerador → Dosifica el acelerador de forma suave en luga"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-12-21",
+    "eng": 28,
+    "likes": 25,
+    "com": 1,
+    "tema": "Velocidad mínima en el vértice: el secreto para bajar tus tiempos → Compara tu vuelta con la del piloto más rá"
+   },
+   {
+    "tipo": "carrusel",
+    "date": "2026-12-21",
+    "eng": 15,
+    "likes": 12,
+    "com": 1,
+    "tema": "La trasera se va en plena curva y pierdes décimas valiosas. → Causa en la entrada: levantar el pie de golpe de"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-12-20",
+    "eng": 32,
+    "likes": 29,
+    "com": 1,
+    "tema": "Tiempos por sectores en el simulador: deja de buscar la vuelta perfecta de golpe → Divide la pista en tramos y"
+   },
+   {
+    "tipo": "carrusel",
+    "date": "2026-12-20",
+    "eng": 9,
+    "likes": 6,
+    "com": 1,
+    "tema": "Tu pantalla lejos arruina el FOV y tus tiempos en simracing 🚀 → Acerca el monitor a la base del volante, así r"
+   },
+   {
     "tipo": "carrusel",
     "date": "2026-12-19",
-    "eng": 8,
-    "likes": 5,
+    "eng": 9,
+    "likes": 6,
     "com": 1,
     "tema": "Vértice tardío en simracing: la clave para ganar velocidad a la salida → Prepara el adelantamiento antes salie"
    },
    {
     "tipo": "reel",
     "date": "2026-12-18",
-    "eng": 17,
-    "likes": 14,
-    "com": 1,
+    "eng": 21,
+    "likes": 15,
+    "com": 2,
     "tema": "Presión de neumáticos alta: el centro se sobrecalienta y pierdes agarre. → El centro del neumático se calienta"
    },
    {
@@ -188,16 +252,16 @@
    {
     "tipo": "reel",
     "date": "2026-12-16",
-    "eng": 9,
-    "likes": 6,
+    "eng": 10,
+    "likes": 7,
     "com": 1,
     "tema": "Neumáticos fríos: pierde agarre al salir de boxes y te haces un trompo 🚗 → Frena ligeramente antes de la prime"
    },
    {
     "tipo": "reel",
     "date": "2026-12-15",
-    "eng": 22,
-    "likes": 19,
+    "eng": 21,
+    "likes": 18,
     "com": 1,
     "tema": "Demasiada caída negativa te quita agarre en curva y frena tu ritmo 🏎️ → Reduce la inclinación de la parte supe"
    },
@@ -212,8 +276,8 @@
    {
     "tipo": "reel",
     "date": "2026-12-13",
-    "eng": 20,
-    "likes": 17,
+    "eng": 21,
+    "likes": 18,
     "com": 1,
     "tema": "Subviraje en curvas: por qué tu coche se va de morro → No sueltes el freno de golpe al entrar en la curva para"
    },
@@ -288,72 +352,8 @@
     "likes": 77,
     "com": 3,
     "tema": "¿Perdón velocidad al frenar en Assetto Corsa? → Aplica toda la presión al principio de la frenada en línea rec"
-   },
-   {
-    "tipo": "reel",
-    "date": "2026-12-03",
-    "eng": 23,
-    "likes": 20,
-    "com": 1,
-    "tema": "Vértice tardío en ACC: el secreto para ganar velocidad en salida → Retrasa la entrada a la curva buscando el p"
-   },
-   {
-    "tipo": "reel",
-    "date": "2026-12-02",
-    "eng": 32,
-    "likes": 23,
-    "com": 3,
-    "tema": "Punto de frenada en simracing: clava el sitio exacto. → Compara tu vuelta con una referencia para ver dónde pi"
-   },
-   {
-    "tipo": "carrusel",
-    "date": "2026-11-30",
-    "eng": 6,
-    "likes": 6,
-    "com": 0,
-    "tema": "¿Perdiendo tiempo en pista? Evita estos fallos de setup. → Frenar antes de la recta corta la tracción. → Demas"
-   },
-   {
-    "tipo": "post",
-    "date": "2026-11-29",
-    "eng": 5,
-    "likes": 5,
-    "com": 0,
-    "tema": "¿Por qué pierdes tiempo en las rectas? ⏱️ → Reduce la velocidad en la entrada de la curva. → Acelera antes par"
-   },
-   {
-    "tipo": "reel",
-    "date": "2026-11-28",
-    "eng": 44,
-    "likes": 38,
-    "com": 2,
-    "tema": "Si tus neumáticos se pasan de presión, pierdes agarre y el coche desliza. → No mires las presiones en frío por"
-   },
-   {
-    "tipo": "reel",
-    "date": "2026-11-27",
-    "eng": 27,
-    "likes": 27,
-    "com": 0,
-    "tema": "Frena con un punto de referencia y suelta suavemente al girar. La mirada al vértice te ayuda a trazar la línea"
-   },
-   {
-    "tipo": "reel",
-    "date": "2026-11-26",
-    "eng": 77,
-    "likes": 77,
-    "com": 0,
-    "tema": "En ACC y Spa, la lluvia vuelve resbaladiza la goma acumulada. Prueba una trazada alternativa, frena antes y co"
-   },
-   {
-    "tipo": "reel",
-    "date": "2026-11-26",
-    "eng": 35,
-    "likes": 35,
-    "com": 0,
-    "tema": "Aprende a dosificar el gas en la salida de las curvas para ganar velocidad sin perder el control. ¿En qué curv"
    }
   ]
  },
- "resumen_para_dueño": "Esta semana nos enfocamos en la fase de comunidad con el pilar de frenada perfecta, replicando los formatos y ganchos que mejor han funcionado (reels cortos de error común, mención suave a la app y publicación a las 14:00). Cumpliremos las promesas pendientes (encuesta, resultados y llamado a seguir) y reforzaremos la participación sin introducir ventas directas."
+ "resumen_para_dueño": "Esta semana pasamos de la frenada a las estrategias de carrera, manteniendo el formato de reels cortos con gancho de error y cierre suave a la app. Refuerzamos la comunidad pidiendo seguir con un motivo concreto y programamos todo a las 14:00 para maximizar alcance."
 }

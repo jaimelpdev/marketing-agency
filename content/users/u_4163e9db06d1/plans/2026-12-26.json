@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-26",
+  "estrategia": "Planificamos 4 piezas repartidas en los próximos 7 días (sábado 26 a viernes 1 de enero), alternando descanso para mantener la frecuencia ideal y evitar saturar. Nos enfocamos en la comunidad y confianza con formato de video corto y carruseles prácticos de simracing, usando ganchos probados de error común.",
+  "piezas": [
+    {
+      "id": "pmy3x76k8_3",
+      "dia": 5,
+      "hora": "14:00",
+      "tipo": "historia",
+      "objetivo": "",
+      "razon": "Serie mito o realidad para generar interacción rápida por mensaje directo.",
+      "tema": "Suspensión en lluvia",
+      "formato": "mito vs realidad",
+      "gancho": "Si mantienes la misma dureza en mojado, pierdes segundos por vuelta.",
+      "visual": "racing car wheel hitting bright red and white track curbs",
+      "escenas": [
+        {
+          "titulo": "Mito o realidad",
+          "texto": "Usar todo el piano exterior ensancha la trazada y acelera tu salida.",
+          "emoji": "",
+          "visual": "sports car exiting corner over green and white curbs",
+          "visuales": [
+            "sports car exiting corner over green and white curbs"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "objetivo",
+            "etiqueta": "Amplitud de pista"
+          }
+        }
+      ],
+      "cta": "Cuéntame por mensaje",
+      "sticker": {
+        "tipo": "pregunta",
+        "texto": "¿Usas siempre todo el piano exterior en tus curvas rápidas?",
+        "opciones": [],
+        "auto": true
+      },
+      "fondo": "ia",
+      "estilo": "animado",
+      "caption": "Ajustar la dureza de los amortiguadores y la altura al estado de la pista es clave para no perder agarre. ¿Qué configuración usas tú cuando llueve?",
+      "hashtags": "",
+      "audio": "voz_y_musica",
+      "voz": "",
+      "ritmo_voz": "",
+      "musica": "chill",
+      "guion": [
+        "Si mantienes la misma dureza en mojado, pierdes segundos por vuelta.",
+        "El secreto para mantener el agarre es adaptar los amortiguadores al asfalto.",
+        "Baja la dureza de la suspensión y ajusta la altura cuando aparezca el agua.",
+        "Notarás el coche mucho más estable y con tracción en cada salida de curva.",
+        "Respóndeme con la curva donde más te cuesta rodar con suelo mojado."
+      ],
+      "beats": [
+        {
+          "t": "Si mantienes la misma dureza en mojado, pierdes segundos por vuelta.",
+          "img": "wide shot of a mid-30s man with short brown hair, wearing a black casual t-shirt, sitting in an aluminium sim racing rig inside a bright home gaming room, looking frustrated at the monitor; the person is Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no real road, no text"
+        },
+        {
+          "t": "El secreto para mantener el agarre es adaptar los amortiguadores al asfalto.",
+          "img": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, soft rain effects on track. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no real road, no text"
+        },
+        {
+          "t": "Baja la dureza de la suspensión y ajusta la altura cuando aparezca el agua.",
+          "img": "close-up of hands adjusting suspension settings on a high-end sim racing steering wheel, bright home gaming room background. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no real road, no text"
+        },
+        {
+          "t": "Notarás el coche mucho más estable y con tracción en cada salida de curva.",
+          "img": "side view, over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, smooth racing line in wet asphalt. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no real road, no text"
+        },
+        {
+          "t": "Respóndeme con la curva donde más te cuesta rodar con suelo mojado.",
+          "img": "low angle, over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, driver waiting calmly at a wet corner; the person is Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no real road, no text"
+        }
+      ],
+      "estilo_visual": "bright and crisp photography, vibrant colors, sharp focus, clean lighting",
+      "visual_cierre": "race car driving away into distance on track straight",
+      "cierre_bio": "Si quieres mejorar tus tiempos en cualquier condición, prueba nuestra academia desde el enlace de la bio.",
+      "foto": "",
+      "anim": "fade",
+      "serie": "Mito o realidad",
+      "episodio": 18,
+      "look": 211,
+      "plantilla": 1942,
+      "layout": "faceless",
+      "stickers": [
+        "🏎️",
+        "❓",
+        "🏁"
+      ],
+      "entrada": "OPTIMIZAR EL SETUP DE SUSPENSIÓN PARA CAMBIOS DE SUPERFICIE",
+      "nota": 8.0,
+      "persona": "Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood"
+    }
+  ]
+}
