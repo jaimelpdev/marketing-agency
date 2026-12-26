@@ -166,6 +166,7 @@ def revisar_voz(user, bolsa, log=print, maximo=4):
         hechos += 1
         oido = transcribir.transcribir(v)
         if oido.startswith("(sin"):
+            log(f"    (no se pudo escuchar «{b.get('tema', '')}»; se queda esperando)")
             continue
         oido = re.sub(r"\d{1,2}:\d{2}(?:\s*-\s*\d{1,2}:\d{2})?", " ", oido)  # tiempos que a veces añade
         raro = re.findall(r"\[([^\]]{1,80})\]", oido)  # sílabas o palabras sin sentido que ha oído

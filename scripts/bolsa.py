@@ -639,6 +639,12 @@ def fill(user, queue, tz, log=print):
             bolsa = load(uid)
     except Exception as e:  # noqa: BLE001
         log(f"  ⚠ Vídeo de archivo no disponible: {str(e)[:150]}")
+    try:  # lo recién montado también se escucha antes de colocarlo
+        import predictor
+        if any(b.get("status") == "lista" and not b.get("voz_ok") for b in bolsa) and predictor.revisar_voz(user, bolsa, log):
+            save(uid, bolsa)
+    except Exception as e:  # noqa: BLE001
+        log(f"    (no se pudo escuchar: {str(e)[:80]})")
     for h in sorted([q for q in queue if q.get("status") == "hueco"], key=lambda q: q["publishAt"]):
         when = datetime.fromisoformat(h["publishAt"])
         if when < now + timedelta(minutes=15):
@@ -664,7 +670,9 @@ def fill(user, queue, tz, log=print):
                 reciente = False
             return reciente and when > now + timedelta(hours=3)
 
-        cands = sorted([b for b in bolsa if b.get("status") == "lista" and b["tipo"] == h["tipo"] and not _espera_kerbo(b)],
+        # solo lo que ya se ha escuchado y dice el guion (si el hueco es inminente, lo que haya)
+        cands = sorted([b for b in bolsa if b.get("status") == "lista" and b["tipo"] == h["tipo"] and not _espera_kerbo(b)
+                        and (b.get("voz_ok") or when <= now + timedelta(hours=3))],
                        key=lambda b: (brain.familia(b.get("tema")) in cerca, len(incumple(b)), -_nota(b), b.get("listo", "")))
         if cands and brain.familia(cands[0].get("tema")) in cerca and when > now + timedelta(hours=30):
             continue  # solo hay vídeos del mismo tema que lo de alrededor: se espera a que haya otro (si no llega, sale este cerca de la hora)
