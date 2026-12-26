@@ -180,7 +180,8 @@ def revisar_voz(user, bolsa, log=print, maximo=4):
         esperado, lista = voz._norm(guion), voz._norm(oido)
         ok = sum(1 for w in esperado if w in set(lista)) / max(1, len(esperado))
         sobran = [w for w in lista if w not in set(esperado)]
-        if ok >= 0.75 and len(sobran) <= max(4, 0.15 * len(esperado)):
+        delante = next((k for k, w in enumerate(lista) if w in set(esperado[:3])), len(lista))
+        if ok >= 0.75 and len(sobran) <= max(4, 0.15 * len(esperado)) and delante == 0:
             b["voz_ok"] = True
             continue
         log(f"    👂 «{b.get('tema', '')}»: la voz no dice el guion ({ok:.0%}, {len(sobran)} palabras de más: «{oido[:90]}»); se vuelve a montar")

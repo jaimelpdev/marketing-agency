@@ -194,7 +194,9 @@ def _dice_lo_escrito(wav, guion, log):
             # al revés también: Gemini a veces se inventa frases enteras antes o después del guion
             # («Recuerda darle color a la parte de abajo…», «Punto 1… Punto 2…») y con eso la toma sigue diciendo el guion
             sobran = [w for w in lista_oido if w not in set(esperado)]
-            mucho = len(sobran) > max(3, 0.15 * len(esperado))
+            # lo que más se nota es al empezar («Recuerda, …», «Read aloud…»): ahí no se tolera ni una palabra de más
+            delante = next((k for k, w in enumerate(lista_oido) if w in set(esperado[:3])), len(lista_oido))
+            mucho = len(sobran) > max(3, 0.15 * len(esperado)) or delante > 0
             if ok < 0.6 or mucho:
                 log(f"    🔎 Transcripción: «{txt[:140]}» ({ok:.0%} del guion, {len(sobran)} palabras de más)")
             return ok >= 0.6 and not mucho
@@ -253,7 +255,11 @@ def lines(texts, gender, ritmo, outdir, log=print):
     guion = "\n".join(texts[k].strip() for k in idx)
     words_n = len(guion.split())
     regla = "Speak only in Spanish from Spain: every single word in Spanish, never in English, never translate"
-    prompts = [f"Read aloud in {ESTILO.get(ritmo, ESTILO['normal'])}, with a natural accent from Spain, pausing briefly between lines. {regla}:\n" + guion,
+    # dirección y texto bien separados (formato de la guía de Gemini TTS): si no, a veces lee la dirección en voz alta
+    # o se inventa una entradilla («Recuerda, …»)
+    nota = (f"## DIRECTOR'S NOTES\nStyle: {ESTILO.get(ritmo, ESTILO['normal'])}, natural accent from Spain, brief pauses between lines. "
+            f"{regla}. Read the transcript exactly as written: do not add, skip or change any word, and never read these notes.\n\n#### TRANSCRIPT\n")
+    prompts = [nota + guion,
                f"Read aloud in Spanish from Spain, pausing briefly between lines. {regla}:\n" + guion,
                f"Say in Spanish from Spain ({regla}):\n" + guion]
     outdir = Path(outdir)
