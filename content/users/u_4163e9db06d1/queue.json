@@ -1811,22 +1811,21 @@
     "date": "2026-12-24",
     "source": "bolsa",
     "tipo": "reel",
-    "tema": "Pista",
     "publishAt": "2026-12-26T14:00:00+01:00",
-    "caption": "Evolución de la pista en simracing: el agarre cambia sin avisar\n\n→ Espera al final de la sesión para buscar tu mejor tiempo por vuelta.\n→ La goma depositada en el asfalto modifica la adherencia en cada curva.\n→ Analiza los cambios para adaptarte rápido a las condiciones.\n\nLAPRIQ analiza gratis tu última vuelta, curva a curva.\nDescárgala gratis desde el enlace de la bio.\n✅ Gratis para empezar y sin tarjeta · Windows 10 y 11\n\n#simracing #simracer #telemetria #racingtips #lapriq",
-    "media": [
-      "media/u_4163e9db06d1/bolsa/b-2026-12-24-03-reel/video.mp4"
-    ],
     "status": "scheduled",
     "attempts": 0,
-    "gancho": "Si buscas agarre desde la primera vuelta, estás tirando tu tiempo.",
-    "producto": true,
-    "bolsa": "b-2026-12-24-03-reel",
-    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-24-03-reel/cover.jpg",
     "redes": [
       "IG"
     ],
-    "zernioPostId": "6b2d0fb2d74ce7953ea0f882",
+    "tema": "Altura del coche",
+    "caption": "¿Tu coche roza en los pianos y pierdes el control?\n\n→ Sube un poco la altura si el coche roza demasiado al rodar\n→ Evita ir demasiado bajo para que el fondo no choque contra la pista\n→ Mantén la estabilidad pasando por baches sin perder el agarre en las curvas\n\n¿A qué altura sueles llevar tu coche en este circuito?\n\n#simracing #simracingsetup #setup #simracingespana #lapriq",
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-22-04-reel/video.mp4"
+    ],
+    "gancho": "Ir demasiado bajo en tu setup arruina tu agarre",
+    "bolsa": "b-2026-12-22-04-reel",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-22-04-reel/cover.jpg",
+    "zernioPostId": "6b2f7d41b99e625393622e32",
     "revisada": true
   },
   {
@@ -2009,30 +2008,31 @@
     "date": "2026-12-24",
     "source": "auto",
     "tipo": "reel",
-    "tema": "Aprender una pista nueva por partes",
     "publishAt": "2026-12-30T14:00:00+01:00",
-    "caption": "¿Frustrado al aprender una pista nueva en el simulador?\n\n→ Da vueltas tranquilas para entender el trazado.\n→ Divide la pista y trabaja cada sección por separado.\n→ Analiza la vuelta a bordo de otro piloto.\n\n¿Cuál es tu circuito más difícil en este momento?\n\n#simracing #simracingespana #trazada #pilotajevirtual #lapriq",
-    "media": [
-      "media/u_4163e9db06d1/bolsa/b-2026-12-19-02-reel/video.mp4"
-    ],
-    "status": "scheduled",
+    "status": "hueco",
     "attempts": 0,
-    "gancho": "Si memorizas un circuito de golpe, destrozas tus tiempos por vuelta.",
-    "bolsa": "b-2026-12-19-02-reel",
-    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-19-02-reel/cover.jpg",
-    "zernioPostId": "6b2ca4a0ea834fca173ba0c6",
-    "revisada": true
+    "tema": ""
   },
   {
     "id": "2026-12-26-04-historia",
     "date": "2026-12-26",
     "source": "auto",
     "tipo": "historia",
-    "tema": "",
+    "tema": "Suspensión en lluvia",
     "publishAt": "2026-12-31T14:00:00+01:00",
     "caption": "",
-    "media": [],
-    "status": "hueco",
-    "attempts": 0
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-26-03-historia/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "Si mantienes la misma dureza en mojado, pierdes segundos por vuelta.",
+    "bolsa": "b-2026-12-26-03-historia",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-26-03-historia/cover.jpg",
+    "redes": [
+      "IG"
+    ],
+    "zernioPostId": "6b2f7d44727b65e16c3f0390",
+    "revisada": true
   }
 ]

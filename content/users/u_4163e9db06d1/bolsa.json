@@ -1771,7 +1771,7 @@
     "caption": "¿Frustrado al aprender una pista nueva en el simulador?\n\n→ Da vueltas tranquilas para entender el trazado.\n→ Divide la pista y trabaja cada sección por separado.\n→ Analiza la vuelta a bordo de otro piloto.\n\n¿Cuál es tu circuito más difícil en este momento?\n\n#simracing #simracingespana #trazada #pilotajevirtual #lapriq",
     "nota": 8.0,
     "created": "2026-12-19",
-    "status": "usada",
+    "status": "descartada",
     "dir": 2,
     "veo": {
       "clips": [
@@ -1804,7 +1804,8 @@
     "fuente": "galeria+pexels",
     "listo": "2026-12-22T12:43",
     "revisada": true,
-    "usada": "2026-12-24-04-reel"
+    "usada": "2026-12-24-04-reel",
+    "motivo": "Rehecho a petición del dueño"
   },
   {
     "id": "b-2026-12-19-03-historia",
@@ -2198,7 +2199,7 @@
     "caption": "¿Tu coche roza en los pianos y pierdes el control?\n\n→ Sube un poco la altura si el coche roza demasiado al rodar\n→ Evita ir demasiado bajo para que el fondo no choque contra la pista\n→ Mantén la estabilidad pasando por baches sin perder el agarre en las curvas\n\n¿A qué altura sueles llevar tu coche en este circuito?\n\n#simracing #simracingsetup #setup #simracingespana #lapriq",
     "nota": 8.0,
     "created": "2026-12-22",
-    "status": "lista",
+    "status": "usada",
     "dir": 2,
     "veo": {
       "clips": [
@@ -2239,7 +2240,8 @@
       "v": 1,
       "modelo": "gemini-3.5-flash"
     },
-    "voz_ok": true
+    "voz_ok": true,
+    "usada": "2026-12-26-auto-reel"
   },
   {
     "id": "b-2026-12-23-01-reel",
@@ -2417,7 +2419,7 @@
     "caption": "Rigidez de muelles en simracing: ¿por qué pierdes el vértice?\n\n→ Si ablandas los muelles delanteros, el coche copia mejor el asfalto y el morro se hunde.\n→ Si están demasiado duros, el coche rebota y pierde agarre en pleno giro.\n→ Ajusta la rigidez delantera y trasera para buscar el equilibrio perfecto en cada curva.\n\nLAPRIQ te da gratis un setup de partida por circuito.\nDescárgala gratis desde el enlace de la bio.\n✅ Plan gratis para siempre: 1 simulador y el análisis de tu última vuelta\n\n#simracing #simracingsetup #setup #pilotajevirtual #lapriq",
     "nota": 8.0,
     "created": "2026-12-24",
-    "status": "pendiente",
+    "status": "lista",
     "dir": 2,
     "veo": {
       "clips": [
@@ -2440,7 +2442,13 @@
         "t": "LAPRIQ te da gratis un setup de partida por circuito. Descárgala gratis desde el enlace de la bio.",
         "url": "https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/taller.jpg"
       }
-    }
+    },
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-24-02-reel/video.mp4"
+    ],
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-24-02-reel/cover.jpg",
+    "fuente": "ia-hf",
+    "listo": "2026-12-26T08:47"
   },
   {
     "id": "b-2026-12-24-03-reel",
@@ -2450,7 +2458,7 @@
     "caption": "Evolución de la pista en simracing: el agarre cambia sin avisar\n\n→ Espera al final de la sesión para buscar tu mejor tiempo por vuelta.\n→ La goma depositada en el asfalto modifica la adherencia en cada curva.\n→ Analiza los cambios para adaptarte rápido a las condiciones.\n\nLAPRIQ analiza gratis tu última vuelta, curva a curva.\nDescárgala gratis desde el enlace de la bio.\n✅ Gratis para empezar y sin tarjeta · Windows 10 y 11\n\n#simracing #simracer #telemetria #racingtips #lapriq",
     "nota": 9.0,
     "created": "2026-12-24",
-    "status": "usada",
+    "status": "descartada",
     "dir": 2,
     "veo": {
       "clips": [
@@ -2481,7 +2489,8 @@
     "fuente": "galeria+pexels",
     "listo": "2026-12-24T08:29",
     "revisada": true,
-    "usada": "2026-12-26-auto-reel"
+    "usada": "2026-12-26-auto-reel",
+    "motivo": "Rehecho a petición del dueño"
   },
   {
     "id": "b-2026-12-24-04-reel",
@@ -2852,7 +2861,7 @@
     "caption": "",
     "nota": 8.0,
     "created": "2026-12-26",
-    "status": "pendiente",
+    "status": "usada",
     "dir": 2,
     "veo": {
       "clips": [
@@ -2876,6 +2885,14 @@
       "ritmo": "+8%",
       "musica": "chill",
       "hashtags": ""
-    }
+    },
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-26-03-historia/video.mp4"
+    ],
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-26-03-historia/cover.jpg",
+    "fuente": "ia-hf+galeria+pexels",
+    "listo": "2026-12-26T08:39",
+    "voz_ok": true,
+    "usada": "2026-12-26-04-historia"
   }
 ]

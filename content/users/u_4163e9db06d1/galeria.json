@@ -970,9 +970,9 @@
    "origen": "lapriq-app",
    "k": "lapriq-taller-panel",
    "fecha": "2026-12-08",
-   "usos": 4,
+   "usos": 5,
    "revisado": true,
-   "ultimo": "2026-12-19T04:56"
+   "ultimo": "2026-12-26T08:36"
   },
   {
    "id": "lapriq-taller-panel-1",
@@ -984,9 +984,9 @@
    "origen": "lapriq-app",
    "k": "lapriq-taller-panel",
    "fecha": "2026-12-08",
-   "usos": 3,
+   "usos": 5,
    "revisado": true,
-   "ultimo": "2026-12-24T12:27"
+   "ultimo": "2026-12-26T08:46"
   },
   {
    "id": "lapriq-taller-panel-2",
@@ -1012,9 +1012,9 @@
    "origen": "lapriq-app",
    "k": "lapriq-taller-panel",
    "fecha": "2026-12-08",
-   "usos": 7,
+   "usos": 8,
    "revisado": true,
-   "ultimo": "2026-12-24T12:32"
+   "ultimo": "2026-12-26T08:34"
   },
   {
    "id": "lapriq-aula-escena-0",
@@ -1890,10 +1890,10 @@
    "origen": "b-2026-12-18-01-reel",
    "k": 2,
    "fecha": "2026-12-23",
-   "usos": 4,
+   "usos": 5,
    "estilo": "animado",
    "revisado": true,
-   "ultimo": "2026-12-25T04:39"
+   "ultimo": "2026-12-26T08:39"
   },
   {
    "id": "b-2026-12-18-01-reel-3-0",
@@ -1934,10 +1934,10 @@
    "origen": "b-2026-12-22-04-reel-hf1",
    "k": 0,
    "fecha": "2026-12-24",
-   "usos": 4,
+   "usos": 6,
    "estilo": "animado",
    "revisado": true,
-   "ultimo": "2026-12-26T04:29"
+   "ultimo": "2026-12-26T08:44"
   },
   {
    "id": "b-2026-12-18-02-reel-0-0",
@@ -2192,6 +2192,50 @@
    "estilo": "animado",
    "revisado": true,
    "malo": "f) Una persona distinta de la descrita, si se describe una. (Se describe pelo castaño corto y camiseta negra, y aparece con pelo oscuro rizado/abundante y sudad"
+  },
+  {
+   "id": "b-2026-12-26-03-historia-hf2-0-0",
+   "url": "https://github.com/jaimelpdev/marketing-agency/releases/download/galeria/u_4163e9db06d1-b-2026-12-26-03-historia-hf2-0.mp4",
+   "ini": 0.0,
+   "fin": 5.0,
+   "desc": "side view, over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, smooth racing line in wet asphalt. stylized 3D animation",
+   "t": "Notarás el coche mucho más estable y con tracción en cada salida de curva.",
+   "origen": "b-2026-12-26-03-historia-hf2",
+   "k": 0,
+   "fecha": "2026-12-26",
+   "usos": 0,
+   "estilo": "animado",
+   "revisado": true,
+   "malo": "La pantalla muestra una vista trasera del coche (chase cam) en lugar de una cámara de cockpit sin carrocería visible tal como se pedía."
+  },
+  {
+   "id": "b-2026-12-24-02-reel-hf0-0-0",
+   "url": "https://github.com/jaimelpdev/marketing-agency/releases/download/galeria/u_4163e9db06d1-b-2026-12-24-02-reel-hf0-0.mp4",
+   "ini": 0.0,
+   "fin": 5.0,
+   "desc": "wide shot of a 30-year-old male driver sitting in an aluminium sim racing rig with bucket seat inside a bright home gaming room, a big monitor showing a racing track. stylized 3D animation",
+   "t": "Si ablandas los muelles delanteros, el coche copia mejor el asfalto.",
+   "origen": "b-2026-12-24-02-reel-hf0",
+   "k": 0,
+   "fecha": "2026-12-26",
+   "usos": 0,
+   "estilo": "animado",
+   "revisado": true
+  },
+  {
+   "id": "b-2026-12-24-02-reel-hf1-0-0",
+   "url": "https://github.com/jaimelpdev/marketing-agency/releases/download/galeria/u_4163e9db06d1-b-2026-12-24-02-reel-hf1-0.mp4",
+   "ini": 0.0,
+   "fin": 5.0,
+   "desc": "side view, over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, showing the car bouncing stiffly on the track. stylized 3D animation",
+   "t": "Si está duro, rebota y pierde agarre.",
+   "origen": "b-2026-12-24-02-reel-hf1",
+   "k": 0,
+   "fecha": "2026-12-26",
+   "usos": 0,
+   "estilo": "animado",
+   "revisado": true,
+   "malo": "El juego en el monitor muestra una vista trasera del coche en lugar de la vista desde la cabina (cockpit camera) pedida"
   }
  ]
 }
