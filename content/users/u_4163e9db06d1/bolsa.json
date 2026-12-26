@@ -2450,7 +2450,16 @@
     "fuente": "ia-hf",
     "listo": "2026-12-26T08:47",
     "voz_ok": true,
-    "revisada": true
+    "revisada": true,
+    "prediccion": {
+      "gancho": 62,
+      "retencion": 64,
+      "viral": 48,
+      "motivo": "El gancho es puramente informativo y técnico en lugar de apelar a un error común o una consecuencia dolorosa como en tus vídeos más vistos.",
+      "mejora": "Enfoca los primeros dos segundos en el problema o consecuencia negativa, por ejemplo: 'Si tu coche pierde el vértice en curva, estás configurando mal los muelles delanteros'.",
+      "v": 1,
+      "modelo": "gemini-3.5-flash"
+    }
   },
   {
     "id": "b-2026-12-24-03-reel",
@@ -2608,7 +2617,7 @@
     "caption": "",
     "nota": 8.0,
     "created": "2026-12-24",
-    "status": "pendiente",
+    "status": "usada",
     "dir": 2,
     "veo": {
       "clips": [
@@ -2637,7 +2646,14 @@
     },
     "rehacer": [
       1
-    ]
+    ],
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-24-07-historia/video.mp4"
+    ],
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-24-07-historia/cover.jpg",
+    "fuente": "galeria+pexels",
+    "listo": "2026-12-26T11:38",
+    "usada": "2026-12-27-auto-historia"
   },
   {
     "id": "b-2026-12-24-08-reel",
@@ -2830,7 +2846,7 @@
     "caption": "",
     "nota": 9.0,
     "created": "2026-12-26",
-    "status": "usada",
+    "status": "descartada",
     "dir": 2,
     "veo": {
       "clips": [
@@ -2861,7 +2877,8 @@
     "fuente": "galeria+pexels",
     "listo": "2026-12-26T11:30",
     "voz_ok": true,
-    "usada": "2026-12-27-auto-historia"
+    "usada": "2026-12-27-auto-historia",
+    "motivo": "Rehecho a petición del dueño"
   },
   {
     "id": "b-2026-12-26-03-historia",
