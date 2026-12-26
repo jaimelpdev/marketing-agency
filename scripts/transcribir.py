@@ -20,7 +20,7 @@ def transcribir(video):
     for model in predictor._modelos()[:3]:
         r = requests.post(f"{voz.API}/models/{model}:generateContent", timeout=180,
                           headers={"x-goog-api-key": voz._key(), "content-type": "application/json"},
-                          json={"contents": [{"parts": [{"text": "Transcribe la voz palabra por palabra, en el idioma en que se habla, sin traducir ni corregir. Solo el texto."},
+                          json={"contents": [{"parts": [{"text": "Transcribe la voz palabra por palabra, en el idioma en que se habla, sin traducir ni corregir nada. Si hay sonidos, sílabas sueltas o palabras que no se entienden o no tienen sentido, escríbelos tal cual entre [corchetes] con el segundo en que aparecen. Solo el texto."},
                                                         {"inlineData": {"mimeType": "audio/mpeg", "data": data}}]}],
                                 "generationConfig": {"temperature": 0}})
         if r.status_code == 200:
