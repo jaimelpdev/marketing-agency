@@ -1901,12 +1901,22 @@
     "date": "2026-12-25",
     "source": "bolsa",
     "tipo": "historia",
-    "tema": "",
+    "tema": "Calibración de pedales",
     "publishAt": "2026-12-28T09:00:00+01:00",
     "caption": "",
-    "media": [],
-    "status": "hueco",
-    "attempts": 0
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-25-02-reel/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "Si calibras mal tus pedales, pierdes velocidad en cada recta.",
+    "bolsa": "b-2026-12-25-02-reel",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-25-02-reel/cover.jpg",
+    "redes": [
+      "IG"
+    ],
+    "zernioPostId": "6b30fb840a97c2608369df7b",
+    "revisada": true
   },
   {
     "id": "2026-12-22-05-reel",
