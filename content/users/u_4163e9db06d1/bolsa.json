@@ -2848,14 +2848,14 @@
   },
   {
     "id": "b-2026-12-26-01-reel",
-    "tipo": "reel",
+    "tipo": "historia",
     "tema": "Ritmo de calentamiento",
     "gancho": "Si aceleras a fondo desde el inicio, provocas un desgaste prematuro",
     "entrada": "ESTABLECER UN RITMO DE CALENTAMIENTO PROGRESIVO",
-    "caption": "Neumáticos fríos en simracing: por qué arruinas la goma en la salida\n\n→ Da vueltas suaves al inicio para cuidar la temperatura.\n→ Sube el ritmo poco a poco para lograr el agarre óptimo.\n→ Evita el desgaste prematuro y aguanta toda la tanda.\n\n¿Tú calientas con calma o sales a tope desde el semáforo?\n\n#simracing #simracer #simracingespana #pilotajevirtual #lapriq",
+    "caption": "",
     "nota": 8.0,
     "created": "2026-12-26",
-    "status": "pendiente",
+    "status": "lista",
     "dir": 2,
     "veo": {
       "clips": [
@@ -2879,7 +2879,16 @@
       "ritmo": "+16%",
       "musica": "energetica",
       "hashtags": "#simracing #simracer #simracingespana #pilotajevirtual #lapriq"
-    }
+    },
+    "de_reel": true,
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-26-01-reel/video.mp4"
+    ],
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-26-01-reel/cover.jpg",
+    "fuente": "ia-hf+galeria+pexels",
+    "listo": "2026-12-27T17:52",
+    "voz_ok": true,
+    "revisada": true
   },
   {
     "id": "b-2026-12-26-02-historia",
@@ -2969,14 +2978,14 @@
   },
   {
     "id": "b-2026-12-27-01-reel",
-    "tipo": "reel",
+    "tipo": "historia",
     "tema": "Audio para detectar deslizamientos",
     "gancho": "Cometer este error con los neumáticos te hace perder agarre.",
     "entrada": "CALIBRAR EL AUDIO DEL MOTOR Y NEUMÁTICOS PARA DETECTAR DESLI",
-    "caption": "¿El coche te desliza en las curvas lentas? El fallo está en el sonido\n\n→ Equilibra el volumen para oír con claridad el deslizamiento de los neumáticos.\n→ Ajusta el sonido de las ruedas para notar exactamente cuándo pierden agarre.\n\nLAPRIQ analiza gratis tu última vuelta, curva a curva.\nComenta LAPRIQ y te paso el enlace.\n✅ Gratis para empezar y sin tarjeta · Windows 10 y 11\n\n#simracing #simracingespana #telemetria #racingtips #lapriq",
+    "caption": "",
     "nota": 8.0,
     "created": "2026-12-27",
-    "status": "pendiente",
+    "status": "lista",
     "dir": 2,
     "veo": {
       "clips": [
@@ -2999,7 +3008,16 @@
         "t": "LAPRIQ analiza gratis tu última vuelta, curva a curva. Comenta LAPRIQ y te paso el enlace.",
         "url": "https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/telemetria_vuelta.jpg"
       }
-    }
+    },
+    "de_reel": true,
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-27-01-reel/video.mp4"
+    ],
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-27-01-reel/cover.jpg",
+    "fuente": "galeria+pexels",
+    "listo": "2026-12-27T17:54",
+    "voz_ok": true,
+    "revisada": true
   },
   {
     "id": "b-2026-12-27-02-reel",
