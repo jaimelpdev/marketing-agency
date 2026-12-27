@@ -2576,7 +2576,13 @@
         "t": "LAPRIQ funciona igual con volante, mando o teclado. Descárgala gratis desde el enlace de la bio.",
         "url": "https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/telemetria_vuelta.jpg"
       }
-    }
+    },
+    "intentos": {
+      "1": 1
+    },
+    "rehacer": [
+      1
+    ]
   },
   {
     "id": "b-2026-12-24-06-historia",
@@ -2674,7 +2680,7 @@
     "caption": "Ajuste de la caja de cambios: cómo clavar los desarrollos\n\n→ Ajusta las marchas según cada circuito y recta.\n→ Busca que la marcha más alta llegue casi al corte al final.\n→ Mantén siempre el motor en su mejor zona de empuje.\n\nLAPRIQ analiza gratis tu última vuelta, curva a curva.\nDescárgala gratis desde el enlace de la bio.\n✅ Funciona con volante, mando o teclado y con 20 simuladores\n\n#simracing #setup #simracingsetup #simracingespana #lapriq",
     "nota": 8.0,
     "created": "2026-12-24",
-    "status": "lista",
+    "status": "usada",
     "dir": 2,
     "veo": {
       "clips": [
@@ -2714,7 +2720,8 @@
       "v": 1,
       "modelo": "gemini-3.5-flash"
     },
-    "revisada": true
+    "revisada": true,
+    "usada": "2026-12-27-04-reel"
   },
   {
     "id": "b-2026-12-25-01-reel",
@@ -2753,14 +2760,14 @@
   },
   {
     "id": "b-2026-12-25-02-reel",
-    "tipo": "reel",
+    "tipo": "historia",
     "tema": "Calibración de pedales",
     "gancho": "Si calibras mal tus pedales, pierdes velocidad en cada recta.",
     "entrada": "CALIBRAR EN CADA SIMULADOR",
-    "caption": "Calibración de pedales en simracing: el error que te hace lento\n\n→ Entra en los ajustes del juego antes de salir a pista para revisar la configuración.\n→ Asegúrate de que cada pedal llega al cien por cien de su recorrido.\n→ Elimina cualquier zona muerta al inicio para conseguir una respuesta inmediata.\n\n¿Tú revisas la calibración antes de cada carrera?\n\n#simracing #simracingespana #pedales #racingtips #lapriq",
+    "caption": "",
     "nota": 8.0,
     "created": "2026-12-25",
-    "status": "pendiente",
+    "status": "lista",
     "dir": 2,
     "veo": {
       "clips": [
@@ -2784,7 +2791,14 @@
       "ritmo": "+8%",
       "musica": "chill",
       "hashtags": "#simracing #simracingespana #pedales #racingtips #lapriq"
-    }
+    },
+    "de_reel": true,
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-25-02-reel/video.mp4"
+    ],
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-25-02-reel/cover.jpg",
+    "fuente": "galeria+pexels",
+    "listo": "2026-12-27T02:26"
   },
   {
     "id": "b-2026-12-25-03-historia",
@@ -2949,5 +2963,108 @@
     "listo": "2026-12-26T08:39",
     "voz_ok": true,
     "usada": "2026-12-26-04-historia"
+  },
+  {
+    "id": "b-2026-12-27-01-reel",
+    "tipo": "reel",
+    "tema": "Audio para detectar deslizamientos",
+    "gancho": "Cometer este error con los neumáticos te hace perder agarre.",
+    "entrada": "CALIBRAR EL AUDIO DEL MOTOR Y NEUMÁTICOS PARA DETECTAR DESLI",
+    "caption": "¿El coche te desliza en las curvas lentas? El fallo está en el sonido\n\n→ Equilibra el volumen para oír con claridad el deslizamiento de los neumáticos.\n→ Ajusta el sonido de las ruedas para notar exactamente cuándo pierden agarre.\n\nLAPRIQ incluye coach de voz en tiempo real para avisarte en pista.\nComenta LAPRIQ y te paso el enlace.\n✅ Gratis para empezar y sin tarjeta · Windows 10 y 11\n\n#simracing #simracingespana #telemetria #racingtips #lapriq",
+    "nota": 8.0,
+    "created": "2026-12-27",
+    "status": "pendiente",
+    "dir": 2,
+    "veo": {
+      "clips": [
+        {
+          "t": "Cometer este error con los neumáticos te hace perder agarre. El truco está en equilibrar el volumen para oír los neumáticos.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, with tense hands gripping the steering wheel too tightly showing a driving error. Shot 2 (4-8 s): medium shot of the man from the front, looking intently at the audio levels on a secondary monitor while adjusting a knob on his desk with a focused expression. The person is always the same: Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no dashboard, no text on screens. smooth natural camera movement, vertical 9:16 video, stylized 3D animation in the style of a modern animated feature film, the same cartoon art style in every shot, vibrant colours, soft studio lighting, clean shapes, clearly not live action, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car s",
+          "dur": 8
+        },
+        {
+          "t": "Ajusta el sonido de las ruedas para notar cuando empiezan a deslizar.",
+          "prompt": "over-the-shoulder view towards the large monitor showing the racing track, with the man's hands gently fine-tuning audio settings on a small mixing console. The person is always the same: Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no dashboard, no text on screens. smooth natural camera movement, vertical 9:16 video, stylized 3D animation in the style of a modern animated feature film, the same cartoon art style in every shot, vibrant colours, soft studio lighting, clean shapes, clearly not live action, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 6
+        }
+      ],
+      "voz": "es-ES-AlvaroNeural",
+      "ritmo": "+16%",
+      "musica": "energetica",
+      "hashtags": "#simracing #simracingespana #telemetria #racingtips #lapriq",
+      "captura": {
+        "t": "LAPRIQ incluye coach de voz en tiempo real para avisarte en pista. Comenta LAPRIQ y te paso el enlace.",
+        "url": "https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/curvas.jpg"
+      }
+    }
+  },
+  {
+    "id": "b-2026-12-27-02-reel",
+    "tipo": "reel",
+    "tema": "Planificar paradas seguras",
+    "gancho": "Si entras a boxes demasiado tarde, pierdes rendimiento valioso.",
+    "entrada": "PLANIFICAR PIT STOPS CON BASE EN EL DESGASTE",
+    "caption": "Estrategia de boxes en simracing: calcula el momento justo de entrada\n\n→ Monitorea el desgaste de tus neumáticos durante la tanda para evitar perder rendimiento valioso.\n→ Programa la entrada a boxes antes de que el agarre baje demasiado.\n→ Mantén un ritmo constante en pista sin sorpresas desagradables al final.\n\n¿Sueles calcular las paradas o entras sobre la marcha?\n\n#simracing #simracingespana #racingtips #consejossimracing #lapriq",
+    "nota": 8.0,
+    "created": "2026-12-27",
+    "status": "pendiente",
+    "dir": 2,
+    "veo": {
+      "clips": [
+        {
+          "t": "Si entras a boxes demasiado tarde, pierdes rendimiento valioso. Monitorea el desgaste de tus neumáticos durante la tanda.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): wide shot of a man in his late 20s with short brown hair wearing a grey t-shirt sitting in an aluminium sim racing rig with bucket seat and big monitor in a bright home gaming room, looking frustrated at the screen. Shot 2 (4-8 s): medium shot of the man in his late 20s with short brown hair facing the camera with a focused expression, looking at a digital tire wear graph on a secondary tablet. The person is always the same: Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no text, no dashboard. smooth natural camera movement, vertical 9:16 video, stylized 3D animation in the style of a modern animated feature film, the same cartoon art style in every shot, vibrant colours, soft studio lighting, clean shapes, clearly not live action, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing t",
+          "dur": 8
+        },
+        {
+          "t": "Programa la entrada antes de que el agarre baje demasiado.",
+          "prompt": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no text, no dashboard. smooth natural camera movement, vertical 9:16 video, stylized 3D animation in the style of a modern animated feature film, the same cartoon art style in every shot, vibrant colours, soft studio lighting, clean shapes, clearly not live action, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 6
+        },
+        {
+          "t": "Mantén un ritmo constante sin sorpresas al final. Sígueme para gestionar mejor tus paradas en carrera.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): close-up of hands of a man in his late 20s firmly gripping a sim racing steering wheel while steadily pressing the pedals. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no text, no dashboard. Shot 2 (4-8 s): medium shot of the driver in the sim racing rig smiling and nodding at the camera. The person is always the same: Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no text, no dashboard. smooth natural camera movement, vertical 9:16 video, stylized 3D animation in the style of a modern animated feature film, the same cartoon art style in every shot, vibrant colours, soft studio lighting, clean shapes, clearly not live action, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 8
+        }
+      ],
+      "voz": "es-ES-AlvaroNeural",
+      "ritmo": "+8%",
+      "musica": "hiphop",
+      "hashtags": "#simracing #simracingespana #racingtips #consejossimracing #lapriq"
+    }
+  },
+  {
+    "id": "b-2026-12-27-03-reel",
+    "tipo": "reel",
+    "tema": "Ajustar la ganancia del volante",
+    "gancho": "Configurar mal la ganancia del volante te hace perder información del asfalto.",
+    "entrada": "AJUSTAR EL GAIN DEL FORCE FEEDBACK SEGÚN EL TIPO DE VOLANTE",
+    "caption": "¿Sientes que el volante te miente en las curvas?\n\n→ Un gain demasiado alto satura el motor y oculta los detalles del agarre.\n→ Modifica la ganancia para equilibrar la fuerza con tu base.\n→ Evita sobrecargas y recupera la información del asfalto.\n\nLAPRIQ te ayuda a revisar la telemetría del volante en tus vueltas.\nComenta LAPRIQ y te paso el enlace.\n✅ Gratis para empezar y sin tarjeta · Windows 10 y 11\n\n#simracing #simracingsetup #volante #ffb #lapriq",
+    "nota": 9.0,
+    "created": "2026-12-27",
+    "status": "pendiente",
+    "dir": 2,
+    "veo": {
+      "clips": [
+        {
+          "t": "Configurar mal la ganancia del volante te hace perder información del asfalto. Un gain demasiado alto satura el motor y oculta los detalles del agarre.",
+          "prompt": "2 shots with hard cuts between them. Shot 1 (0-4 s): close-up of the driver's hands on a sim racing steering wheel with buttons, mounted on an aluminium rig, making a tense grip expression. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no readable text, no blur. Shot 2 (4-8 s): over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, showing clipping simulation graphics. The person is always the same: Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no readable text, no blur. smooth natural camera movement, vertical 9:16 video, stylized 3D animation in the style of a modern animated feature film, the same cartoon art style in every shot, vibrant colours, soft studio lighting, clean shapes, clearly not live action, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's",
+          "dur": 8
+        },
+        {
+          "t": "Modifica el gain para equilibrar la fuerza con tu base y evitar sobrecargas.",
+          "prompt": "over-the-shoulder view of the big monitor showing the racing game, the driver's hand adjusting a rotary knob on the steering base to balance force feedback. The person is always the same: Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level. Avoid: not a real car interior, no readable text, no blur. smooth natural camera movement, vertical 9:16 video, stylized 3D animation in the style of a modern animated feature film, the same cartoon art style in every shot, vibrant colours, soft studio lighting, clean shapes, clearly not live action, no text, no captions, no logos, no brand names, no watermark. Anything on a screen is seen from the driver's cockpit and only moves forward along the road: no car spinning, sliding, turning around or facing the camera",
+          "dur": 6
+        }
+      ],
+      "voz": "es-ES-AlvaroNeural",
+      "ritmo": "+16%",
+      "musica": "divertida",
+      "hashtags": "#simracing #simracingsetup #volante #ffb #lapriq",
+      "captura": {
+        "t": "LAPRIQ te ayuda a revisar la telemetría del volante en tus vueltas. Comenta LAPRIQ y te paso el enlace.",
+        "url": "https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/preparacion.jpg"
+      }
+    }
   }
 ]

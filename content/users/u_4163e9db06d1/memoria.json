@@ -21,7 +21,7 @@
    "formato": "reel",
    "cuando": "lunes y jueves",
    "descripcion": "Consejo breve y práctico para mejorar en pista o ajustar el coche en segundos",
-   "episodios": 13
+   "episodios": 14
   },
   {
    "nombre": "Mito o realidad",
@@ -42,7 +42,7 @@
    "formato": "carrusel",
    "cuando": "sábado",
    "descripcion": "Retamos a la comunidad a compartir su mejor setup o estrategia para un tema concreto",
-   "episodios": 5
+   "episodios": 6
   }
  ],
  "aprendizajes": [

@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-27",
+  "estrategia": "Planificamos 5 publicaciones distribuidas en los próximos 7 días (domingo, martes, miércoles, jueves y sábado), descansando lunes y viernes para no saturar. Nos centramos en el pilar de estrategias de carrera, esquivando completamente el setup del coche y priorizando formatos variados con ganchos de error común y nivel intermedio para fomentar la interacción y autoridad.",
+  "piezas": [
+    {
+      "id": "pmy575z54_4",
+      "dia": 6,
+      "hora": "14:00",
+      "tipo": "carrusel",
+      "objetivo": "comunidad",
+      "razon": "Cerrar la semana con un desafío comunitario para invitar a la participación activa sin premios.",
+      "tema": "Sesiones cortas y centradas",
+      "formato": "desafío comunitario",
+      "gancho": "El reto de entrenar solo quince minutos hoy",
+      "visual": "wide shot of the man in his 30s sitting in the aluminium sim racing rig inside the bright home gaming room, looking thoughtfully at the big monitor; the person is Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no text, no blurry images",
+      "escenas": [
+        {
+          "titulo": "El peligro de las tandas largas",
+          "texto": "Las horas interminables en pista solo generan fatiga mental y acumulación de errores al volante.",
+          "emoji": "",
+          "visual": "close-up of the driver's hands on a sim racing steering wheel with buttons, mounted on an aluminium rig, slightly tense grip showing fatigue. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no text, no blurry images",
+          "visuales": [
+            "stopwatch glowing on modern digital dashboard display"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "contador",
+            "valor": 15,
+            "unidad": "minutos"
+          }
+        },
+        {
+          "titulo": "La concentración importa más",
+          "texto": "Cuando estás cansado la atención baja drásticamente y empiezas a repetir los mismos fallos sin darte cuenta.",
+          "emoji": "",
+          "visual": "over-the-shoulder view of the man staring tiredly at the big monitor, rubbing his eyes while sitting in the sim racing rig; the person is Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no text, no blurry images",
+          "visuales": [
+            "racing car braking precisely before a tight corner apex"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "objetivo",
+            "etiqueta": "Foco total"
+          }
+        },
+        {
+          "emoji": "",
+          "visual": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no text, no blurry images",
+          "visuales": [],
+          "foto": "",
+          "grafico": null,
+          "titulo": "Entrena una sola curva",
+          "texto": "Mejor hacer sesiones más cortas y con foco total que dar vueltas sin un objetivo claro."
+        },
+        {
+          "emoji": "",
+          "visual": "medium shot of the driver in the sim racing rig smiling and nodding at the camera, wearing a casual grey t-shirt in the bright gaming room; the person is Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no text, no blurry images",
+          "visuales": [],
+          "foto": "",
+          "grafico": null,
+          "titulo": "Pon a prueba el método",
+          "texto": "Dedica quince minutos hoy a una sola zona y cuéntame en comentarios cómo mejora tu marca."
+        }
+      ],
+      "cta": "Cuéntame tu tiempo en comentarios",
+      "sticker": null,
+      "fondo": "ia",
+      "estilo": "racing",
+      "caption": "Fatiga en el simulador: por qué dar vueltas sin parar arruina tus tiempos\n\n→ Evita las tandas largas para prevenir la fatiga mental y los errores al volante.\n→ Entrena una sola curva con foco total en lugar de rodar sin un objetivo claro.\n→ Dedica quince minutos hoy a una única zona del circuito para progresar.\n\n¿Tú también notas que caes en los mismos fallos cuando llevas mucho rato en pista?",
+      "hashtags": "#simracing #simracer #simracingespana #pilotajevirtual #lapriq",
+      "audio": "solo_musica",
+      "voz": "hombre",
+      "ritmo_voz": "normal",
+      "musica": "chill",
+      "guion": [],
+      "beats": [],
+      "estilo_visual": "cinematic 35mm photo, bright natural light, vivid colors",
+      "visual_cierre": "racing car parked in pit lane under bright lights",
+      "cierre_bio": "",
+      "foto": "",
+      "anim": "slide",
+      "serie": "Desafío de la semana",
+      "episodio": 6,
+      "look": 96,
+      "plantilla": 1694,
+      "layout": "cine",
+      "stickers": [
+        "🏁",
+        "🧠",
+        "⚡"
+      ]
+    },
+    {
+      "id": "pmy575z54_3",
+      "dia": 4,
+      "hora": "14:00",
+      "tipo": "reel",
+      "objetivo": "alcance",
+      "razon": "Mantener la serie Tip rápido del día con un consejo práctico sobre grados de rotación.",
+      "tema": "Ajustar la ganancia del volante",
+      "formato": "tip rápido del día",
+      "gancho": "Configurar mal la ganancia del volante te hace perder información del asfalto.",
+      "visual": "close-up of simracer hands adjusting steering wheel base",
+      "escenas": [
+        {
+          "titulo": "Giro excesivo",
+          "texto": "Girar de más en curvas lentas destruye tus neumáticos delanteros.",
+          "emoji": "",
+          "visual": "steering wheel turning sharply inside racing simulator rig",
+          "visuales": [
+            "steering wheel turning sharply inside racing simulator rig"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "comparacion",
+            "mal": "Girar de más",
+            "bien": "Ángulo exacto"
+          }
+        },
+        {
+          "titulo": "Ajuste fino",
+          "texto": "Sincroniza los grados reales del coche con tu base.",
+          "emoji": "",
+          "visual": "computer screen showing simracing telemetry and settings menu",
+          "visuales": [
+            "computer screen showing simracing telemetry and settings menu"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "velocimetro",
+            "valor": 90,
+            "etiqueta": "Ángulo"
+          }
+        }
+      ],
+      "cta": "Sígueme para más tips rápidos",
+      "sticker": null,
+      "fondo": "ia",
+      "estilo": "animado",
+      "caption": "¿Sientes que el volante te miente en las curvas?\n\n→ Un gain demasiado alto satura el motor y oculta los detalles del agarre.\n→ Modifica la ganancia para equilibrar la fuerza con tu base.\n→ Evita sobrecargas y recupera la información del asfalto.\n\nLAPRIQ te ayuda a revisar la telemetría del volante en tus vueltas.\nComenta LAPRIQ y te paso el enlace.\n✅ Gratis para empezar y sin tarjeta · Windows 10 y 11",
+      "hashtags": "#simracing #simracingsetup #volante #ffb #lapriq",
+      "audio": "voz_y_musica",
+      "voz": "hombre",
+      "ritmo_voz": "energico",
+      "musica": "divertida",
+      "guion": [
+        "Configurar mal la ganancia del volante te hace perder información del asfalto.",
+        "Un gain demasiado alto satura el motor y oculta los detalles del agarre.",
+        "Modifica el gain para equilibrar la fuerza con tu base y evitar sobrecargas.",
+        "LAPRIQ te ayuda a revisar la telemetría del volante en tus vueltas.",
+        "Comenta LAPRIQ y te paso el enlace."
+      ],
+      "beats": [
+        {
+          "t": "Configurar mal la ganancia del volante te hace perder información del asfalto.",
+          "img": "close-up of the driver's hands on a sim racing steering wheel with buttons, mounted on an aluminium rig, making a tense grip expression. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no readable text, no blur"
+        },
+        {
+          "t": "Un gain demasiado alto satura el motor y oculta los detalles del agarre.",
+          "img": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, showing clipping simulation graphics. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no readable text, no blur"
+        },
+        {
+          "t": "Modifica el gain para equilibrar la fuerza con tu base y evitar sobrecargas.",
+          "img": "over-the-shoulder view of the big monitor showing the racing game, the driver's hand adjusting a rotary knob on the steering base to balance force feedback; the person is Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no readable text, no blur"
+        },
+        {
+          "t": "LAPRIQ te ayuda a revisar la telemetría del volante en tus vueltas.",
+          "img": "over-the-shoulder view of the big monitor showing colourful telemetry graphs, no readable text. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no readable text, no blur"
+        },
+        {
+          "t": "Comenta LAPRIQ y te paso el enlace.",
+          "img": "medium shot of the driver in the sim racing rig smiling and nodding at the camera; the person is Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no readable text, no blur"
+        }
+      ],
+      "estilo_visual": "bright and sharp photography, vivid colors, clean lighting",
+      "visual_cierre": "racing car taking a smooth corner cleanly",
+      "cierre_bio": "Tienes el enlace en mi perfil para mejorar tu conducción.",
+      "foto": "",
+      "anim": "pop",
+      "serie": "Tip rápido del día",
+      "episodio": 14,
+      "look": 242,
+      "plantilla": 645,
+      "layout": "faceless",
+      "stickers": [
+        "⚡",
+        "🛞",
+        "🏎️"
+      ],
+      "producto": true,
+      "producto_nombre": "LAPRIQ",
+      "captura_url": "https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/preparacion.jpg",
+      "entrada": "AJUSTAR EL GAIN DEL FORCE FEEDBACK SEGÚN EL TIPO DE VOLANTE",
+      "nota": 9.0,
+      "persona": "Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood"
+    }
+  ]
+}

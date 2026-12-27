@@ -1,39 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-12-01",
-      "tema": "Dificultad en la primera curva",
-      "formato": "pregunta abierta",
-      "tipo": "historia",
-      "layout": "faceless",
-      "plantilla": 446,
-      "look": 108,
-      "serie": "",
-      "objetivo": "comunidad"
-    },
-    {
-      "date": "2026-12-01",
-      "tema": "Force feedback: cómo ajustarlo para sentir la pista",
-      "formato": "dato curioso",
-      "tipo": "carrusel",
-      "layout": "cine",
-      "plantilla": 1115,
-      "look": 108,
-      "serie": "",
-      "objetivo": "confianza"
-    },
-    {
-      "date": "2026-12-02",
-      "tema": "Telemetría en tiempo real para la primera curva (ACC)",
-      "formato": "demostración en tiempo real",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 1571,
-      "look": 235,
-      "serie": "Detrás de la app",
-      "objetivo": "confianza"
-    },
-    {
       "date": "2026-12-02",
       "tema": "Detrás de la app: telemetría en tiempo real",
       "formato": "mini tutorial",
@@ -153,12 +120,6 @@
       "look": 182,
       "serie": "Mito o realidad",
       "objetivo": "comunidad"
-    },
-    {
-      "date": "2026-12-04",
-      "tipo": "reel",
-      "src": "red",
-      "tema": "[IG · ❤️77 💬3] ¿Perdón velocidad al frenar en Assetto Corsa? → Aplica toda la presión al principio de la frenada en línea recta. → Evita empezar frenando s"
     },
     {
       "date": "2026-12-05",
@@ -968,7 +929,7 @@
       "date": "2026-12-22",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️83 💬1] Pérdida de tracción en curva: el error al soltar el acelerador → Dosifica el acelerador de forma suave en lugar de cortar gas de golpe. → Ev"
+      "tema": "[IG · ❤️85 💬1] Pérdida de tracción en curva: el error al soltar el acelerador → Dosifica el acelerador de forma suave en lugar de cortar gas de golpe. → Ev"
     },
     {
       "date": "2026-12-23",
@@ -1153,6 +1114,17 @@
       "objetivo": "comunidad"
     },
     {
+      "date": "2026-12-26",
+      "tema": "Setups de otros pilotos",
+      "formato": "desafío comunitario",
+      "tipo": "carrusel",
+      "layout": "cine",
+      "plantilla": 1099,
+      "look": 137,
+      "serie": "Desafío de la semana",
+      "objetivo": "comunidad"
+    },
+    {
       "date": "2026-12-28",
       "tema": "Setup del coche",
       "formato": "lista rápida",
@@ -1197,6 +1169,17 @@
       "objetivo": ""
     },
     {
+      "date": "2026-12-28",
+      "tema": "Acelerador progresivo",
+      "formato": "el error que todos cometen",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 2148,
+      "look": 247,
+      "serie": "Tip rápido del día",
+      "objetivo": "alcance"
+    },
+    {
       "date": "2026-12-29",
       "tema": "Vértice tardío",
       "formato": "desafío comunitario",
@@ -1230,39 +1213,6 @@
       "objetivo": ""
     },
     {
-      "date": "2026-12-31",
-      "tema": "Vértice tardío",
-      "formato": "desafío comunitario",
-      "tipo": "carrusel",
-      "layout": "cine",
-      "plantilla": 1953,
-      "look": 34,
-      "serie": "Desafío de la semana",
-      "objetivo": "comunidad"
-    },
-    {
-      "date": "2026-12-26",
-      "tema": "Setups de otros pilotos",
-      "formato": "desafío comunitario",
-      "tipo": "carrusel",
-      "layout": "cine",
-      "plantilla": 1099,
-      "look": 137,
-      "serie": "Desafío de la semana",
-      "objetivo": "comunidad"
-    },
-    {
-      "date": "2026-12-28",
-      "tema": "Acelerador progresivo",
-      "formato": "el error que todos cometen",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 2148,
-      "look": 247,
-      "serie": "Tip rápido del día",
-      "objetivo": "alcance"
-    },
-    {
       "date": "2026-12-30",
       "tema": "Telemetría de velocidad mínima",
       "formato": "detrás de las cámaras",
@@ -1275,6 +1225,17 @@
     },
     {
       "date": "2026-12-31",
+      "tema": "Vértice tardío",
+      "formato": "desafío comunitario",
+      "tipo": "carrusel",
+      "layout": "cine",
+      "plantilla": 1953,
+      "look": 34,
+      "serie": "Desafío de la semana",
+      "objetivo": "comunidad"
+    },
+    {
+      "date": "2026-12-31",
       "tema": "Pianos",
       "formato": "mito vs realidad",
       "tipo": "historia",
@@ -1283,6 +1244,61 @@
       "look": 211,
       "serie": "Mito o realidad",
       "objetivo": ""
+    },
+    {
+      "date": "2026-12-27",
+      "tema": "Preparar el adelantamiento",
+      "formato": "el error que todos cometen",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 2106,
+      "look": 168,
+      "serie": "",
+      "objetivo": "comunidad"
+    },
+    {
+      "date": "2026-12-29",
+      "tema": "Gestionar combustible",
+      "formato": "top o lista",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 851,
+      "look": 22,
+      "serie": "",
+      "objetivo": "confianza"
+    },
+    {
+      "date": "2026-12-30",
+      "tema": "Después de un error",
+      "formato": "guía paso a paso",
+      "tipo": "carrusel",
+      "layout": "tarjeta",
+      "plantilla": 1900,
+      "look": 132,
+      "serie": "",
+      "objetivo": ""
+    },
+    {
+      "date": "2026-12-31",
+      "tema": "Grados de rotación",
+      "formato": "tip rápido del día",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 645,
+      "look": 242,
+      "serie": "Tip rápido del día",
+      "objetivo": "alcance"
+    },
+    {
+      "date": "2027-01-02",
+      "tema": "Sesiones cortas y centradas",
+      "formato": "desafío comunitario",
+      "tipo": "carrusel",
+      "layout": "cine",
+      "plantilla": 1694,
+      "look": 96,
+      "serie": "Desafío de la semana",
+      "objetivo": "comunidad"
     }
   ]
 }
