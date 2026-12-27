@@ -665,7 +665,7 @@ def fill(user, queue, tz, log=print):
             la bolsa para que le dé tiempo, si su hueco no es inminente; mientras lo graba, espera siempre."""
             if (kerbo.get(b["id"]) or {}).get("estado") == "pendiente":
                 return True
-            if not (daily.CONTENT / "users" / uid / "kerbo.json").exists() or b["id"] in kerbo or b["tipo"] != "reel":
+            if not (daily.CONTENT / "users" / uid / "kerbo.json").exists() or b["id"] in kerbo or b["tipo"] not in ("reel", "historia"):
                 return False
             try:
                 reciente = datetime.fromisoformat(b.get("listo", "")).replace(tzinfo=None) > datetime.now() - timedelta(hours=4)

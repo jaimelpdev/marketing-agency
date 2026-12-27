@@ -49,39 +49,52 @@ def _montar(video, clip, ass, fin, out, log):
     log(f"    🎬 Kerbo puesto en los primeros {fin:.1f} s")
 
 
+TIPOS = ("reel", "historia")  # Kerbo presenta un reel y una historia al día (cada uno ~1,5 h de la GPU de Kaggle)
+
+
+def _tipo_de(v):
+    return v.get("tipo") or "reel"
+
+
 def procesar(uid, log=print):
     ef = daily.CONTENT / "users" / uid / "kerbo.json"
     estado = daily.load_json(ef, {})
     hoy = datetime.now().date().isoformat()
-    if any(v.get("fecha") == hoy and v.get("estado") in ("hecho", "pendiente") for v in estado.values()):
-        log(f"· {uid}: Kerbo ya ha presentado un reel hoy")
+    if any(v.get("fecha") == hoy and v.get("estado") == "pendiente" for v in estado.values()):
+        log(f"· {uid}: Kerbo ya está grabando")
         return
     queue = daily.load_json(daily.CONTENT / "users" / uid / "queue.json", [])
     tz = daily.ZoneInfo("Europe/Madrid") if hasattr(daily, "ZoneInfo") else None
     now = datetime.now(tz) if tz else datetime.now().astimezone()
-    huecos = sorted(datetime.fromisoformat(q["publishAt"]) for q in queue if q.get("tipo") == "reel" and q.get("status") == "hueco")
-    if huecos and huecos[0] - now < timedelta(hours=3, minutes=30):
-        log(f"· {uid}: el próximo hueco de reel es en menos de 3 h 30: no se bloquea ningún vídeo")
-        return
     bolsa = bz.load(uid)
-    cands = []
-    for b in sorted((b for b in bolsa if b.get("status") == "lista" and b.get("tipo") == "reel" and b["id"] not in estado),
-                    key=lambda b: b.get("listo", "")):
-        d = daily.DOCS / "media" / uid / "bolsa" / b["id"]
-        m = daily.load_json(d / "montaje.json", {})
-        if not ((d / "video.mp4").exists() and (d / "voz0.mp3").exists() and (d / "subs.ass").exists() and len(m.get("cortes", [])) > 1):
+    for tipo in TIPOS:
+        if any(v.get("fecha") == hoy and v.get("estado") == "hecho" and _tipo_de(v) == tipo for v in estado.values()):
+            log(f"· {uid}: Kerbo ya ha presentado hoy un(a) {tipo}")
             continue
-        fin = float(m["cortes"][1])
-        if fin > MAX_GANCHO:
-            estado[b["id"]] = {"estado": "largo", "fecha": hoy, "gancho_s": fin}
+        huecos = sorted(datetime.fromisoformat(q["publishAt"]) for q in queue if q.get("tipo") == tipo and q.get("status") == "hueco")
+        if huecos and huecos[0] - now < timedelta(hours=3, minutes=30):
+            log(f"· {uid}: el próximo hueco de {tipo} es en menos de 3 h 30: no se bloquea ningún vídeo")
             continue
-        cands.append((b, d, m, fin))
-    if not cands:
+        cands = []
+        for b in sorted((b for b in bolsa if b.get("status") == "lista" and b.get("tipo") == tipo and b["id"] not in estado),
+                        key=lambda b: b.get("listo", "")):
+            d = daily.DOCS / "media" / uid / "bolsa" / b["id"]
+            m = daily.load_json(d / "montaje.json", {})
+            if not ((d / "video.mp4").exists() and (d / "voz0.mp3").exists() and (d / "subs.ass").exists() and len(m.get("cortes", [])) > 1):
+                continue
+            fin = float(m["cortes"][1])
+            if fin > MAX_GANCHO:
+                estado[b["id"]] = {"estado": "largo", "fecha": hoy, "gancho_s": fin, "tipo": tipo}
+                continue
+            cands.append((b, d, m, fin))
+        if cands:
+            break
+        log(f"· {uid}: no hay ningún(a) {tipo} listo con un gancho corto para Kerbo")
+    else:
         daily.save_json(ef, estado)
-        log(f"· {uid}: no hay ningún reel listo con un gancho corto para Kerbo")
         return
     b, d, m, fin = cands[0]
-    estado[b["id"]] = {"estado": "pendiente", "fecha": hoy, "gancho_s": fin}
+    estado[b["id"]] = {"estado": "pendiente", "fecha": hoy, "gancho_s": fin, "tipo": tipo}
     daily.save_json(ef, estado)
     _git_guardar(f"🏎 Kerbo graba el gancho de «{b.get('tema', '')}»")
     log(f"🏎 Kerbo presenta «{b.get('tema', '')}»: gancho de {fin:.1f} s")
@@ -103,7 +116,7 @@ def procesar(uid, log=print):
             except Exception as e:  # noqa: BLE001
                 log(f"    ⚠ No se pudo montar a Kerbo: {e}")
     estado = daily.load_json(ef, {})
-    estado[b["id"]] = {"estado": "hecho" if ok else "fallo", "fecha": hoy, "gancho_s": fin}
+    estado[b["id"]] = {"estado": "hecho" if ok else "fallo", "fecha": hoy, "gancho_s": fin, "tipo": tipo}
     daily.save_json(ef, estado)
     if not ok:
         log("    ✗ Kerbo no ha salido: el reel se publica tal cual")
@@ -122,9 +135,11 @@ def hay_trabajo():
     hoy = datetime.now().date().isoformat()
     for f in sorted((daily.CONTENT / "users").glob("*/kerbo.json")):
         uid, estado = f.parent.name, daily.load_json(f, {})
-        if any(v.get("fecha") == hoy and v.get("estado") in ("hecho", "pendiente") for v in estado.values()):
+        if any(v.get("fecha") == hoy and v.get("estado") == "pendiente" for v in estado.values()):
             continue
-        if any(b.get("status") == "lista" and b.get("tipo") == "reel" and b["id"] not in estado for b in bz.load(uid)):
+        hechos = {_tipo_de(v) for v in estado.values() if v.get("fecha") == hoy and v.get("estado") == "hecho"}
+        if any(b.get("status") == "lista" and b.get("tipo") in TIPOS and b["tipo"] not in hechos and b["id"] not in estado
+               for b in bz.load(uid)):
             return True
     return False
 
