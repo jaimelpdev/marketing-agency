@@ -418,11 +418,18 @@ def _hooks(user):
 
 
 def _seguidores(user):
+    out = ""
     try:
         import seguidores
-        return seguidores.texto(user)
+        out = seguidores.texto(user)
     except Exception:  # noqa: BLE001
-        return ""
+        pass
+    try:
+        import embudo
+        out += embudo.texto(user)
+    except Exception:  # noqa: BLE001
+        pass
+    return out
 
 
 def learned(user):

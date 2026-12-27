@@ -618,6 +618,11 @@ def plan_user(browser, user, key, force=False, redo=None):
         rendimiento.update(user, queue, api, lambda *a: log(*a))
         import seguidores
         seguidores.update(user, api, lambda *a: log(*a))
+        try:  # 🔻 comentarios LAPRIQ → mensajes → descargas
+            import embudo
+            embudo.update(user, api, lambda *a: log(*a))
+        except Exception as e:  # noqa: BLE001
+            log(f"  ⚠ Embudo: {str(e)[:120]}")
         prune_media(user["id"], queue, lambda *a: log(*a))
         rc = rendimiento.reciclar(user, queue, tz, DOCS) if user.get("social") else None
         if rc:  # el mejor reel reciente, otra vez como historia
