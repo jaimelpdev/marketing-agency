@@ -28,5 +28,11 @@
     "estado": "fallo",
     "fecha": "2026-12-26",
     "gancho_s": 7.079
+  },
+  "b-2026-12-26-01-reel": {
+    "estado": "pendiente",
+    "fecha": "2026-12-27",
+    "gancho_s": 3.851,
+    "tipo": "historia"
   }
 }
