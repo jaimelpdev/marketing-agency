@@ -638,6 +638,8 @@ def plan_user(browser, user, key, force=False, redo=None):
         try:  # 🔻 comentarios LAPRIQ → mensajes → descargas
             import embudo
             embudo.update(user, api, lambda *a: log(*a))
+            import youtube_bundle
+            youtube_bundle.publicar_estado(user, DOCS, lambda *a: log(*a))
         except Exception as e:  # noqa: BLE001
             log(f"  ⚠ Embudo: {str(e)[:120]}")
         prune_media(user["id"], queue, lambda *a: log(*a))

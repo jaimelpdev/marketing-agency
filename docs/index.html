@@ -437,7 +437,7 @@ https://apps.apple.com/…
     <div class="acct-sec"><h4>📲 Redes sociales</h4>
       <div id="acSocial"></div>
       <div class="chips" id="acNets" style="margin-top:8px"><button class="chip sm" data-net="instagram">＋ Instagram</button><button class="chip sm" data-net="tiktok">＋ TikTok</button><button class="chip sm" data-net="youtube">＋ YouTube</button></div>
-      <div class="note">Conecta cualquier cuenta con un clic. Instagram tiene que ser profesional (empresa o creador). En TikTok y YouTube Shorts se publican los reels.</div>
+      <div class="note">Conecta cualquier cuenta con un clic. Instagram tiene que ser profesional (empresa o creador). En TikTok y YouTube Shorts se publican los reels. YouTube va gratis por bundle.social (hasta 18 Shorts al mes).</div>
     </div>
     <div class="acct-sec" hidden><h4>📸 Instagram</h4>
       <div class="igrow"><span id="acIg">—</span><button class="pill" id="acIgBtn">Conectar</button></div>
@@ -2043,12 +2043,20 @@ function queueList(box, q) {
 }
 const NET = { instagram: "📸 Instagram", tiktok: "🎵 TikTok", youtube: "▶️ YouTube" };
 function isConnected() { return !!(HOST.social.length || (HOST.me && HOST.me.ig.connected)); }
-async function loadSocial() { try { const j = await api("/api/social"); HOST.social = j.accounts || []; HOST.socialEnabled = j.enabled !== false; } catch (e) { HOST.social = []; } }
+async function loadSocial() {
+  try { const j = await api("/api/social"); HOST.social = j.accounts || []; HOST.socialEnabled = j.enabled !== false; } catch (e) { HOST.social = []; }
+  try { // redes vinculadas fuera de Zernio (YouTube gratis por bundle.social): las anota la agencia en media/<id>/redes.json
+    const id = HOST.me && HOST.me.id; if (!id) return;
+    const r = await fetch("media/" + encodeURIComponent(id) + "/redes.json?t=" + Date.now()); if (!r.ok) return;
+    const x = await r.json();
+    Object.entries(x || {}).forEach(([net, v]) => { if (v && v.conectado && !HOST.social.some(a => a.platform === net)) HOST.social.push({ id: "ext-" + net, platform: net, username: v.username || "", via: v.via, extra: v }); });
+  } catch (e) { }
+}
 function renderSocial() {
   const box = $("#acSocial"); if (!box) return; box.innerHTML = "";
   if (!HOST.socialEnabled) { box.appendChild(el("div", { class: "note", text: "El conector de redes aún no está activado en el servidor." })); return; }
   if (!HOST.social.length) box.appendChild(el("div", { class: "note", text: "Aún no hay redes conectadas." }));
-  HOST.social.forEach(a => { box.appendChild(el("div", { class: "igrow", style: "margin:4px 0" }, [el("span", {}, [el("span", { class: "ok-dot" }), el("span", { text: (NET[a.platform] || a.platform) + (a.username ? " · @" + a.username : "") })]), el("button", { class: "pill", text: "Quitar", onclick: async () => { if (!window.__confirmQuitar || window.__confirmQuitar !== a.id) { window.__confirmQuitar = a.id; setStatus($("#acStatus"), "Pulsa otra vez «Quitar» para desconectar " + (NET[a.platform] || a.platform) + "."); return; } try { await api("/api/social/disconnect", { method: "POST", body: { accountId: a.id } }); await loadSocial(); renderSocial(); renderSchedule(); setStatus($("#acStatus"), "Desconectada.", "ok"); } catch (e) { setStatus($("#acStatus"), e.message, "err"); } } })])); });
+  HOST.social.forEach(a => { box.appendChild(el("div", { class: "igrow", style: "margin:4px 0" }, [el("span", {}, [el("span", { class: "ok-dot" }), el("span", { text: (NET[a.platform] || a.platform) + (a.username ? " · @" + a.username : "") })]), a.via ? el("span", { class: "note", style: "margin:0", text: "gratis vía " + a.via + (a.extra && a.extra.max_mes ? " · " + (a.extra.este_mes || 0) + "/" + a.extra.max_mes + " este mes" : "") }) : el("button", { class: "pill", text: "Quitar", onclick: async () => { if (!window.__confirmQuitar || window.__confirmQuitar !== a.id) { window.__confirmQuitar = a.id; setStatus($("#acStatus"), "Pulsa otra vez «Quitar» para desconectar " + (NET[a.platform] || a.platform) + "."); return; } try { await api("/api/social/disconnect", { method: "POST", body: { accountId: a.id } }); await loadSocial(); renderSocial(); renderSchedule(); setStatus($("#acStatus"), "Desconectada.", "ok"); } catch (e) { setStatus($("#acStatus"), e.message, "err"); } } })])); });
   document.querySelectorAll("#acNets button").forEach(b => { const has = HOST.social.some(a => a.platform === b.dataset.net); b.textContent = (has ? "✓ " : "＋ ") + (NET[b.dataset.net] || b.dataset.net).replace(/^\S+ /, ""); b.classList.toggle("on", has); });
 }
 function renderSchedule() {
@@ -2432,7 +2440,9 @@ if (!window.__AGENCIA_SERVER) {
   $("#acClose").addEventListener("click", () => $("#acctModal").classList.remove("on"));
   $("#acctModal").addEventListener("click", e => { if (e.target.id === "acctModal") $("#acctModal").classList.remove("on"); });
   document.querySelectorAll("#acNets button").forEach(b => b.addEventListener("click", async () => {
-    const st = $("#acStatus"); setStatus(st, "Abriendo " + (NET[b.dataset.net] || b.dataset.net) + "…");
+    const st = $("#acStatus");
+    const ext = HOST.social.find(a => a.platform === b.dataset.net && a.via); if (ext) { setStatus(st, (NET[ext.platform] || ext.platform) + " ya está vinculado gratis vía " + ext.via + ".", "ok"); return; }
+    setStatus(st, "Abriendo " + (NET[b.dataset.net] || b.dataset.net) + "…");
     try { const j = await api("/api/social/connect", { method: "POST", body: { platform: b.dataset.net } }); window.location.href = j.url; }
     catch (e) { setStatus(st, e.message, "err"); }
   }));

@@ -37,7 +37,34 @@ def team_id():
         if not t:
             raise RuntimeError("bundle.social no tiene ningún equipo")
         _team["id"] = t["id"]
+        if not t.get("socialAccounts"):
+            try:  # el listado puede no traer las cuentas: se pide el equipo entero
+                t = {**t, **_req("GET", f"/team/{t['id']}")}
+            except Exception:  # noqa: BLE001
+                pass
+        yt = next((a for a in t.get("socialAccounts") or [] if str(a.get("type", "")).upper() == "YOUTUBE"), None)
+        _team["yt"] = (yt or {}).get("displayName") or (yt or {}).get("username") or (yt or {}).get("name") or ""
+        _team["hay_yt"] = bool(yt)
     return _team["id"]
+
+
+def publicar_estado(user, docs, log=print):
+    """Deja en la web (docs/media/<id>/redes.json) que YouTube está vinculado gratis por bundle.social y el cupo del mes."""
+    if not activo():
+        return
+    from datetime import datetime
+    try:
+        team_id()
+    except Exception as e:  # noqa: BLE001
+        log(f"  ⚠ YouTube (bundle.social): {str(e)[:150]}")
+        return
+    uid = user.get("id", "")
+    mes = datetime.now().strftime("%Y-%m")
+    est = {"youtube": {"via": "bundle.social", "conectado": _team.get("hay_yt", False), "username": _team.get("yt", ""),
+                       "este_mes": int(_cuenta(uid).get("meses", {}).get(mes, 0)), "max_mes": MAX_MES}}
+    f = Path(docs) / "media" / str(uid) / "redes.json"
+    f.parent.mkdir(parents=True, exist_ok=True)
+    f.write_text(json.dumps(est, ensure_ascii=False), encoding="utf-8")
 
 
 def _cuenta_path(uid):
