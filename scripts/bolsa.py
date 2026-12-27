@@ -602,9 +602,12 @@ def fill(user, queue, tz, log=print):
     changed = add_slots(queue, bolsa, now, tz, log, user=user) or changed
     try:  # días sin el PC del dueño: los huecos de las próximas 30 h sin vídeo de Veo listo se montan con Pexels
         import stock
+        sin_flow = daily.load_json(daily.CONTENT / "users" / uid / "ajustes.json", {}).get("flow") is False
+        # sin Flow no hay que esperar a nadie: se monta con 3 días de margen (da tiempo a Kerbo, al predictor y a escucharlo)
+        margen = timedelta(hours=72 if sin_flow else 30)
         for h in sorted([q for q in queue if q.get("status") == "hueco"], key=lambda q: q["publishAt"]):
             when = datetime.fromisoformat(h["publishAt"]).astimezone(tz)
-            if not (now < when <= now + timedelta(hours=30)) or stock.fuente(user, when.date()) != "pexels":
+            if not (now < when <= now + margen) or stock.fuente(user, when.date()) != "pexels":
                 continue
             ocupados = sum(1 for q in queue if q.get("status") == "hueco" and q["tipo"] == h["tipo"] and q["publishAt"] < h["publishAt"])
             if sum(1 for b in bolsa if b.get("status") == "lista" and b["tipo"] == h["tipo"]) > ocupados:
