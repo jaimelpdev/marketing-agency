@@ -43,6 +43,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           AGENCIA_API: ${{ vars.AGENCIA_API || 'https://agencia-marketing.lopezsimrace29.workers.dev' }}
           AGENCIA_ADMIN_TOKEN: ${{ secrets.AGENCIA_ADMIN_TOKEN }}
+          BUNDLE_SOCIAL_KEY: ${{ secrets.BUNDLE_SOCIAL_KEY }}
         run: python scripts/rerender.py "${{ github.event.inputs.pieza }}"
       - name: Guardar
         run: |

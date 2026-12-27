@@ -99,6 +99,7 @@ jobs:
         env:
           AGENCIA_API: ${{ vars.AGENCIA_API || 'https://agencia-marketing.lopezsimrace29.workers.dev' }}
           AGENCIA_ADMIN_TOKEN: ${{ secrets.AGENCIA_ADMIN_TOKEN }}
+          BUNDLE_SOCIAL_KEY: ${{ secrets.BUNDLE_SOCIAL_KEY }}
           PAGES_URL: ${{ vars.PAGES_URL }}
           DRY_RUN: ${{ vars.DRY_RUN }}
         run: python scripts/publish.py

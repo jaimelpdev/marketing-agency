@@ -37,6 +37,7 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           AGENCIA_API: ${{ vars.AGENCIA_API || 'https://agencia-marketing.lopezsimrace29.workers.dev' }}
           AGENCIA_ADMIN_TOKEN: ${{ secrets.AGENCIA_ADMIN_TOKEN }}
+          BUNDLE_SOCIAL_KEY: ${{ secrets.BUNDLE_SOCIAL_KEY }}
         run: |
           python scripts/galeria_ingesta.py
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then python scripts/galeria_backfill.py; fi

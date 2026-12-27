@@ -467,6 +467,17 @@ def zernio_schedule(user, item, piece, tz):
                                   "videoCoverTimestampMs": 0}  # el primer fotograma es la portada
     r = api("POST", "/admin/zernio", {"method": "POST", "path": "/posts", "body": body})
     post = r.get("post") or r
+    if tipo == "reel" and "youtube" not in by and urls:  # ▶ YouTube Shorts gratis por bundle.social (si hay clave y cupo)
+        try:
+            import youtube_bundle
+            if youtube_bundle.activo():
+                youtube_bundle.anular(user, item)
+                vid = next((u for u in urls if u.lower().split("?")[0].endswith(".mp4")), None)
+                if vid:
+                    youtube_bundle.programar(user, item, vid, piece.get("tema") or piece.get("gancho"),
+                                             item.get("caption", ""), when, ia)
+        except Exception as e:  # noqa: BLE001
+            print("    ⚠ YouTube (bundle.social):", str(e)[:160])
     return post.get("_id") or post.get("id") or "ok"
 
 
@@ -525,6 +536,12 @@ AUDIO_MODES = {"voz": "solo_voz", "musica": "solo_musica", "ambos": "voz_y_music
 
 def zernio_cancel(item):
     """Anula en Zernio una pieza que estaba programada (si lo estaba)."""
+    if item.get("ytBundleId"):
+        try:
+            import youtube_bundle
+            youtube_bundle.anular({"id": item.get("ytUid", "")}, item, log)
+        except Exception:  # noqa: BLE001
+            pass
     if item.get("zernioPostId") and item.get("status") == "scheduled":
         try:
             api("POST", "/admin/zernio", {"method": "DELETE", "path": "/posts/" + item["zernioPostId"]})
