@@ -2798,7 +2798,8 @@
     ],
     "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-25-02-reel/cover.jpg",
     "fuente": "galeria+pexels",
-    "listo": "2026-12-27T02:26"
+    "listo": "2026-12-27T02:26",
+    "revisada": true
   },
   {
     "id": "b-2026-12-25-03-historia",
@@ -2970,7 +2971,7 @@
     "tema": "Audio para detectar deslizamientos",
     "gancho": "Cometer este error con los neumáticos te hace perder agarre.",
     "entrada": "CALIBRAR EL AUDIO DEL MOTOR Y NEUMÁTICOS PARA DETECTAR DESLI",
-    "caption": "¿El coche te desliza en las curvas lentas? El fallo está en el sonido\n\n→ Equilibra el volumen para oír con claridad el deslizamiento de los neumáticos.\n→ Ajusta el sonido de las ruedas para notar exactamente cuándo pierden agarre.\n\nLAPRIQ incluye coach de voz en tiempo real para avisarte en pista.\nComenta LAPRIQ y te paso el enlace.\n✅ Gratis para empezar y sin tarjeta · Windows 10 y 11\n\n#simracing #simracingespana #telemetria #racingtips #lapriq",
+    "caption": "¿El coche te desliza en las curvas lentas? El fallo está en el sonido\n\n→ Equilibra el volumen para oír con claridad el deslizamiento de los neumáticos.\n→ Ajusta el sonido de las ruedas para notar exactamente cuándo pierden agarre.\n\nLAPRIQ analiza gratis tu última vuelta, curva a curva.\nComenta LAPRIQ y te paso el enlace.\n✅ Gratis para empezar y sin tarjeta · Windows 10 y 11\n\n#simracing #simracingespana #telemetria #racingtips #lapriq",
     "nota": 8.0,
     "created": "2026-12-27",
     "status": "pendiente",
@@ -2993,8 +2994,8 @@
       "musica": "energetica",
       "hashtags": "#simracing #simracingespana #telemetria #racingtips #lapriq",
       "captura": {
-        "t": "LAPRIQ incluye coach de voz en tiempo real para avisarte en pista. Comenta LAPRIQ y te paso el enlace.",
-        "url": "https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/curvas.jpg"
+        "t": "LAPRIQ analiza gratis tu última vuelta, curva a curva. Comenta LAPRIQ y te paso el enlace.",
+        "url": "https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/telemetria_vuelta.jpg"
       }
     }
   },
@@ -3039,7 +3040,7 @@
     "tema": "Ajustar la ganancia del volante",
     "gancho": "Configurar mal la ganancia del volante te hace perder información del asfalto.",
     "entrada": "AJUSTAR EL GAIN DEL FORCE FEEDBACK SEGÚN EL TIPO DE VOLANTE",
-    "caption": "¿Sientes que el volante te miente en las curvas?\n\n→ Un gain demasiado alto satura el motor y oculta los detalles del agarre.\n→ Modifica la ganancia para equilibrar la fuerza con tu base.\n→ Evita sobrecargas y recupera la información del asfalto.\n\nLAPRIQ te ayuda a revisar la telemetría del volante en tus vueltas.\nComenta LAPRIQ y te paso el enlace.\n✅ Gratis para empezar y sin tarjeta · Windows 10 y 11\n\n#simracing #simracingsetup #volante #ffb #lapriq",
+    "caption": "¿Sientes que el volante te miente en las curvas?\n\n→ Un gain demasiado alto satura el motor y oculta los detalles del agarre.\n→ Modifica la ganancia para equilibrar la fuerza con tu base.\n→ Evita sobrecargas y recupera la información del asfalto.\n\nLAPRIQ funciona igual con volante, mando o teclado.\nComenta LAPRIQ y te paso el enlace.\n✅ Gratis para empezar y sin tarjeta · Windows 10 y 11\n\n#simracing #simracingsetup #volante #ffb #lapriq",
     "nota": 9.0,
     "created": "2026-12-27",
     "status": "pendiente",
@@ -3062,8 +3063,8 @@
       "musica": "divertida",
       "hashtags": "#simracing #simracingsetup #volante #ffb #lapriq",
       "captura": {
-        "t": "LAPRIQ te ayuda a revisar la telemetría del volante en tus vueltas. Comenta LAPRIQ y te paso el enlace.",
-        "url": "https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/preparacion.jpg"
+        "t": "LAPRIQ funciona igual con volante, mando o teclado. Comenta LAPRIQ y te paso el enlace.",
+        "url": "https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/telemetria_vuelta.jpg"
       }
     }
   }
