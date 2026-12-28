@@ -438,7 +438,7 @@ def zernio_schedule(user, item, piece, tz, solo=None):
         try:
             import youtube_bundle
             vid = next((u for u in urls if u.lower().split("?")[0].endswith(".mp4")), None)
-            if vid and youtube_bundle.activo():
+            if vid and youtube_bundle.activo(user):
                 youtube_bundle.programar(user, item, vid, piece.get("tema") or piece.get("gancho"), item.get("caption", ""), when, ia)
         except Exception as e:  # noqa: BLE001
             print("    ⚠ YouTube (bundle.social):", str(e)[:160])
@@ -485,7 +485,7 @@ def zernio_schedule(user, item, piece, tz, solo=None):
     if tipo == "reel" and "youtube" not in by and urls and (solo is None or "youtube" in solo):  # ▶ YouTube Shorts gratis por bundle.social (si hay clave y cupo)
         try:
             import youtube_bundle
-            if youtube_bundle.activo():
+            if youtube_bundle.activo(user):
                 youtube_bundle.anular(user, item)
                 vid = next((u for u in urls if u.lower().split("?")[0].endswith(".mp4")), None)
                 if vid:
@@ -598,7 +598,7 @@ def extender_redes(user, horas_atras=30):
     nets = {a.get("platform") for a in user.get("social") or []}
     try:
         import youtube_bundle
-        yt = youtube_bundle.activo() and "youtube" not in nets
+        yt = youtube_bundle.activo(user) and "youtube" not in nets
     except Exception:  # noqa: BLE001
         yt = False
     pieces, cambios = {}, False

@@ -15,8 +15,18 @@ MAX_MES = 18  # el plan gratis da 20: se dejan 2 de margen por si hay que rehace
 _team = {}
 
 
-def activo():
-    return bool(os.environ.get("BUNDLE_SOCIAL_KEY"))
+def activo(user=None):
+    """Hay clave y el dueño no lo ha pausado ("youtube": false en ajustes.json)."""
+    if not os.environ.get("BUNDLE_SOCIAL_KEY"):
+        return False
+    if user and user.get("id"):
+        try:
+            aj = json.loads((ROOT / "content" / "users" / str(user["id"]) / "ajustes.json").read_text(encoding="utf-8"))
+            if aj.get("youtube") is False:
+                return False
+        except Exception:  # noqa: BLE001
+            pass
+    return True
 
 
 def _req(method, path, body=None):
@@ -50,7 +60,10 @@ def team_id():
 
 def publicar_estado(user, docs, log=print):
     """Deja en la web (docs/media/<id>/redes.json) que YouTube está vinculado gratis por bundle.social y el cupo del mes."""
-    if not activo():
+    f = Path(docs) / "media" / str(user.get("id", "")) / "redes.json"
+    if not activo(user):
+        if f.exists():
+            f.write_text("{}", encoding="utf-8")  # pausado: la web deja de mostrarlo como vinculado
         return
     from datetime import datetime
     try:
@@ -62,7 +75,6 @@ def publicar_estado(user, docs, log=print):
     mes = datetime.now().strftime("%Y-%m")
     est = {"youtube": {"via": "bundle.social", "conectado": _team.get("hay_yt", False), "username": _team.get("yt", ""),
                        "este_mes": int(_cuenta(uid).get("meses", {}).get(mes, 0)), "max_mes": MAX_MES}}
-    f = Path(docs) / "media" / str(uid) / "redes.json"
     f.parent.mkdir(parents=True, exist_ok=True)
     f.write_text(json.dumps(est, ensure_ascii=False), encoding="utf-8")
 
@@ -101,7 +113,7 @@ def _apuntar(uid, when, delta=1):
 def programar(user, item, video_url, titulo, descripcion, when, ia=True, log=print):
     """Programa el Short en YouTube a la hora `when`. Devuelve el id del post de bundle.social o None."""
     uid = user.get("id", "")
-    if not activo() or not hay_cupo(uid, when):
+    if not activo(user) or not hay_cupo(uid, when):
         return None
     try:
         tid = team_id()

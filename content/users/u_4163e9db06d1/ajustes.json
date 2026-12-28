@@ -14,5 +14,7 @@
   "reciclar": false,
   "rehacer_pedido": "2026-12-14T02:40",
   "estilo_visual": "animado",
-  "flow": false
+  "flow": false,
+  "youtube": false,
+  "youtube_nota": "YouTube Shorts por bundle.social en pausa: bundle.social tiene bloqueado YouTube para cuentas nuevas (pedir acceso a soporte). Poner true para reactivarlo."
 }
