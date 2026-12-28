@@ -34,5 +34,11 @@
     "fecha": "2026-12-27",
     "gancho_s": 3.851,
     "tipo": "historia"
+  },
+  "b-2026-12-27-01-reel": {
+    "estado": "pendiente",
+    "fecha": "2026-12-28",
+    "gancho_s": 2.757,
+    "tipo": "historia"
   }
 }
