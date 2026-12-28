@@ -1963,7 +1963,13 @@
       "musica": "funk",
       "hashtags": "#simracing #simracingsetup #setup #simracingespana #lapriq"
     },
-    "revisada": true
+    "revisada": true,
+    "zernioPostIdExtra": "6b32e50735a7d75908a0aa1c",
+    "redes": [
+      "IG",
+      "TikTok"
+    ],
+    "yt_intentado": true
   },
   {
     "id": "2026-12-29-auto-historia",
@@ -2098,10 +2104,13 @@
     "bolsa": "b-2026-12-24-08-reel",
     "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-24-08-reel/cover.jpg",
     "redes": [
-      "IG"
+      "IG",
+      "TikTok"
     ],
     "zernioPostId": "6b3077423dc5485d03b894f0",
-    "revisada": true
+    "revisada": true,
+    "zernioPostIdExtra": "6b32e51260cbd71a902fc75b",
+    "yt_intentado": true
   },
   {
     "id": "2026-12-27-02-carrusel",
