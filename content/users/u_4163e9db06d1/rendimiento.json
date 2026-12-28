@@ -1073,9 +1073,9 @@
    ],
    "formula": "pregunta",
    "m": {
-    "views": 527,
-    "reach": 228,
-    "impressions": 527,
+    "views": 650,
+    "reach": 280,
+    "impressions": 650,
     "likes": 12,
     "comments": 1,
     "shares": 0,
@@ -1083,7 +1083,8 @@
     "follows": 1,
     "avg_watch": 0
    },
-   "medido": "2026-12-24T12:27:24.110401+00:00"
+   "medido": "2026-12-28T14:16:53.070845+00:00",
+   "fija": true
   },
   "6b211efb8a88eea763478544": {
    "fecha": "2026-12-18T20:30:00+01:00",
@@ -1508,7 +1509,7 @@
     "follows": 0,
     "avg_watch": 0
    },
-   "medido": "2026-12-26T11:42:11.050889+00:00"
+   "medido": "2026-12-28T14:16:53.070845+00:00"
   },
   "6b2d0fb2d74ce7953ea0f882": {
    "fecha": "2026-12-26T14:00:00+01:00",
@@ -1557,18 +1558,18 @@
    "bolsa": "b-2026-12-20-01-reel",
    "formula": "error común",
    "m": {
-    "views": 7563,
-    "reach": 5980,
-    "impressions": 7563,
-    "likes": 44,
+    "views": 8647,
+    "reach": 6763,
+    "impressions": 8647,
+    "likes": 51,
     "comments": 1,
     "shares": 4,
-    "saves": 9,
+    "saves": 12,
     "follows": 0,
-    "avg_watch": 12.15,
-    "retencion": 0.61
+    "avg_watch": 12.5,
+    "retencion": 0.62
    },
-   "medido": "2026-12-26T19:21:31.053485+00:00"
+   "medido": "2026-12-28T14:16:53.070845+00:00"
   },
   "6b2df0c0a4d8388c8e223433": {
    "fecha": "2026-12-26T10:00:00+01:00",
@@ -1651,7 +1652,20 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-23-03-reel/video.mp4"
    ],
    "bolsa": "b-2026-12-23-03-reel",
-   "formula": "resultado concreto"
+   "formula": "resultado concreto",
+   "m": {
+    "views": 2166,
+    "reach": 1763,
+    "impressions": 2166,
+    "likes": 33,
+    "comments": 1,
+    "shares": 0,
+    "saves": 6,
+    "follows": 0,
+    "avg_watch": 10.98,
+    "retencion": 0.55
+   },
+   "medido": "2026-12-28T14:16:53.070845+00:00"
   },
   "6b2f7d44727b65e16c3f0390": {
    "fecha": "2026-12-31T14:00:00+01:00",
@@ -1674,7 +1688,19 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-24-04-reel/video.mp4"
    ],
    "bolsa": "b-2026-12-24-04-reel",
-   "formula": "error común"
+   "formula": "error común",
+   "m": {
+    "views": 335,
+    "reach": 285,
+    "impressions": 335,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0,
+    "avg_watch": 0
+   },
+   "medido": "2026-12-28T14:16:53.070845+00:00"
   },
   "6b3077423dc5485d03b894f0": {
    "fecha": "2026-12-31T14:00:00+01:00",
@@ -1708,8 +1734,30 @@
    ],
    "bolsa": "b-2026-12-25-02-reel",
    "formula": "error común"
+  },
+  "6b31e4aa4e4e34ed0229b391": {
+   "fecha": "2026-12-29T09:00:00+01:00",
+   "tipo": "historia",
+   "tema": "Ritmo de calentamiento",
+   "gancho": "Si aceleras a fondo desde el inicio, provocas un desgaste prematuro",
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-26-01-reel/video.mp4"
+   ],
+   "bolsa": "b-2026-12-26-01-reel",
+   "formula": "directo"
+  },
+  "6b31ea70cd9c9cb5e5d7f48b": {
+   "fecha": "2027-01-03T14:00:00+01:00",
+   "tipo": "carrusel",
+   "tema": "Gestionar combustible",
+   "gancho": "El reto: Calcula los litros justos sin ir pesado de más en la parrilla.",
+   "producto": true,
+   "media": [
+    "media/u_4163e9db06d1/2026-12-28/2026-12-28-02-carrusel/01.jpg"
+   ],
+   "formula": "directo"
   }
  },
- "actualizado": "2026-12-28T04:25:08.510601+00:00",
+ "actualizado": "2026-12-28T14:16:53.070845+00:00",
  "ultimo_reciclado": "2026-12-12T05:24:54.328378+01:00"
 }
