@@ -397,8 +397,8 @@ def first_comment(user):
     return ""
 
 
-def zernio_schedule(user, item, piece, tz):
-    """Programa la pieza en Zernio para las redes conectadas. Devuelve el id del post o None."""
+def zernio_schedule(user, item, piece, tz, solo=None):
+    """Programa la pieza en Zernio para las redes conectadas (o solo las de `solo`). Devuelve el id del post o None."""
     social = user.get("social") or []
     by = {}
     for a in social:
@@ -427,7 +427,22 @@ def zernio_schedule(user, item, piece, tz):
             platforms.append({"platform": "tiktok", "accountId": by["tiktok"]["id"], **({"platformSpecificData": {"videoMadeWithAi": True}} if ia else {})})
         if "youtube" in by:
             platforms.append({"platform": "youtube", "accountId": by["youtube"]["id"], **({"platformSpecificData": {"containsSyntheticMedia": True}} if ia else {})})
+    if solo is not None:
+        platforms = [p for p in platforms if p["platform"] in solo]
     item["redes"] = [NET_SHORT.get(p["platform"], p["platform"]) for p in platforms]
+    if not platforms and not (solo is not None and "youtube" in solo and tipo == "reel"):
+        return None
+    if not platforms:  # solo falta YouTube por bundle.social: no hace falta post en Zernio
+        urls = [zernio_upload(DOCS / m) for m in item["media"]]
+        when = max(datetime.fromisoformat(item["publishAt"]), datetime.now(tz) + timedelta(minutes=10))
+        try:
+            import youtube_bundle
+            vid = next((u for u in urls if u.lower().split("?")[0].endswith(".mp4")), None)
+            if vid and youtube_bundle.activo():
+                youtube_bundle.programar(user, item, vid, piece.get("tema") or piece.get("gancho"), item.get("caption", ""), when, ia)
+        except Exception as e:  # noqa: BLE001
+            print("    ⚠ YouTube (bundle.social):", str(e)[:160])
+        return None
     if not platforms:
         return None
     urls = [zernio_upload(DOCS / m) for m in item["media"]]
@@ -467,7 +482,7 @@ def zernio_schedule(user, item, piece, tz):
                                   "videoCoverTimestampMs": 0}  # el primer fotograma es la portada
     r = api("POST", "/admin/zernio", {"method": "POST", "path": "/posts", "body": body})
     post = r.get("post") or r
-    if tipo == "reel" and "youtube" not in by and urls:  # ▶ YouTube Shorts gratis por bundle.social (si hay clave y cupo)
+    if tipo == "reel" and "youtube" not in by and urls and (solo is None or "youtube" in solo):  # ▶ YouTube Shorts gratis por bundle.social (si hay clave y cupo)
         try:
             import youtube_bundle
             if youtube_bundle.activo():
@@ -542,6 +557,12 @@ def zernio_cancel(item):
             youtube_bundle.anular({"id": item.get("ytUid", "")}, item, log)
         except Exception:  # noqa: BLE001
             pass
+    if item.get("zernioPostIdExtra") and item.get("status") == "scheduled":
+        try:
+            api("POST", "/admin/zernio", {"method": "DELETE", "path": "/posts/" + item.pop("zernioPostIdExtra")})
+        except Exception as e:  # noqa: BLE001
+            if "404" not in str(e) and "not found" not in str(e).lower():
+                log("  ⚠ No se pudo anular en Zernio (TikTok):", e)
     if item.get("zernioPostId") and item.get("status") == "scheduled":
         try:
             api("POST", "/admin/zernio", {"method": "DELETE", "path": "/posts/" + item["zernioPostId"]})
@@ -564,6 +585,60 @@ def publish_floor(user, tz):
         except ValueError:
             log(f"  ⚠ Fecha «no publicar antes de» no válida: {v}")
     return max(cands).astimezone(tz) if cands else None
+
+
+def extender_redes(user, horas_atras=30):
+    """Los reels que se programaron antes de conectar TikTok (o YouTube por bundle.social) se suben también allí, sin tocar
+    lo ya programado en Instagram. Los que ya salieron en las últimas `horas_atras` horas salen allí al día siguiente a la misma hora."""
+    uid = user["id"]
+    qpath = CONTENT / "users" / uid / "queue.json"
+    queue = load_json(qpath, [])
+    tz = ZoneInfo(((user.get("config") or {}).get("plan") or {}).get("zona_horaria", "Europe/Madrid"))
+    now = datetime.now(tz)
+    nets = {a.get("platform") for a in user.get("social") or []}
+    try:
+        import youtube_bundle
+        yt = youtube_bundle.activo() and "youtube" not in nets
+    except Exception:  # noqa: BLE001
+        yt = False
+    pieces, cambios = {}, False
+    for pf in sorted((CONTENT / "users" / uid / "plans").glob("*.json"))[-10:]:
+        for p in load_json(pf, {}).get("piezas", []):
+            pieces[(pf.stem, p.get("tema"))] = p
+    for it in queue:
+        if it.get("tipo") != "reel" or it.get("status") != "scheduled" or not it.get("media"):
+            continue
+        if datetime.fromisoformat(it["publishAt"]) < now - timedelta(hours=horas_atras):
+            continue
+        redes = set(it.get("redes") or ["IG"])
+        falta = set()
+        if "tiktok" in nets and "TikTok" not in redes and not it.get("zernioPostIdExtra"):
+            falta.add("tiktok")
+        if yt and not it.get("ytBundleId") and not it.get("yt_intentado"):
+            falta.add("youtube")
+        if not falta:
+            continue
+        piece = pieces.get((it.get("date"), it.get("tema"))) or {"tema": it.get("tema"), "gancho": it.get("tema")}
+        copia = dict(it)
+        cuando = datetime.fromisoformat(it["publishAt"])
+        if cuando < now + timedelta(minutes=10):  # ya salió en Instagram: en TikTok/YouTube sale al día siguiente a la misma hora
+            copia["publishAt"] = max(cuando + timedelta(days=1), now + timedelta(minutes=10)).isoformat()
+        try:
+            pid = zernio_schedule(user, copia, piece, tz, solo=falta)
+            if pid and "tiktok" in falta:
+                it["zernioPostIdExtra"] = pid
+                it["redes"] = sorted(redes | {"TikTok"})
+            if copia.get("ytBundleId"):
+                it["ytBundleId"], it["ytUid"] = copia["ytBundleId"], copia.get("ytUid", uid)
+                it["redes"] = sorted(set(it.get("redes") or redes) | {"YouTube"})
+            if "youtube" in falta:
+                it["yt_intentado"] = True
+            log(f"  ➕ Reel «{it.get('tema', '')}» también en {', '.join(sorted(falta))} ({copia.get('publishAt', '')[:16]})")
+            cambios = True
+        except Exception as e:  # noqa: BLE001
+            log(f"  ⚠ No se pudo subir «{it.get('tema', '')}» a {', '.join(sorted(falta))}: {str(e)[:150]}")
+    if cambios:
+        save_json(qpath, queue)
 
 
 def retry_failed(user):
@@ -1706,6 +1781,10 @@ def main():
             if u.get("social"):
                 retry_failed(u)
                 zernio_reconcile(u, load_json(CONTENT / "users" / u["id"] / "queue.json", []), lambda *a: log(*a))
+                try:
+                    extender_redes(u)
+                except Exception as e:  # noqa: BLE001
+                    log(f"  ⚠ Extender a TikTok/YouTube: {str(e)[:150]}")
         for u in users:
             if only and u["id"] != only:
                 continue
