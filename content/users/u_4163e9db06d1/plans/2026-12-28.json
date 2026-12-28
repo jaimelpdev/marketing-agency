@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-28",
+  "estrategia": "Planificamos 5 piezas equilibradas de lunes a domingo, descansando el martes y el jueves. Mantenemos el foco en la técnica de pilotaje y la constancia, utilizando formatos variados como reels de error común y carruseles educativos para fomentar la comunidad sin repetir temas previos.",
+  "piezas": [
+    {
+      "id": "pmy6s3stn_4",
+      "dia": 6,
+      "hora": "14:00",
+      "tipo": "carrusel",
+      "objetivo": "comunidad",
+      "razon": "Retar a la comunidad a compartir sus marcas en gestión de combustible.",
+      "tema": "Gestionar combustible",
+      "formato": "desafío comunitario",
+      "gancho": "El reto: Calcula los litros justos sin ir pesado de más en la parrilla.",
+      "visual": "wide shot of a young man in his 20s with short brown hair sitting in an aluminium sim racing rig inside a bright home gaming room, looking thoughtfully at a big monitor showing a racing game; the person is Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no blurry background",
+      "escenas": [
+        {
+          "titulo": "Carga el depósito justo",
+          "texto": "Llevar combustible de más en la parrilla hace que el coche pese más, sea más lento y gaste más los neumáticos.",
+          "emoji": "",
+          "visual": "medium shot of a young man in his 20s facing the camera with a focused expression, hands resting on a steering wheel inside a bright home gaming room; the person is Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no blurry background",
+          "visuales": [
+            "close-up of hands typing on simulator keyboard"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "velocimetro",
+            "valor": 85,
+            "etiqueta": "eficiencia"
+          }
+        },
+        {
+          "emoji": "",
+          "visual": "over-the-shoulder view of a young man looking at a big monitor showing a racing game with telemetry data and colorful graphs, inside a bright home gaming room; the person is Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no dashboard, no blurry background",
+          "visuales": [],
+          "foto": "",
+          "grafico": null,
+          "titulo": "Diferencia con clasificación",
+          "texto": "Una vuelta rápida de clasificación con poco combustible no se parece al ritmo real de una tanda larga de carrera."
+        },
+        {
+          "emoji": "",
+          "visual": "close-up of hands gripping a sim racing steering wheel tightly, showing intense action inside a bright home gaming room. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no dashboard, no blurry background",
+          "visuales": [],
+          "foto": "",
+          "grafico": null,
+          "titulo": "Mayor desgaste de ruedas",
+          "texto": "Un coche más pesado debido al combustible extra castiga antes los neumáticos en pista y reduce el rendimiento."
+        },
+        {
+          "emoji": "",
+          "visual": "CAPTURA https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/estrategia.jpg",
+          "visuales": [],
+          "foto": "",
+          "grafico": null,
+          "titulo": "Con LAPRIQ lo ves",
+          "texto": "La estrategia calcula el ritmo y el desgaste. Es de pago: descárgala gratis en lapriq.pages.dev."
+        }
+      ],
+      "cta": "Guárdalo para tu próxima sesión",
+      "sticker": null,
+      "fondo": "ia",
+      "estilo": "racing",
+      "caption": "Gestiona el combustible en simracing y gana décimas en pista\n\n→ Carga los litros justos para evitar peso extra en la parrilla\n→ Evita que el coche sea más lento y desgaste antes los neumáticos\n→ Diferencia los tiempos de clasificación del ritmo real de carrera\n\nLAPRIQ calcula el ritmo y el desgaste con tu estrategia de carrera para optimizar el combustible.\nComenta LAPRIQ y te paso el enlace\n✅ Plan gratis para siempre: 1 simulador y el análisis de tu última vuelta",
+      "hashtags": "#simracing #simracingespana #telemetria #racingtips #lapriq",
+      "audio": "solo_musica",
+      "voz": "hombre",
+      "ritmo_voz": "normal",
+      "musica": "chill",
+      "guion": [],
+      "beats": [],
+      "estilo_visual": "clean studio photo, neutral background, bright light",
+      "visual_cierre": "racing car on track at sunset",
+      "cierre_bio": "",
+      "foto": "",
+      "anim": "slide",
+      "serie": "Desafío de la semana",
+      "episodio": 7,
+      "look": 127,
+      "plantilla": 397,
+      "layout": "cine",
+      "stickers": [
+        "⛽",
+        "🏆",
+        "📈"
+      ],
+      "producto": true,
+      "producto_nombre": "LAPRIQ",
+      "captura_url": "https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/estrategia.jpg"
+    },
+    {
+      "id": "pmy6s3stn_3",
+      "dia": 5,
+      "hora": "15:00",
+      "tipo": "historia",
+      "objetivo": "",
+      "razon": "Desmitificar una creencia del simracing para generar cercanía.",
+      "tema": "Salidas con coches manuales",
+      "formato": "mito vs realidad",
+      "gancho": "Si sueltas el embrague demasiado rápido, provocas pérdida de tracción.",
+      "visual": "cockpit view of racing simulator with steering wheel",
+      "escenas": [
+        {
+          "titulo": "Mito o realidad",
+          "texto": "Ayuda moderada evita derrapes inútiles en salidas con coches potentes.",
+          "emoji": "",
+          "visual": "driver hands holding racing wheel firmly",
+          "visuales": [
+            "driver hands holding racing wheel firmly"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "objetivo",
+            "etiqueta": "tracción"
+          }
+        }
+      ],
+      "cta": "Cuéntame por mensaje",
+      "sticker": {
+        "tipo": "pregunta",
+        "texto": "¿Usas ayudas electrónicas en tus carreras?",
+        "opciones": [],
+        "auto": true
+      },
+      "fondo": "ia",
+      "estilo": "animado",
+      "caption": "Controlar el embrague en las salidas evita que pierdas tiempo y tracción desde el primer metro. ¿Sueles calar el coche al arrancar en las parrillas?",
+      "hashtags": "",
+      "audio": "voz_y_musica",
+      "voz": "hombre",
+      "ritmo_voz": "normal",
+      "musica": "ambiental",
+      "guion": [
+        "Si sueltas el embrague demasiado rápido, provocas pérdida de tracción.",
+        "Mantén las revoluciones en el punto óptimo antes de arrancar.",
+        "Suelta el pedal de forma progresiva según la potencia del coche.",
+        "Notarás que el coche sale con fuerza sin perder adherencia en el asfalto."
+      ],
+      "beats": [
+        {
+          "t": "Si sueltas el embrague demasiado rápido, provocas pérdida de tracción.",
+          "img": "side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, the left foot suddenly releasing the clutch pedal aggressively. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no road, no dashboard"
+        },
+        {
+          "t": "Mantén las revoluciones en el punto óptimo antes de arrancar.",
+          "img": "medium shot of the young man sitting in the rig facing forward, showing a tense and concentrated expression while looking at the monitor; the person is Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no road, no dashboard"
+        },
+        {
+          "t": "Suelta el pedal de forma progresiva según la potencia del coche.",
+          "img": "side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, the left foot smoothly and progressively releasing the clutch pedal. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no road, no dashboard"
+        },
+        {
+          "t": "Notarás que el coche sale con fuerza sin perder adherencia en el asfalto.",
+          "img": "close-up of the driver's hands holding the steering wheel firmly with a focused expression, cockpit view of the racing game on screen showing smooth forward movement. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no road, no dashboard"
+        }
+      ],
+      "estilo_visual": "bright and sharp photography, vivid colors, highly detailed, no blur",
+      "visual_cierre": "driver hands holding racing wheel firmly",
+      "cierre_bio": "Si quieres mejorar tus tiempos de salida y aprender más trucos, echa un vistazo al enlace de la bio.",
+      "foto": "",
+      "anim": "slide",
+      "serie": "Mito o realidad",
+      "episodio": 19,
+      "look": 17,
+      "plantilla": 1652,
+      "layout": "faceless",
+      "stickers": [
+        "🧠",
+        "❓",
+        "🏁"
+      ],
+      "entrada": "USAR EL EMBRAGUE EN LAS SALIDAS CON COCHES MANUALES",
+      "nota": 8.0,
+      "persona": "Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood"
+    }
+  ]
+}

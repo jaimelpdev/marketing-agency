@@ -1,72 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-12-02",
-      "tema": "Detrás de la app: telemetría en tiempo real",
-      "formato": "mini tutorial",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 1743,
-      "look": 125,
-      "serie": "Detrás de la app",
-      "objetivo": "confianza"
-    },
-    {
-      "date": "2026-12-02",
-      "tema": "Calibración de presión de neumáticos en tiempo real",
-      "formato": "Detrás de la app",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 1632,
-      "look": 125,
-      "serie": "Detrás de la app",
-      "objetivo": "confianza"
-    },
-    {
-      "date": "2026-12-02",
-      "tema": "Telemetría en pista mojada",
-      "formato": "detrás de la app",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 1495,
-      "look": 218,
-      "serie": "Detrás de la app",
-      "objetivo": "alcance"
-    },
-    {
-      "date": "2026-12-03",
-      "tema": "Puntos de referencia en curvas rápidas (Assetto Corsa)",
-      "formato": "lista rápida",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 316,
-      "look": 89,
-      "serie": "Tip rápido del día",
-      "objetivo": "alcance"
-    },
-    {
-      "date": "2026-12-03",
-      "tema": "Puntos de referencia en curvas rápidas (ACC)",
-      "formato": "lista",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 710,
-      "look": 235,
-      "serie": "Tip rápido del día",
-      "objetivo": "alcance"
-    },
-    {
-      "date": "2026-12-03",
-      "tema": "Mira lejos: anticipación de la línea en curvas largas",
-      "formato": "Tip rápido del día",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 1190,
-      "look": 235,
-      "serie": "Tip rápido del día",
-      "objetivo": "alcance"
-    },
-    {
       "date": "2026-12-03",
       "tema": "Trail braking en fase media",
       "formato": "mini tutorial",
@@ -629,7 +563,7 @@
       "date": "2026-12-17",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️56 💬1] Errores con el cambio de marcha en simracing que arruinan tus tiempos → Compara las marchas que usas en cada curva con tu referencia exacta."
+      "tema": "[IG · ❤️57 💬1] Errores con el cambio de marcha en simracing que arruinan tus tiempos → Compara las marchas que usas en cada curva con tu referencia exacta."
     },
     {
       "date": "2026-12-17",
@@ -929,7 +863,7 @@
       "date": "2026-12-22",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️85 💬1] Pérdida de tracción en curva: el error al soltar el acelerador → Dosifica el acelerador de forma suave en lugar de cortar gas de golpe. → Ev"
+      "tema": "[IG · ❤️86 💬1] Pérdida de tracción en curva: el error al soltar el acelerador → Dosifica el acelerador de forma suave en lugar de cortar gas de golpe. → Ev"
     },
     {
       "date": "2026-12-23",
@@ -1125,6 +1059,23 @@
       "objetivo": "comunidad"
     },
     {
+      "date": "2026-12-27",
+      "tema": "Preparar el adelantamiento",
+      "formato": "el error que todos cometen",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 2106,
+      "look": 168,
+      "serie": "",
+      "objetivo": "comunidad"
+    },
+    {
+      "date": "2026-12-27",
+      "tipo": "reel",
+      "src": "red",
+      "tema": "[IG · ❤️30 💬1] Derrapar en simracing: cómo encontrar el límite del neumático → Busca el chirrido de las ruedas en el volante → Controla ese pequeño desliza"
+    },
+    {
       "date": "2026-12-28",
       "tema": "Setup del coche",
       "formato": "lista rápida",
@@ -1191,6 +1142,17 @@
       "objetivo": "comunidad"
     },
     {
+      "date": "2026-12-29",
+      "tema": "Gestionar combustible",
+      "formato": "top o lista",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 851,
+      "look": 22,
+      "serie": "",
+      "objetivo": "confianza"
+    },
+    {
       "date": "2026-12-30",
       "tema": "Telemetría",
       "formato": "detrás de las cámaras",
@@ -1224,6 +1186,17 @@
       "objetivo": "confianza"
     },
     {
+      "date": "2026-12-30",
+      "tema": "Después de un error",
+      "formato": "guía paso a paso",
+      "tipo": "carrusel",
+      "layout": "tarjeta",
+      "plantilla": 1900,
+      "look": 132,
+      "serie": "",
+      "objetivo": ""
+    },
+    {
       "date": "2026-12-31",
       "tema": "Vértice tardío",
       "formato": "desafío comunitario",
@@ -1246,39 +1219,6 @@
       "objetivo": ""
     },
     {
-      "date": "2026-12-27",
-      "tema": "Preparar el adelantamiento",
-      "formato": "el error que todos cometen",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 2106,
-      "look": 168,
-      "serie": "",
-      "objetivo": "comunidad"
-    },
-    {
-      "date": "2026-12-29",
-      "tema": "Gestionar combustible",
-      "formato": "top o lista",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 851,
-      "look": 22,
-      "serie": "",
-      "objetivo": "confianza"
-    },
-    {
-      "date": "2026-12-30",
-      "tema": "Después de un error",
-      "formato": "guía paso a paso",
-      "tipo": "carrusel",
-      "layout": "tarjeta",
-      "plantilla": 1900,
-      "look": 132,
-      "serie": "",
-      "objetivo": ""
-    },
-    {
       "date": "2026-12-31",
       "tema": "Grados de rotación",
       "formato": "tip rápido del día",
@@ -1297,6 +1237,61 @@
       "layout": "cine",
       "plantilla": 1694,
       "look": 96,
+      "serie": "Desafío de la semana",
+      "objetivo": "comunidad"
+    },
+    {
+      "date": "2026-12-28",
+      "tema": "Trazada",
+      "formato": "el error que todos cometen",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 809,
+      "look": 199,
+      "serie": "Tip rápido del día",
+      "objetivo": "alcance"
+    },
+    {
+      "date": "2026-12-29",
+      "tema": "Grados de rotación",
+      "formato": "guía paso a paso",
+      "tipo": "carrusel",
+      "layout": "cine",
+      "plantilla": 1858,
+      "look": 53,
+      "serie": "",
+      "objetivo": ""
+    },
+    {
+      "date": "2026-12-31",
+      "tema": "Telemetría",
+      "formato": "detrás de las cámaras",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 603,
+      "look": 163,
+      "serie": "Detrás de la app",
+      "objetivo": "conversion"
+    },
+    {
+      "date": "2027-01-02",
+      "tema": "Ayudas",
+      "formato": "mito vs realidad",
+      "tipo": "historia",
+      "layout": "faceless",
+      "plantilla": 1652,
+      "look": 17,
+      "serie": "Mito o realidad",
+      "objetivo": ""
+    },
+    {
+      "date": "2027-01-03",
+      "tema": "Gestionar combustible",
+      "formato": "desafío comunitario",
+      "tipo": "carrusel",
+      "layout": "cine",
+      "plantilla": 397,
+      "look": 127,
       "serie": "Desafío de la semana",
       "objetivo": "comunidad"
     }
