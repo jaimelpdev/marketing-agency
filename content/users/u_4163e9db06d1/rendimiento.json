@@ -1291,18 +1291,19 @@
    "bolsa": "b-2026-12-17-04-reel",
    "formula": "error común",
    "m": {
-    "views": 1561,
-    "reach": 1161,
-    "impressions": 1561,
-    "likes": 24,
+    "views": 1622,
+    "reach": 1203,
+    "impressions": 1622,
+    "likes": 25,
     "comments": 1,
-    "shares": 0,
+    "shares": 1,
     "saves": 3,
     "follows": 0,
-    "avg_watch": 8.71,
+    "avg_watch": 8.74,
     "retencion": 0.51
    },
-   "medido": "2026-12-25T04:24:50.556545+00:00"
+   "medido": "2026-12-28T22:33:04.996503+00:00",
+   "fija": true
   },
   "6b24bb749e94927dec5c2b8e": {
    "fecha": "2026-12-19T09:00:00+01:00",
@@ -1758,6 +1759,6 @@
    "formula": "directo"
   }
  },
- "actualizado": "2026-12-28T14:16:53.070845+00:00",
+ "actualizado": "2026-12-28T22:33:04.996503+00:00",
  "ultimo_reciclado": "2026-12-12T05:24:54.328378+01:00"
 }
