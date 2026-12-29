@@ -2172,5 +2172,29 @@
       "IG"
     ],
     "zernioPostId": "6b31ea70cd9c9cb5e5d7f48b"
+  },
+  {
+    "id": "2027-01-01-auto-reel",
+    "date": "2026-12-29",
+    "source": "bolsa",
+    "tipo": "reel",
+    "tema": "",
+    "publishAt": "2027-01-01T14:00:00+01:00",
+    "caption": "",
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
+  },
+  {
+    "id": "2027-01-01-auto-historia",
+    "date": "2026-12-29",
+    "source": "bolsa",
+    "tipo": "historia",
+    "tema": "",
+    "publishAt": "2027-01-01T09:00:00+01:00",
+    "caption": "",
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
   }
 ]
