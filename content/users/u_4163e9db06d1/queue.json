@@ -2024,12 +2024,23 @@
     "date": "2026-12-25",
     "source": "auto",
     "tipo": "historia",
-    "tema": "",
+    "tema": "Audio para detectar deslizamientos",
     "publishAt": "2026-12-30T10:00:00+01:00",
     "caption": "",
-    "media": [],
-    "status": "hueco",
-    "attempts": 0
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-27-01-reel/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "Cometer este error con los neumáticos te hace perder agarre.",
+    "producto": true,
+    "bolsa": "b-2026-12-27-01-reel",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-27-01-reel/cover.jpg",
+    "redes": [
+      "IG"
+    ],
+    "zernioPostId": "6b33361ea9108f4ef4356291",
+    "revisada": true
   },
   {
     "id": "2026-12-24-04-reel",
@@ -2113,6 +2124,30 @@
     "yt_intentado": true
   },
   {
+    "id": "2027-01-01-auto-historia",
+    "date": "2026-12-29",
+    "source": "bolsa",
+    "tipo": "historia",
+    "tema": "",
+    "publishAt": "2027-01-01T09:00:00+01:00",
+    "caption": "",
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
+  },
+  {
+    "id": "2027-01-01-auto-reel",
+    "date": "2026-12-29",
+    "source": "bolsa",
+    "tipo": "reel",
+    "tema": "",
+    "publishAt": "2027-01-01T14:00:00+01:00",
+    "caption": "",
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
+  },
+  {
     "id": "2026-12-27-02-carrusel",
     "date": "2026-12-27",
     "source": "auto",
@@ -2174,27 +2209,26 @@
     "zernioPostId": "6b31ea70cd9c9cb5e5d7f48b"
   },
   {
-    "id": "2027-01-01-auto-reel",
+    "id": "2026-12-29-05-reel",
     "date": "2026-12-29",
-    "source": "bolsa",
+    "source": "auto",
     "tipo": "reel",
-    "tema": "",
-    "publishAt": "2027-01-01T14:00:00+01:00",
-    "caption": "",
-    "media": [],
-    "status": "hueco",
-    "attempts": 0
-  },
-  {
-    "id": "2027-01-01-auto-historia",
-    "date": "2026-12-29",
-    "source": "bolsa",
-    "tipo": "historia",
-    "tema": "",
-    "publishAt": "2027-01-01T09:00:00+01:00",
-    "caption": "",
-    "media": [],
-    "status": "hueco",
-    "attempts": 0
+    "tema": "Muelles y amortiguadores",
+    "publishAt": "2027-01-04T14:00:00+01:00",
+    "caption": "Rigidez de muelles en simracing: ¿por qué pierdes el vértice?\n\n→ Si ablandas los muelles delanteros, el coche copia mejor el asfalto y el morro se hunde.\n→ Si están demasiado duros, el coche rebota y pierde agarre en pleno giro.\n→ Ajusta la rigidez delantera y trasera para buscar el equilibrio perfecto en cada curva.\n\nLAPRIQ te da gratis un setup de partida por circuito.\nDescárgala gratis desde el enlace de la bio.\n✅ Plan gratis para siempre: 1 simulador y el análisis de tu última vuelta\n\n#simracing #simracingsetup #setup #pilotajevirtual #lapriq",
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-24-02-reel/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "Si ablandas los muelles delanteros, el coche copia mejor el asfalto.",
+    "producto": true,
+    "bolsa": "b-2026-12-24-02-reel",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-24-02-reel/cover.jpg",
+    "redes": [
+      "IG",
+      "TikTok"
+    ],
+    "zernioPostId": "6b333f9ecd06aaefddf7741e"
   }
 ]

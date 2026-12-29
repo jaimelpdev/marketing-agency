@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-29",
+  "estrategia": "Planificamos 5 piezas para los próximos 7 días, intercalando días de publicación con días de descanso para mantener la atención sin saturar. Publicaremos el día 0, 1, 3, 4 y 6, descansando el 2 y el 5. El hilo conductor se centra en estrategias de carrera y control del coche, combinando reels de alcance y carruseles de comunidad.",
+  "piezas": [
+    {
+      "id": "pmy87dj0d_4",
+      "dia": 6,
+      "hora": "14:00",
+      "tipo": "reel",
+      "objetivo": "comunidad",
+      "razon": "Aportar valor práctico con un consejo de técnica de pilotaje muy demandado.",
+      "tema": "Batería del volante",
+      "formato": "el error que todos cometen",
+      "gancho": "Quedarse sin batería en el volante arruina toda la sesión.",
+      "visual": "two sports cars racing closely entering braking zone",
+      "escenas": [
+        {
+          "titulo": "Salida limpia",
+          "texto": "Busca la trazada exterior para tener mejor tracción.",
+          "emoji": "",
+          "visual": "race car overtaking another on curved track",
+          "visuales": [
+            "race car overtaking another on curved track"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "ruta",
+            "desde": "Aspirante",
+            "hasta": "Adelantamiento"
+          }
+        }
+      ],
+      "cta": "Síguenos para no perderte ningún consejo de carrera",
+      "sticker": null,
+      "fondo": "ia",
+      "estilo": "animado",
+      "caption": "Batería baja en el volante y adiós carrera: evita el desastre\n\n→ Conecta siempre el dispositivo por cable antes de competir\n→ Así evitas cortes en plena sesión\n→ LAPRIQ funciona igual con volante, mando o teclado\n\nLAPRIQ funciona igual con volante, mando o teclado.\nComenta LAPRIQ y te paso el enlace.\n✅ Gratis para empezar y sin tarjeta · Windows 10 y 11",
+      "hashtags": "#simracing #volante #simracingespana #simracingsetup #lapriq",
+      "audio": "voz_y_musica",
+      "voz": "hombre",
+      "ritmo_voz": "energico",
+      "musica": "energetica",
+      "guion": [
+        "Quedarse sin batería en el volante arruina toda la sesión.",
+        "Conecta siempre el dispositivo por cable antes de competir.",
+        "LAPRIQ funciona igual con volante, mando o teclado.",
+        "Comenta LAPRIQ y te paso el enlace."
+      ],
+      "beats": [
+        {
+          "t": "Quedarse sin batería en el volante arruina toda la sesión.",
+          "img": "close-up of the driver's hands on a sim racing steering wheel with buttons, mounted on an aluminium rig, holding a dead steering wheel with a low battery warning icon on the monitor. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no text, no logos"
+        },
+        {
+          "t": "Conecta siempre el dispositivo por cable antes de competir.",
+          "img": "medium shot of the person of front, holding a USB cable and looking at the steering wheel with a focused expression; the person is Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no text, no logos"
+        },
+        {
+          "t": "LAPRIQ funciona igual con volante, mando o teclado.",
+          "img": "side view, close-up of the driver's hands on a sim racing steering wheel with buttons, mounted on an aluminium rig, typing on a keyboard next to the wheel. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no text, no logos"
+        },
+        {
+          "t": "Comenta LAPRIQ y te paso el enlace.",
+          "img": "medium shot of the driver in the sim racing rig smiling and nodding at the camera; the person is Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no text, no logos"
+        }
+      ],
+      "estilo_visual": "bright and crisp photography, vivid colors, sharp focus, professional lighting, no blur",
+      "visual_cierre": "driver celebrating good lap time in simulator setup",
+      "cierre_bio": "Descarga gratis la app en el enlace de la bio para cuidar cada detalle.",
+      "foto": "",
+      "anim": "fade",
+      "serie": "",
+      "episodio": 0,
+      "look": 158,
+      "plantilla": 1404,
+      "layout": "faceless",
+      "stickers": [
+        "🏎️",
+        "🏁",
+        "📈"
+      ],
+      "producto": true,
+      "producto_nombre": "LAPRIQ",
+      "captura_url": "https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/telemetria_vuelta.jpg",
+      "entrada": "COMPROBAR LA CARGA DE LA BATERÍA EN VOLANTES INALÁMBRICOS",
+      "nota": 7.0,
+      "persona": "Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood"
+    }
+  ]
+}

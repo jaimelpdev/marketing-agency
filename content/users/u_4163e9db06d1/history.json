@@ -1,50 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-12-03",
-      "tema": "Trail braking en fase media",
-      "formato": "mini tutorial",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 977,
-      "look": 72,
-      "serie": "Tip rápido del día",
-      "objetivo": "confianza"
-    },
-    {
-      "date": "2026-12-04",
-      "tema": "Mito del pedal de freno de dos piezas",
-      "formato": "mito vs realidad",
-      "tipo": "historia",
-      "layout": "faceless",
-      "plantilla": 1365,
-      "look": 199,
-      "serie": "Mito o realidad",
-      "objetivo": ""
-    },
-    {
-      "date": "2026-12-04",
-      "tema": "Setup lluvia vs seco – qué cambia",
-      "formato": "comparativa",
-      "tipo": "carrusel",
-      "layout": "cine",
-      "plantilla": 1119,
-      "look": 89,
-      "serie": "",
-      "objetivo": ""
-    },
-    {
-      "date": "2026-12-04",
-      "tema": "Más presión de neumáticos siempre mejora la velocidad",
-      "formato": "Mito o realidad",
-      "tipo": "historia",
-      "layout": "faceless",
-      "plantilla": 1437,
-      "look": 89,
-      "serie": "Mito o realidad",
-      "objetivo": ""
-    },
-    {
       "date": "2026-12-04",
       "tema": "Pedal de freno de dos piezas",
       "formato": "mito vs realidad",
@@ -131,12 +87,6 @@
       "look": 40,
       "serie": "",
       "objetivo": "alcance"
-    },
-    {
-      "date": "2026-12-06",
-      "tipo": "reel",
-      "src": "red",
-      "tema": "[IG · ❤️27 💬1] FOV incorrecto en Assetto Corsa: frena siempre a tiempo → Coloca la pantalla justo detrás de la base del volante → Usa una calculadora onlin"
     },
     {
       "date": "2026-12-07",
@@ -1073,7 +1023,7 @@
       "date": "2026-12-27",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️30 💬1] Derrapar en simracing: cómo encontrar el límite del neumático → Busca el chirrido de las ruedas en el volante → Controla ese pequeño desliza"
+      "tema": "[IG · ❤️36 💬1] Derrapar en simracing: cómo encontrar el límite del neumático → Busca el chirrido de las ruedas en el volante → Controla ese pequeño desliza"
     },
     {
       "date": "2026-12-28",
@@ -1131,6 +1081,17 @@
       "objetivo": "alcance"
     },
     {
+      "date": "2026-12-28",
+      "tema": "Trazada",
+      "formato": "el error que todos cometen",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 809,
+      "look": 199,
+      "serie": "Tip rápido del día",
+      "objetivo": "alcance"
+    },
+    {
       "date": "2026-12-29",
       "tema": "Vértice tardío",
       "formato": "desafío comunitario",
@@ -1151,6 +1112,17 @@
       "look": 22,
       "serie": "",
       "objetivo": "confianza"
+    },
+    {
+      "date": "2026-12-29",
+      "tema": "Grados de rotación",
+      "formato": "guía paso a paso",
+      "tipo": "carrusel",
+      "layout": "cine",
+      "plantilla": 1858,
+      "look": 53,
+      "serie": "",
+      "objetivo": ""
     },
     {
       "date": "2026-12-30",
@@ -1230,39 +1202,6 @@
       "objetivo": "alcance"
     },
     {
-      "date": "2027-01-02",
-      "tema": "Sesiones cortas y centradas",
-      "formato": "desafío comunitario",
-      "tipo": "carrusel",
-      "layout": "cine",
-      "plantilla": 1694,
-      "look": 96,
-      "serie": "Desafío de la semana",
-      "objetivo": "comunidad"
-    },
-    {
-      "date": "2026-12-28",
-      "tema": "Trazada",
-      "formato": "el error que todos cometen",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 809,
-      "look": 199,
-      "serie": "Tip rápido del día",
-      "objetivo": "alcance"
-    },
-    {
-      "date": "2026-12-29",
-      "tema": "Grados de rotación",
-      "formato": "guía paso a paso",
-      "tipo": "carrusel",
-      "layout": "cine",
-      "plantilla": 1858,
-      "look": 53,
-      "serie": "",
-      "objetivo": ""
-    },
-    {
       "date": "2026-12-31",
       "tema": "Telemetría",
       "formato": "detrás de las cámaras",
@@ -1272,6 +1211,17 @@
       "look": 163,
       "serie": "Detrás de la app",
       "objetivo": "conversion"
+    },
+    {
+      "date": "2027-01-02",
+      "tema": "Sesiones cortas y centradas",
+      "formato": "desafío comunitario",
+      "tipo": "carrusel",
+      "layout": "cine",
+      "plantilla": 1694,
+      "look": 96,
+      "serie": "Desafío de la semana",
+      "objetivo": "comunidad"
     },
     {
       "date": "2027-01-02",
@@ -1293,6 +1243,61 @@
       "plantilla": 397,
       "look": 127,
       "serie": "Desafío de la semana",
+      "objetivo": "comunidad"
+    },
+    {
+      "date": "2026-12-29",
+      "tema": "Acelerador progresivo",
+      "formato": "el error que todos cometen",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1816,
+      "look": 230,
+      "serie": "Tip rápido del día",
+      "objetivo": "alcance"
+    },
+    {
+      "date": "2026-12-30",
+      "tema": "Gestionar combustible",
+      "formato": "desafío comunitario",
+      "tipo": "carrusel",
+      "layout": "cine",
+      "plantilla": 561,
+      "look": 84,
+      "serie": "Desafío de la semana",
+      "objetivo": "comunidad"
+    },
+    {
+      "date": "2027-01-01",
+      "tema": "Telemetría",
+      "formato": "detrás de las cámaras",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1610,
+      "look": 194,
+      "serie": "Detrás de la app",
+      "objetivo": "confianza"
+    },
+    {
+      "date": "2027-01-02",
+      "tema": "Ayudas",
+      "formato": "mito vs realidad",
+      "tipo": "historia",
+      "layout": "faceless",
+      "plantilla": 355,
+      "look": 48,
+      "serie": "Mito o realidad",
+      "objetivo": ""
+    },
+    {
+      "date": "2027-01-04",
+      "tema": "Preparar el adelantamiento",
+      "formato": "el error que todos cometen",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1404,
+      "look": 158,
+      "serie": "",
       "objetivo": "comunidad"
     }
   ]
