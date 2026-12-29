@@ -2905,7 +2905,7 @@
     "caption": "Estrategia de boxes en simracing: calcula el momento justo de entrada\n\n→ Monitorea el desgaste de tus neumáticos durante la tanda para evitar perder rendimiento valioso.\n→ Programa la entrada a boxes antes de que el agarre baje demasiado.\n→ Mantén un ritmo constante en pista sin sorpresas desagradables al final.\n\n¿Sueles calcular las paradas o entras sobre la marcha?\n\n#simracing #simracingespana #racingtips #consejossimracing #lapriq",
     "nota": 8.0,
     "created": "2026-12-27",
-    "status": "pendiente",
+    "status": "lista",
     "dir": 2,
     "veo": {
       "clips": [
@@ -2929,6 +2929,23 @@
       "ritmo": "+8%",
       "musica": "hiphop",
       "hashtags": "#simracing #simracingespana #racingtips #consejossimracing #lapriq"
+    },
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-27-02-reel/video.mp4"
+    ],
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-27-02-reel/cover.jpg",
+    "fuente": "ia-hf+galeria+pexels",
+    "listo": "2026-12-29T13:47",
+    "voz_ok": true,
+    "revisada": true,
+    "prediccion": {
+      "gancho": 62,
+      "retencion": 48,
+      "viral": 42,
+      "motivo": "Usa la fórmula de error común en el texto, pero la animación 3D inicial y la estrategia de boxes atraen menos que los errores directos de pilotaje en pista.",
+      "mejora": "Muestra en el segundo 1 gameplay real de un coche trompeando o perdiendo tiempo en la entrada a boxes para dar impacto visual inmediato.",
+      "v": 1,
+      "modelo": "gemini-3.5-flash"
     }
   },
   {
@@ -2940,7 +2957,7 @@
     "caption": "¿Sientes que el volante te miente en las curvas?\n\n→ Un gain demasiado alto satura el motor y oculta los detalles del agarre.\n→ Modifica la ganancia para equilibrar la fuerza con tu base.\n→ Evita sobrecargas y recupera la información del asfalto.\n\nLAPRIQ funciona igual con volante, mando o teclado.\nComenta LAPRIQ y te paso el enlace.\n✅ Gratis para empezar y sin tarjeta · Windows 10 y 11\n\n#simracing #simracingsetup #volante #ffb #lapriq",
     "nota": 9.0,
     "created": "2026-12-27",
-    "status": "pendiente",
+    "status": "lista",
     "dir": 2,
     "veo": {
       "clips": [
@@ -2963,6 +2980,23 @@
         "t": "LAPRIQ funciona igual con volante, mando o teclado. Comenta LAPRIQ y te paso el enlace.",
         "url": "https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/telemetria_vuelta.jpg"
       }
+    },
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-27-03-reel/video.mp4"
+    ],
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-27-03-reel/cover.jpg",
+    "fuente": "ia-hf+galeria+pexels",
+    "listo": "2026-12-29T13:38",
+    "voz_ok": true,
+    "revisada": true,
+    "prediccion": {
+      "gancho": 32,
+      "retencion": 45,
+      "viral": 28,
+      "motivo": "El gancho es una declaración descriptiva similar a la versión de 276 visualizaciones y la estética de animación inicial descuadra con el público de simracing.",
+      "mejora": "Empieza con un error en acción real diciendo: 'Si notas el volante duro pero no sientes el agarre, estás cometiendo este error'.",
+      "v": 1,
+      "modelo": "gemini-3.6-flash"
     }
   },
   {
@@ -3109,7 +3143,7 @@
     "caption": "",
     "nota": 8.0,
     "created": "2026-12-29",
-    "status": "pendiente",
+    "status": "lista",
     "dir": 2,
     "veo": {
       "clips": [
@@ -3133,7 +3167,15 @@
       "ritmo": "+8%",
       "musica": "chill",
       "hashtags": "#simracing #telemetria #setup #simracingsetup #lapriq"
-    }
+    },
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-29-02-historia/video.mp4"
+    ],
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-29-02-historia/cover.jpg",
+    "fuente": "galeria+pexels",
+    "listo": "2026-12-29T13:40",
+    "voz_ok": true,
+    "revisada": true
   },
   {
     "id": "b-2026-12-29-03-historia",

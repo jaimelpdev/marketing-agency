@@ -1147,18 +1147,19 @@
    "bolsa": "b-2026-12-16-01-reel",
    "formula": "error común",
    "m": {
-    "views": 9219,
-    "reach": 8019,
-    "impressions": 9219,
-    "likes": 81,
+    "views": 10406,
+    "reach": 9040,
+    "impressions": 10406,
+    "likes": 86,
     "comments": 1,
     "shares": 8,
-    "saves": 18,
+    "saves": 20,
     "follows": 0,
-    "avg_watch": 12.21,
-    "retencion": 0.53
+    "avg_watch": 12.37,
+    "retencion": 0.54
    },
-   "medido": "2026-12-25T19:21:19.564127+00:00"
+   "medido": "2026-12-29T13:32:32.263574+00:00",
+   "fija": true
   },
   "6b22692a3d37c99c416e2aa7": {
    "fecha": "2026-12-17T14:00:00+01:00",
@@ -1430,7 +1431,8 @@
     "follows": 0,
     "avg_watch": 0
    },
-   "medido": "2026-12-25T12:13:31.299013+00:00"
+   "medido": "2026-12-29T13:32:32.263574+00:00",
+   "fija": true
   },
   "6b2a0495a0c62c11ee4b271e": {
    "fecha": "2026-12-28T14:00:00+01:00",
@@ -1441,7 +1443,20 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-20-03-reel/video.mp4"
    ],
    "bolsa": "b-2026-12-20-03-reel",
-   "formula": "directo"
+   "formula": "directo",
+   "m": {
+    "views": 372,
+    "reach": 310,
+    "impressions": 372,
+    "likes": 10,
+    "comments": 3,
+    "shares": 0,
+    "saves": 3,
+    "follows": 0,
+    "avg_watch": 6.94,
+    "retencion": 0.32
+   },
+   "medido": "2026-12-29T13:32:32.263574+00:00"
   },
   "6b2b533b40aaab89e07a92a9": {
    "fecha": "2026-12-23T11:00:00+01:00",
@@ -1594,7 +1609,7 @@
     "follows": 0,
     "avg_watch": 0
    },
-   "medido": "2026-12-27T11:48:50.318781+00:00"
+   "medido": "2026-12-29T13:32:32.263574+00:00"
   },
   "6b2df63499a4276bf4e44f6e": {
    "fecha": "2026-12-29T14:00:00+01:00",
@@ -1618,18 +1633,18 @@
    "bolsa": "b-2026-12-22-04-reel",
    "formula": "directo",
    "m": {
-    "views": 601,
-    "reach": 490,
-    "impressions": 601,
-    "likes": 6,
+    "views": 642,
+    "reach": 516,
+    "impressions": 642,
+    "likes": 7,
     "comments": 1,
     "shares": 0,
     "saves": 0,
     "follows": 0,
-    "avg_watch": 6.77,
-    "retencion": 0.32
+    "avg_watch": 6.93,
+    "retencion": 0.33
    },
-   "medido": "2026-12-27T17:46:08.254844+00:00"
+   "medido": "2026-12-29T13:32:32.263574+00:00"
   },
   "6b2fa72edf787169ca1d5b6c": {
    "fecha": "2026-12-27T09:00:00+01:00",
@@ -1734,7 +1749,19 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-25-02-reel/video.mp4"
    ],
    "bolsa": "b-2026-12-25-02-reel",
-   "formula": "error común"
+   "formula": "error común",
+   "m": {
+    "views": 160,
+    "reach": 133,
+    "impressions": 160,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0,
+    "avg_watch": 0
+   },
+   "medido": "2026-12-29T13:32:32.263574+00:00"
   },
   "6b31e4aa4e4e34ed0229b391": {
    "fecha": "2026-12-29T09:00:00+01:00",
@@ -1757,8 +1784,32 @@
     "media/u_4163e9db06d1/2026-12-28/2026-12-28-02-carrusel/01.jpg"
    ],
    "formula": "directo"
+  },
+  "6b33361ea9108f4ef4356291": {
+   "fecha": "2026-12-30T10:00:00+01:00",
+   "tipo": "historia",
+   "tema": "Audio para detectar deslizamientos",
+   "gancho": "Cometer este error con los neumáticos te hace perder agarre.",
+   "producto": true,
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-27-01-reel/video.mp4"
+   ],
+   "bolsa": "b-2026-12-27-01-reel",
+   "formula": "error común"
+  },
+  "6b333f9ecd06aaefddf7741e": {
+   "fecha": "2027-01-04T14:00:00+01:00",
+   "tipo": "reel",
+   "tema": "Muelles y amortiguadores",
+   "gancho": "Si ablandas los muelles delanteros, el coche copia mejor el asfalto.",
+   "producto": true,
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-24-02-reel/video.mp4"
+   ],
+   "bolsa": "b-2026-12-24-02-reel",
+   "formula": "directo"
   }
  },
- "actualizado": "2026-12-29T04:24:54.958856+00:00",
+ "actualizado": "2026-12-29T13:32:32.263574+00:00",
  "ultimo_reciclado": "2026-12-12T05:24:54.328378+01:00"
 }

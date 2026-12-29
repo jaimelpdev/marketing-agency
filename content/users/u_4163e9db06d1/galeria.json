@@ -914,9 +914,9 @@
    "origen": "lapriq-app",
    "k": "lapriq-muro-panel",
    "fecha": "2026-12-08",
-   "usos": 3,
+   "usos": 5,
    "revisado": true,
-   "ultimo": "2026-12-29T04:48"
+   "ultimo": "2026-12-29T13:45"
   },
   {
    "id": "lapriq-taller-escena-0",
@@ -970,9 +970,9 @@
    "origen": "lapriq-app",
    "k": "lapriq-taller-panel",
    "fecha": "2026-12-08",
-   "usos": 6,
+   "usos": 7,
    "revisado": true,
-   "ultimo": "2026-12-27T02:22"
+   "ultimo": "2026-12-29T13:38"
   },
   {
    "id": "lapriq-taller-panel-1",
@@ -984,9 +984,9 @@
    "origen": "lapriq-app",
    "k": "lapriq-taller-panel",
    "fecha": "2026-12-08",
-   "usos": 5,
+   "usos": 6,
    "revisado": true,
-   "ultimo": "2026-12-26T08:46"
+   "ultimo": "2026-12-29T13:35"
   },
   {
    "id": "lapriq-taller-panel-2",
@@ -998,9 +998,9 @@
    "origen": "lapriq-app",
    "k": "lapriq-taller-panel",
    "fecha": "2026-12-08",
-   "usos": 8,
+   "usos": 9,
    "revisado": true,
-   "ultimo": "2026-12-26T11:48"
+   "ultimo": "2026-12-29T13:38"
   },
   {
    "id": "lapriq-taller-panel-3",
@@ -1095,9 +1095,9 @@
    "origen": "lapriq-app",
    "k": "lapriq-aula-panel",
    "fecha": "2026-12-08",
-   "usos": 4,
+   "usos": 5,
    "revisado": true,
-   "ultimo": "2026-12-26T11:37"
+   "ultimo": "2026-12-29T13:45"
   },
   {
    "id": "lapriq-oficina-escena-0",
@@ -1123,9 +1123,9 @@
    "origen": "lapriq-app",
    "k": "lapriq-radio-panel",
    "fecha": "2026-12-08",
-   "usos": 2,
+   "usos": 3,
    "revisado": true,
-   "ultimo": "2026-12-27T17:52"
+   "ultimo": "2026-12-29T13:38"
   },
   {
    "id": "b-2026-12-09-01-reel-0-0",
@@ -1920,10 +1920,10 @@
    "origen": "b-2026-12-18-01-reel",
    "k": 3,
    "fecha": "2026-12-23",
-   "usos": 2,
+   "usos": 3,
    "estilo": "animado",
    "revisado": true,
-   "ultimo": "2026-12-27T17:50"
+   "ultimo": "2026-12-29T13:38"
   },
   {
    "id": "b-2026-12-22-04-reel-hf1-0-0",
@@ -2040,10 +2040,10 @@
    "origen": "b-2026-12-18-02-reel",
    "k": 3,
    "fecha": "2026-12-24",
-   "usos": 5,
+   "usos": 6,
    "estilo": "animado",
    "revisado": true,
-   "ultimo": "2026-12-29T04:57"
+   "ultimo": "2026-12-29T13:32"
   },
   {
    "id": "b-2026-12-24-01-reel-0-0",
@@ -2145,10 +2145,10 @@
    "origen": "b-2026-12-23-03-reel",
    "k": 1,
    "fecha": "2026-12-25",
-   "usos": 3,
+   "usos": 4,
    "estilo": "animado",
    "revisado": true,
-   "ultimo": "2026-12-27T02:24"
+   "ultimo": "2026-12-29T13:44"
   },
   {
    "id": "b-2026-12-23-03-reel-2-0",
@@ -2220,10 +2220,10 @@
    "origen": "b-2026-12-24-02-reel-hf0",
    "k": 0,
    "fecha": "2026-12-26",
-   "usos": 4,
+   "usos": 5,
    "estilo": "animado",
    "revisado": true,
-   "ultimo": "2026-12-29T04:36"
+   "ultimo": "2026-12-29T13:41"
   },
   {
    "id": "b-2026-12-24-02-reel-hf1-0-0",
@@ -2329,6 +2329,36 @@
    "estilo": "animado",
    "revisado": true,
    "malo": "Tight framing violated: includes the upper body and face of the driver, and monitors are visible."
+  },
+  {
+   "id": "b-2026-12-27-03-reel-hf0-0-0",
+   "url": "https://github.com/jaimelpdev/marketing-agency/releases/download/galeria/u_4163e9db06d1-b-2026-12-27-03-reel-hf0-0.mp4",
+   "ini": 0.0,
+   "fin": 5.0,
+   "desc": "close-up of the driver's hands on a sim racing steering wheel with buttons, mounted on an aluminium rig, making a tense grip expression. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no readable text, no blur. stylized 3D animation",
+   "t": "Configurar mal la ganancia del volante te hace perder información del asfalto.",
+   "origen": "b-2026-12-27-03-reel-hf0",
+   "k": 0,
+   "fecha": "2026-12-29",
+   "usos": 0,
+   "estilo": "animado",
+   "revisado": true,
+   "malo": "El encuadre no es cerrado solo en el volante: se ve la cara del personaje y el monitor, lo cual contradice la descripción."
+  },
+  {
+   "id": "b-2026-12-27-02-reel-hf0-0-0",
+   "url": "https://github.com/jaimelpdev/marketing-agency/releases/download/galeria/u_4163e9db06d1-b-2026-12-27-02-reel-hf0-0.mp4",
+   "ini": 0.0,
+   "fin": 5.0,
+   "desc": "wide shot of a man in his late 20s with short brown hair wearing a grey t-shirt sitting in an aluminium sim racing rig with bucket seat and big monitor in a bright home gaming room, looking frustrated at the screen. stylized 3D animation",
+   "t": "Si entras a boxes demasiado tarde, pierdes rendimiento valioso.",
+   "origen": "b-2026-12-27-02-reel-hf0",
+   "k": 0,
+   "fecha": "2026-12-29",
+   "usos": 0,
+   "estilo": "animado",
+   "revisado": true,
+   "malo": "La persona lleva una camiseta roja (red t-shirt) en lugar de gris (grey t-shirt) como se pidió."
   }
  ]
 }
