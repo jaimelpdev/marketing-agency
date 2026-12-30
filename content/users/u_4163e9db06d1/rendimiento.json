@@ -1808,8 +1808,31 @@
    ],
    "bolsa": "b-2026-12-24-02-reel",
    "formula": "directo"
+  },
+  "6b345063271a030c102c5adf": {
+   "fecha": "2026-12-30T14:00:00+01:00",
+   "tipo": "reel",
+   "tema": "Ajustar la ganancia del volante",
+   "gancho": "Configurar mal la ganancia del volante te hace perder información del asfalto.",
+   "producto": true,
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-27-03-reel/video.mp4"
+   ],
+   "bolsa": "b-2026-12-27-03-reel",
+   "formula": "error común"
+  },
+  "6b345066979c3a46360078d2": {
+   "fecha": "2027-01-01T09:00:00+01:00",
+   "tipo": "historia",
+   "tema": "Presión de neumáticos en telemetría",
+   "gancho": "Un error en las presiones de neumáticos reduce la tracción.",
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-29-02-historia/video.mp4"
+   ],
+   "bolsa": "b-2026-12-29-02-historia",
+   "formula": "error común"
   }
  },
- "actualizado": "2026-12-29T13:32:32.263574+00:00",
+ "actualizado": "2026-12-30T04:25:00.254545+00:00",
  "ultimo_reciclado": "2026-12-12T05:24:54.328378+01:00"
 }
