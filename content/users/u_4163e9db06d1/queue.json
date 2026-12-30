@@ -2048,9 +2048,22 @@
     "source": "auto",
     "tipo": "reel",
     "publishAt": "2026-12-30T14:00:00+01:00",
-    "status": "hueco",
+    "status": "scheduled",
     "attempts": 0,
-    "tema": ""
+    "tema": "Ajustar la ganancia del volante",
+    "caption": "¿Sientes que el volante te miente en las curvas?\n\n→ Un gain demasiado alto satura el motor y oculta los detalles del agarre.\n→ Modifica la ganancia para equilibrar la fuerza con tu base.\n→ Evita sobrecargas y recupera la información del asfalto.\n\nLAPRIQ funciona igual con volante, mando o teclado.\nComenta LAPRIQ y te paso el enlace.\n✅ Gratis para empezar y sin tarjeta · Windows 10 y 11\n\n#simracing #simracingsetup #volante #ffb #lapriq",
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-27-03-reel/video.mp4"
+    ],
+    "gancho": "Configurar mal la ganancia del volante te hace perder información del asfalto.",
+    "producto": true,
+    "bolsa": "b-2026-12-27-03-reel",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-27-03-reel/cover.jpg",
+    "redes": [
+      "IG",
+      "TikTok"
+    ],
+    "zernioPostId": "6b345063271a030c102c5adf"
   },
   {
     "id": "2026-12-26-04-historia",
@@ -2128,12 +2141,21 @@
     "date": "2026-12-29",
     "source": "bolsa",
     "tipo": "historia",
-    "tema": "",
+    "tema": "Presión de neumáticos en telemetría",
     "publishAt": "2027-01-01T09:00:00+01:00",
     "caption": "",
-    "media": [],
-    "status": "hueco",
-    "attempts": 0
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-29-02-historia/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "Un error en las presiones de neumáticos reduce la tracción.",
+    "bolsa": "b-2026-12-29-02-historia",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-29-02-historia/cover.jpg",
+    "redes": [
+      "IG"
+    ],
+    "zernioPostId": "6b345066979c3a46360078d2"
   },
   {
     "id": "2027-01-01-auto-reel",
