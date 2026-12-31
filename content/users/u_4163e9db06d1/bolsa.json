@@ -2557,7 +2557,7 @@
     "caption": "Estrategia de boxes en simracing: calcula el momento justo de entrada\n\n→ Monitorea el desgaste de tus neumáticos durante la tanda para evitar perder rendimiento valioso.\n→ Programa la entrada a boxes antes de que el agarre baje demasiado.\n→ Mantén un ritmo constante en pista sin sorpresas desagradables al final.\n\n¿Sueles calcular las paradas o entras sobre la marcha?\n\n#simracing #simracingespana #racingtips #consejossimracing #lapriq",
     "nota": 8.0,
     "created": "2026-12-27",
-    "status": "lista",
+    "status": "usada",
     "dir": 2,
     "veo": {
       "clips": [
@@ -2598,7 +2598,8 @@
       "mejora": "Muestra en el segundo 1 gameplay real de un coche trompeando o perdiendo tiempo en la entrada a boxes para dar impacto visual inmediato.",
       "v": 1,
       "modelo": "gemini-3.5-flash"
-    }
+    },
+    "usada": "2027-01-01-auto-reel"
   },
   {
     "id": "b-2026-12-27-03-reel",
@@ -2696,7 +2697,7 @@
     "caption": "Temperatura de neumáticos en simracing: el error que arruina tu ritmo\n\n→ Configura alertas para temperaturas críticas en tus gomas.\n→ Anticipa la degradación antes de perder agarre en pista.\n→ Planifica mejor tus paradas y mantén la constancia.\n\n¿Controlas las temperaturas durante tus tandas largas?\n\n#simracing #simracingespana #racingtips #consejossimracing #lapriq",
     "nota": 8.0,
     "created": "2026-12-28",
-    "status": "pendiente",
+    "status": "lista",
     "dir": 2,
     "veo": {
       "clips": [
@@ -2720,7 +2721,14 @@
       "ritmo": "+16%",
       "musica": "divertida",
       "hashtags": "#simracing #simracingespana #racingtips #consejossimracing #lapriq"
-    }
+    },
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-28-02-reel/video.mp4"
+    ],
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-28-02-reel/cover.jpg",
+    "fuente": "ia-hf+galeria+pexels",
+    "listo": "2026-12-31T13:16",
+    "voz_ok": true
   },
   {
     "id": "b-2026-12-28-03-historia",
@@ -2731,7 +2739,7 @@
     "caption": "",
     "nota": 8.0,
     "created": "2026-12-28",
-    "status": "pendiente",
+    "status": "lista",
     "dir": 2,
     "veo": {
       "clips": [
@@ -2750,7 +2758,15 @@
       "ritmo": "+8%",
       "musica": "ambiental",
       "hashtags": ""
-    }
+    },
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-28-03-historia/video.mp4"
+    ],
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-28-03-historia/cover.jpg",
+    "fuente": "ia-hf+galeria+pexels",
+    "listo": "2026-12-31T13:10",
+    "voz_ok": true,
+    "revisada": true
   },
   {
     "id": "b-2026-12-29-01-reel",

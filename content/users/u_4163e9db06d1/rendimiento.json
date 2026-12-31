@@ -1446,18 +1446,18 @@
    "bolsa": "b-2026-12-20-03-reel",
    "formula": "directo",
    "m": {
-    "views": 372,
-    "reach": 310,
-    "impressions": 372,
-    "likes": 10,
+    "views": 412,
+    "reach": 342,
+    "impressions": 412,
+    "likes": 11,
     "comments": 3,
     "shares": 0,
     "saves": 3,
     "follows": 0,
-    "avg_watch": 6.94,
-    "retencion": 0.32
+    "avg_watch": 7.15,
+    "retencion": 0.33
    },
-   "medido": "2026-12-29T13:32:32.263574+00:00"
+   "medido": "2026-12-31T13:06:54.282414+00:00"
   },
   "6b2b533b40aaab89e07a92a9": {
    "fecha": "2026-12-23T11:00:00+01:00",
@@ -1775,7 +1775,7 @@
     "follows": 0,
     "avg_watch": 0
    },
-   "medido": "2026-12-29T13:32:32.263574+00:00"
+   "medido": "2026-12-31T13:06:54.282414+00:00"
   },
   "6b31e4aa4e4e34ed0229b391": {
    "fecha": "2026-12-29T09:00:00+01:00",
@@ -1821,7 +1821,19 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-27-01-reel/video.mp4"
    ],
    "bolsa": "b-2026-12-27-01-reel",
-   "formula": "error común"
+   "formula": "error común",
+   "m": {
+    "views": 184,
+    "reach": 155,
+    "impressions": 184,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0,
+    "avg_watch": 0
+   },
+   "medido": "2026-12-31T13:06:54.282414+00:00"
   },
   "6b333f9ecd06aaefddf7741e": {
    "fecha": "2027-01-04T14:00:00+01:00",
@@ -1845,7 +1857,20 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-27-03-reel/video.mp4"
    ],
    "bolsa": "b-2026-12-27-03-reel",
-   "formula": "error común"
+   "formula": "error común",
+   "m": {
+    "views": 907,
+    "reach": 128,
+    "impressions": 155,
+    "likes": 8,
+    "comments": 4,
+    "shares": 0,
+    "saves": 1,
+    "follows": 0,
+    "avg_watch": 3.65,
+    "retencion": 0.23
+   },
+   "medido": "2026-12-31T13:06:54.282414+00:00"
   },
   "6b345066979c3a46360078d2": {
    "fecha": "2027-01-01T09:00:00+01:00",
@@ -1859,6 +1884,6 @@
    "formula": "error común"
   }
  },
- "actualizado": "2026-12-31T04:24:54.295872+00:00",
+ "actualizado": "2026-12-31T13:06:54.282414+00:00",
  "ultimo_reciclado": "2026-12-12T05:24:54.328378+01:00"
 }

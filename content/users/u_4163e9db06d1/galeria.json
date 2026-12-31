@@ -914,9 +914,9 @@
    "origen": "lapriq-app",
    "k": "lapriq-muro-panel",
    "fecha": "2026-12-08",
-   "usos": 5,
+   "usos": 6,
    "revisado": true,
-   "ultimo": "2026-12-29T13:45"
+   "ultimo": "2026-12-31T13:14"
   },
   {
    "id": "lapriq-taller-escena-0",
@@ -1123,9 +1123,9 @@
    "origen": "lapriq-app",
    "k": "lapriq-radio-panel",
    "fecha": "2026-12-08",
-   "usos": 3,
+   "usos": 4,
    "revisado": true,
-   "ultimo": "2026-12-29T13:38"
+   "ultimo": "2026-12-31T13:14"
   },
   {
    "id": "b-2026-12-09-01-reel-0-0",
@@ -1755,10 +1755,10 @@
    "origen": "b-2026-12-20-01-reel",
    "k": 1,
    "fecha": "2026-12-20",
-   "usos": 9,
+   "usos": 10,
    "estilo": "animado",
    "revisado": true,
-   "ultimo": "2026-12-29T05:05"
+   "ultimo": "2026-12-31T13:07"
   },
   {
    "id": "b-2026-12-20-01-reel-1-1",
@@ -1770,10 +1770,10 @@
    "origen": "b-2026-12-20-01-reel",
    "k": 1,
    "fecha": "2026-12-20",
-   "usos": 9,
+   "usos": 10,
    "estilo": "animado",
    "revisado": true,
-   "ultimo": "2026-12-26T11:48"
+   "ultimo": "2026-12-31T13:08"
   },
   {
    "id": "b-2026-12-20-01-reel-2-0",
@@ -1920,10 +1920,10 @@
    "origen": "b-2026-12-18-01-reel",
    "k": 3,
    "fecha": "2026-12-23",
-   "usos": 3,
+   "usos": 4,
    "estilo": "animado",
    "revisado": true,
-   "ultimo": "2026-12-29T13:38"
+   "ultimo": "2026-12-31T13:14"
   },
   {
    "id": "b-2026-12-22-04-reel-hf1-0-0",
@@ -2145,10 +2145,10 @@
    "origen": "b-2026-12-23-03-reel",
    "k": 1,
    "fecha": "2026-12-25",
-   "usos": 4,
+   "usos": 5,
    "estilo": "animado",
    "revisado": true,
-   "ultimo": "2026-12-29T13:44"
+   "ultimo": "2026-12-31T13:08"
   },
   {
    "id": "b-2026-12-23-03-reel-2-0",
@@ -2250,10 +2250,10 @@
    "origen": "b-2026-12-24-08-reel",
    "k": 0,
    "fecha": "2026-12-26",
-   "usos": 4,
+   "usos": 5,
    "estilo": "animado",
    "revisado": true,
-   "ultimo": "2026-12-29T04:48"
+   "ultimo": "2026-12-31T13:11"
   },
   {
    "id": "b-2026-12-24-08-reel-0-1",
@@ -2295,10 +2295,10 @@
    "origen": "b-2026-12-24-08-reel",
    "k": 1,
    "fecha": "2026-12-26",
-   "usos": 5,
+   "usos": 6,
    "estilo": "animado",
    "revisado": true,
-   "ultimo": "2026-12-28T04:36"
+   "ultimo": "2026-12-31T13:08"
   },
   {
    "id": "b-2026-12-26-01-reel-hf0-0-0",
@@ -2359,6 +2359,35 @@
    "estilo": "animado",
    "revisado": true,
    "malo": "La persona lleva una camiseta roja (red t-shirt) en lugar de gris (grey t-shirt) como se pidió."
+  },
+  {
+   "id": "b-2026-12-28-03-historia-hf0-0-0",
+   "url": "https://github.com/jaimelpdev/marketing-agency/releases/download/galeria/u_4163e9db06d1-b-2026-12-28-03-historia-hf0-0.mp4",
+   "ini": 0.0,
+   "fin": 5.0,
+   "desc": "side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, the left foot suddenly releasing the clutch pedal aggressively. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no road, no",
+   "t": "Si sueltas el embrague demasiado rápido, provocas pérdida de tracción.",
+   "origen": "b-2026-12-28-03-historia-hf0",
+   "k": 0,
+   "fecha": "2026-12-31",
+   "usos": 0,
+   "estilo": "animado",
+   "revisado": true,
+   "malo": "La segunda imagen incluye un monitor, volante y manos, contradiciendo el encuadre cerrado solicitado sin monitor ni elementos externos."
+  },
+  {
+   "id": "b-2026-12-28-02-reel-hf0-0-0",
+   "url": "https://github.com/jaimelpdev/marketing-agency/releases/download/galeria/u_4163e9db06d1-b-2026-12-28-02-reel-hf0-0.mp4",
+   "ini": 0.0,
+   "fin": 5.0,
+   "desc": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, tire temperature warning indicator glowing red on screen. stylized 3D animation",
+   "t": "Si ignoras la temperatura de los neumáticos, pierdes agarre sin darte cuenta.",
+   "origen": "b-2026-12-28-02-reel-hf0",
+   "k": 0,
+   "fecha": "2026-12-31",
+   "usos": 0,
+   "estilo": "animado",
+   "revisado": true
   }
  ]
 }

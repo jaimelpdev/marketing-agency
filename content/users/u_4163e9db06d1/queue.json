@@ -2182,12 +2182,23 @@
     "date": "2026-12-29",
     "source": "bolsa",
     "tipo": "reel",
-    "tema": "",
+    "tema": "Planificar paradas seguras",
     "publishAt": "2027-01-01T14:00:00+01:00",
-    "caption": "",
-    "media": [],
-    "status": "hueco",
-    "attempts": 0
+    "caption": "Estrategia de boxes en simracing: calcula el momento justo de entrada\n\n→ Monitorea el desgaste de tus neumáticos durante la tanda para evitar perder rendimiento valioso.\n→ Programa la entrada a boxes antes de que el agarre baje demasiado.\n→ Mantén un ritmo constante en pista sin sorpresas desagradables al final.\n\n¿Sueles calcular las paradas o entras sobre la marcha?\n\n#simracing #simracingespana #racingtips #consejossimracing #lapriq",
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-27-02-reel/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "Si entras a boxes demasiado tarde, pierdes rendimiento valioso.",
+    "bolsa": "b-2026-12-27-02-reel",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-27-02-reel/cover.jpg",
+    "redes": [
+      "IG",
+      "TikTok"
+    ],
+    "zernioPostId": "6b3654721c5f215c6c13ce17",
+    "revisada": true
   },
   {
     "id": "2026-12-27-02-carrusel",
