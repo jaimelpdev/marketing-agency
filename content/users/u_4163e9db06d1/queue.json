@@ -2273,5 +2273,17 @@
     ],
     "zernioPostId": "6b333f9ecd06aaefddf7741e",
     "revisada": true
+  },
+  {
+    "id": "2027-01-03-auto-historia",
+    "date": "2026-12-31",
+    "source": "bolsa",
+    "tipo": "historia",
+    "tema": "",
+    "publishAt": "2027-01-03T09:00:00+01:00",
+    "caption": "",
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
   }
 ]
