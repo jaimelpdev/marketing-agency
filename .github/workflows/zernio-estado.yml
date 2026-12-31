@@ -1,0 +1,27 @@
+name: 🔎 Estado de posts en Zernio
+
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "Ids de posts de Zernio separados por espacios"
+        required: true
+
+jobs:
+  estado:
+    runs-on: ubuntu-latest
+    environment: github-pages
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - name: Consultar
+        env:
+          AGENCIA_API: ${{ vars.AGENCIA_API || 'https://agencia-marketing.lopezsimrace29.workers.dev' }}
+          AGENCIA_ADMIN_TOKEN: ${{ secrets.AGENCIA_ADMIN_TOKEN }}
+          IDS: ${{ inputs.ids }}
+        run: python scripts/zernio_estado.py
