@@ -1552,18 +1552,19 @@
    ],
    "formula": "resultado concreto",
    "m": {
-    "views": 477,
-    "reach": 379,
-    "impressions": 477,
+    "views": 490,
+    "reach": 391,
+    "impressions": 490,
     "likes": 3,
     "comments": 1,
     "shares": 1,
     "saves": 0,
     "follows": 0,
-    "avg_watch": 3.1,
+    "avg_watch": 3.15,
     "retencion": 0.13
    },
-   "medido": "2026-12-27T17:46:08.254844+00:00"
+   "medido": "2026-12-31T16:14:57.436734+00:00",
+   "fija": true
   },
   "6b2d2fef05ebf7ffd5b1af2e": {
    "fecha": "2026-12-25T14:00:00+01:00",
@@ -1882,8 +1883,19 @@
    ],
    "bolsa": "b-2026-12-29-02-historia",
    "formula": "error común"
+  },
+  "6b3654721c5f215c6c13ce17": {
+   "fecha": "2027-01-01T14:00:00+01:00",
+   "tipo": "reel",
+   "tema": "Planificar paradas seguras",
+   "gancho": "Si entras a boxes demasiado tarde, pierdes rendimiento valioso.",
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-27-02-reel/video.mp4"
+   ],
+   "bolsa": "b-2026-12-27-02-reel",
+   "formula": "error común"
   }
  },
- "actualizado": "2026-12-31T13:06:54.282414+00:00",
+ "actualizado": "2026-12-31T16:14:57.436734+00:00",
  "ultimo_reciclado": "2026-12-12T05:24:54.328378+01:00"
 }

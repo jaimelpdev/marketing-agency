@@ -1965,9 +1965,12 @@
     },
     "revisada": true,
     "redes": [
-      "IG"
+      "IG",
+      "TikTok"
     ],
-    "yt_intentado": true
+    "yt_intentado": true,
+    "zernioPostIdExtra": "6b367f7c624293446d86c25c",
+    "tiktokAt": "2027-01-02T14:00:00+01:00"
   },
   {
     "id": "2026-12-29-auto-historia",
@@ -2145,11 +2148,14 @@
     "bolsa": "b-2026-12-24-08-reel",
     "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-24-08-reel/cover.jpg",
     "redes": [
-      "IG"
+      "IG",
+      "TikTok"
     ],
     "zernioPostId": "6b3077423dc5485d03b894f0",
     "revisada": true,
-    "yt_intentado": true
+    "yt_intentado": true,
+    "zernioPostIdExtra": "6b367f7fae35407d795c7529",
+    "tiktokAt": "2027-01-03T14:00:00+01:00"
   },
   {
     "id": "2027-01-01-auto-historia",
