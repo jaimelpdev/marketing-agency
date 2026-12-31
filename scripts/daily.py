@@ -587,7 +587,7 @@ def publish_floor(user, tz):
     return max(cands).astimezone(tz) if cands else None
 
 
-def extender_redes(user, horas_atras=30):
+def extender_redes(user, horas_atras=96):
     """Los reels que se programaron antes de conectar TikTok (o YouTube por bundle.social) se suben también allí, sin tocar
     lo ya programado en Instagram. Los que ya salieron en las últimas `horas_atras` horas salen allí al día siguiente a la misma hora."""
     uid = user["id"]
@@ -621,12 +621,18 @@ def extender_redes(user, horas_atras=30):
         piece = pieces.get((it.get("date"), it.get("tema"))) or {"tema": it.get("tema"), "gancho": it.get("tema")}
         copia = dict(it)
         cuando = datetime.fromisoformat(it["publishAt"])
-        if cuando < now + timedelta(minutes=10):  # ya salió en Instagram: en TikTok/YouTube sale al día siguiente a la misma hora
-            copia["publishAt"] = max(cuando + timedelta(days=1), now + timedelta(minutes=10)).isoformat()
+        if cuando < now + timedelta(minutes=10):  # ya salió en Instagram: en TikTok sale otro día a la misma hora, sin chocar
+            ocupados = {datetime.fromisoformat(x.get("tiktokAt") or x["publishAt"]).date() for x in queue if x is not it
+                        and x.get("tipo") == "reel" and x.get("status") == "scheduled" and "TikTok" in (x.get("redes") or [])}
+            nuevo = cuando + timedelta(days=1)
+            while nuevo < now + timedelta(minutes=10) or nuevo.date() in ocupados:
+                nuevo += timedelta(days=1)
+            copia["publishAt"] = nuevo.isoformat()
         try:
             pid = zernio_schedule(user, copia, piece, tz, solo=falta)
             if pid and "tiktok" in falta:
                 it["zernioPostIdExtra"] = pid
+                it["tiktokAt"] = copia.get("publishAt")
                 it["redes"] = sorted(redes | {"TikTok"})
             if copia.get("ytBundleId"):
                 it["ytBundleId"], it["ytUid"] = copia["ytBundleId"], copia.get("ytUid", uid)

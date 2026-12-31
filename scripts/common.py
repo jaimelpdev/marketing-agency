@@ -66,7 +66,7 @@ def zernio_reconcile(user, queue, log=print, min_age_h=2):
     prof = user.get("zernioProfileId")
     if not prof:
         return 0
-    keep = {q.get("zernioPostId") for q in queue if q.get("zernioPostId") and q.get("status") == "scheduled"}
+    keep = {q.get(k) for q in queue for k in ("zernioPostId", "zernioPostIdExtra") if q.get(k) and q.get("status") == "scheduled"}
     try:
         r = api("POST", "/admin/zernio", {"method": "GET", "path": f"/posts?profileId={prof}&status=scheduled&limit=100"})
     except Exception as e:

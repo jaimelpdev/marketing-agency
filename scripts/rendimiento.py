@@ -118,7 +118,7 @@ def update(user, queue, api, log=print, now=None):
                     **({"gancho": hook[:160]} if hook else {}), **({"producto": True} if it.get("producto") else {}), **({"confianza": it["confianza"]} if it.get("confianza") else {}),
                     **({"media": it["media"][:1]} if it.get("media") else {}),
                     **({"bolsa": it["bolsa"]} if it.get("bolsa") else {})})
-    vivos = {it.get("zernioPostId") for it in queue if it.get("status") in ("scheduled", "published")}
+    vivos = {it.get(k) for it in queue for k in ("zernioPostId", "zernioPostIdExtra") if it.get("status") in ("scheduled", "published")}
     for zid, rec in posts.items():
         rec["formula"] = formula(rec.get("gancho") or rec.get("tema"))
         if rec.get("m") or zid in vivos:
