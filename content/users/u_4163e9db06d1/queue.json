@@ -2207,24 +2207,17 @@
     "date": "2026-12-27",
     "source": "auto",
     "tipo": "carrusel",
-    "tema": "Sesiones cortas y centradas",
     "publishAt": "2027-01-02T14:00:00+01:00",
-    "caption": "Fatiga en el simulador: por qué dar vueltas sin parar arruina tus tiempos\n\n→ Evita las tandas largas para prevenir la fatiga mental y los errores al volante.\n→ Entrena una sola curva con foco total en lugar de rodar sin un objetivo claro.\n→ Dedica quince minutos hoy a una única zona del circuito para progresar.\n\n¿Tú también notas que caes en los mismos fallos cuando llevas mucho rato en pista?\n\n#simracing #simracer #simracingespana #pilotajevirtual #lapriq",
-    "media": [
-      "media/u_4163e9db06d1/2026-12-27/2026-12-27-02-carrusel/01.jpg",
-      "media/u_4163e9db06d1/2026-12-27/2026-12-27-02-carrusel/02.jpg",
-      "media/u_4163e9db06d1/2026-12-27/2026-12-27-02-carrusel/03.jpg",
-      "media/u_4163e9db06d1/2026-12-27/2026-12-27-02-carrusel/04.jpg",
-      "media/u_4163e9db06d1/2026-12-27/2026-12-27-02-carrusel/05.jpg",
-      "media/u_4163e9db06d1/2026-12-27/2026-12-27-02-carrusel/06.jpg"
-    ],
-    "status": "scheduled",
+    "status": "hueco",
     "attempts": 0,
-    "gancho": "El reto de entrenar solo quince minutos hoy",
     "redes": [
       "IG"
     ],
-    "zernioPostId": "6b307615d9662195d2b2a07f"
+    "img_rehecha": [
+      "3: Muestra un rostro de aspecto fotorrealista en lugar de utilizar el estilo de animación 3D estilizado solicitado.",
+      "4: Muestra el interior de un coche real en lugar del entorno de simulador en dibujo 3D."
+    ],
+    "tema": ""
   },
   {
     "id": "2026-12-28-04-historia",
@@ -2294,6 +2287,18 @@
     "tipo": "historia",
     "tema": "",
     "publishAt": "2027-01-03T09:00:00+01:00",
+    "caption": "",
+    "media": [],
+    "status": "hueco",
+    "attempts": 0
+  },
+  {
+    "id": "2027-01-04-auto-historia",
+    "date": "2027-01-01",
+    "source": "bolsa",
+    "tipo": "historia",
+    "tema": "",
+    "publishAt": "2027-01-04T09:00:00+01:00",
     "caption": "",
     "media": [],
     "status": "hueco",
