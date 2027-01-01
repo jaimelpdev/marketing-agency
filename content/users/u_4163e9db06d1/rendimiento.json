@@ -1753,7 +1753,8 @@
    "media": [
     "media/u_4163e9db06d1/2026-12-27/2026-12-27-02-carrusel/01.jpg"
    ],
-   "formula": "directo"
+   "formula": "directo",
+   "anulada": true
   },
   "6b30fb840a97c2608369df7b": {
    "fecha": "2026-12-28T09:00:00+01:00",
@@ -1896,6 +1897,6 @@
    "formula": "error común"
   }
  },
- "actualizado": "2026-12-31T16:14:57.436734+00:00",
+ "actualizado": "2027-01-01T04:25:00.674195+00:00",
  "ultimo_reciclado": "2026-12-12T05:24:54.328378+01:00"
 }
