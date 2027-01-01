@@ -1,19 +1,19 @@
 {
  "version": 1,
  "creada": "2026-11-18T17:28:47",
- "actualizada": "2026-12-26T04:29:19",
- "semana": 6,
- "fase": "comunidad",
+ "actualizada": "2027-01-01T13:41:56",
+ "semana": 7,
+ "fase": "conversion",
  "objetivo_mes": "Fomentar la interacción y consolidar la comunidad alrededor de la academia, ofreciendo contenido práctico y retos que inviten a la participación",
  "arco_semana": {
-  "tema": "Estrategias de carrera",
-  "porque": "Los reels de error común sobre frenada mostraron alta retención, pero la audiencia también valora la planificación de vueltas; diversificar al pilar de estrategias de carrera mantiene el engagement y evita saturar el tema de frenada"
+  "tema": "Guías de setup de coches",
+  "porque": "Los reels de setup tienen menor retención que los de técnica; diversificar al pilar de setup con carruseles paso a paso y reels de error concreto aumentará valor percibido y permitirá mostrar la app como solución, impulsando la fase de conversión"
  },
  "mezcla": {
-  "alcance": 15,
-  "confianza": 20,
-  "comunidad": 50,
-  "conversion": 15
+  "alcance": 25,
+  "confianza": 30,
+  "comunidad": 25,
+  "conversion": 20
  },
  "series": [
   {
@@ -46,12 +46,14 @@
   }
  ],
  "aprendizajes": [
-  "Reels de 22 s o menos con 4‑5 frases retienen ~41 % y generan más vistas",
-  "Gancho de error concreto («Si haces X, pierdes Y») duplica la retención frente a afirmaciones genéricas",
-  "Nombrar el simulador dentro del error (p.ej. «En ACC, si…») aumenta vistas; solo nombrar el simulador sin error reduce retención",
-  "Mencionar la app al final del consejo aporta +10 % de vistas sin afectar retención",
-  "Publicar a las 14:00 sigue siendo la hora con mayor mediana de vistas",
-  "Reels que piden seguir con un motivo concreto generan más seguidores netos"
+  "La retención >50 % es clave: reels que superan ese umbral alcanzan 4‑5× más vistas",
+  "Los ganchos tipo «Si haces X, pierdes Y» duplican la retención frente a afirmaciones genéricas",
+  "Nombrar el simulador sólo dentro del error mantiene la efectividad; fuera del error reduce la retención",
+  "Los reels de 60‑75 palabras funcionan bien; no recortar demasiado el consejo",
+  "Mencionar LAPRIQ al final del consejo aporta +10 % de vistas sin afectar retención",
+  "Publicar a las 14:00 sigue generando la mayor media de vistas",
+  "Los carruseles con título «Cómo…» o «Por qué…» consiguen más guardados",
+  "Reels que incluyen un motivo concreto para seguir (p.ej. “Mañana veremos otro tip de telemetría”) aumentan seguidores netos"
  ],
  "que_evitar": [
   "Reels >22 s o sin guion de 4‑5 frases",
@@ -59,105 +61,177 @@
   "Llamadas a la acción de venta directa al inicio",
   "Carruseles de bajo valor percibido o sin comparativas paso a paso",
   "Repetir el mismo pilar de contenido dos semanas seguidas",
-  "Publicar a las 20:30 o 21:00",
+  "Publicar fuera de las 14:00 (especialmente a 20:30‑21:00)",
   "Jargon técnico sin explicación sencilla"
  ],
  "promesas_pendientes": [
   "Incluir al final de cada reel un motivo concreto para seguir la cuenta (p.ej. \"Mañana vemos otro tip de telemetría\")"
  ],
  "ideas": [
-  "Crear reel de 15‑20 s con error común de gestión de combustible en carrera y solución práctica",
-  "Publicar carrusel comparativo de estrategias de pit‑stop bajo diferentes condiciones con enlaces a la app",
-  "Añadir al cierre de cada reel una mención suave a la app después del consejo",
-  "Producir mini‑tutorial de planificación de líneas de carrera usando la telemetría (serie Detrás de la app)"
+  "Reel de 15‑20 s con error común de gestión de combustible y solución práctica",
+  "Carrusel comparativo de setups para clima seco vs húmedo, con enlaces a la app",
+  "Mini‑tutorial de planificación de líneas de carrera usando telemetría (serie Detrás de la app)",
+  "Video corto que muestra paso a paso cómo instalar LAPRIQ y activar el módulo gratuito"
  ],
  "tono_comunidad": "Energético, motivador y cercano; habla como un compañero de pista que celebra cada progreso y anima a compartir experiencias",
  "hitos": [
-  "Alcanzar 1 300 seguidores en Instagram",
-  "Publicar 12 reels de \"Tip rápido del día\" con >100 likes cada uno",
-  "Obtener al menos 40 comentarios en stories \"Mito o realidad\" esta semana",
+  "Alcanzar 1 400 seguidores en Instagram",
+  "Publicar 15 reels de \"Tip rápido del día\" con >100 likes cada uno",
+  "Obtener al menos 45 comentarios en stories \"Mito o realidad\" esta semana",
   "Mantener la tasa de engagement de reels por encima de 80 %"
  ],
  "metricas": {
-  "publicaciones_medidas": 25,
+  "publicaciones_medidas": 50,
   "media_por_formato": {
-   "reel": 30.9,
-   "carrusel": 14.8
+   "reel": 35.3,
+   "carrusel": 15.2
   },
   "mejores": [
    {
     "tipo": "reel",
+    "date": "2026-07-02",
+    "eng": 133,
+    "likes": 127,
+    "com": 2,
+    "tema": "La ciencia detrás del pánico en curva 1 🧠🏎️"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-07-05",
+    "eng": 100,
+    "likes": 100,
+    "com": 0,
+    "tema": "El FOV no es estética. Es neurología. 🎮"
+   },
+   {
+    "tipo": "reel",
     "date": "2026-12-22",
-    "eng": 86,
-    "likes": 83,
+    "eng": 89,
+    "likes": 86,
     "com": 1,
     "tema": "Pérdida de tracción en curva: el error al soltar el acelerador → Dosifica el acelerador de forma suave en luga"
    },
    {
     "tipo": "reel",
-    "date": "2026-12-04",
-    "eng": 86,
-    "likes": 77,
-    "com": 3,
-    "tema": "¿Perdón velocidad al frenar en Assetto Corsa? → Aplica toda la presión al principio de la frenada en línea rec"
+    "date": "2026-07-11",
+    "eng": 78,
+    "likes": 78,
+    "com": 0,
+    "tema": "Tu mente era el freno todo el tiempo… 👀"
    },
    {
     "tipo": "reel",
-    "date": "2026-12-17",
-    "eng": 59,
-    "likes": 56,
-    "com": 1,
-    "tema": "Errores con el cambio de marcha en simracing que arruinan tus tiempos → Compara las marchas que usas en cada c"
-   },
-   {
-    "tipo": "reel",
-    "date": "2026-12-11",
-    "eng": 44,
-    "likes": 32,
-    "com": 4,
-    "tema": "Configurar la suspensión a ciegas arruina tus mejores vueltas → Domina una base estable antes de cambiar nada "
-   },
-   {
-    "tipo": "reel",
-    "date": "2026-12-25",
-    "eng": 33,
-    "likes": 30,
-    "com": 1,
-    "tema": "Frenar tarde arruina tu trazada y te hace perder décimas → Domina primero la frenada en recta de forma totalme"
+    "date": "2026-07-02",
+    "eng": 69,
+    "likes": 69,
+    "com": 0,
+    "tema": "Mira más lejos y baja tus tiempos 🏎️"
    }
   ],
   "peores": [
    {
+    "tipo": "reel",
+    "date": "2027-01-01",
+    "eng": 5,
+    "likes": 2,
+    "com": 1,
+    "tema": "Estrategia de boxes en simracing: calcula el momento justo de entrada → Monitorea el desgaste de tus neumático"
+   },
+   {
     "tipo": "carrusel",
-    "date": "2026-12-19",
-    "eng": 9,
-    "likes": 6,
+    "date": "2026-12-29",
+    "eng": 5,
+    "likes": 2,
     "com": 1,
-    "tema": "Vértice tardío en simracing: la clave para ganar velocidad a la salida → Prepara el adelantamiento antes salie"
+    "tema": "Qué incluye gratis LAPRIQ y qué es de pago, sin letra pequeña → Gratis para siempre: un simulador, el análisis"
    },
    {
     "tipo": "reel",
-    "date": "2026-12-24",
-    "eng": 6,
-    "likes": 3,
-    "com": 1,
-    "tema": "LAPRIQ 1.4 ya está aquí 🏁 → Repetición 3D con muchos circuitos y su trazado real, y coches rehechos. → Trompos"
-   },
-   {
-    "tipo": "reel",
-    "date": "2026-12-14",
-    "eng": 6,
-    "likes": 3,
-    "com": 1,
-    "tema": "Force feedback saturado: pierdes la pista del asfalto 🏎️ → Reduce la ganancia del force feedback hasta que el "
+    "date": "2027-01-01",
+    "eng": 0,
+    "likes": 0,
+    "com": 0,
+    "tema": "Estrategia de boxes en simracing: calcula el momento justo de entrada → Monitorea el desgaste de tus neumático"
    }
   ],
   "todas": [
    {
     "tipo": "reel",
+    "date": "2027-01-01",
+    "eng": 5,
+    "likes": 2,
+    "com": 1,
+    "tema": "Estrategia de boxes en simracing: calcula el momento justo de entrada → Monitorea el desgaste de tus neumático"
+   },
+   {
+    "tipo": "reel",
+    "date": "2027-01-01",
+    "eng": 0,
+    "likes": 0,
+    "com": 0,
+    "tema": "Estrategia de boxes en simracing: calcula el momento justo de entrada → Monitorea el desgaste de tus neumático"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-12-31",
+    "eng": 31,
+    "likes": 28,
+    "com": 1,
+    "tema": "Ajuste de la caja de cambios: cómo clavar los desarrollos → Ajusta las marchas según cada circuito y recta. → "
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-12-30",
+    "eng": 12,
+    "likes": 3,
+    "com": 3,
+    "tema": "¿Sientes que el volante te miente en las curvas? → Un gain demasiado alto satura el motor y oculta los detalle"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-12-30",
+    "eng": 8,
+    "likes": 5,
+    "com": 1,
+    "tema": "¿Sientes que el volante te miente en las curvas? → Un gain demasiado alto satura el motor y oculta los detalle"
+   },
+   {
+    "tipo": "carrusel",
+    "date": "2026-12-29",
+    "eng": 5,
+    "likes": 2,
+    "com": 1,
+    "tema": "Qué incluye gratis LAPRIQ y qué es de pago, sin letra pequeña → Gratis para siempre: un simulador, el análisis"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-12-28",
+    "eng": 20,
+    "likes": 11,
+    "com": 3,
+    "tema": "Subviraje al salir de las curvas: ajusta el diferencial → Más bloqueo: mayor tracción al acelerar en la salida"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-12-27",
+    "eng": 41,
+    "likes": 38,
+    "com": 1,
+    "tema": "Derrapar en simracing: cómo encontrar el límite del neumático → Busca el chirrido de las ruedas en el volante "
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-12-26",
+    "eng": 10,
+    "likes": 7,
+    "com": 1,
+    "tema": "¿Tu coche roza en los pianos y pierdes el control? → Sube un poco la altura si el coche roza demasiado al roda"
+   },
+   {
+    "tipo": "reel",
     "date": "2026-12-25",
-    "eng": 33,
-    "likes": 30,
+    "eng": 56,
+    "likes": 53,
     "com": 1,
     "tema": "Frenar tarde arruina tu trazada y te hace perder décimas → Domina primero la frenada en recta de forma totalme"
    },
@@ -172,16 +246,16 @@
    {
     "tipo": "carrusel",
     "date": "2026-12-23",
-    "eng": 22,
-    "likes": 19,
+    "eng": 34,
+    "likes": 31,
     "com": 1,
     "tema": "Subviraje en curvas lentas: el fallo está en la suelta del freno → Evita soltar el freno de golpe al girar par"
    },
    {
     "tipo": "reel",
     "date": "2026-12-22",
-    "eng": 86,
-    "likes": 83,
+    "eng": 89,
+    "likes": 86,
     "com": 1,
     "tema": "Pérdida de tracción en curva: el error al soltar el acelerador → Dosifica el acelerador de forma suave en luga"
    },
@@ -212,16 +286,16 @@
    {
     "tipo": "carrusel",
     "date": "2026-12-20",
-    "eng": 9,
-    "likes": 6,
+    "eng": 12,
+    "likes": 9,
     "com": 1,
     "tema": "Tu pantalla lejos arruina el FOV y tus tiempos en simracing 🚀 → Acerca el monitor a la base del volante, así r"
    },
    {
     "tipo": "carrusel",
     "date": "2026-12-19",
-    "eng": 9,
-    "likes": 6,
+    "eng": 10,
+    "likes": 7,
     "com": 1,
     "tema": "Vértice tardío en simracing: la clave para ganar velocidad a la salida → Prepara el adelantamiento antes salie"
    },
@@ -236,8 +310,8 @@
    {
     "tipo": "reel",
     "date": "2026-12-17",
-    "eng": 59,
-    "likes": 56,
+    "eng": 60,
+    "likes": 57,
     "com": 1,
     "tema": "Errores con el cambio de marcha en simracing que arruinan tus tiempos → Compara las marchas que usas en cada c"
    },
@@ -299,61 +373,189 @@
    },
    {
     "tipo": "reel",
-    "date": "2026-12-10",
-    "eng": 31,
-    "likes": 28,
-    "com": 1,
-    "tema": "Mirar el morro en el simracing arruina tus tiempos por vuelta 🏁 → Busca siempre el vértice de la curva antes d"
+    "date": "2026-07-11",
+    "eng": 78,
+    "likes": 78,
+    "com": 0,
+    "tema": "Tu mente era el freno todo el tiempo… 👀"
    },
    {
     "tipo": "reel",
-    "date": "2026-12-09",
-    "eng": 19,
-    "likes": 16,
-    "com": 1,
-    "tema": "Postura en Assetto Corsa: evita sentarte demasiado lejos al volante → Dobla ligeramente los codos y las pierna"
-   },
-   {
-    "tipo": "reel",
-    "date": "2026-12-08",
-    "eng": 30,
+    "date": "2026-07-10",
+    "eng": 27,
     "likes": 27,
-    "com": 1,
-    "tema": "Bajar tus tiempos en ACC o iRacing exige frenar siempre en el mismo sitio exacto. → Frena siempre en el mismo "
+    "com": 0,
+    "tema": "Esto lo cambia todo 👇"
    },
    {
     "tipo": "reel",
-    "date": "2026-12-07",
-    "eng": 19,
-    "likes": 16,
-    "com": 1,
-    "tema": "Errores en el volante del simulador: por qué pierdes décimas en cada giro → Acompaña el giro con total suavida"
-   },
-   {
-    "tipo": "reel",
-    "date": "2026-12-06",
-    "eng": 30,
-    "likes": 27,
-    "com": 1,
-    "tema": "FOV incorrecto en Assetto Corsa: frena siempre a tiempo → Coloca la pantalla justo detrás de la base del volan"
-   },
-   {
-    "tipo": "carrusel",
-    "date": "2026-12-05",
-    "eng": 19,
-    "likes": 16,
-    "com": 1,
-    "tema": "Configura bien tu force feedback y siente el agarre real 🏎️ → El force feedback sirve para notar el agarre, el"
-   },
-   {
-    "tipo": "reel",
-    "date": "2026-12-04",
-    "eng": 86,
-    "likes": 77,
+    "date": "2026-07-09",
+    "eng": 54,
+    "likes": 45,
     "com": 3,
-    "tema": "¿Perdón velocidad al frenar en Assetto Corsa? → Aplica toda la presión al principio de la frenada en línea rec"
+    "tema": "Entrenas mal y ni lo sabes 👀"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-07-08",
+    "eng": 28,
+    "likes": 28,
+    "com": 0,
+    "tema": "Tu cuerpo te roba décimas sin que lo sepas 👀"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-07-07",
+    "eng": 40,
+    "likes": 40,
+    "com": 0,
+    "tema": "El descanso también entrena. 🧠⚡"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-07-06",
+    "eng": 43,
+    "likes": 40,
+    "com": 1,
+    "tema": "Tu cerebro se queda sin combustible 😮"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-07-05",
+    "eng": 100,
+    "likes": 100,
+    "com": 0,
+    "tema": "El FOV no es estética. Es neurología. 🎮"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-07-04",
+    "eng": 41,
+    "likes": 38,
+    "com": 1,
+    "tema": "Úsalo mal y nunca bajarás tiempos. 👇"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-07-03",
+    "eng": 64,
+    "likes": 64,
+    "com": 0,
+    "tema": "El truco mental de Senna 🧠"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-07-02",
+    "eng": 133,
+    "likes": 127,
+    "com": 2,
+    "tema": "La ciencia detrás del pánico en curva 1 🧠🏎️"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-07-02",
+    "eng": 69,
+    "likes": 69,
+    "com": 0,
+    "tema": "Mira más lejos y baja tus tiempos 🏎️"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-07-01",
+    "eng": 43,
+    "likes": 40,
+    "com": 1,
+    "tema": "Menos fuerza = más velocidad. Así de simple. 🔥"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-07-01",
+    "eng": 22,
+    "likes": 22,
+    "com": 0,
+    "tema": "Tu cerebro es el problema 😮"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-07-01",
+    "eng": 20,
+    "likes": 20,
+    "com": 0,
+    "tema": "Tu cerebro es el problema 😮"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-07-01",
+    "eng": 19,
+    "likes": 19,
+    "com": 0,
+    "tema": "Menos fuerza = más velocidad. Así de simple. 🔥"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-07-01",
+    "eng": 18,
+    "likes": 12,
+    "com": 2,
+    "tema": "Tu cerebro es el problema 😮"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-07-01",
+    "eng": 8,
+    "likes": 8,
+    "com": 0,
+    "tema": "Menos fuerza = más velocidad. Así de simple. 🔥"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-06-28",
+    "eng": 35,
+    "likes": 35,
+    "com": 0,
+    "tema": "Décimas gratis y nadie lo sabe 😤"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-06-27",
+    "eng": 47,
+    "likes": 47,
+    "com": 0,
+    "tema": "La telemetría no miente. ¿Y tú? 👇"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-06-26",
+    "eng": 41,
+    "likes": 35,
+    "com": 2,
+    "tema": "Una curva, dos físicas distintas. 🎯"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-06-25",
+    "eng": 51,
+    "likes": 45,
+    "com": 2,
+    "tema": "La vuelta de instalación es parte del lap. 👇"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-06-24",
+    "eng": 26,
+    "likes": 26,
+    "com": 0,
+    "tema": "La trampa de los sectores morados 😮"
+   },
+   {
+    "tipo": "reel",
+    "date": "2026-06-23",
+    "eng": 26,
+    "likes": 26,
+    "com": 0,
+    "tema": "La telemetría llega tarde. Tus oídos, no. 🔊"
    }
   ]
  },
- "resumen_para_dueño": "Esta semana pasamos de la frenada a las estrategias de carrera, manteniendo el formato de reels cortos con gancho de error y cierre suave a la app. Refuerzamos la comunidad pidiendo seguir con un motivo concreto y programamos todo a las 14:00 para maximizar alcance."
+ "resumen_para_dueño": "Esta semana pasamos a la fase de conversión con el pilar \"Guías de setup de coches\", combinando reels de error concreto y carruseles paso a paso que incluyen una mención suave a LAPRIQ. Mantendremos la publicación a las 14:00 y reforzaremos el llamado a seguir con un motivo concreto al final de cada reel."
 }

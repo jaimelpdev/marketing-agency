@@ -1527,7 +1527,8 @@
     "follows": 0,
     "avg_watch": 0
    },
-   "medido": "2026-12-28T14:16:53.070845+00:00"
+   "medido": "2027-01-01T13:39:57.909770+00:00",
+   "fija": true
   },
   "6b2d0fb2d74ce7953ea0f882": {
    "fecha": "2026-12-26T14:00:00+01:00",
@@ -1577,18 +1578,19 @@
    "bolsa": "b-2026-12-20-01-reel",
    "formula": "error común",
    "m": {
-    "views": 8647,
-    "reach": 6763,
-    "impressions": 8647,
-    "likes": 51,
+    "views": 8934,
+    "reach": 6970,
+    "impressions": 8934,
+    "likes": 53,
     "comments": 1,
     "shares": 4,
-    "saves": 12,
+    "saves": 14,
     "follows": 0,
-    "avg_watch": 12.5,
-    "retencion": 0.62
+    "avg_watch": 12.56,
+    "retencion": 0.63
    },
-   "medido": "2026-12-28T14:16:53.070845+00:00"
+   "medido": "2027-01-01T13:39:57.909770+00:00",
+   "fija": true
   },
   "6b2df0c0a4d8388c8e223433": {
    "fecha": "2026-12-26T10:00:00+01:00",
@@ -1625,9 +1627,9 @@
    ],
    "formula": "pregunta",
    "m": {
-    "views": 221,
-    "reach": 96,
-    "impressions": 221,
+    "views": 251,
+    "reach": 112,
+    "impressions": 251,
     "likes": 2,
     "comments": 1,
     "shares": 0,
@@ -1635,7 +1637,7 @@
     "follows": 0,
     "avg_watch": 0
    },
-   "medido": "2026-12-31T04:24:54.295872+00:00"
+   "medido": "2027-01-01T13:39:57.909770+00:00"
   },
   "6b2f7d41b99e625393622e32": {
    "fecha": "2026-12-26T14:00:00+01:00",
@@ -1707,7 +1709,19 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-26-03-historia/video.mp4"
    ],
    "bolsa": "b-2026-12-26-03-historia",
-   "formula": "error común"
+   "formula": "error común",
+   "m": {
+    "views": 211,
+    "reach": 176,
+    "impressions": 211,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0,
+    "avg_watch": 0
+   },
+   "medido": "2027-01-01T13:39:57.909770+00:00"
   },
   "6b2faa2407b62c0337297c3b": {
    "fecha": "2026-12-27T09:00:00+01:00",
@@ -1743,7 +1757,20 @@
     "media/u_4163e9db06d1/bolsa/b-2026-12-24-08-reel/video.mp4"
    ],
    "bolsa": "b-2026-12-24-08-reel",
-   "formula": "error común"
+   "formula": "error común",
+   "m": {
+    "views": 1482,
+    "reach": 1307,
+    "impressions": 1482,
+    "likes": 28,
+    "comments": 1,
+    "shares": 1,
+    "saves": 6,
+    "follows": 0,
+    "avg_watch": 7.95,
+    "retencion": 0.42
+   },
+   "medido": "2027-01-01T13:39:57.909770+00:00"
   },
   "6b307615d9662195d2b2a07f": {
    "fecha": "2027-01-02T14:00:00+01:00",
@@ -1800,7 +1827,7 @@
     "follows": 0,
     "avg_watch": 0
    },
-   "medido": "2026-12-30T12:51:15.770708+00:00"
+   "medido": "2027-01-01T13:39:57.909770+00:00"
   },
   "6b31ea70cd9c9cb5e5d7f48b": {
    "fecha": "2027-01-03T14:00:00+01:00",
@@ -1897,6 +1924,6 @@
    "formula": "error común"
   }
  },
- "actualizado": "2027-01-01T04:25:00.674195+00:00",
+ "actualizado": "2027-01-01T13:39:57.909770+00:00",
  "ultimo_reciclado": "2026-12-12T05:24:54.328378+01:00"
 }

@@ -2747,7 +2747,7 @@
     "caption": "",
     "nota": 9.0,
     "created": "2026-12-29",
-    "status": "lista",
+    "status": "usada",
     "dir": 2,
     "veo": {
       "clips": [
@@ -2779,7 +2779,8 @@
     "fuente": "galeria+pexels",
     "listo": "2026-12-31T00:29",
     "voz_ok": true,
-    "revisada": true
+    "revisada": true,
+    "usada": "2026-12-28-04-historia"
   },
   {
     "id": "b-2026-12-29-04-historia",
@@ -2790,7 +2791,7 @@
     "caption": "",
     "nota": 7.0,
     "created": "2026-12-29",
-    "status": "pendiente",
+    "status": "lista",
     "dir": 2,
     "veo": {
       "clips": [
@@ -2813,6 +2814,13 @@
         "t": "LAPRIQ funciona igual con volante, mando o teclado. Comenta LAPRIQ y te paso el enlace.",
         "url": "https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/telemetria_vuelta.jpg"
       }
-    }
+    },
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-29-04-historia/video.mp4"
+    ],
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-29-04-historia/cover.jpg",
+    "fuente": "galeria+pexels",
+    "listo": "2027-01-01T13:41",
+    "revisada": true
   }
 ]
