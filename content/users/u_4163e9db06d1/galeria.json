@@ -1755,10 +1755,10 @@
    "origen": "b-2026-12-20-01-reel",
    "k": 1,
    "fecha": "2026-12-20",
-   "usos": 11,
+   "usos": 12,
    "estilo": "animado",
    "revisado": true,
-   "ultimo": "2027-01-02T05:08"
+   "ultimo": "2027-01-02T13:37"
   },
   {
    "id": "b-2026-12-20-01-reel-1-1",
@@ -2040,10 +2040,10 @@
    "origen": "b-2026-12-18-02-reel",
    "k": 3,
    "fecha": "2026-12-24",
-   "usos": 7,
+   "usos": 8,
    "estilo": "animado",
    "revisado": true,
-   "ultimo": "2027-01-02T05:12"
+   "ultimo": "2027-01-02T13:46"
   },
   {
    "id": "b-2026-12-24-01-reel-0-0",
@@ -2400,9 +2400,40 @@
    "origen": "b-2027-01-02-04-historia-hf1",
    "k": 0,
    "fecha": "2027-01-02",
-   "usos": 0,
+   "usos": 1,
    "estilo": "animado",
-   "revisado": true
+   "revisado": true,
+   "ultimo": "2027-01-02T13:35"
+  },
+  {
+   "id": "b-2027-01-02-03-reel-hf0-0-0",
+   "url": "https://github.com/jaimelpdev/marketing-agency/releases/download/galeria/u_4163e9db06d1-b-2027-01-02-03-reel-hf0-0.mp4",
+   "ini": 0.0,
+   "fin": 5.0,
+   "desc": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, steering wheel turning sharply with loss of front grip. stylized 3D animation",
+   "t": "Si fuerzas el giro al entrar, destruyes el agarre delantero.",
+   "origen": "b-2027-01-02-03-reel-hf0",
+   "k": 0,
+   "fecha": "2027-01-02",
+   "usos": 1,
+   "estilo": "animado",
+   "revisado": true,
+   "ultimo": "2027-01-02T13:42"
+  },
+  {
+   "id": "b-2027-01-02-03-reel-hf1-0-0",
+   "url": "https://github.com/jaimelpdev/marketing-agency/releases/download/galeria/u_4163e9db06d1-b-2027-01-02-03-reel-hf1-0.mp4",
+   "ini": 0.0,
+   "fin": 5.0,
+   "desc": "medium shot of the driver in the sim racing rig looking at the big monitor, gently opening the steering hands and slightly lifting the foot from the pedal. stylized 3D animation",
+   "t": "Abre ligeramente la dirección y reduce gas para recuperar el control.",
+   "origen": "b-2027-01-02-03-reel-hf1",
+   "k": 0,
+   "fecha": "2027-01-02",
+   "usos": 1,
+   "estilo": "animado",
+   "revisado": true,
+   "ultimo": "2027-01-02T13:48"
   }
  ]
 }

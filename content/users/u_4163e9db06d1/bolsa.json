@@ -2463,7 +2463,7 @@
     "caption": "Temperatura de neumáticos en simracing: el error que arruina tu ritmo\n\n→ Configura alertas para temperaturas críticas en tus gomas.\n→ Anticipa la degradación antes de perder agarre en pista.\n→ Planifica mejor tus paradas y mantén la constancia.\n\n¿Controlas las temperaturas durante tus tandas largas?\n\n#simracing #simracingespana #racingtips #consejossimracing #lapriq",
     "nota": 8.0,
     "created": "2026-12-28",
-    "status": "lista",
+    "status": "usada",
     "dir": 2,
     "veo": {
       "clips": [
@@ -2504,7 +2504,8 @@
       "v": 1,
       "modelo": "gemini-3.5-flash"
     },
-    "revisada": true
+    "revisada": true,
+    "usada": "2026-12-27-02-carrusel"
   },
   {
     "id": "b-2026-12-28-03-historia",
@@ -2789,7 +2790,7 @@
     "caption": "Girar más el volante cuando el coche no gira solo empeora el subviraje. Abre la dirección y modera el gas para recuperar el agarre. ¿Te pasa a menudo en las curvas lentas?\n\n#simracing #frenada #simracer #lapriq",
     "nota": 9.0,
     "created": "2027-01-02",
-    "status": "pendiente",
+    "status": "lista",
     "dir": 2,
     "veo": {
       "clips": [
@@ -2812,7 +2813,16 @@
         "t": "LAPRIQ te enseña en qué curvas abres gas tarde. Comenta LAPRIQ y te paso el enlace.",
         "url": "https://jaimelpdev.github.io/marketing-agency/media/u_4163e9db06d1/producto/curva_consejo.jpg"
       }
-    }
+    },
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2027-01-02-03-reel/video.mp4"
+    ],
+    "voz_ok": true,
+    "intentos_archivo": 1,
+    "motivo": "f) Una persona distinta de la descrita, si se describe una (en el fotograma 3 aparece una persona real conduciendo un coche en lugar del personaje 3D Kerbo).",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2027-01-02-03-reel/cover.jpg",
+    "fuente": "ia-hf+galeria+pexels",
+    "listo": "2027-01-02T13:49"
   },
   {
     "id": "b-2027-01-02-04-historia",
