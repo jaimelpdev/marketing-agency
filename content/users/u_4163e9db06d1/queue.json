@@ -2350,12 +2350,20 @@
     "date": "2027-01-02",
     "source": "bolsa",
     "tipo": "reel",
-    "tema": "",
+    "tema": "La curva donde se te va el tiempo",
     "publishAt": "2027-01-05T14:00:00+01:00",
-    "caption": "",
+    "caption": "Hay una curva que te está frenando. ¿Sabes cuál es?\n\n→ LAPRIQ lee la telemetría de tu simulador y ordena tus curvas de peor a mejor.\n→ En cada una te dice qué estás haciendo y qué probar en la siguiente vuelta.\n→ El plan gratis analiza tu última vuelta, sin tarjeta.\n\nComenta LAPRIQ y te paso el enlace, o entra desde el perfil. ¿En qué curva pierdes tú?\n\n✅ Gratis para empezar y sin tarjeta · Windows 10 y 11\n\n#simracing #simracer #telemetria #lapriq",
     "media": [],
-    "status": "hueco",
-    "attempts": 0
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "Hay una curva que te está frenando",
+    "producto": true,
+    "anuncio": "curva",
+    "redes": [
+      "IG",
+      "TikTok"
+    ],
+    "zernioPostId": "6b38897a39c771dc95141682"
   },
   {
     "id": "2027-01-02-04-historia",

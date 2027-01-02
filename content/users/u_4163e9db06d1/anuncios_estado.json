@@ -1,0 +1,12 @@
+{
+  "usados": {
+    "curva": "2027-01-05T14:00:00+01:00"
+  },
+  "version_vista": "1.4.1",
+  "huellas": {
+    "curva": {
+      "sha256": "a09b029c94798dbff782e854dd8d06ba1e5911dee992dfcb1019e224700ac9b6",
+      "fecha": "2027-01-02T06:22+01:00"
+    }
+  }
+}
