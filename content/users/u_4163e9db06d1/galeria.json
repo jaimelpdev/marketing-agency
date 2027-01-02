@@ -900,9 +900,9 @@
    "origen": "lapriq-app",
    "k": "lapriq-vista",
    "fecha": "2026-12-08",
-   "usos": 2,
+   "usos": 3,
    "revisado": true,
-   "ultimo": "2026-12-15T05:08"
+   "ultimo": "2027-01-02T11:40"
   },
   {
    "id": "lapriq-muro-panel-0",
@@ -1845,10 +1845,10 @@
    "origen": "b-2026-12-18-01-reel",
    "k": 1,
    "fecha": "2026-12-23",
-   "usos": 11,
+   "usos": 12,
    "estilo": "animado",
    "revisado": true,
-   "ultimo": "2027-01-02T04:57"
+   "ultimo": "2027-01-02T11:44"
   },
   {
    "id": "b-2026-12-18-01-reel-1-1",
@@ -2220,10 +2220,10 @@
    "origen": "b-2026-12-24-02-reel-hf0",
    "k": 0,
    "fecha": "2026-12-26",
-   "usos": 6,
+   "usos": 7,
    "estilo": "animado",
    "revisado": true,
-   "ultimo": "2027-01-02T05:17"
+   "ultimo": "2027-01-02T11:40"
   },
   {
    "id": "b-2026-12-24-02-reel-hf1-0-0",
@@ -2385,10 +2385,24 @@
    "origen": "b-2026-12-28-02-reel-hf0",
    "k": 0,
    "fecha": "2026-12-31",
-   "usos": 1,
+   "usos": 2,
    "estilo": "animado",
    "revisado": true,
-   "ultimo": "2027-01-02T05:00"
+   "ultimo": "2027-01-02T11:42"
+  },
+  {
+   "id": "b-2027-01-02-04-historia-hf1-0-0",
+   "url": "https://github.com/jaimelpdev/marketing-agency/releases/download/galeria/u_4163e9db06d1-b-2027-01-02-04-historia-hf1-0.mp4",
+   "ini": 0.0,
+   "fin": 5.0,
+   "desc": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, showing a fast cornering line. stylized 3D animation",
+   "t": "Cuidado en las curvas rápidas porque ese aire revuelto quita carga y subvira.",
+   "origen": "b-2027-01-02-04-historia-hf1",
+   "k": 0,
+   "fecha": "2027-01-02",
+   "usos": 0,
+   "estilo": "animado",
+   "revisado": true
   }
  ]
 }

@@ -2823,7 +2823,7 @@
     "caption": "",
     "nota": 8.0,
     "created": "2027-01-02",
-    "status": "pendiente",
+    "status": "lista",
     "dir": 2,
     "veo": {
       "clips": [
@@ -2842,6 +2842,13 @@
       "ritmo": "+8%",
       "musica": "ambiental",
       "hashtags": ""
-    }
+    },
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2027-01-02-04-historia/video.mp4"
+    ],
+    "cover": "media/u_4163e9db06d1/bolsa/b-2027-01-02-04-historia/cover.jpg",
+    "fuente": "ia-hf+galeria+pexels",
+    "listo": "2027-01-02T11:46",
+    "voz_ok": true
   }
 ]
