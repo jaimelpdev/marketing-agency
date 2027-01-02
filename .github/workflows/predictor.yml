@@ -21,6 +21,12 @@ jobs:
       - run: pip install -q -r requirements.txt
       - name: Instalar ffmpeg
         run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
+      - name: Abrir los vídeos cifrados
+        env:
+          SELLO_SECRETO: ${{ secrets.GEMINI_API_KEY }}
+          AGENCIA_API: ${{ vars.AGENCIA_API || 'https://agencia-marketing.lopezsimrace29.workers.dev' }}
+          AGENCIA_ADMIN_TOKEN: ${{ secrets.AGENCIA_ADMIN_TOKEN }}
+        run: python scripts/visor.py abrir
       - name: Puntuar reels publicados y comparar
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

@@ -11,3 +11,8 @@ estudio/guion.js
 estudio/anuncio.js
 estudio/anuncios/
 muestra.sellado
+# lo de docs/media va cifrado (scripts/visor.py): un archivo en claro no puede entrar en el repositorio
+docs/media/**
+!docs/media/**/
+!docs/media/**/*.sellado
+!docs/media/*/redes.json

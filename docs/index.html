@@ -2017,7 +2017,7 @@ function queueList(box, q) {
     const busy = redoing.includes(it.id) || (R.replan && upcoming);
     const st = busy ? ["🔄 rehaciendo…", "var(--accent2)"] : (QSTATE[it.status] || [it.status, "var(--muted)"]);
     const thumb = it.cover || (it.media && it.media[0] && !/\.mp4$/i.test(it.media[0]) ? it.media[0] : "");
-    const row = el("div", { class: "qitem" }, [thumb ? el("img", { class: "qthumb", src: thumb, alt: "", loading: "lazy" }) : null, el("span", { class: "w", text: fmtWhen(it.publishAt) }), el("span", { text: (TYPES[it.tipo] ? TYPES[it.tipo].icon + " " : "") + (it.tema || "") }), el("span", { class: "s", style: "color:" + st[1], text: st[0] })]);
+    const row = el("div", { class: "qitem" }, [thumb ? mel("img", { class: "qthumb", src: thumb, alt: "", loading: "lazy" }) : null, el("span", { class: "w", text: fmtWhen(it.publishAt) }), el("span", { text: (TYPES[it.tipo] ? TYPES[it.tipo].icon + " " : "") + (it.tema || "") }), el("span", { class: "s", style: "color:" + st[1], text: st[0] })]);
     if (upcoming && !busy && it.id && it.veo && it.veo.clips && it.veo.clips.length) {
       const nHave = ((HOST.me.veo || {})[it.id] || []).length, nAll = it.veo.clips.length;
       row.appendChild(el("button", { class: "rd" + (it.veo.done ? "" : " veo"), title: "Versión con vídeo de Veo (gratis con Google Flow)", text: it.veo.done ? "🎬✓" : (reqs().veo || []).includes(it.id) ? "🎬…" : "🎬 " + nHave + "/" + nAll, onclick: e => { e.stopPropagation(); toggleVeo(row, it); } }));
@@ -2035,7 +2035,7 @@ function queueList(box, q) {
       row.classList.add("clk"); row.title = it.error || "Toca para ver la pieza";
       row.addEventListener("click", () => {
         const nx = row.nextSibling; if (nx && nx.classList && nx.classList.contains("qprev")) { nx.remove(); return; }
-        const pv = el("div", { class: "qprev" }, it.media.map(m => /\.mp4$/i.test(m) ? el("video", { src: m, controls: "", playsinline: "", preload: "metadata", ...(it.cover ? { poster: it.cover } : {}) }) : el("img", { src: m, loading: "lazy", alt: it.tema || "" })));
+        const pv = el("div", { class: "qprev" }, it.media.map(m => /\.mp4$/i.test(m) ? mel("video", { src: m, controls: "", playsinline: "", preload: "metadata", ...(it.cover ? { poster: it.cover } : {}) }) : mel("img", { src: m, loading: "lazy", alt: it.tema || "" })));
         row.after(pv);
       });
     }
@@ -2128,7 +2128,7 @@ function chatContext() {
     "Estrategia actual: " + ((me.status && me.status.estrategia) || "-"),
     "Piezas (id · tipo · tema · cuándo · estado):\n" + (q.map(x => "- " + x.id + " · " + x.tipo + " · " + (x.tema || "") + " · " + fmt(x.publishAt) + " · " + x.status).join("\n") || "(ninguna)"),
     "Peticiones en marcha: " + JSON.stringify(me.requests || {}),
-    "Memoria de la agencia: " + JSON.stringify((me.status && me.status.memoria) || {}).slice(0, 3000),
+    "Memoria de la agencia: " + JSON.stringify({ ...((me.status && me.status.memoria) || {}), visor: undefined }).slice(0, 3000),
     "Notas del dueño (índice: texto): " + ((P.notas || []).map((n, i) => i + ": " + (n.t || n)).join(" | ") || "ninguna"),
   ].join("\n");
 }
@@ -2256,8 +2256,29 @@ async function delPiece(it, b) {
   try { const j = await api("/api/delete", { method: "POST", body: { id: it.id } }); HOST.me.requests = j.requests; if (j.status) HOST.me.status = j.status; renderSchedule(); setStatus($("#genStatus"), "🗑 Eliminada «" + (it.tema || it.tipo) + "». Ya no se publicará.", "ok"); }
   catch (er) { b.disabled = false; b.textContent = old; setStatus($("#genStatus"), er.message, "err"); }
 }
+/* Los vídeos y las imágenes están cifrados en la web: solo se abren aquí, con la clave que el servidor da a su dueño */
+const VISOR = { raw: "", key: null, urls: {} };
+async function visorKey() {
+  const raw = (HOST.me && HOST.me.status && HOST.me.status.memoria && HOST.me.status.memoria.visor) || "";
+  if (raw !== VISOR.raw) { VISOR.raw = raw; VISOR.urls = {}; VISOR.key = raw ? crypto.subtle.importKey("raw", Uint8Array.from(atob(raw), c => c.charCodeAt(0)), "AES-GCM", false, ["decrypt"]) : null; }
+  return VISOR.key;
+}
+async function medioUrl(src) {
+  const k = await visorKey(); if (!k || !/^media\//.test(src)) return src;
+  return VISOR.urls[src] || (VISOR.urls[src] = (async () => {
+    try {
+      const r = await fetch(src + ".sellado"); if (!r.ok) return src; // publicado antes del cifrado: está tal cual
+      const b = new Uint8Array(await r.arrayBuffer());
+      const d = await crypto.subtle.decrypt({ name: "AES-GCM", iv: b.subarray(8, 20), additionalData: b.subarray(0, 8) }, k, b.subarray(20));
+      return URL.createObjectURL(new Blob([d], { type: /\.mp4$/i.test(src) ? "video/mp4" : "image/jpeg" }));
+    } catch (e) { delete VISOR.urls[src]; return src; }
+  })());
+}
+function mel(tag, { src, poster, ...attrs }) {
+  const e = el(tag, attrs); medioUrl(src).then(u => { e.src = u; }); if (poster) medioUrl(poster).then(u => { e.poster = u; }); return e;
+}
 function upcomingQ() { const q = (HOST.me && HOST.me.status && HOST.me.status.queue) || []; return q.filter(x => (x.status === "pending" || x.status === "scheduled" || x.status === "esperando_veo" || x.status === "hueco" || x.status === "prueba") && new Date(x.publishAt) > new Date()).sort((a, b) => new Date(a.publishAt) - new Date(b.publishAt)); }
-function thumbOf(it, cls) { const src = it.cover || (it.media && it.media[0] && !/\.mp4$/i.test(it.media[0]) ? it.media[0] : ""); return src ? el("img", { class: cls, src, alt: "", loading: "lazy" }) : el("div", { class: cls + " ph", text: (TYPES[it.tipo] || {}).icon || "🎬" }); }
+function thumbOf(it, cls) { const src = it.cover || (it.media && it.media[0] && !/\.mp4$/i.test(it.media[0]) ? it.media[0] : ""); return src ? mel("img", { class: cls, src, alt: "", loading: "lazy" }) : el("div", { class: cls + " ph", text: (TYPES[it.tipo] || {}).icon || "🎬" }); }
 function relWhen(iso) { const d = (new Date(iso) - new Date()) / 36e5; if (d < 1) return "en menos de 1 hora"; if (d < 24) return "en " + Math.round(d) + " h"; const n = Math.round(d / 24); return "en " + n + (n === 1 ? " día" : " días"); }
 function busyNotes() {
   const R = reqs(), out = [], nc = (R.create || []).length, nr = (R.redo || []).length;
@@ -2310,7 +2331,7 @@ function renderCal() {
       el("div", { class: "tt", text: it.tema || "" }), el("div", { class: "mt", style: "color:" + st[1] + ";font-weight:800", text: st[0] + (it.error ? " · " + it.error : "") })])]);
     const ac = el("div", { class: "ac" }); c.querySelector(".bd").appendChild(ac);
     const toggle = () => { const nx = c.nextSibling; if (nx && nx.classList && nx.classList.contains("pv")) { nx.remove(); return; } if (!(it.media && it.media.length)) return;
-      c.after(el("div", { class: "pv" }, it.media.map(m => /\.mp4$/i.test(m) ? el("video", { src: m, controls: "", playsinline: "", preload: "metadata", ...(it.cover ? { poster: it.cover } : {}) }) : el("img", { src: m, loading: "lazy" })))); };
+      c.after(el("div", { class: "pv" }, it.media.map(m => /\.mp4$/i.test(m) ? mel("video", { src: m, controls: "", playsinline: "", preload: "metadata", ...(it.cover ? { poster: it.cover } : {}) }) : mel("img", { src: m, loading: "lazy" })))); };
     th.addEventListener("click", toggle);
     if (it.media && it.media.length) ac.appendChild(el("button", { text: "▶ Ver", onclick: toggle }));
     const canEdit = !isPast && (it.status === "pending" || it.status === "scheduled" || it.status === "esperando_veo" || it.status === "hueco" || it.status === "prueba") && new Date(it.publishAt) > new Date() && !st[0].includes("rehaciendo");

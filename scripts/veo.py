@@ -162,11 +162,8 @@ def _sfx(tmp):
 def image_clip(url, out, dur=9.0):
     """Un clip vertical con una captura real de la app: entera, con un acercamiento lento y sonido vacío."""
     import daily
-    import requests
-    r = requests.get(url, timeout=60, headers={"user-agent": "Mozilla/5.0 agencia"})
-    r.raise_for_status()
     img = Path(out).with_suffix(".jpg")
-    img.write_bytes(daily.vertical_captura(r.content, W, H, arriba=0.13, margen=110))  # por debajo de los botones de Instagram y con aire a los lados
+    img.write_bytes(daily.vertical_captura(daily.leer_captura(url), W, H, arriba=0.13, margen=110))  # por debajo de los botones de Instagram y con aire a los lados
     frames = int(dur * FPS)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", str(img), "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo",
                     "-filter_complex", f"[0]scale={W * 2}:{H * 2},zoompan=z='min(1+0.0003*on,1.05)':x='iw/2-(iw/zoom/2)':y='ih/3-(ih/zoom/3)':d={frames}:s={W}x{H}:fps={FPS},format=yuv420p[v]",

@@ -454,5 +454,49 @@ class PromesasFalsas(unittest.TestCase):
         self.assertTrue(reglas.PROMESA.search("Tienes más consejos para mejorar tus tiempos en el enlace de mi perfil"))
         self.assertFalse(reglas.PROMESA.search("Comenta LAPRIQ y te paso el enlace por privado"))
 
+class Visor(unittest.TestCase):
+    """Los vídeos sin publicar van cifrados y nunca se pierde ninguno."""
+
+    def test_ida_y_vuelta(self):
+        import json as _j
+        import os as _o
+        import subprocess
+        import tempfile
+        from pathlib import Path
+
+        import visor
+        antes = (visor.ROOT, visor.MEDIA)
+        with tempfile.TemporaryDirectory() as td:
+            r = Path(td)
+            visor.ROOT, visor.MEDIA, visor._claves["u_x"] = r, r / "docs" / "media", _o.urandom(32)
+            try:
+                git = lambda *a: subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@t", *a], cwd=r, check=True, capture_output=True, text=True).stdout  # noqa: E731
+                git("init", "-q")
+                b = visor.MEDIA / "u_x" / "bolsa"
+                for n in ("visto", "futuro", "borrar"):
+                    (b / n).mkdir(parents=True)
+                    (b / n / "video.mp4").write_bytes(n.encode() * 50)
+                (r / "content/users/u_x").mkdir(parents=True)
+                (r / "content/users/u_x/queue.json").write_text(_j.dumps([
+                    {"status": "scheduled", "publishAt": "2020-01-01T10:00:00+00:00", "media": ["media/u_x/bolsa/visto/video.mp4"]},
+                    {"status": "scheduled", "publishAt": "2999-01-01T10:00:00+00:00", "media": ["media/u_x/bolsa/futuro/video.mp4"]}]))
+                git("add", "-A"); git("commit", "-qm", "a")
+                visor.migrar(lambda *_: None); git("add", "-A"); git("commit", "-qm", "b")
+                self.assertEqual(sorted(x for x in git("ls-files", "docs").split()), [f"docs/media/u_x/bolsa/{x}" for x in ("borrar/video.mp4.sellado", "futuro/video.mp4.sellado", "visto/video.mp4")])
+                igual = (b / "futuro/video.mp4.sellado").read_bytes()
+                visor.abrir(lambda *_: None)
+                self.assertEqual((b / "futuro/video.mp4").read_bytes(), b"futuro" * 50)
+                (b / "borrar/video.mp4").unlink()
+                (b / "nuevo").mkdir(); (b / "nuevo/video.mp4").write_bytes(b"n")
+                visor.guardar(lambda *_: None)
+                self.assertEqual((b / "futuro/video.mp4.sellado").read_bytes(), igual)
+                self.assertEqual(sorted(str(x.relative_to(b)) for x in b.rglob("*") if x.is_file()), ["futuro/video.mp4.sellado", "nuevo/video.mp4.sellado", "visto/video.mp4"])
+                visor.guardar(lambda *_: None)  # repetirlo no borra nada
+                self.assertTrue((b / "futuro/video.mp4.sellado").exists())
+            finally:
+                visor.ROOT, visor.MEDIA = antes
+                visor._claves.pop("u_x", None)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=1)

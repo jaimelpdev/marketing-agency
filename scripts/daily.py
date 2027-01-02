@@ -1649,11 +1649,19 @@ def gen_pollinations(prompt, seed, log=print):
     return ""
 
 
-def gen_captura(url):
-    """Una captura real del producto (de su web), en vez de una imagen generada."""
+def leer_captura(url):
+    """Las capturas guardadas en la agencia están cifradas en la web: se leen de la carpeta, ya abiertas."""
+    m = re.search(r"/(media/[\w./-]+)$", url)
+    if m and ".." not in m.group(1) and (DOCS / m.group(1)).exists():
+        return (DOCS / m.group(1)).read_bytes()
     r = requests.get(url, timeout=60, headers={"user-agent": "Mozilla/5.0 agencia"})
     r.raise_for_status()
-    return "data:image/jpeg;base64," + base64.b64encode(vertical_captura(r.content)).decode()
+    return r.content
+
+
+def gen_captura(url):
+    """Una captura real del producto (de su web), en vez de una imagen generada."""
+    return "data:image/jpeg;base64," + base64.b64encode(vertical_captura(leer_captura(url))).decode()
 
 
 def vertical_captura(data, W=1080, H=1350, arriba=0.05, margen=60):

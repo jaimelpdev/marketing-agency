@@ -1,0 +1,50 @@
+name: 🔒 Cifrar lo que estaba a la vista
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: agencia
+  cancel-in-progress: false
+
+jobs:
+  cifrar:
+    runs-on: ubuntu-latest
+    environment: github-pages
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - name: Cifrar y dar acceso al dueño
+        env:
+          SELLO_SECRETO: ${{ secrets.GEMINI_API_KEY }}
+          AGENCIA_API: ${{ vars.AGENCIA_API || 'https://agencia-marketing.lopezsimrace29.workers.dev' }}
+          AGENCIA_ADMIN_TOKEN: ${{ secrets.AGENCIA_ADMIN_TOKEN }}
+        run: |
+          python scripts/visor.py acceso
+          python scripts/visor.py migrar
+          python scripts/visor.py abrir
+          python scripts/visor.py guardar
+      - name: Guardar
+        run: |
+          git config user.name "agencia-bot"
+          git config user.email "agencia-bot@users.noreply.github.com"
+          git add -A content docs
+          git diff --cached --quiet || git commit -m "🔒 Vídeos sin publicar y capturas, cifrados"
+          for i in 1 2 3 4 5; do git pull --rebase && git push && break; sleep 8; done
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: docs
+      - uses: actions/deploy-pages@v4

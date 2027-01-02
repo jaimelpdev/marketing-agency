@@ -10,6 +10,14 @@ def api(method, path, body=None):
     token = os.environ.get("AGENCIA_ADMIN_TOKEN", "").strip()
     if not base or not token:
         sys.exit("Faltan AGENCIA_API y/o AGENCIA_ADMIN_TOKEN.")
+    if method == "PUT" and path.startswith("/admin/status/") and isinstance((body or {}).get("memoria"), dict) and not body["memoria"].get("visor"):
+        try:  # la memoria se sustituye entera: sin esto el dueño perdería el acceso a sus vídeos cifrados
+            import base64
+
+            import visor
+            body = {**body, "memoria": {"visor": base64.b64encode(visor.clave(path.rsplit("/", 1)[-1])).decode(), **body["memoria"]}}
+        except Exception as e:  # noqa: BLE001
+            print("  ⚠ No se pudo renovar el acceso a los vídeos:", type(e).__name__)
     r = requests.request(method, base + path, json=body, timeout=180,
                          headers={"authorization": "Bearer " + token})
     try:

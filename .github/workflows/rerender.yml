@@ -34,6 +34,12 @@ jobs:
             mkdir -p "$HOME/ffbin"; { curl -fsSL --retry 3 -o /tmp/ff.tar.xz https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz && tar -xJf /tmp/ff.tar.xz -C "$HOME/ffbin" --strip-components=2 --wildcards '*/bin/ffmpeg' '*/bin/ffprobe'; } || { echo "ffmpeg: la descarga falla, uso apt"; sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null; }
             echo "$HOME/ffbin" >> "$GITHUB_PATH"
           fi
+      - name: Abrir los vídeos cifrados
+        env:
+          SELLO_SECRETO: ${{ secrets.GEMINI_API_KEY }}
+          AGENCIA_API: ${{ vars.AGENCIA_API || 'https://agencia-marketing.lopezsimrace29.workers.dev' }}
+          AGENCIA_ADMIN_TOKEN: ${{ secrets.AGENCIA_ADMIN_TOKEN }}
+        run: python scripts/visor.py abrir
       - name: Rehacer
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
@@ -45,6 +51,13 @@ jobs:
           AGENCIA_ADMIN_TOKEN: ${{ secrets.AGENCIA_ADMIN_TOKEN }}
           BUNDLE_SOCIAL_KEY: ${{ secrets.BUNDLE_SOCIAL_KEY }}
         run: python scripts/rerender.py "${{ github.event.inputs.pieza }}"
+      - name: Cifrar los vídeos
+        if: always()
+        env:
+          SELLO_SECRETO: ${{ secrets.GEMINI_API_KEY }}
+          AGENCIA_API: ${{ vars.AGENCIA_API || 'https://agencia-marketing.lopezsimrace29.workers.dev' }}
+          AGENCIA_ADMIN_TOKEN: ${{ secrets.AGENCIA_ADMIN_TOKEN }}
+        run: python scripts/visor.py guardar
       - name: Guardar
         run: |
           git config user.name "agencia-bot"
