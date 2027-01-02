@@ -1,0 +1,927 @@
+{
+ "_nota": "Lo que la agencia sabe de LAPRIQ. Estudio a fondo del 02/01/2027 (web pública, notas de las 20 versiones y la app funcionando con datos de prueba). Cada función lleva las frases de la web que la demuestran («exige»): si la web deja de decirlas, la función se aparta sola y no se usa en ningún contenido. Lo revisa scripts/app_vigila.py cada día.",
+ "se_dice": "Lápric",
+ "webs": {
+  "inicio": "https://lapriq.pages.dev/",
+  "descargar": "https://lapriq.pages.dev/descargar/",
+  "novedades": "https://lapriq.pages.dev/novedades/"
+ },
+ "version": "1.4.1",
+ "funciones": [
+  {
+   "id": "que-es",
+   "nombre": "Qué es",
+   "plan": null,
+   "texto": "Academia de simracing para PC con Windows 10 y 11. Lee la telemetría del simulador mientras conduces y te dice en qué curva se va el tiempo y qué hacer en la siguiente vuelta.",
+   "exige": {
+    "inicio": [
+     "lee la telemetría de tu simulador mientras conduces",
+     "en qué curva se va el tiempo y qué hacer en la siguiente vuelta",
+     "La app es para Windows 10 y 11"
+    ]
+   },
+   "vigente": true
+  },
+  {
+   "id": "gratis",
+   "nombre": "Plan ROOKIE",
+   "plan": "gratis",
+   "texto": "Gratis siempre y sin tarjeta: 1 simulador, análisis de la última vuelta, mes 1 del programa, setup predeterminado por circuito y retos semanales de la comunidad.",
+   "exige": {
+    "inicio": [
+     "ROOKIE",
+     "0 € siempre",
+     "1 simulador",
+     "Análisis de la última vuelta",
+     "Mes 1 del programa",
+     "Setup predeterminado por circuito",
+     "Retos semanales de la comunidad"
+    ],
+    "descargar": [
+     "Gratis para empezar, sin tarjeta"
+    ]
+   },
+   "vigente": true
+  },
+  {
+   "id": "paddock",
+   "nombre": "Plan PADDOCK",
+   "plan": "PADDOCK",
+   "texto": "De pago, 6,90 € al mes: 3 simuladores, voz del ingeniero al cruzar meta, comparar tu vuelta con otros pilotos, fase 1 del programa (meses 1 a 3), setup a tu medida por circuito y preparación completa del piloto.",
+   "exige": {
+    "inicio": [
+     "PADDOCK",
+     "6,90 €",
+     "3 simuladores",
+     "Voz del ingeniero al cruzar meta",
+     "Compara tu vuelta con otros pilotos",
+     "Fase 1 del programa (meses 1 a 3)",
+     "Setup a tu medida por circuito",
+     "Preparación completa del piloto"
+    ]
+   },
+   "vigente": true
+  },
+  {
+   "id": "pro",
+   "nombre": "Plan PRO",
+   "plan": "PRO",
+   "texto": "De pago, 11,90 € al mes: simuladores ilimitados, coach de voz en tiempo real en pista, radio que avisa sin preguntar, programa completo de 12 meses, setup ajustado por radio, histórico completo por curva y exportar la telemetría a CSV.",
+   "exige": {
+    "inicio": [
+     "11,90 €",
+     "Simuladores ilimitados",
+     "Coach de voz en tiempo real en pista",
+     "Radio que avisa sin preguntar",
+     "Programa completo de 12 meses",
+     "Histórico completo por curva",
+     "Exporta tu telemetría a CSV"
+    ]
+   },
+   "vigente": true
+  },
+  {
+   "id": "podio",
+   "nombre": "Plan PODIO",
+   "plan": "PODIO",
+   "texto": "De pago, 24,90 € al mes: todo lo de PRO, un ingeniero revisa cada examen de fase, equipo de hasta 10 pilotos y exportar a MoTeC i2.",
+   "exige": {
+    "inicio": [
+     "PODIO",
+     "24,90 €",
+     "Todo lo de PRO",
+     "Un ingeniero revisa cada examen de fase",
+     "Equipo de hasta 10 pilotos",
+     "Exporta tus vueltas a MoTeC i2"
+    ]
+   },
+   "vigente": true
+  },
+  {
+   "id": "garantia",
+   "nombre": "Garantía y baja",
+   "plan": null,
+   "texto": "15 días de garantía en el primer cobro de un plan de pago y se cancela cuando quieras, sin permanencia.",
+   "exige": {
+    "inicio": [
+     "15 días de garantía",
+     "te devolvemos el primer cobro",
+     "sin permanencia"
+    ]
+   },
+   "vigente": true
+  },
+  {
+   "id": "box",
+   "nombre": "El box 3D",
+   "plan": null,
+   "texto": "El menú de la app es un box en 3D con cinco zonas: muro de boxes, telemetría, taller, aula y comunidad.",
+   "exige": {
+    "inicio": [
+     "Cinco zonas",
+     "Tu box en 3D",
+     "el box es el menú"
+    ]
+   },
+   "vigente": true
+  },
+  {
+   "id": "curvas",
+   "nombre": "Análisis curva a curva",
+   "plan": null,
+   "texto": "Mira cómo haces cada curva: frenada (pronto, tarde o en rampa), paso por curva, gas y volante.",
+   "exige": {
+    "inicio": [
+     "si frenas pronto, tarde o con el pedal en rampa",
+     "vela, soltar el freno antes de tiempo",
+     "cuándo llegas al cien por cien",
+     "contravolante, correcciones de más"
+    ]
+   },
+   "vigente": true
+  },
+  {
+   "id": "radio",
+   "nombre": "La radio",
+   "plan": "PRO",
+   "texto": "Cuatro voces por radio mientras conduces: Instructor (antes de cada curva débil, con la orden concreta), Ingeniero (huecos y rivales en carrera), Estrategia y Spotter (coches a tu lado). En directo en pista es del plan PRO.",
+   "exige": {
+    "inicio": [
+     "Antes de cada curva débil, con la orden concreta",
+     "Huecos, tendencia del rival",
+     "Coche por la izquierda",
+     "Coach de voz en tiempo real en pista"
+    ]
+   },
+   "vigente": true
+  },
+  {
+   "id": "hablar",
+   "nombre": "Hablar con el ingeniero",
+   "plan": null,
+   "texto": "Se le puede preguntar con la voz: «¿Dónde pierdo?», «¿Qué le cambio al coche?» o «Habla menos».",
+   "exige": {
+    "inicio": [
+     "¿Dónde pierdo?",
+     "¿Qué le cambio al coche?",
+     "Habla menos"
+    ]
+   },
+   "vigente": true
+  },
+  {
+   "id": "idiomas",
+   "nombre": "Seis idiomas",
+   "plan": null,
+   "texto": "La app, la radio y el copiloto van en español, inglés, francés, alemán, italiano y portugués.",
+   "exige": {
+    "inicio": [
+     "español, inglés, francés, alemán, italiano y portugués"
+    ]
+   },
+   "vigente": true
+  },
+  {
+   "id": "repeticion",
+   "nombre": "Repetición 3D",
+   "plan": null,
+   "texto": "Tu vuelta en 3D en la pista, con tu mejor vuelta como fantasma.",
+   "exige": {
+    "inicio": [
+     "tu vuelta en la pista, con tu mejor vuelta como fantasma"
+    ]
+   },
+   "vigente": true
+  },
+  {
+   "id": "trompos",
+   "nombre": "Trompos y golpes explicados",
+   "plan": null,
+   "texto": "Si pierdes el coche, la repetición lo enseña como pasó y el análisis de esa curva dice qué error lo causó y cuánto te cuesta; si tus pedales y tu volante no lo explican, también lo dice. El giro no se ve en Gran Turismo 7, Live for Speed ni Richard Burns Rally.",
+   "exige": {
+    "novedades": [
+     "Trompos y golpes, con su porqué",
+     "dice qué error lo causó",
+     "todos menos Gran Turismo 7, Live for Speed y Richard Burns Rally"
+    ]
+   },
+   "vigente": true
+  },
+  {
+   "id": "video",
+   "nombre": "Vídeo de tu vuelta",
+   "plan": null,
+   "texto": "Desde la repetición 3D creas un MP4 vertical u horizontal de tu vuelta, con velocidad, marcha y delta. Se crea en tu PC y no se sube a ningún sitio.",
+   "exige": {
+    "novedades": [
+     "la app crea un MP4 vertical u horizontal",
+     "Se crea en tu PC y no se sube a ningún sitio"
+    ]
+   },
+   "vigente": true
+  },
+  {
+   "id": "hud",
+   "nombre": "HUD encima del juego",
+   "plan": null,
+   "texto": "Luces de cambio, marcha, traza de pedales, metros para frenar, próxima parada y la nota del copiloto como flecha. En F1 24 y 25, también un radar con los coches de al lado. El juego va en ventana o «sin bordes».",
+   "exige": {
+    "novedades": [
+     "Luces de cambio, marcha grande, la traza de tus pedales, los metros que faltan para frenar",
+     "En F1 24 y 25, también un radar",
+     "Pon el juego en ventana o «sin bordes»"
+    ]
+   },
+   "vigente": true
+  },
+  {
+   "id": "reto",
+   "nombre": "Reta a un amigo",
+   "plan": null,
+   "texto": "Eliges una vuelta, compartes su código y tu amigo ve en su PC cuánto le falta para batirte. El reto dura 30 días.",
+   "exige": {
+    "novedades": [
+     "Elige una vuelta y comparte su código",
+     "El reto dura 30 días"
+    ]
+   },
+   "vigente": true
+  },
+  {
+   "id": "carrera",
+   "nombre": "Prepara tu próxima carrera",
+   "plan": null,
+   "texto": "Dices circuito, día y vueltas, y la app reparte lo que te falta por días: conocer la pista, rodar parejo, tanda larga, estrategia y salida.",
+   "exige": {
+    "novedades": [
+     "Di qué circuito, qué día y cuántas vueltas, y la app reparte lo que te falta por días"
+    ]
+   },
+   "vigente": true
+  },
+  {
+   "id": "hoy",
+   "nombre": "Plan para hoy",
+   "plan": null,
+   "texto": "Dices cuánto tiempo tienes y la radio te guía: calentar, el ejercicio de lo que más tiempo te cuesta y una tanda final.",
+   "exige": {
+    "novedades": [
+     "Di cuánto tiempo tienes, también por voz, y la radio te guía paso a paso"
+    ]
+   },
+   "vigente": true
+  },
+  {
+   "id": "antes-despues",
+   "nombre": "Antes y después",
+   "plan": null,
+   "texto": "Compara una curva de hoy con la de tu primer día en ese circuito, y mide si los consejos del instructor te sirven.",
+   "exige": {
+    "novedades": [
+     "compara una curva de hoy con la de tu primer día en ese circuito",
+     "los consejos del instructor se miden"
+    ]
+   },
+   "vigente": true
+  },
+  {
+   "id": "estrategia",
+   "nombre": "Estrategia de boxes",
+   "plan": null,
+   "texto": "Antes de la carrera, con tus vueltas en ese circuito, mide tu ritmo con cada compuesto y el desgaste y te da varias estrategias ordenadas por tiempo total.",
+   "exige": {
+    "novedades": [
+     "mide tu ritmo con cada compuesto",
+     "te da varias estrategias ordenadas por tiempo total"
+    ]
+   },
+   "vigente": true
+  },
+  {
+   "id": "programa",
+   "nombre": "Programa de 12 meses",
+   "plan": null,
+   "texto": "12 rondas en 4 fases (fundamentos, velocidad, carrera y competición) con objetivos en pista, ejercicio guiado, teoría con test y exámenes. El mes 1 entra gratis; el programa completo es del plan PRO. Cuando te gradúas, empieza el año siguiente.",
+   "exige": {
+    "inicio": [
+     "12 rondas con objetivos en pista",
+     "teoría con test",
+     "Fase 1 · Fundamentos",
+     "Fase 4 · Competición",
+     "Mes 1 del programa",
+     "Programa completo de 12 meses"
+    ]
+   },
+   "vigente": true
+  },
+  {
+   "id": "rally",
+   "nombre": "Rally",
+   "plan": null,
+   "texto": "Segundo programa de 12 meses para tramos, con pasadas en EA WRC, Assetto Corsa Rally, DiRT Rally 2.0 o Richard Burns Rally.",
+   "exige": {
+    "inicio": [
+     "Hay un segundo programa de 12 meses para tramos",
+     "EA WRC, Assetto Corsa Rally, DiRT Rally 2.0 o Richard Burns Rally"
+    ]
+   },
+   "vigente": true
+  },
+  {
+   "id": "copiloto",
+   "nombre": "Copiloto de rally",
+   "plan": null,
+   "texto": "Hace las notas del tramo con tus pasadas y las canta antes de cada curva, según tu velocidad, para que te dé tiempo a frenar.",
+   "exige": {
+    "novedades": [
+     "Con tu primera pasada por un tramo hace las notas",
+     "El copiloto te avisa según tu velocidad"
+    ]
+   },
+   "vigente": true
+  },
+  {
+   "id": "juegos",
+   "nombre": "20 simuladores",
+   "plan": null,
+   "texto": "F1 25, F1 24, iRacing, Assetto Corsa Competizione, Assetto Corsa, Le Mans Ultimate, rFactor 2, rFactor 1, Automobilista 1 y 2, Project CARS 2, RaceRoom, Gran Turismo 7, Forza, Live for Speed, Assetto Corsa Rally, EA WRC, DiRT Rally 2.0, Richard Burns Rally y BeamNG. Mejor decir «20 juegos» o «20 simuladores (juegos)» que dar a entender aparatos.",
+   "exige": {
+    "inicio": [
+     "20 simuladores",
+     "iRacing",
+     "Le Mans Ultimate",
+     "Gran Turismo 7",
+     "BeamNG.drive"
+    ]
+   },
+   "vigente": true
+  },
+  {
+   "id": "mandos",
+   "nombre": "Volante, mando o teclado",
+   "plan": null,
+   "texto": "Funciona igual con volante, mando o teclado: lee la telemetría del juego, no los mandos. La app detecta sola el juego al salir a pista; en algunos hay que activar la telemetría una vez.",
+   "exige": {
+    "inicio": [
+     "Funciona igual con volante, mando o teclado",
+     "la app lo detecta sola",
+     "Algunos piden activar su telemetría una vez"
+    ]
+   },
+   "vigente": true
+  },
+  {
+   "id": "rendimiento",
+   "nombre": "No estorba al juego",
+   "plan": null,
+   "texto": "Mientras ruedas baja su prioridad y deja de dibujar el box 3D; en equipos justos entra en modo ligero.",
+   "exige": {
+    "inicio": [
+     "mientras ruedas baja su prioridad y deja de dibujar el box 3D"
+    ]
+   },
+   "vigente": true
+  },
+  {
+   "id": "datos",
+   "nombre": "Tus datos",
+   "plan": null,
+   "texto": "Las vueltas y la telemetría se quedan en tu PC. Tu mejor vuelta de cada circuito se comparte sin tu nombre para poder comparar, y se puede quitar.",
+   "exige": {
+    "inicio": [
+     "Tus vueltas y tu telemetría se quedan en tu PC",
+     "se comparte sin tu nombre",
+     "lo puedes quitar"
+    ]
+   },
+   "vigente": true
+  },
+  {
+   "id": "overlay",
+   "nombre": "Overlay para directos",
+   "plan": null,
+   "texto": "Overlay de OBS que enseña lo que da LAPRIQ: tu objetivo, lo que ganas o pierdes en cada curva, tu vuelta ideal y la radio en texto.",
+   "exige": {
+    "novedades": [
+     "El overlay de OBS enseña solo lo que da LAPRIQ",
+     "lo que ganas o pierdes en cada curva de la vuelta en curso"
+    ]
+   },
+   "vigente": true
+  },
+  {
+   "id": "liga",
+   "nombre": "Retos diarios y liga semanal",
+   "plan": null,
+   "texto": "Tres retos nuevos cada día, nivel de piloto, liga semanal con seis divisiones e insignias.",
+   "exige": {
+    "novedades": [
+     "tres retos nuevos sacados de lo que ruedas",
+     "Seis divisiones, de Bronce a Élite"
+    ]
+   },
+   "vigente": true
+  },
+  {
+   "id": "amigos",
+   "nombre": "Invita a un amigo",
+   "plan": null,
+   "texto": "Con tu código, tu amigo tiene un mes de PRO al momento y tú otro cuando dé su primera vuelta.",
+   "exige": {
+    "inicio": [
+     "tu amigo tiene un mes de PRO al momento y tú otro cuando dé su primera vuelta"
+    ]
+   },
+   "vigente": true
+  },
+  {
+   "id": "instalar",
+   "nombre": "Instalación",
+   "plan": null,
+   "texto": "Windows enseña un aviso azul porque el instalador aún no lleva firma digital de pago: «Más información» y «Ejecutar de todas formas». Se instala sin permisos de administrador y se actualiza sola. Ocupa unos 300 MB.",
+   "exige": {
+    "descargar": [
+     "aún no lleva firma digital de pago",
+     "Ejecutar de todas formas",
+     "sin permisos de administrador",
+     "se actualiza solo",
+     "Unos 300 MB"
+    ]
+   },
+   "vigente": true
+  }
+ ],
+ "novedades": [
+  {
+   "version": "1.4.1",
+   "fecha": "2026-12-26",
+   "resumen": "Crea un vídeo de tu vuelta, reta a un amigo, prepara tu próxima carrera y un copiloto que canta cada curva a tiempo de frenar.",
+   "piezas": [
+    {
+     "tema": "Repetición 3D",
+     "titulo": "Tu vuelta en vídeo, lista para compartir",
+     "texto": "Desde la repetición 3D, pulsa «Vídeo» y la app crea un MP4 vertical u horizontal, de 15 segundos a un minuto o la vuelta entera si cabe, con tu velocidad, tu marcha y el delta. Se crea en tu PC y no se sube a ningún sitio.",
+     "imagen": "https://lapriq.pages.dev/assets/img/novedades/v1.4.1-video.jpg"
+    },
+    {
+     "tema": "Estrategia",
+     "titulo": "Prepara tu próxima carrera",
+     "texto": "Di qué circuito, qué día y cuántas vueltas, y la app reparte lo que te falta por días: conocer la pista, rodar parejo, una tanda larga, la estrategia y la salida. Se mide solo con tus vueltas, y si un día no puedes, lo vuelve a repartir.",
+     "imagen": "https://lapriq.pages.dev/assets/img/novedades/v1.4.1-carrera.jpg"
+    },
+    {
+     "tema": "Copiloto",
+     "titulo": "Cada curva, a tiempo de frenar",
+     "texto": "El copiloto te avisa según tu velocidad, para que te dé tiempo a oírlo y frenar. Las curvas pegadas van en una sola frase. Y una horquilla que tomaste casi parado ya no desaparece de las notas."
+    },
+    {
+     "tema": "Comunidad",
+     "titulo": "Reta a un amigo con tu vuelta",
+     "texto": "Elige una vuelta y comparte su código. Tu amigo rueda en su PC y la app le dice cuánto le falta para batirte. El reto dura 30 días."
+    },
+    {
+     "tema": "Plan para hoy",
+     "titulo": "¿Tienes 30 minutos? Aprovéchalos",
+     "texto": "Di cuánto tiempo tienes, también por voz, y la radio te guía paso a paso: calentar, el ejercicio de lo que más tiempo te cuesta y una tanda final."
+    },
+    {
+     "tema": "Telemetría",
+     "titulo": "Mira cuánto has mejorado",
+     "texto": "«Antes y después» compara una curva de hoy con la de tu primer día en ese circuito. Y los consejos del instructor se miden: si los sigues, te dice cuánto ganas; el que no te funciona no se repite."
+    },
+    {
+     "tema": "Y más",
+     "titulo": "Tu semana por email y ayuda a un clic",
+     "texto": "Si lo activas, cada lunes te llega un resumen de tu semana. Y si el juego no conecta, puedes pedir ayuda desde la propia app: ves todo lo que se manda antes de enviarlo."
+    }
+   ]
+  },
+  {
+   "version": "1.4.0",
+   "fecha": "2026-12-24",
+   "resumen": "La repetición 3D enseña tus trompos y golpes y te dice por qué, un HUD nuevo, un Aula que te lleva paso a paso y voces más naturales.",
+   "piezas": [
+    {
+     "tema": "Repetición 3D",
+     "titulo": "Trompos y golpes, con su porqué",
+     "texto": "Si pierdes el coche, la repetición lo enseña como pasó: gira, echa humo y se para donde se paró. El análisis de esa curva dice qué error lo causó, por ejemplo pisar el gas con el volante aún girado, cuánto te cuesta y cómo evitarlo. Si tus pedales y tu volante no lo explican, también te lo dice. El giro se ve en las vueltas que grabes desde esta versión y en los juegos que dicen hacia dónde mira el coche: todos menos Gran Turismo 7, Live for Speed y Richard Burns Rally.",
+     "imagen": "https://lapriq.pages.dev/assets/img/novedades/v1.4.0-trompo.jpg"
+    },
+    {
+     "tema": "HUD",
+     "titulo": "Un HUD nuevo, de un vistazo",
+     "texto": "Luces de cambio, marcha grande, la traza de tus pedales, los metros que faltan para frenar, tu próxima parada y la nota del copiloto como flecha. En F1 24 y 25, también un radar con los coches que tienes al lado.",
+     "imagen": "https://lapriq.pages.dev/assets/img/novedades/v1.4.0-hud.jpg"
+    },
+    {
+     "tema": "Repetición 3D",
+     "titulo": "Coches y pistas más de verdad",
+     "texto": "Los coches están rehechos y muchos circuitos reales siguen ya su trazado de verdad. Desde la cabina siempre ves la carretera, y se nota cuándo abres el DRS y cuándo usas la batería."
+    },
+    {
+     "tema": "Aula",
+     "titulo": "Tu siguiente paso, siempre claro",
+     "texto": "El Aula te dice qué toca ahora y abre las lecciones de una en una. Y hay esquemas que puedes tocar: mueve la frenada o la trazada y mira qué cambia."
+    },
+    {
+     "tema": "Copiloto",
+     "titulo": "Notas más completas y más fieles",
+     "texto": "El número de cada curva sale de todas tus pasadas por el tramo, así que cada vez acierta más. Canta «cierra a 4» y «a fondo», y da distancias más finas."
+    },
+    {
+     "tema": "Radio",
+     "titulo": "Voces más naturales",
+     "texto": "La radio habla en los seis idiomas con voces mucho más humanas, que cambian de tono según lo que pasa. Una sola voz por sesión, sin cortes. La app las descarga la primera vez y después funcionan sin internet."
+    },
+    {
+     "tema": "Y más",
+     "titulo": "Explícame esta curva",
+     "texto": "Pulsa una curva y el instructor la compara en 3D con tu mejor paso por ella. Además, estrategias que cuentan con la lluvia y el coche de seguridad, reglajes según el asfalto y la escudería de cada tiempo en F1."
+    }
+   ]
+  },
+  {
+   "version": "1.3.0",
+   "fecha": "2026-12-03",
+   "resumen": "La academia entera en tu idioma, hablar con la radio en seis idiomas, equipos de PODIO y exportar tu telemetría.",
+   "piezas": [
+    {
+     "tema": "Idiomas",
+     "titulo": "Todo en tu idioma",
+     "texto": "Las lecciones, los tests, el programa de pista y de rally, los ejercicios y el taller, en inglés, francés, alemán, italiano y portugués. Y la radio te entiende en tu idioma: pregunta o da órdenes como hablas, con una voz de radio en cada uno."
+    },
+    {
+     "tema": "Telemetría",
+     "titulo": "Exporta tus vueltas",
+     "texto": "Descarga tus vueltas en CSV para Excel o tus propias hojas desde PRO, y en el formato de MoTeC i2 en PODIO."
+    },
+    {
+     "tema": "Equipos",
+     "titulo": "Tu equipo, en PODIO",
+     "texto": "Crea un equipo de hasta 10 pilotos con un código: ranking interno en cada circuito y entrenos compartidos con su propia clasificación."
+    },
+    {
+     "tema": "Y más",
+     "titulo": "Más fino en pista",
+     "texto": "Las curvas de cada circuito siempre iguales (también las chicanes), penalizaciones y toques de F1 dichos como son, un copiloto que no calla en las rápidas, el nivel alien y una app que pesa menos en tu PC."
+    }
+   ]
+  },
+  {
+   "version": "1.0.1",
+   "fecha": "2026-11-27",
+   "resumen": "Un ingeniero que te entiende mejor, los nombres de tus rivales bien dichos y menos carga para tu PC en carrera.",
+   "piezas": [
+    {
+     "tema": "Radio",
+     "titulo": "Te entiende a la primera",
+     "texto": "Entiende muchas más formas de preguntar, contesta dos cosas a la vez («¿gasolina y gomas?») y sigue la conversación: «repítelo», «¿por qué?» o «¿y ahora?». Si no te ha entendido, te lo dice en vez de contestar otra cosa."
+    },
+    {
+     "tema": "Rivales",
+     "titulo": "Los nombres, bien dichos",
+     "texto": "En F1 online salen los nombres de todos los coches, y por su dorsal quien oculta el suyo. Sin mayúsculas, y la voz dice bien los apellidos extranjeros."
+    },
+    {
+     "tema": "Y más",
+     "titulo": "Más ligera en carrera",
+     "texto": "La app gasta mucha menos CPU mientras corres, para que el juego vaya más suelto. Y pequeños arreglos en la interfaz."
+    }
+   ]
+  },
+  {
+   "version": "1.0",
+   "fecha": "2026-11-23",
+   "resumen": "La versión final: retos cada día, liga semanal e insignias, la radio en tu idioma y una repetición 3D con paisajes de verdad.",
+   "piezas": [
+    {
+     "tema": "Repetición 3D",
+     "titulo": "Cada sitio, como es",
+     "texto": "La repetición pinta el lugar donde ruedas: bosque de pinos y lagos en Finlandia, piedra y matorral en Croacia, nieve en Suecia, desierto en Sakhir o muros de ciudad en Mónaco. Montañas en el horizonte, laderas con bosque, roca y nieve, árboles con sus hojas y su sombra, hierba que se mueve con el viento. Y lo que hay junto a la carretera: carteles de 200, 150 y 100 metros antes de cada frenada en los circuitos, y postes, flechas de curva, vallas y piedras en los tramos.",
+     "imagen": "https://lapriq.pages.dev/assets/img/novedades/v1.0.0-repeticion-finlandia.jpg"
+    },
+    {
+     "tema": "Hora y tiempo",
+     "titulo": "Cada vuelta, a su hora y con su tiempo",
+     "texto": "La academia lee la hora y el cielo de la sesión en F1 24 y 25, ACC, iRacing y Le Mans Ultimate, y la lluvia en casi todos. Cada vuelta guarda si fue de noche, al atardecer o con lluvia, y la repetición 3D la pinta así: sol bajo y luz naranja, cielo con estrellas y faros de noche, o lluvia cayendo y asfalto mojado."
+    },
+    {
+     "tema": "Cada día",
+     "titulo": "Retos del día y nivel de piloto",
+     "texto": "Cada día, tres retos nuevos sacados de lo que ruedas: un número de vueltas, una vuelta cerca de tu mejor, una tanda limpia, un récord o probar otro circuito. Cada vuelta, récord y reto te da experiencia, y con ella subes de nivel de piloto, de piloto de simulador a leyenda. Rodar días seguidos suma racha. La radio te dice cuándo cumples un reto y cuándo subes de nivel."
+    },
+    {
+     "tema": "Liga semanal",
+     "titulo": "Liga semanal e insignias",
+     "texto": "Cada semana compites en tu división con la experiencia que ganas rodando: los tres primeros de tu grupo suben de división el lunes y los últimos bajan. Seis divisiones, de Bronce a Élite. Ganas insignias por tus rachas, tu nivel, tus récords y tus días perfectos, y las tres mejores salen junto a tu nombre en las clasificaciones y en la liga. Tu experiencia, tu racha y tus insignias van con tu cuenta: te siguen en cualquier PC."
+    },
+    {
+     "tema": "Idiomas",
+     "titulo": "La radio, en tu idioma",
+     "texto": "El ingeniero y el instructor ya te hablan en inglés, francés, alemán, italiano y portugués: en directo, al cruzar meta y cuando les preguntas. Las órdenes por voz siguen siendo en español."
+    },
+    {
+     "tema": "Radio",
+     "titulo": "Una radio que te entiende",
+     "texto": "Mientras hablas, el ingeniero calla hasta responderte. Te entiende mejor con el ruido del motor, espera a que acabes la frase y reconoce las órdenes aunque se transcriban mal. Si tienes abierto otro programa de radio o el ingeniero del juego, te avisa para que no hablen dos a la vez."
+    },
+    {
+     "tema": "En pista",
+     "titulo": "La app sabe dónde estás",
+     "texto": "En el garaje, en el pit lane, en la vuelta de formación, en la parrilla, tras la bandera a cuadros o, en rally, en la salida y en el enlace. El ingeniero calla lo que no toca en cada momento y esas vueltas no cuentan en tu análisis."
+    },
+    {
+     "tema": "Y más",
+     "titulo": "Más ligera y más viva",
+     "texto": "La academia abre mucho más rápido, la repetición de rally va más fluida y el instalador pesa la mitad. En el box, el piloto camina de verdad por los pasillos."
+    }
+   ]
+  },
+  {
+   "version": "0.6.3",
+   "fecha": "2026-11-13",
+   "resumen": "Repetición 3D como la de un juego, un colega que va contigo en el coche y un HUD encima del juego.",
+   "piezas": [
+    {
+     "tema": "Repetición 3D",
+     "titulo": "Tu vuelta, como en un juego",
+     "texto": "La repetición se ve ahora como la de un juego: circuito con pianos, grava, hierba, guardarraíl y árboles, y en rally un camino de tierra entre pinos con polvo detrás de las ruedas. El coche es de la categoría del juego y se mueve como el de verdad: se inclina en las curvas, cabecea al frenar, derrapa en tierra y enciende las luces de freno. Nueva cámara de TV, junto a la pista o en la cuneta del tramo. A x1 va en tiempo real y puedes ir de x0,1 a x8.",
+     "imagen": "https://lapriq.pages.dev/assets/img/novedades/v0.6.3-repeticion-circuito.jpg"
+    },
+    {
+     "tema": "HUD",
+     "titulo": "HUD encima del juego",
+     "texto": "Elige qué quieres ver mientras ruedas y la app lo pone encima del juego: velocidad y marcha, gas y freno, delta con tu mejor vuelta, vuelta y posición, gasolina, gomas, la radio en texto y la nota del copiloto. Tú decides la esquina, el tamaño y la opacidad. No tapa los clics ni le quita el foco al juego, y solo sale cuando el juego manda datos. Pon el juego en ventana o «sin bordes».",
+     "imagen": "https://lapriq.pages.dev/assets/img/novedades/v0.6.3-hud.jpg"
+    },
+    {
+     "tema": "Radio",
+     "titulo": "Un colega en el coche",
+     "texto": "Súmalo al equipo de radio y es como ir con alguien al lado: se asusta con un trompo, celebra cada adelantamiento y tu mejor vuelta, se pica si te pasan y alucina con la velocidad punta. Habla poco y con su propia voz. Di «trae al colega» o «sin colega». Además, las voces suenan más humanas: cada frase con su ritmo, las exclamaciones con más vida y pausas que no son siempre iguales."
+    },
+    {
+     "tema": "Y más",
+     "titulo": "Más cosas de esta versión",
+     "texto": "En el resumen de cada sesión, el tiempo fácil: lo que ganarías por vuelta solo con repetir tu mejor paso en cada curva. El Aula trae más ejercicios de preparación física y mental. Los modos de rendimiento limitan los FPS de verdad, también en la repetición. Y en el box hay un botón para buscar actualizaciones."
+    }
+   ]
+  },
+  {
+   "version": "0.6.0",
+   "fecha": "2026-11-10",
+   "resumen": "Ahora somos LAPRIQ: nombre y logo nuevos, y beta pública para todos.",
+   "piezas": [
+    {
+     "tema": "Marca",
+     "titulo": "Nombre y logo nuevos",
+     "texto": "La academia cambia de nombre y de logo: LAPRIQ, de «lap», la vuelta, y la inteligencia que pones en cada una. El monograma es una L que entra en la Q y sale por su cola en rojo, como una trazada a la salida de la curva. Tu cuenta, tus vueltas, tus ajustes y tu plan siguen igual: no tienes que hacer nada ni volver a entrar."
+    },
+    {
+     "tema": "Beta",
+     "titulo": "Beta pública",
+     "texto": "La beta deja de ser solo para probadores: cualquiera puede descargar la app y probarla. Lo que nos cuentes desde «Opinión», en la barra de la app, decide lo que viene."
+    }
+   ]
+  },
+  {
+   "version": "0.5.5",
+   "fecha": "2026-11-10",
+   "resumen": "Un copiloto que canta mejor y que puedes corregir, EA WRC conectado de verdad y la app en seis idiomas.",
+   "piezas": [
+    {
+     "tema": "Copiloto",
+     "titulo": "Notas más fieles a la carretera",
+     "texto": "Hemos medido el copiloto contra carreteras de verdad y ya no canta las curvas más rápidas de lo que son: la velocidad a la que pasas cada curva pone tope a su nota. Canta también las rápidas, separa dos curvas seguidas del mismo lado y te avisa de más cosas: «muy larga», «sobre rasante», «bajando», saltos, badenes y «cuidado» o «doble cuidado» en las curvas cerradas que llegan tras un tramo rápido."
+    },
+    {
+     "tema": "Copiloto",
+     "titulo": "Tus notas, a tu manera",
+     "texto": "¿Una nota no te cuadra? Cámbiala, quítala o añade la que falte desde el panel del copiloto, o por radio justo después de la curva: «la última era un 3», «la última era más lenta», «borra la última curva». Tus cambios son solo para tu cuenta y se mantienen aunque las notas se rehagan. Y apunta lo que veas mientras conduces: «apunta se estrecha», «apunta piedra a la derecha»."
+    },
+    {
+     "tema": "Copiloto",
+     "titulo": "Notas desde la primera pasada",
+     "texto": "En Assetto Corsa el copiloto canta cualquier tramo instalado desde la primera pasada, con la carretera del propio juego. En los demás, con las notas que comparten otros pilotos o si el tramo pasa por una carretera que ya conoce. Parado en la salida te dice «Empezamos» y lo primero que viene."
+    },
+    {
+     "tema": "Juegos",
+     "titulo": "EA WRC, conectado de verdad",
+     "texto": "La telemetría de EA SPORTS WRC llegaba entera descartada: ya se lee. Al abrir la app, el conector y la radio arrancan solos y los juegos sin preparar se conectan sin pulsar nada."
+    },
+    {
+     "tema": "Idiomas",
+     "titulo": "Seis idiomas",
+     "texto": "Español, inglés, francés, alemán, italiano y portugués en la app, en esta web y en el copiloto, que canta con el vocabulario de los copilotos de cada país. El inglés va entero; en los demás, lo principal, y lo que falta sale en inglés."
+    },
+    {
+     "tema": "Comparar",
+     "titulo": "Compárate con pilotos de otros PCs",
+     "texto": "En la clasificación, en «Comparar con» y en la repetición 3D salen también los pilotos de otros equipos del mismo juego, en circuitos y en tramos de rally. Quien no sale en las clasificaciones comparte su mejor vuelta sin su nombre, como «Piloto anónimo», así siempre hay con quién compararse (se puede quitar en Comunidad)."
+    },
+    {
+     "tema": "Comparar",
+     "titulo": "Contra su vuelta de verdad",
+     "texto": "En F1 24 y F1 25, iRacing, rFactor 2, Le Mans Ultimate y RaceRoom, la app graba la mejor vuelta de los pilotos de tu sesión con la telemetría que el juego da de ellos. En «Comparar con» y en la repetición 3D te comparas con su vuelta de verdad, no con la tuya estirada a su tiempo. En F1 llega todo: velocidad, gas, freno, volante, marcha y trazada, y en la contrarreloj también el fantasma del rival que eliges en la clasificación del juego. Desde el plan PADDOCK; se guarda solo en tu cuenta."
+    }
+   ]
+  },
+  {
+   "version": "0.5.4",
+   "fecha": "2026-11-04",
+   "resumen": "Estrategia que se adapta a la carrera, una radio que te cuenta más y hablar con el ingeniero sin depender de internet.",
+   "piezas": [
+    {
+     "tema": "Estrategia",
+     "titulo": "Un ingeniero que replantea la carrera",
+     "texto": "La estrategia busca el mejor momento para parar con tu ritmo, el desgaste de tus gomas y lo que pierdes en boxes, y te dice entre qué vueltas puedes entrar. Si sale el coche de seguridad, hay bandera roja, empieza a llover o tu plan se queda peor que otro, te propone el nuevo planteamiento y te pregunta. Con un «sí» lo cambia él mismo; con «no, seguimos», lo deja como estaba. Y la puedes cambiar tú cuando quieras, en el muro o por radio: «para en la 18», «pon duros», «otra parada».",
+     "imagen": "https://lapriq.pages.dev/assets/img/novedades/v0.5.4-propuesta.jpg"
+    },
+    {
+     "tema": "Antes de la carrera",
+     "titulo": "Crea tus propias estrategias",
+     "texto": "Elige las gomas de cada tanda y sus vueltas: te dice cuánto tarda frente a la mejor y si algo no cuadra (unas gomas que no llegan, la regla de los dos compuestos...). Las que guardes salen junto a las calculadas para elegirlas.",
+     "imagen": "https://lapriq.pages.dev/assets/img/novedades/v0.5.4-crea-estrategia.jpg"
+    },
+    {
+     "tema": "Radio",
+     "titulo": "Más información, sin agobiar",
+     "texto": "Cada tres vueltas, tu posición y los huecos con el de delante y el de detrás aunque estén lejos («Delante, Pérez a 4,2: se te va 3 décimas por vuelta»), y de vez en cuando cómo van tus gomas. Avisa de la parada cinco y dos vueltas antes y te llama a boxes justo al empezar la vuelta."
+    },
+    {
+     "tema": "Voz",
+     "titulo": "Hablar con el ingeniero, de verdad",
+     "texto": "Tu voz se reconoce en tu PC, sin internet: antes dependía de un servicio en línea que a veces no respondía. Suena un pitido al abrir y al cerrar el micro, y si no te oye, te lo dice."
+    },
+    {
+     "tema": "Arreglo",
+     "titulo": "La gasolina y los huecos, bien leídos",
+     "texto": "En F1 la radio pedía ahorrar gasolina aunque te sobraran dos vueltas. Y decía que te acercabas al de delante cuando se estaba escapando: ahora la tendencia se mide vuelta a vuelta."
+    }
+   ]
+  },
+  {
+   "version": "0.5.1",
+   "fecha": "2026-10-31",
+   "resumen": "Arreglos de la telemetría de F1 25, de la voz del ingeniero y del fantasma de la repetición 3D, y una estrategia de gomas más realista.",
+   "piezas": [
+    {
+     "tema": "Arreglo",
+     "titulo": "F1 25, abras lo que abras primero",
+     "texto": "Con F1 25 abierto antes que la app, la telemetría fallaba con «No se pudo escuchar en el puerto UDP 20777». Ahora da igual el orden: la app recibe los datos del juego igual."
+    },
+    {
+     "tema": "Arreglo",
+     "titulo": "La radio en clasificación, sin repetirse",
+     "texto": "El ingeniero repetía el aviso de la última vuelta de clasificación durante toda la vuelta. Ahora lo dice una vez, en los últimos minutos, y nunca en contrarreloj. «Vuelta invalidada» sale una vez por vuelta y el aviso de gomas, una vez por cada 5 % de desgaste."
+    },
+    {
+     "tema": "Arreglo",
+     "titulo": "Una sola voz para el ingeniero",
+     "texto": "A veces el ingeniero hablaba con su voz de radio y otras con una voz normal. Ahora todo lo que dice suena con la misma voz: el análisis al cruzar meta, lo que le preguntas, el resumen de la sesión, el taller y el programa."
+    },
+    {
+     "tema": "Arreglo",
+     "titulo": "Fantasma en la repetición 3D, siempre",
+     "texto": "Si la sesión tenía una sola vuelta, la repetición salía sin fantasma. Ahora corre contra tu mejor vuelta en ese juego y circuito, aunque sea de otro día."
+    },
+    {
+     "tema": "Estrategia",
+     "titulo": "Lo blando, en los stints cortos",
+     "texto": "La estrategia podía darte más vueltas con blandos que con duros. Ahora tiene en cuenta cómo cae la goma al gastarse, y un compuesto más blando nunca lleva más vueltas que uno más duro. En carrera, la parada se calcula según la goma que llevas: con blandos paras antes, con duros más tarde, y siempre cambias de compuesto."
+    }
+   ]
+  },
+  {
+   "version": "0.5.0",
+   "fecha": "2026-10-30",
+   "resumen": "Programa de rally de 12 meses, junto al de pista y con el mismo plan.",
+   "piezas": [
+    {
+     "tema": "Programa",
+     "titulo": "Ahora también para tramos",
+     "texto": "Un segundo programa de 12 meses pensado para el rally: frenar en línea recta y en apoyo, el peso del coche, asfalto, tierra, nieve y mojado, leer las notas del copiloto, la pasada repetible y el compromiso. Cada mes con su teoría, su test, ejercicios guiados en el tramo y objetivos en pasadas. Entra en tu plan, sin pagar aparte, y cada programa lleva su propio progreso: eliges Pista o Rally en el Aula. Tus pasadas en EA WRC, Assetto Corsa Rally, DiRT Rally 2.0 o Richard Burns Rally cuentan para el de rally, y la preparación del piloto cuenta para los dos."
+    }
+   ]
+  },
+  {
+   "version": "0.4.0",
+   "fecha": "2026-10-29",
+   "resumen": "Rallye con copiloto, un equipo de radio con voces propias, el tiempo de la sesión y una telemetría que enseña dónde pierdes.",
+   "piezas": [
+    {
+     "tema": "Repetición 3D",
+     "titulo": "Te señala dónde pierdes",
+     "texto": "Cada curva lleva su número y lo que pierdes en ella. Una raya en el asfalto marca dónde empiezas a frenar, y otra dónde frena la vuelta con la que comparas. La trazada se puede colorear por lo que ganas o pierdes en cada tramo, y una línea de tiempo con todas las curvas te lleva a la que quieras de un toque. Y gasta mucho menos: nada en pausa, nunca más de 60 imágenes por segundo y menos resolución si el equipo va justo. El box 3D también consume menos con el modo ligero apagado.",
+     "imagen": "https://lapriq.pages.dev/assets/img/novedades/v0.4.0-repeticion.jpg"
+    },
+    {
+     "tema": "Telemetría",
+     "titulo": "La gráfica de tu vuelta, más clara",
+     "texto": "Una franja con todas las curvas, en verde, dorado o rojo según lo que te cuestan: la pulsas y te lleva a su diagnóstico. Debajo de la velocidad ves el gas y el freno, y el delta contra tu referencia va en su propia línea, verde donde ganas y roja donde pierdes. El lector de la gráfica ahora mide el delta en el mismo punto de la pista en las dos vueltas y te dice la marcha real que llevabas.",
+     "imagen": "https://lapriq.pages.dev/assets/img/novedades/v0.4.0-telemetria.jpg"
+    },
+    {
+     "tema": "Rallye",
+     "titulo": "Modo rallye y copiloto",
+     "texto": "En los juegos de rally la radio es el copiloto. Con tu primera pasada por un tramo hace las notas («derecha 3, 100, horquilla izquierda») y en las siguientes te las canta antes de cada curva, con la distancia entre ellas, «ojo» donde más pierdes, la meta y cada cambio de superficie. La superficie la marcas tú por tramos, también en tramos mixtos de asfalto y tierra. Tú decides cómo canta: con números, por velocidad (lenta, media, rápida) o por dificultad (difícil, media, fácil); con antelación, normal o tarde; de una en una o encadenadas; y con la voz que elijas entre las cinco del equipo (puedes escuchar cada una). También se lo puedes pedir por voz: «copiloto antes», «notas por dificultad». Llega Assetto Corsa Rally, que la app lee sin configurar nada, y en DiRT Rally 2.0 cada tramo sale con su nombre.",
+     "imagen": "https://lapriq.pages.dev/assets/img/novedades/v0.4.0-copiloto.jpg"
+    },
+    {
+     "tema": "Radio",
+     "titulo": "Tu equipo de radio",
+     "texto": "El ingeniero y el instructor ya no son «uno u otro»: hablan los dos, cada uno de lo suyo. El ingeniero de carrera te da datos y estrategia: gomas, gasolina, posición, rivales y cada vuelta. El instructor te enseña a pilotar: la curva que viene, cómo saliste de la última y tu programa. De serie, en carrera solo habla el ingeniero. Se distinguen sin mirar: cada uno tiene su pitido de radio, su color y su voz, que eliges entre cinco muy distintas y puedes escuchar antes: tranquila (mujer, despacio y suave), enérgica (rápida y a todo volumen, casi gritando), clara (vocaliza para que se entienda todo), radio de equipo (filtrada como la de un equipo de F1) y alegre. Cada una cambia también su forma de hablarte, y junto a cada una pone para qué va mejor. Las preguntas de pilotaje te las contesta el instructor.",
+     "imagen": "https://lapriq.pages.dev/assets/img/novedades/v0.4.0-equipo-radio.jpg"
+    },
+    {
+     "tema": "Tiempo",
+     "titulo": "La lluvia, en todo momento",
+     "texto": "La app lee la lluvia, cuánta agua hay en la pista, las temperaturas y la previsión en F1 24 y 25, ACC, iRacing, rFactor 2, Le Mans Ultimate y Automobilista 2. El ingeniero te avisa cuando empieza o deja de llover, si llevas gomas que no son las de la pista y de la lluvia que viene. Las vueltas en mojado se miden con otras en mojado, no contra tu mejor vuelta en seco."
+    },
+    {
+     "tema": "Cuenta",
+     "titulo": "Varios pilotos en una cuenta",
+     "texto": "En Oficina › Cuenta puedes añadir a quien entrena contigo y elegir en la barra a qué piloto van las vueltas del juego. Cada uno con sus vueltas, su progreso y su plan."
+    }
+   ]
+  },
+  {
+   "version": "0.3.7",
+   "fecha": "2026-10-26",
+   "resumen": "Overlay de directos nuevo, con lo que el juego no enseña.",
+   "piezas": [
+    {
+     "tema": "",
+     "titulo": "Un overlay para tus directos que no repite el juego",
+     "texto": "El overlay de OBS enseña solo lo que da LAPRIQ: el logo de la academia con tu nivel, tu objetivo (o el rival a tu alcance) y lo que te falta, lo que ganas o pierdes en cada curva de la vuelta en curso, tu vuelta ideal y la radio del ingeniero en texto. Y avisos que salen un momento: la curva que acabas de pasar, la nueva mejor vuelta y el objetivo batido. Lo colocas y lo escalas donde quieras en OBS, todo junto o cada pieza por separado (barra, radio y avisos), y quitas lo que no quieras. En Oficina › Conectores, «Mostrar ejemplo» te enseña una vuelta de ejemplo antes de ponerlo en tu directo.",
+     "imagen": "https://lapriq.pages.dev/assets/img/novedades/v0.3.7-overlay.jpg"
+    }
+   ]
+  },
+  {
+   "version": "0.3.6",
+   "fecha": "2026-10-26",
+   "resumen": "Estrategia de boxes antes de la carrera, en todos los juegos.",
+   "piezas": [
+    {
+     "tema": "",
+     "titulo": "Estrategia de boxes antes de la carrera",
+     "texto": "Nueva pestaña Estrategia en el Muro de boxes, en todos los juegos. Con tus vueltas de entrenos y clasificación en ese circuito mide tu ritmo con cada compuesto, cuánto lo pierdes por vuelta de uso y cuánto aguantan las gomas, y te da varias estrategias ordenadas por tiempo total: sin parar, una o dos paradas y con distintos compuestos. Te pregunta las reglas de tu carrera (si es obligatorio usar dos compuestos, si hay parada obligatoria) y te dice con cuánta gasolina salir y, en cada parada, qué gomas poner y cuánto repostar. En F1 25, que no deja repostar, sales con la de toda la carrera. Eliges una y el ingeniero la sigue en la carrera.",
+     "imagen": "https://lapriq.pages.dev/assets/img/novedades/v0.3.6-estrategia.jpg"
+    }
+   ]
+  },
+  {
+   "version": "0.3.5",
+   "fecha": "2026-10-26",
+   "resumen": "Objetivos realistas por juego, rival a tu alcance, el ingeniero que habla solo, overlay nuevo y repetición 3D con F1 25 2026.",
+   "piezas": [
+    {
+     "tema": "",
+     "titulo": "Cada nivel, medido contra los más rápidos de tu juego",
+     "texto": "El objetivo de cada vuelta ya no sale de la pole de la F1 real: sale de lo que hacen los más rápidos en tu juego y en ese circuito. En F1 25, con los coches 2026 y en F1 24, de las tablas de tiempos de F1Laps; en Assetto Corsa Competizione, de las vueltas reguladas de ACCReplay para GT3 y GT4. Sobre esa marca, cada nivel: rookie (quien empieza a no salirse) un 12 % más lento, intermedio un 5 %, avanzado un 3 % y pro un 1,5 %. Y nunca se te pide más que un pequeño paso sobre tu mejor vuelta. En los juegos donde no hay una tabla fiable, el objetivo se calcula a partir de tu propia vuelta."
+    },
+    {
+     "tema": "",
+     "titulo": "Rival a tu alcance",
+     "texto": "Si vas 18º, la pole no es tu objetivo: lo es el piloto más rápido que puedes batir hoy. La app mira cuánto te queda por mejorar en tu vuelta y elige al rival que tienes a tiro; la radio te dice cuánto te falta para él. Funciona en F1 24 y F1 25, iRacing, Le Mans Ultimate, rFactor 2, rFactor y Automobilista, contra los coches de tu misma clase. Se activa en Oficina › Radio y voz."
+    },
+    {
+     "tema": "",
+     "titulo": "El ingeniero habla solo: breve y en el momento",
+     "texto": "En la app de escritorio la radio arranca sola: no hace falta entrar en la academia mientras corres. De serie te dice si tienes un coche a la izquierda o a la derecha, banderas, cómo van tus gomas y lo que sabe de los de alrededor: «Pérez delante con las gomas al 69 %, tú al 41: va a caer». En F1 lee las gomas de todos los coches. La radio en directo es del plan PRO."
+    },
+    {
+     "tema": "",
+     "titulo": "Overlay para directos, sin repetir el juego",
+     "texto": "El overlay de OBS ya no enseña lo que sale en el HUD del juego (posición, vuelta, delta, huecos). Ahora muestra lo que solo da LAPRIQ: tu objetivo y lo que te falta, la curva en la que más pierdes con la orden del ingeniero y la radio en texto."
+    },
+    {
+     "tema": "",
+     "titulo": "Repetición 3D con los coches 2026 de F1 25",
+     "texto": "Con el pack 2026 de F1 25 las vueltas llegaban sin la posición del coche y no había repetición (ni spotter): ese formato cambió el paquete de movimiento. Arreglado para las vueltas nuevas."
+    }
+   ]
+  },
+  {
+   "version": "0.3",
+   "fecha": "2026-10-24",
+   "resumen": "Empieza la beta privada para probadores.",
+   "piezas": [
+    {
+     "tema": "",
+     "titulo": "Abrimos la beta privada",
+     "texto": "LAPRIQ entra en beta privada para probadores. Tu cuenta y tu plan viven en el servidor y el muro de boxes en el móvil funciona desde cualquier red. Antes de la beta, la app se numeró 1.1 y 1.2; con la beta la numeración empieza en 0.3 y llegará a 1.0 con la versión final."
+    }
+   ]
+  }
+ ],
+ "no_decir": [
+  "Que la voz en directo en pista es gratis (es del plan PRO) o que lo es el setup a medida (desde PADDOCK).",
+  "Que hay prueba gratis de los planes de pago: lo que hay es 15 días de garantía en el primer cobro.",
+  "Cifras de mejora («bajarás 2 segundos»), número de usuarios, opiniones o premios: no hay ninguno publicado.",
+  "Que funciona en Mac, móvil o consola por sí sola: la telemetría se lee en la app de Windows.",
+  "Que es oficial o colabora con la F1, EA, iRacing o cualquier juego, equipo o piloto.",
+  "Nada que la web anuncie como próximo."
+ ],
+ "comprobado": "2027-01-02T03:16"
+}

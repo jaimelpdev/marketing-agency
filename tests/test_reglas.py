@@ -392,6 +392,63 @@ class Insertos(unittest.TestCase):
         self.assertIsNone(estudio._verbos("Frena con calma"))
 
 
+class AnunciosYApp(unittest.TestCase):
+    """La app se vigila sola y los anuncios solo dicen lo que su web demuestra."""
+    PAG = '''<b data-latest>1.5.0</b><div class="vgroup is-latest" id="v150"><span>Versión 1.5.0</span><time datetime="2027-01-30">x</time>
+<p class="vgroup__sum">Resumen.</p><article class="post"><figure><img src="../assets/img/a.jpg" alt=""><figcaption>Pie</figcaption></figure>
+<span class="post__kicker">Radio</span><h3>Una radio que te conoce</h3><p>Texto uno.</p></article>
+<article class="post"><span class="post__kicker">Aula</span><h3>Lecciones más cortas</h3><p>Texto dos.</p></article>
+<article class="post"><span class="post__kicker">Arreglo</span><h3>Un arreglo</h3><p>Nada.</p></article></div>
+<div class="vgroup" id="v141"><span>Versión 1.4.1</span><article><h3>Otra</h3><p>B</p></article></div>'''
+
+    def test_lee_novedades(self):
+        import app_vigila
+        v, g = app_vigila.leer_novedades(self.PAG, "https://x.dev/novedades/")
+        self.assertEqual((v, [x["version"] for x in g], len(g[0]["piezas"])), ("1.5.0", ["1.5.0", "1.4.1"], 3))
+        self.assertEqual(g[0]["piezas"][0]["imagen"], "https://x.dev/assets/img/a.jpg")
+        self.assertEqual(g[0]["piezas"][0]["texto"], "Texto uno.")
+
+    def test_anuncio_de_version_solo_con_la_web(self):
+        import anuncios
+        import app_vigila
+        _, g = app_vigila.leer_novedades(self.PAG, "https://x.dev/novedades/")
+        p = anuncios.de_version({"novedades": g})
+        self.assertEqual(len(p["lineas"]), len(p["escenas"]))
+        self.assertEqual(p["lineas"][1:3], ["Una radio que te conoce.", "Lecciones más cortas."])
+        self.assertNotIn("arreglo", " ".join(p["lineas"]).lower())
+        self.assertIsNone(anuncios.de_version({"novedades": g[1:]}))
+
+    def test_funcion_retirada_aparta_el_anuncio(self):
+        import anuncios
+        app = {"funciones": [{"id": "hud", "vigente": False}, {"id": "curvas"}]}
+        self.assertEqual(anuncios.sirve({"usa": ["hud"]}, app), ["hud"])
+        self.assertEqual(anuncios.sirve({"usa": ["curvas"]}, app), [])
+
+    def test_nada_de_la_app_sin_cifrar(self):
+        """El repositorio es público: los guiones, escenas, clips y vídeos de los anuncios solo pueden estar sellados."""
+        import subprocess
+        from pathlib import Path
+        raiz = Path(__file__).resolve().parent.parent
+        fs = subprocess.run(["git", "ls-files"], cwd=raiz, capture_output=True, text=True).stdout.split("\n")
+        self.assertEqual([f for f in fs if f.endswith("/anuncios.json") or f.startswith("estudio/anuncio") or "/anuncios/" in f or "/v141_" in f], [])
+        for f in (raiz / "content" / "users").glob("*/anuncios.sellado"):
+            self.assertEqual(f.read_bytes()[:8], b"AGSELLO1")
+
+    def test_hueco_no_pisa_otra_publicacion(self):
+        import anuncios
+        from datetime import datetime, timedelta
+        from zoneinfo import ZoneInfo
+        tz = ZoneInfo("Europe/Madrid")
+        ahora = datetime(2027, 1, 2, 3, tzinfo=tz)
+        dia = lambda n: (ahora + timedelta(days=n)).replace(hour=14).isoformat()  # noqa: E731
+        cola = [{"tipo": "reel", "status": "scheduled", "publishAt": dia(0)}, {"tipo": "carrusel", "status": "hueco", "publishAt": dia(1)},
+                {"tipo": "reel", "status": "hueco", "publishAt": dia(3)}]
+        q, c = anuncios.hueco(cola, ahora, ahora, "14:00", tz)
+        self.assertEqual((q, c.day), (None, 4))
+        q, c = anuncios.hueco(cola + [{"tipo": "reel", "status": "scheduled", "publishAt": dia(2)}], ahora, ahora, "14:00", tz)
+        self.assertEqual((q["publishAt"], c.day), (dia(3), 5))
+
+
 class PromesasFalsas(unittest.TestCase):
     def test_enlace_no_es_de_consejos(self):
         self.assertTrue(reglas.PROMESA.search("Tienes más consejos para mejorar tus tiempos en el enlace de mi perfil"))

@@ -1,0 +1,76 @@
+name: 📣 Anuncios y vigilancia de la app
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "content/users/*/anuncios.sellado"
+  schedule:
+    - cron: "41 3 * * *"   # cada madrugada, antes de planificar: así los guiones salen con la app ya revisada
+  workflow_dispatch:
+    inputs:
+      muestra_ids:
+        description: "Solo montar estos anuncios, sin publicar (ids separados por espacios)"
+        default: ""
+      muestra_para:
+        description: "Clave pública de quien los va a revisar"
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: agencia
+  cancel-in-progress: false
+
+jobs:
+  anuncios:
+    runs-on: ubuntu-latest
+    environment: github-pages
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Instalar dependencias
+        run: |
+          pip install -q -r requirements.txt
+          if [ -x /usr/bin/google-chrome ]; then echo "CHROME_PATH=/usr/bin/google-chrome" >> "$GITHUB_ENV"; fi
+          if ! command -v ffmpeg >/dev/null; then
+            mkdir -p "$HOME/ffbin"
+            if curl -sSL --retry 3 -o /tmp/ff.tar.xz https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz \
+               && tar -xJf /tmp/ff.tar.xz -C "$HOME/ffbin" --strip-components=2 --wildcards '*/bin/ffmpeg' '*/bin/ffprobe'; then
+              echo "$HOME/ffbin" >> "$GITHUB_PATH"
+            else
+              sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+            fi
+          fi
+      - name: Vigilar la app, montar y programar
+        env:
+          AGENCIA_API: ${{ vars.AGENCIA_API || 'https://agencia-marketing.lopezsimrace29.workers.dev' }}
+          AGENCIA_ADMIN_TOKEN: ${{ secrets.AGENCIA_ADMIN_TOKEN }}
+          BUNDLE_SOCIAL_KEY: ${{ secrets.BUNDLE_SOCIAL_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SELLO_SECRETO: ${{ secrets.GEMINI_API_KEY }}
+          MUESTRA_IDS: ${{ inputs.muestra_ids }}
+          MUESTRA_PARA: ${{ inputs.muestra_para }}
+        run: python scripts/anuncios.py
+      - name: Muestra cifrada
+        if: inputs.muestra_para != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: muestra
+          path: muestra.sellado
+          retention-days: 1
+      - name: Guardar
+        if: inputs.muestra_para == ''
+        run: |
+          git config user.name "agencia-bot"
+          git config user.email "agencia-bot@users.noreply.github.com"
+          git add -A content || true
+          git diff --cached --quiet || git commit -m "📣 Anuncios y estudio de la app"
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && break; sleep 8; done

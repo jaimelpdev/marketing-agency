@@ -156,8 +156,14 @@ def _tempo(rate):
     return max(0.92, min(1.12, 1 + pct / 100 * 0.6))  # Gemini ya habla a buen ritmo: el ajuste es más suave
 
 
+def _hablado(t):
+    """Cómo se dice la marca: LAPRIQ se dice «Lápric» (en pantalla se sigue escribiendo LAPRIQ)."""
+    return re.sub(r"\bLAPRIQ\b", "Lápric", t, flags=re.I)
+
+
 def _norm(t):
     import unicodedata
+    t = re.sub(r"\bl[aá]?\s?pri[ckq]+u?e?\b", "lapriq", str(t), flags=re.I)  # la transcripción lo escribe de varias formas
     t = unicodedata.normalize("NFD", str(t).lower())
     t = "".join(c for c in t if unicodedata.category(c) != "Mn")
     return re.findall(r"[a-zñ0-9]+", t)
@@ -255,7 +261,7 @@ def lines(texts, gender, ritmo, outdir, log=print):
     if not idx:
         return [None] * len(texts)
     voice = VOCES.get(gender, VOCES["mujer"])
-    guion = "\n".join(texts[k].strip() for k in idx)
+    guion = "\n".join(_hablado(texts[k].strip()) for k in idx)
     words_n = len(guion.split())
     regla = "Speak only in Spanish from Spain: every single word in Spanish, never in English, never translate"
     # dirección y texto bien separados (formato de la guía de Gemini TTS): si no, a veces lee la dirección en voz alta

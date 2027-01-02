@@ -399,6 +399,8 @@ def first_comment(user):
 
 def zernio_schedule(user, item, piece, tz, solo=None):
     """Programa la pieza en Zernio para las redes conectadas (o solo las de `solo`). Devuelve el id del post o None."""
+    if not item.get("media"):  # los anuncios no guardan su vídeo: nunca se manda una publicación vacía
+        raise RuntimeError("esta pieza no tiene su vídeo guardado")
     social = user.get("social") or []
     by = {}
     for a in social:
@@ -477,7 +479,7 @@ def zernio_schedule(user, item, piece, tz, solo=None):
         body["visibility"] = "public"
         body["tags"] = [h.strip("#") for h in str(piece.get("hashtags", "")).split() if h.startswith("#")][:10]
     if any(p["platform"] == "tiktok" for p in platforms):
-        body["tiktokSettings"] = {"privacy_level": "PUBLIC_TO_EVERYONE", "allow_comment": True, "allow_duet": True, "allow_stitch": True,
+        body["tiktokSettings"] = {"privacy_level": "PUBLIC_TO_EVERYONE", "allow_comment": True, "allow_duet": not item.get("anuncio"), "allow_stitch": not item.get("anuncio"),  # los anuncios no se pueden reutilizar
                                   "content_preview_confirmed": True, "express_consent_given": True, "media_type": "video",
                                   "videoCoverTimestampMs": 0}  # el primer fotograma es la portada
     r = api("POST", "/admin/zernio", {"method": "POST", "path": "/posts", "body": body})
@@ -655,7 +657,7 @@ def retry_failed(user):
     plan_conf = ((user.get("config") or {}).get("plan") or {})
     tz = ZoneInfo(plan_conf.get("zona_horaria", "Europe/Madrid"))
     now = datetime.now(tz)
-    todo = [q for q in queue if q.get("status") == "failed" and datetime.fromisoformat(q["publishAt"]) > now + timedelta(minutes=12)]
+    todo = [q for q in queue if q.get("status") == "failed" and not q.get("anuncio") and datetime.fromisoformat(q["publishAt"]) > now + timedelta(minutes=12)]
     if not todo or not user.get("social"):
         return
     pieces = {}
