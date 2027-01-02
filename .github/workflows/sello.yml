@@ -1,0 +1,16 @@
+name: 🔐 Clave pública del sello
+
+on:
+  workflow_dispatch:
+
+jobs:
+  clave:
+    runs-on: ubuntu-latest
+    environment: github-pages
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q cryptography
+      - env:
+          SELLO_SECRETO: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/sellado.py publica
