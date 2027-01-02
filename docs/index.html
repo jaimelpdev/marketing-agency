@@ -192,11 +192,26 @@
   .autohide{display:none!important}
   /* ===== Diseño tipo app: pestañas abajo ===== */
   body.tabs #app{padding-bottom:96px}
-  #tabbar{position:fixed;left:0;right:0;bottom:0;z-index:45;display:none;grid-template-columns:repeat(5,1fr);gap:2px;padding:8px 8px calc(8px + env(safe-area-inset-bottom));background:rgba(12,12,16,.92);backdrop-filter:blur(14px);border-top:1px solid var(--line)}
+  #tabbar{position:fixed;left:0;right:0;bottom:0;z-index:45;display:none;grid-template-columns:repeat(6,1fr);gap:2px;padding:8px 6px calc(8px + env(safe-area-inset-bottom));background:rgba(12,12,16,.92);backdrop-filter:blur(14px);border-top:1px solid var(--line)}
   body.tabs #tabbar{display:grid}
   #tabbar button{border:0;background:none;color:var(--muted);font:inherit;font-size:11px;font-weight:800;display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 0;border-radius:14px;cursor:pointer}
   #tabbar button i{font-style:normal;font-size:22px;line-height:1}
   #tabbar button.on{color:#fff;background:rgba(255,255,255,.08)}
+  @media (max-width:420px){#tabbar button{font-size:10px}}
+  .tb{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:start}
+  .tbc{border:1px solid var(--line);border-radius:18px;padding:8px;background:rgba(255,255,255,.03);min-width:0}
+  .tbc h3{margin:2px 2px 8px;font-size:12.5px;letter-spacing:-.01em;white-space:nowrap;display:flex;justify-content:space-between;gap:4px}
+  .tbc.i{border-top:4px solid #ffd60a}.tbc.g{border-top:4px solid #64a8ff}.tbc.p{border-top:4px solid #30d158}
+  .tbk{display:block;width:100%;text-align:left;border:1px solid var(--line);background:rgba(255,255,255,.06);color:inherit;border-radius:12px;padding:8px;margin-bottom:8px;font:inherit;cursor:pointer;min-height:44px}
+  .tbk b{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;font-size:12.5px;line-height:1.25;overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto}
+  .tbk span{display:block;font-size:11.5px;color:var(--muted);margin-top:4px;line-height:1.3}
+  .tbk .tbi{width:100%;height:84px;border-radius:8px;object-fit:cover;background:#000;margin-bottom:6px;display:flex;align-items:center;justify-content:center;font-size:26px}
+  .tbk.busy{border-style:dashed}
+  .tbe{font-size:12px;color:var(--muted);margin:4px;line-height:1.35}
+  #tbSheet .mbox{max-width:520px}
+  .team{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:12px 0}
+  .team div{border:1px solid var(--line);border-radius:12px;padding:8px 10px;font-size:13px;line-height:1.35}.team b{display:block}
+  .team .ok{border-color:rgba(48,209,88,.5)}.team .ko{border-color:rgba(255,107,97,.6)}
   #tabbar button .dot{position:absolute;margin-left:22px;margin-top:-2px;width:9px;height:9px;border-radius:50%;background:var(--accent)}
   .page{display:none}.page.on{display:block;animation:pgIn .22s ease}
   @keyframes pgIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
@@ -413,11 +428,15 @@ https://apps.apple.com/…
 <!-- PESTAÑAS -->
 <nav id="tabbar">
   <button data-t="inicio"><i>🏠</i>Inicio</button>
+  <button data-t="tablero"><i>🗂</i>Tablero</button>
   <button data-t="cal"><i>📅</i>Calendario</button>
   <button data-t="chat"><i>💬</i>Chat</button>
   <button data-t="marca"><i>🧠</i>Marca</button>
   <button data-t="ajustes"><i>⚙️</i>Ajustes</button>
 </nav>
+
+<!-- DETALLE DEL TABLERO -->
+<div class="modal" id="tbSheet"><div class="mbox"><div class="mtop"><strong id="tbTitle"></strong><button class="x" id="tbClose" aria-label="Cerrar">×</button></div><div id="tbBody"></div></div></div>
 
 <!-- CHAT CON LA AGENCIA -->
 <button id="chatFab" aria-label="Hablar con la agencia" hidden>💬</button>
@@ -2234,12 +2253,21 @@ function renderMemory() {
     list("🎬 Series", (m.series || []).map(s => s.nombre + " (" + (s.formato || "") + ", " + (s.cuando || "") + ") · " + (s.episodios || 0) + " ep."));
     list("📈 Lo que funciona", m.aprendizajes); list("🙅 Evitar", m.que_evitar); list("🤝 Promesas pendientes", m.promesas_pendientes); list("💡 Ideas guardadas", m.ideas);
   }
-  const nb = $("#acNotes"); nb.innerHTML = ""; const notas = HOST.plan.notas || [];
+  const nb = $("#acNotes"); nb.innerHTML = ""; const notas = HOST.plan.notas || [], rg = (m && m.reglas) || {};
+  const esNota = t => notas.findIndex(n => (n.t || n) === t);
+  const av = (rg.avisos || []).filter(a => esNota(a.t) >= 0), qt = (rg.quitadas || []).filter(x => esNota(x.t) < 0);
+  if (av.length || qt.length) {
+    box.appendChild(el("div", { style: "font-weight:800;font-size:13px;margin-top:12px", text: "🧹 Limpieza de reglas" }));
+    av.forEach(a => box.appendChild(el("div", { class: "pcard warn", style: "margin:6px 0;padding:10px 12px;font-size:13px" }, [el("div", { text: "Tu nota «" + a.t + "» " + (a.motivo === "choca" ? "choca con" : "repite") + " «" + a.con + "»." }),
+      el("button", { class: "chip sm", style: "margin-top:8px", text: "Quitar mi nota", onclick: () => { const i = esNota(a.t); if (i >= 0) { HOST.plan.notas.splice(i, 1); saveCfg(); renderMemory(); } } })])));
+    qt.slice(0, 6).forEach(x => box.appendChild(el("div", { class: "qitem", style: "flex-wrap:wrap" }, [el("span", { style: "flex:1;min-width:180px;font-size:13px" }, [el("s", { text: x.t }), el("div", { style: "color:var(--muted);font-size:12px", text: (x.motivo === "choca" ? "Chocaba con: " : "Repetía: ") + x.con })]),
+      el("button", { class: "rd", text: "↩ Recuperar", title: "La guarda como nota tuya", onclick: () => { addNote(x.t); renderMemory(); } })])));
+  }
   if (!notas.length) nb.appendChild(el("div", { class: "note", style: "margin-top:2px", text: "Sin notas todavía. También puedes decírselo al chat: «recuerda que…»." }));
   notas.forEach((n, i) => nb.appendChild(el("div", { class: "qitem" }, [el("span", { text: "📝 " + (n.t || n) }), el("button", { class: "rd", text: "✖", title: "Olvidar", onclick: () => { HOST.plan.notas.splice(i, 1); saveCfg(); renderMemory(); } })])));
 }
 /* ============ APP CON PESTAÑAS ============ */
-const TABS = ["inicio", "cal", "chat", "marca", "ajustes"];
+const TABS = ["inicio", "tablero", "cal", "chat", "marca", "ajustes"];
 let CUR_TAB = "inicio";
 function showTab(t) {
   if (!TABS.includes(t)) t = "inicio"; CUR_TAB = t;
@@ -2249,7 +2277,7 @@ function showTab(t) {
   window.scrollTo({ top: 0 });
   if (t === "ajustes" || t === "marca") renderAcct();
   if (t === "chat") { chatRender(); }
-  if (t === "inicio" || t === "cal") renderSchedule();
+  if (t === "inicio" || t === "cal" || t === "tablero") renderSchedule();
 }
 async function delPiece(it, b) {
   b.disabled = true; const old = b.textContent; b.textContent = "…";
@@ -2342,6 +2370,54 @@ function renderCal() {
   up.forEach(it => { const dl = dayLabel(it.publishAt); if (dl !== lastDay) { box.appendChild(el("div", { class: "day", text: dl })); lastDay = dl; } box.appendChild(card(it, false)); });
   if (past.length) { const d = el("details", { class: "pcard", style: "margin-top:16px" }, [el("summary", { style: "font-weight:800;cursor:pointer", text: "✅ Ya publicado (" + past.length + ")" })]); past.slice(0, 30).forEach(it => d.appendChild(card(it, true))); box.appendChild(d); }
 }
+/* ============ TABLERO: ideas, guiones y posts en una sola pantalla ============ */
+const VERIF = { ok: ["ok", "visto bueno"], arreglado: ["ok", "devolvió una frase y ya está bien"], falla: ["ko", "no lo da por bueno"], "sin revisar": ["", "no se pudo comprobar"] };
+function teamBox(eq) {
+  if (!eq) return el("div", { class: "note", text: "Este guion es anterior al equipo de verificación." });
+  const v = VERIF[eq.verifica] || VERIF["sin revisar"], n = eq.corrige;
+  const c = (k, cls, tx) => el("div", { class: cls }, [el("b", { text: k }), el("span", { text: tx })]);
+  return el("div", { class: "team" }, [c("🔎 Investiga", eq.investiga ? "ok" : "", eq.investiga || "sin ficha del banco de consejos"), c("✍️ Escribe", "ok", "guion propio de una sola idea"),
+    c("🩹 Corrige", n == null ? "" : "ok", n == null ? "no contestó" : n ? n + (n === 1 ? " cambio" : " cambios") : "nada que cambiar"), c("🛂 Verifica", v[0], v[1])]);
+}
+function openSheet(title, kids) { $("#tbTitle").textContent = title; const b = $("#tbBody"); b.innerHTML = ""; kids.forEach(k => k && b.appendChild(k)); $("#tbSheet").classList.add("on"); }
+function ideaSheet(t) {
+  let fmt = "auto"; const fx = el("div", { class: "chips" }), st = el("div", { class: "status" });
+  const opts = [["auto", "Que elija ella"]].concat((HOST.plan.formatos || []).filter(k => TYPES[k]).map(k => [k, TYPES[k].icon + " " + TYPES[k].name]));
+  const pinta = () => chipRow(fx, opts, v => v === fmt, v => { fmt = v; pinta(); }); pinta();
+  const go = el("button", { class: "p", text: "✅ Crear y publicar", onclick: async () => {
+    go.disabled = true;
+    try { await runAction({ tipo: "crear", formato: fmt, tema: t.slice(0, 200) }); ls("ma_ideas", (ls("ma_ideas") || []).concat(t).slice(-40)); $("#tbClose").click(); renderSchedule(); setStatus($("#genStatus"), "📝 La agencia está creando la idea. Se publicará en cuanto esté lista.", "ok"); }
+    catch (e) { go.disabled = false; setStatus(st, e.message, "err"); }
+  } });
+  if (!isConnected()) { go.disabled = true; setStatus(st, "Conecta una red para poder crearla.", "err"); }
+  openSheet("💡 Idea", [el("p", { style: "margin:0 0 12px;font-size:16px;line-height:1.4", text: t }), fx, el("div", { class: "note", text: "La agencia la crea y la publica en tus redes en cuanto esté lista." }), el("div", { class: "mbtns" }, [go]), st]);
+}
+function guionSheet(b) {
+  const tx = b.guion ? b.guion : ((b.veo && b.veo.clips) || []).map(c => c.t).join(" "), p = b.prediccion;
+  openSheet((TYPES[b.tipo] || {}).icon + " " + (b.tema || ""), [el("p", { style: "margin:0;font-size:15px;line-height:1.5", text: tx || "Sin texto guardado." }), teamBox(b.equipo),
+    p ? el("div", { class: "note", text: "🔮 Predicción " + p.viral + " · gancho " + p.gancho + " · retención " + p.retencion + (p.mejora ? " · 💡 " + p.mejora : "") }) : null]);
+}
+function postSheet(it) {
+  const st = QSTATE[it.status] || [it.status, "var(--muted)"];
+  openSheet((TYPES[it.tipo] || {}).icon + " " + (it.tema || (TYPES[it.tipo] || {}).name || ""), [el("div", { style: "font-weight:800;color:" + st[1], text: fmtWhen(it.publishAt) + " · " + st[0] }), it.error ? el("div", { class: "note", text: it.error }) : null,
+    it.media && it.media.length ? el("div", { class: "pv", style: "margin:12px 0" }, it.media.map(m => /\.mp4$/i.test(m) ? mel("video", { src: m, controls: "", playsinline: "", preload: "metadata", ...(it.cover ? { poster: it.cover } : {}) }) : mel("img", { src: m, loading: "lazy", alt: "" }))) : null,
+    el("div", { class: "mbtns" }, [el("button", { text: "📅 Rehacer o quitar en el calendario", onclick: () => { $("#tbClose").click(); showTab("cal"); } })])]);
+}
+function renderBoard() {
+  const box = $("#tbBox"); if (!box || CUR_TAB !== "tablero") return; box.innerHTML = "";
+  const s = (HOST.me && HOST.me.status) || {}, hechas = ls("ma_ideas") || [], creando = (reqs().create || []);
+  const ideas = ((s.memoria && s.memoria.ideas) || []).filter(x => !hechas.includes(x) && !creando.some(c => c.tema === x.slice(0, 200)));
+  const bol = s.bolsa || [], guiones = bol.filter(x => x.status === "lista").concat(bol.filter(x => x.status === "pendiente"));
+  const ult = (s.queue || []).filter(x => x.status === "published").sort((a, b) => new Date(b.publishAt) - new Date(a.publishAt)).slice(0, 4), prox = upcomingQ();
+  const col = (cls, t, n, kids, vacio) => el("div", { class: "tbc " + cls }, [el("h3", {}, [el("span", { text: t }), el("span", { text: String(n) })])].concat(kids.length ? kids : [el("div", { class: "tbe", text: vacio })]));
+  const k = (t, sub, fn, im, cls) => el("button", { class: "tbk" + (cls || ""), onclick: fn }, [im || null, el("b", { text: t }), sub ? el("span", { text: sub }) : null]);
+  const ico = x => (TYPES[x.tipo] || {}).icon || "📝";
+  box.appendChild(el("div", { class: "tb" }, [
+    col("i", "💡 Ideas", ideas.length, ideas.map(x => k(x, "", () => ideaSheet(x))), "Las ideas nuevas llegan con la revisión semanal."),
+    col("g", "✍️ Guiones", guiones.length + creando.length, creando.map(c => k(c.tema || "Tu encargo", "✍️ escribiendo…", () => showTab("chat"), null, " busy"))
+      .concat(guiones.map(b => k(ico(b) + " " + (b.tema || ""), (b.status === "lista" ? "🎬 vídeo listo" : "⏳ espera vídeo") + (b.equipo ? " · " + (b.equipo.verifica === "ok" || b.equipo.verifica === "arreglado" ? "✅ verificado" : "sin comprobar") : ""), () => guionSheet(b)))), "No hay guiones en espera."),
+    col("p", "📅 Posts", prox.length + ult.length, prox.concat(ult).map(x => k(x.tema || (x.status === "hueco" ? "Hueco libre" : x.tipo), ico(x) + " " + fmtWhen(x.publishAt) + (x.status === "published" ? " · ✅" : ""), () => postSheet(x), x.status === "hueco" ? null : thumbOf(x, "tbi"))), "Nada programado todavía.")]));
+}
 const PH_CACHE = {};
 function renderPhotos() {
   const g = $("#phGrid"); if (!g) return; g.innerHTML = ""; const list = (HOST.me && HOST.me.photos) || [];
@@ -2359,9 +2435,12 @@ function setupTabs() {
   const app = $("#app"), hdr = app.querySelector("header"), hero = $("#genBtn").closest("section");
   const pages = el("div", { id: "pages" }); hdr.after(pages);
   const mk = id => { const p = el("section", { class: "page", id: "pg-" + id }); pages.appendChild(p); return p; };
-  const pIni = mk("inicio"), pCal = mk("cal"), pChat = mk("chat"), pMar = mk("marca"), pAj = mk("ajustes");
+  const pIni = mk("inicio"), pTab = mk("tablero"), pCal = mk("cal"), pChat = mk("chat"), pMar = mk("marca"), pAj = mk("ajustes");
   pages.before($("#genStatus"));
   pIni.appendChild(el("div", { id: "homeDash" }));
+  pTab.appendChild(el("div", { id: "tbBox" }));
+  const closeSheet = () => { $("#tbSheet").classList.remove("on"); $("#tbBody").innerHTML = ""; };
+  $("#tbClose").addEventListener("click", closeSheet); $("#tbSheet").addEventListener("click", e => { if (e.target.id === "tbSheet") closeSheet(); });
   pCal.appendChild(el("div", { id: "calBox" }));
   // chat a pantalla completa
   pChat.appendChild($("#chatModal")); $("#chatFab").classList.add("autohide");
@@ -2401,7 +2480,7 @@ function setupTabs() {
   ["#openAcct", "#openBrand"].forEach(q => { const n = $(q); if (n) n.style.display = "none"; });
   openAcct = async function () { showTab("ajustes"); try { HOST.me = await api("/api/me"); await loadSocial(); renderAcct(); renderSchedule(); } catch (e) { } };
   HOST.genBtn = $("#genBtn");
-  const oldRS = renderSchedule; renderSchedule = function () { try { oldRS(); } catch (e) { } try { renderHome(); } catch (e) { console.error(e); } try { renderCal(); } catch (e) { console.error(e); } const dot = busyNotes().length; const cb = document.querySelector('#tabbar [data-t="cal"]'); if (cb) { const d0 = cb.querySelector(".dot"); if (dot && !d0) cb.appendChild(el("span", { class: "dot" })); if (!dot && d0) d0.remove(); } };
+  const oldRS = renderSchedule; renderSchedule = function () { try { oldRS(); } catch (e) { } try { renderHome(); } catch (e) { console.error(e); } try { renderCal(); } catch (e) { console.error(e); } try { renderBoard(); } catch (e) { console.error(e); } const dot = busyNotes().length; const cb = document.querySelector('#tabbar [data-t="cal"]'); if (cb) { const d0 = cb.querySelector(".dot"); if (dot && !d0) cb.appendChild(el("span", { class: "dot" })); if (!dot && d0) d0.remove(); } };
   document.querySelectorAll("#tabbar button").forEach(b => b.addEventListener("click", () => showTab(b.dataset.t)));
   showTab((location.hash || "").replace("#", "").split(/[?&]/)[0] || "inicio");
 }

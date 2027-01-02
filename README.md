@@ -207,6 +207,15 @@ Reels de 65 palabras como mucho (unos 22 s), uno al día y a las 14:00; el simul
 
 `seguidores.json` guarda los seguidores de cada día. En `rendimiento.json`, `"anulada": true` es una pieza que se quitó antes de publicarse: no cuenta.
 
+## 🧹 Limpieza de reglas (`scripts/limpieza.py`)
+Las normas salen de tres sitios: las fijas del código, las notas del dueño y lo que la agencia aprende cada semana. Antes de planificar se buscan las que se repiten o se contradicen. Mandan las fijas, luego las notas y luego lo aprendido, y **solo se retira lo aprendido**: si chocan dos notas, la app avisa. Lo retirado, con su motivo, está en *Marca → Memoria*; «Recuperar» lo guarda como nota. Solo usa IA si algo ha cambiado, y una vez al día como mucho.
+
+## 👥 Equipo de cada guion
+🔎 investiga (la ficha del banco de consejos) → ✍️ escribe (`write_script`) → 🩹 corrige (`review_script`) → 🛂 **verifica** (`control_final`). El verificador no escribe: marca las frases sin respaldo, el corrector las rehace y las vuelve a mirar. Si siguen mal, el guion no entra en la bolsa y su consejo vuelve al banco. Si la IA no contesta, queda «sin revisar» y sigue adelante. Gasta una llamada más por guion, tres si hay que arreglar algo.
+
+## 🗂 Tablero
+Pestaña con las ideas guardadas, los guiones y las publicaciones en una sola pantalla. Una idea se convierte en publicación desde ahí, y cada guion enseña qué hizo cada miembro del equipo.
+
 ## 🧪 Pruebas
 ```bash
 python tests/test_reglas.py               # reglas, confianza, calendario y medidas (sin internet, un segundo)

@@ -111,6 +111,12 @@ def add(user, pieces, today, log=print):
         if mal:
             log(f"    ✗ «{p.get('tema', '')}» no entra en la bolsa: {'; '.join(mal)}")
             continue
+        if (p.get("equipo") or {}).get("verifica") == "falla":  # nadie lo ha visto: su consejo vuelve al banco
+            import brain
+            if p.get("entrada"):
+                brain.liberar_entrada(user, p["entrada"])
+            log(f"    🛂 «{p.get('tema', '')}» no entra en la bolsa, el verificador no lo da por bueno: {'; '.join(p['equipo'].get('fallos') or [])}")
+            continue
         clips = veo.plan_clips(p)
         if not clips:
             continue
@@ -134,6 +140,7 @@ def add(user, pieces, today, log=print):
         bolsa.append({
             "id": bid, "tipo": p["tipo"], "tema": p.get("tema", ""), "gancho": p.get("gancho", ""),
             **({"entrada": p["entrada"]} if p.get("entrada") else {}),
+            **({"equipo": p["equipo"]} if p.get("equipo") else {}),
             "caption": caption[:2200], "nota": p.get("nota") or 6, "created": today, "status": "pendiente", "dir": DIRECCION,
             "veo": {"clips": clips,
                     "voz": daily.VOICES.get(p.get("voz") if p.get("voz") in ("mujer", "hombre") else "mujer"),
@@ -234,11 +241,12 @@ def summary(uid, have=None):
     pend.sort(key=lambda b: (stock.get(b["tipo"], 0), len(incumple(b)), -float(b.get("nota") or 0), b.get("created", "")))
     pend = _variar(uid, pend)
     out = [{"id": b["id"], "tipo": b["tipo"], "tema": b.get("tema", ""), "nota": b.get("nota"), "status": "pendiente",
-            **({"rehacer": b["rehacer"]} if b.get("rehacer") else {}),
+            **({"rehacer": b["rehacer"]} if b.get("rehacer") else {}), **({"equipo": b["equipo"]} if b.get("equipo") else {}),
             "veo": {"clips": [{"t": c.get("t", "")[:300], "prompt": c.get("prompt", "")[:1400], "dur": c.get("dur", 8)} for c in b["veo"]["clips"]]}}
            for b in pend[:20]]
     out += [{"id": b["id"], "tipo": b["tipo"], "tema": b.get("tema", ""), "nota": b.get("nota"), "status": "lista",
-             **({"cover": b["cover"]} if b.get("cover") else {}),
+             **({"cover": b["cover"]} if b.get("cover") else {}), **({"equipo": b["equipo"]} if b.get("equipo") else {}),
+             "guion": " ".join(c.get("t", "") for c in (b.get("veo") or {}).get("clips") or [])[:700],
              **({"prediccion": {k: b["prediccion"].get(k) for k in ("viral", "gancho", "retencion", "mejora")}} if b.get("prediccion") else {})}
             for b in lista[:20]]
     return out

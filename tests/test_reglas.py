@@ -12,6 +12,7 @@ sys.path.insert(0, str(REPO / "scripts"))
 import bolsa  # noqa: E402
 import brain  # noqa: E402
 import confianza  # noqa: E402
+import limpieza  # noqa: E402
 import reglas  # noqa: E402
 import rendimiento  # noqa: E402
 import seguidores  # noqa: E402
@@ -361,6 +362,123 @@ class BolsaLlena(unittest.TestCase):
                 self.assertEqual(json.loads(f.read_text()), [])
             finally:
                 daily.CONTENT, veo.plan_clips, rg.fallos_guion, brain._entradas_file = orig
+
+
+class Limpieza(unittest.TestCase):
+    """Reglas que se repiten o se contradicen: se retiran las aprendidas, nunca las notas del dueño."""
+    MEM = {"aprendizajes": ["Los ganchos «Si haces X, pierdes Y» duplican la retención", "Los reels de 60‑75 palabras funcionan bien; no recortar demasiado",
+                            "Reels de más de 75 palabras retienen menos", "Publica carruseles los martes"],
+           "que_evitar": ["Reels de 90 palabras", "Publicar carruseles los martes por la tarde"], "promesas_pendientes": ["Cerrar con «Mañana vemos otro tip de telemetría»"]}
+
+    def pasar(self, respuesta, notas=(), mem=None):
+        orig, self.llamadas = brain.writer_json, []
+
+        def ia(prompt, *a, **k):
+            self.llamadas.append(prompt)
+            return respuesta
+        brain.writer_json = ia
+        mem = mem or json.loads(json.dumps(self.MEM))
+        try:
+            return limpieza.pasar(mem, list(notas), "", lambda *a: None, hoy="2027-01-02"), mem
+        finally:
+            brain.writer_json = orig
+
+    def num(self, trozo):
+        return int(next(l for l in self.llamadas[-1].splitlines() if trozo in l and l[0].isdigit()).split(".")[0])
+
+    def test_choques_con_las_reglas_fijas(self):
+        _, mem = self.pasar({"parejas": []})
+        self.assertEqual(len(mem["aprendizajes"]), 3)
+        self.assertIn("Reels de más de 75 palabras retienen menos", mem["aprendizajes"])
+        self.assertEqual(mem["promesas_pendientes"], [])
+        self.assertEqual(len(mem["que_evitar"]), 2)  # «evita 90 palabras» no contradice nada
+        self.assertEqual({x["motivo"] for x in mem["reglas"]["quitadas"]}, {"choca"})
+
+    def test_repetidas(self):
+        self.assertTrue(limpieza.repetida("Publicar los reels a las 14:00 siempre", "Siempre publicar reels a las 14:00"))
+        self.assertFalse(limpieza.repetida("Publicar los reels a las 14:00", "Publicar los reels a las 20:30"))
+        self.assertFalse(limpieza.repetida("Nombra el simulador en el gancho", "No nombra el simulador en el gancho"))
+
+    def test_la_ia_no_manda_sobre_el_dueno(self):
+        nota = "Los martes solo historias"
+        self.pasar({"parejas": []}, [nota])
+        a, b = self.num("Publica carruseles"), self.num(nota)
+        _, mem = self.pasar({"parejas": [{"quitar": b, "queda": a, "tipo": "choca"}]}, [nota])  # del revés: se corrige
+        self.assertNotIn("Publica carruseles los martes", mem["aprendizajes"])
+        self.assertEqual(mem["reglas"]["avisos"], [])
+        _, mem = self.pasar({"parejas": [{"quitar": b, "queda": 1, "tipo": "choca"}]}, [nota])
+        self.assertEqual(mem["reglas"]["avisos"][0]["t"], nota)  # solo se avisa
+
+    def test_respuesta_rara_no_vacia_la_memoria(self):
+        todas = {"parejas": [{"quitar": i, "queda": 1, "tipo": "choca"} for i in range(6, 11)] + [{"quitar": 99, "queda": 1, "tipo": "choca"}, {"quitar": "x"}, 7]}
+        _, mem = self.pasar(todas)
+        self.assertGreaterEqual(sum(len(mem[k]) for k in limpieza.LISTAS), 3)
+
+    def test_no_repite_el_trabajo(self):
+        _, mem = self.pasar({"parejas": []})
+        cambio, mem = self.pasar({"parejas": []}, mem=mem)
+        self.assertFalse(cambio or self.llamadas)
+        _, mem = self.pasar({"otra": "cosa"})  # la IA no contesta bien: no se insiste hasta mañana
+        cambio, mem = self.pasar({"parejas": []}, mem=mem)
+        self.assertFalse(cambio or self.llamadas)
+        self.assertIn("60‑75", limpieza.retiradas(mem))
+
+
+class Verificador(unittest.TestCase):
+    """El último del equipo: no escribe, solo da el visto bueno o lo devuelve."""
+    SABER = "FRENADA: frena recto y suelta el freno poco a poco al girar."
+
+    def control(self, verificador, arreglo=None, saber=SABER):
+        cola, orig = list(verificador), brain.writer_json
+
+        def ia(prompt, *a, **k):
+            if prompt.startswith("Eres el VERIFICADOR"):
+                return cola.pop(0)
+            return {"frases": arreglo or {}}
+        brain.writer_json = ia
+        p = guion("Si frenas girando, pierdes agarre delante.", "Suelta el freno de golpe al girar.", "Sígueme para frenar mejor en cada curva.")
+        try:
+            return brain.control_final(p, None, "", lambda *a: None, saber), p
+        finally:
+            brain.writer_json = orig
+
+    def test_ok_y_sin_revisar(self):
+        self.assertEqual(self.control([{"fallos": []}])[0], "ok")
+        self.assertEqual(self.control([{"nada": 1}])[0], "sin revisar")
+        self.assertEqual(self.control([], saber="")[0], "sin revisar")
+        self.assertEqual(self.control([{"fallos": [{"n": 3, "motivo": "x"}, {"n": "z"}]}])[0], "ok")  # el cierre no se juzga
+
+    def test_arregla_solo_lo_marcado(self):
+        mal = {"fallos": [{"n": 2, "motivo": "es al revés"}]}
+        r, p = self.control([mal, {"fallos": []}], {"1": "No toques esto.", "2": "Suelta el freno poco a poco al girar."})
+        self.assertEqual(r, "arreglado")
+        self.assertEqual(p["guion"][:2], ["Si frenas girando, pierdes agarre delante.", "Suelta el freno poco a poco al girar."])
+
+    def test_no_pasa_lo_que_sigue_mal(self):
+        mal = {"fallos": [{"n": 2, "motivo": "es al revés"}]}
+        self.assertEqual(self.control([mal, mal], {"2": "Suelta el freno muy rápido al girar."})[0], "falla")
+        self.assertEqual(self.control([mal], {"2": "Suelta un 40 % del freno."})[0], "falla")  # cifra inventada: no se acepta
+        self.assertEqual(self.control([mal, {"x": 1}], {"2": "Suelta el freno despacio al girar."})[0], "falla")  # nadie ha confirmado el arreglo
+
+    def test_lo_que_falla_no_entra_en_la_bolsa(self):
+        import daily
+        import veo
+        with tempfile.TemporaryDirectory() as td:
+            orig = (daily.CONTENT, veo.plan_clips, brain._entradas_file)
+            daily.CONTENT, f = Path(td), Path(td) / "entradas.json"
+            (Path(td) / "users" / "u").mkdir(parents=True)
+            f.write_text(json.dumps([{"d": "2027-01-02", "e": "FRENADA"}]))
+            brain._entradas_file, veo.plan_clips = (lambda u: f), (lambda p: [{"t": "x", "prompt": "y"}])
+            try:
+                fr = ("Si frenas girando, pierdes agarre.", "Frena recto.", "Sígueme para frenar mejor en cada curva.")
+                malo = {**guion(*fr, tema="Mala"), "entrada": "FRENADA", "equipo": {"verifica": "falla", "fallos": ["es al revés"]}}
+                bueno = {**guion(*fr, tema="Buena"), "equipo": {"verifica": "ok"}}
+                bolsa.add({"id": "u"}, [malo, bueno], "2027-01-02", lambda *a: None)
+                self.assertEqual([x["tema"] for x in bolsa.load("u")], ["Buena"])
+                self.assertEqual(bolsa.summary("u")[0]["equipo"], {"verifica": "ok"})
+                self.assertEqual(json.loads(f.read_text()), [])
+            finally:
+                daily.CONTENT, veo.plan_clips, brain._entradas_file = orig
 
 
 class Insertos(unittest.TestCase):
