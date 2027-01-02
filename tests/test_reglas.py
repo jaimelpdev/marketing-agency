@@ -431,7 +431,7 @@ class AnunciosYApp(unittest.TestCase):
         raiz = Path(__file__).resolve().parent.parent
         fs = subprocess.run(["git", "ls-files"], cwd=raiz, capture_output=True, text=True).stdout.split("\n")
         self.assertEqual([f for f in fs if f.endswith("/anuncios.json") or f.startswith("estudio/anuncio") or "/anuncios/" in f or "/v141_" in f], [])
-        for f in (raiz / "content" / "users").glob("*/anuncios.sellado"):
+        for f in (raiz / "content" / "users").glob("*/*.sellado"):
             self.assertEqual(f.read_bytes()[:8], b"AGSELLO1")
 
     def test_hueco_no_pisa_otra_publicacion(self):

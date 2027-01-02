@@ -127,6 +127,10 @@ def dibujar(p, out, priv, log=print, tomas=8):
     tmp.unlink(missing_ok=True)
 
 
+class SinOido(Exception):
+    """No se ha podido escuchar el vídeo (cuota del día): probar con otro anuncio no serviría de nada."""
+
+
 def _dur(f):
     return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(f)],
                                 capture_output=True, text=True).stdout.strip() or 0)
@@ -171,8 +175,7 @@ def sonorizar(p, base, out, conf, log=print):
                         "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-t", f"{total:.3f}", str(out)], check=True)
     oido = transcribir.transcribir(out)
     if oido.startswith("(sin"):
-        log("    (no se ha podido escuchar el anuncio; se repite mañana)")
-        return False
+        raise SinOido("no se ha podido escuchar el anuncio: se repite mañana")
     raro = re.findall(r"\[([^\]]{1,80})\]", oido)
     dicho = voz._norm(re.sub(r"\[[^\]]*\]|\d{1,2}:\d{2}", " ", oido))
     guion = voz._norm(" ".join(p["lineas"]))
@@ -183,15 +186,20 @@ def sonorizar(p, base, out, conf, log=print):
     return ok >= 0.75 and len(sobran) <= max(4, 0.15 * len(guion)) and not palabras_raras
 
 
-def montar(p, conf, priv, log=print):
+def montar(p, conf, priv, log=print, uid=None):
     """Devuelve (vídeo, portada) en la carpeta temporal, o None si la voz no ha salido bien."""
     d = Path(priv) / "montado" / p["id"]
     d.mkdir(parents=True, exist_ok=True)
+    out, cover = d / "video.mp4", d / "cover.jpg"
+    hecho = _ud(uid) / f"montado-{p['id']}.sellado" if uid else None
+    if hecho and hecho.exists():  # ya montado, escuchado y revisado: sale tal cual
+        sellado.abrir_en(hecho, d)
+        log(f"  🎬 Anuncio «{p['id']}»: ya estaba montado y revisado")
+        return out, cover
     base = Path(priv) / "base" / f"{p['id']}.mp4"
     log(f"  🎬 Montando el anuncio «{p['id']}»")
     if not base.exists():
         dibujar(p, base, priv, log)
-    out, cover = d / "video.mp4", d / "cover.jpg"
     e = p["escenas"]  # la portada lleva un título entero: si abre con palabras sueltas, se usa la escena siguiente
     portada = e[0]["dura"] + e[1]["dura"] * 0.5 if e[0]["tipo"] == "golpes" else e[0]["dura"] * 0.62
     for intento in range(2):
@@ -267,7 +275,10 @@ def trabajar(user, log=print):
                 log(f"  ✋ Anuncio «{p['id']}» apartado: la web ya no demuestra «{mal[0]}»")
                 continue
             try:
-                hecho = montar(p, conf, priv, log)
+                hecho = montar(p, conf, priv, log, uid)
+            except SinOido as e:
+                log(f"    ⚠ {e}")
+                return
             except Exception as e:  # noqa: BLE001
                 log(f"    ⚠ Anuncio «{p['id']}»: {str(e)[:220]}")
                 continue
