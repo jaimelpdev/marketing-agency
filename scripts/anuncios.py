@@ -192,12 +192,14 @@ def montar(p, conf, priv, log=print):
     if not base.exists():
         dibujar(p, base, priv, log)
     out, cover = d / "video.mp4", d / "cover.jpg"
+    e = p["escenas"]  # la portada lleva un título entero: si abre con palabras sueltas, se usa la escena siguiente
+    portada = e[0]["dura"] + e[1]["dura"] * 0.5 if e[0]["tipo"] == "golpes" else e[0]["dura"] * 0.62
     for intento in range(2):
         if sonorizar(p, base, out, conf, log):
             break
     else:
         return None
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{p['escenas'][0]['dura'] * 0.62:.2f}", "-i", str(base), "-frames:v", "1", "-q:v", "2", str(cover)], check=True)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{portada:.2f}", "-i", str(base), "-frames:v", "1", "-q:v", "2", str(cover)], check=True)
     return out, cover
 
 
