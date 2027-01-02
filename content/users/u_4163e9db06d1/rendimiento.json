@@ -1838,7 +1838,8 @@
    "media": [
     "media/u_4163e9db06d1/2026-12-28/2026-12-28-02-carrusel/01.jpg"
    ],
-   "formula": "directo"
+   "formula": "directo",
+   "anulada": true
   },
   "6b33361ea9108f4ef4356291": {
    "fecha": "2026-12-30T10:00:00+01:00",
@@ -1922,8 +1923,42 @@
    ],
    "bolsa": "b-2026-12-27-02-reel",
    "formula": "error común"
+  },
+  "6b37ad1871cc06a08addab9c": {
+   "fecha": "2027-01-02T15:00:00+01:00",
+   "tipo": "historia",
+   "tema": "Diferencial",
+   "gancho": "Si culpas a los neumáticos del deslizamiento, estás equivocándote de ajuste.",
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-29-03-historia/video.mp4"
+   ],
+   "bolsa": "b-2026-12-29-03-historia",
+   "formula": "error común"
+  },
+  "6b384779178a1c82690433bf": {
+   "fecha": "2027-01-03T09:00:00+01:00",
+   "tipo": "historia",
+   "tema": "Batería del volante",
+   "gancho": "Quedarse sin batería en el volante arruina toda la sesión.",
+   "producto": true,
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-29-04-historia/video.mp4"
+   ],
+   "bolsa": "b-2026-12-29-04-historia",
+   "formula": "directo"
+  },
+  "6b38477d36f6daad24bbe9f8": {
+   "fecha": "2027-01-04T09:00:00+01:00",
+   "tipo": "historia",
+   "tema": "Salidas con coches manuales",
+   "gancho": "Si sueltas el embrague demasiado rápido, provocas pérdida de tracción.",
+   "media": [
+    "media/u_4163e9db06d1/bolsa/b-2026-12-28-03-historia/video.mp4"
+   ],
+   "bolsa": "b-2026-12-28-03-historia",
+   "formula": "directo"
   }
  },
- "actualizado": "2027-01-01T13:39:57.909770+00:00",
+ "actualizado": "2027-01-02T04:57:05.780979+00:00",
  "ultimo_reciclado": "2026-12-12T05:24:54.328378+01:00"
 }

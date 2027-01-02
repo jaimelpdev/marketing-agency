@@ -1725,10 +1725,10 @@
    "origen": "b-2026-12-20-01-reel",
    "k": 0,
    "fecha": "2026-12-20",
-   "usos": 10,
+   "usos": 11,
    "estilo": "animado",
    "revisado": true,
-   "ultimo": "2026-12-29T04:27"
+   "ultimo": "2027-01-02T05:17"
   },
   {
    "id": "b-2026-12-20-01-reel-0-1",
@@ -1740,10 +1740,10 @@
    "origen": "b-2026-12-20-01-reel",
    "k": 0,
    "fecha": "2026-12-20",
-   "usos": 11,
+   "usos": 12,
    "estilo": "animado",
    "revisado": true,
-   "ultimo": "2026-12-26T11:47"
+   "ultimo": "2027-01-02T05:19"
   },
   {
    "id": "b-2026-12-20-01-reel-1-0",
@@ -1755,10 +1755,10 @@
    "origen": "b-2026-12-20-01-reel",
    "k": 1,
    "fecha": "2026-12-20",
-   "usos": 10,
+   "usos": 11,
    "estilo": "animado",
    "revisado": true,
-   "ultimo": "2026-12-31T13:07"
+   "ultimo": "2027-01-02T05:08"
   },
   {
    "id": "b-2026-12-20-01-reel-1-1",
@@ -1770,10 +1770,10 @@
    "origen": "b-2026-12-20-01-reel",
    "k": 1,
    "fecha": "2026-12-20",
-   "usos": 10,
+   "usos": 11,
    "estilo": "animado",
    "revisado": true,
-   "ultimo": "2026-12-31T13:08"
+   "ultimo": "2027-01-02T05:15"
   },
   {
    "id": "b-2026-12-20-01-reel-2-0",
@@ -1845,10 +1845,10 @@
    "origen": "b-2026-12-18-01-reel",
    "k": 1,
    "fecha": "2026-12-23",
-   "usos": 10,
+   "usos": 11,
    "estilo": "animado",
    "revisado": true,
-   "ultimo": "2026-12-29T04:57"
+   "ultimo": "2027-01-02T04:57"
   },
   {
    "id": "b-2026-12-18-01-reel-1-1",
@@ -1935,10 +1935,10 @@
    "origen": "b-2026-12-22-04-reel-hf1",
    "k": 0,
    "fecha": "2026-12-24",
-   "usos": 8,
+   "usos": 9,
    "estilo": "animado",
    "revisado": true,
-   "ultimo": "2026-12-28T04:37"
+   "ultimo": "2027-01-02T05:14"
   },
   {
    "id": "b-2026-12-18-02-reel-0-0",
@@ -2040,10 +2040,10 @@
    "origen": "b-2026-12-18-02-reel",
    "k": 3,
    "fecha": "2026-12-24",
-   "usos": 6,
+   "usos": 7,
    "estilo": "animado",
    "revisado": true,
-   "ultimo": "2026-12-29T13:32"
+   "ultimo": "2027-01-02T05:12"
   },
   {
    "id": "b-2026-12-24-01-reel-0-0",
@@ -2145,10 +2145,10 @@
    "origen": "b-2026-12-23-03-reel",
    "k": 1,
    "fecha": "2026-12-25",
-   "usos": 5,
+   "usos": 6,
    "estilo": "animado",
    "revisado": true,
-   "ultimo": "2026-12-31T13:08"
+   "ultimo": "2027-01-02T04:57"
   },
   {
    "id": "b-2026-12-23-03-reel-2-0",
@@ -2220,10 +2220,10 @@
    "origen": "b-2026-12-24-02-reel-hf0",
    "k": 0,
    "fecha": "2026-12-26",
-   "usos": 5,
+   "usos": 6,
    "estilo": "animado",
    "revisado": true,
-   "ultimo": "2026-12-29T13:41"
+   "ultimo": "2027-01-02T05:17"
   },
   {
    "id": "b-2026-12-24-02-reel-hf1-0-0",
@@ -2250,10 +2250,10 @@
    "origen": "b-2026-12-24-08-reel",
    "k": 0,
    "fecha": "2026-12-26",
-   "usos": 5,
+   "usos": 6,
    "estilo": "animado",
    "revisado": true,
-   "ultimo": "2026-12-31T13:11"
+   "ultimo": "2027-01-02T05:12"
   },
   {
    "id": "b-2026-12-24-08-reel-0-1",
@@ -2265,10 +2265,10 @@
    "origen": "b-2026-12-24-08-reel",
    "k": 0,
    "fecha": "2026-12-26",
-   "usos": 4,
+   "usos": 5,
    "estilo": "animado",
    "revisado": true,
-   "ultimo": "2026-12-29T05:02"
+   "ultimo": "2027-01-02T05:09"
   },
   {
    "id": "b-2026-12-24-08-reel-1-0",
@@ -2295,10 +2295,10 @@
    "origen": "b-2026-12-24-08-reel",
    "k": 1,
    "fecha": "2026-12-26",
-   "usos": 6,
+   "usos": 7,
    "estilo": "animado",
    "revisado": true,
-   "ultimo": "2026-12-31T13:08"
+   "ultimo": "2027-01-02T05:04"
   },
   {
    "id": "b-2026-12-26-01-reel-hf0-0-0",
@@ -2385,9 +2385,10 @@
    "origen": "b-2026-12-28-02-reel-hf0",
    "k": 0,
    "fecha": "2026-12-31",
-   "usos": 0,
+   "usos": 1,
    "estilo": "animado",
-   "revisado": true
+   "revisado": true,
+   "ultimo": "2027-01-02T05:00"
   }
  ]
 }

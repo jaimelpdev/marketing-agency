@@ -1,0 +1,189 @@
+{
+  "date": "2027-01-02",
+  "estrategia": "Planificamos 5 piezas para los próximos 7 días, descansando el domingo y el martes para mantener la frecuencia ideal de feed e historias. El arco se centra en la telemetría y el equilibrio del coche, cumpliendo con la rotación de familias prohibiendo equipo y setups.",
+  "piezas": [
+    {
+      "id": "pmydya2zo_4",
+      "dia": 6,
+      "hora": "13:30",
+      "tipo": "carrusel",
+      "objetivo": "",
+      "razon": "Carrusel educativo sobre gestión de combustible en tandas largas.",
+      "tema": "Gestionar combustible",
+      "formato": "guía paso a paso",
+      "gancho": "Cómo ahorrar combustible sin perder ritmo de carrera",
+      "visual": "wide shot of a young man in his late twenties sitting in an aluminium sim racing rig with bucket seat and a big monitor showing a racing game inside a bright home gaming room; the person is Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no blurry graphics, no text on screens",
+      "escenas": [
+        {
+          "titulo": "El error al reducir",
+          "texto": "Bajar marchas demasiado rápido provoca sobrerrevoluciones y bloquea el eje trasero al entrar en curva.",
+          "emoji": "",
+          "visual": "side close-up of the driver's feet on a sim racing pedal set with three metal pedals on an aluminium frame, black trainers, showing a sudden aggressive stomp on the brake pedal causing locking. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry graphics, no text on screens",
+          "visuales": [
+            "driver lifting foot off throttle before braking zone on track"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "objetivo",
+            "etiqueta": "ahorro"
+          }
+        },
+        {
+          "titulo": "Espera el régimen",
+          "texto": "Espera a que baje el régimen del motor antes de engranar la marcha inferior para evitar daños.",
+          "emoji": "",
+          "visual": "over-the-shoulder view towards the monitor showing a racing track curve as the driver waits with steady hands before downshifting; the person is Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no blurry graphics, no text on screens",
+          "visuales": [
+            "dashboard showing higher gear indicator in slow corner"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "progreso",
+            "valor": 80,
+            "etiqueta": "rpm"
+          }
+        },
+        {
+          "titulo": "Mantén el control",
+          "texto": "Controla el momento exacto del cambio para mantener la estabilidad del coche sin perder ritmo.",
+          "emoji": "",
+          "visual": "close-up of hands gripping the steering wheel firmly and precisely, executing a smooth gear change to maintain car stability. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry graphics, no text on screens",
+          "visuales": [
+            "racing car following closely behind another kicking up air"
+          ],
+          "foto": "",
+          "grafico": {
+            "tipo": "velocimetro",
+            "valor": 90,
+            "etiqueta": "rebufo"
+          }
+        },
+        {
+          "emoji": "",
+          "visual": "side close-up of the driver's feet on a sim racing pedal set with three metal pedals on an aluminium frame, black trainers, showing a progressive and controlled release of the pedal for engine braking. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no blurry graphics, no text on screens",
+          "visuales": [],
+          "foto": "",
+          "grafico": null,
+          "titulo": "Guarda este consejo",
+          "texto": "Domina el freno motor en las entradas para cuidar la mecánica y mejorar tu conducción. ¿Te ha servido?"
+        }
+      ],
+      "cta": "Guarda este post para tu próxima carrera de resistencia.",
+      "sticker": null,
+      "fondo": "ia",
+      "estilo": "racing",
+      "caption": "Bloqueas ruedas al reducir en el simulador: el fallo al entrar en curva\n\n→ No bajes marchas demasiado rápido para evitar sobrerrevoluciones y bloqueos en el eje trasero.\n→ Espera a que baje el régimen del motor antes de engranar la marcha inferior.\n→ Domina el freno motor en las entradas para cuidar la mecánica y mantener la estabilidad.\n\n¿Tú también bajas marchas de golpe al apurar la frenada?",
+      "hashtags": "#simracing #simracingespana #pilotajevirtual #frenada #lapriq",
+      "audio": "solo_musica",
+      "voz": "hombre",
+      "ritmo_voz": "normal",
+      "musica": "funk",
+      "guion": [],
+      "beats": [],
+      "estilo_visual": "cinematic 35mm photo, bright natural light, vivid colors",
+      "visual_cierre": "racing car crossing finish line with checkered flag",
+      "cierre_bio": "si quieres dominar la estrategia, tienes el enlace en mi perfil",
+      "foto": "",
+      "anim": "pop",
+      "serie": "Desafío de la semana",
+      "episodio": 8,
+      "look": 194,
+      "plantilla": 833,
+      "layout": "cine",
+      "stickers": [
+        "⛽",
+        "🏁",
+        "📈"
+      ]
+    },
+    {
+      "id": "pmydya2zo_3",
+      "dia": 4,
+      "hora": "19:00",
+      "tipo": "historia",
+      "objetivo": "comunidad",
+      "razon": "Historia para interactuar sobre gestión de neumáticos y desgaste.",
+      "tema": "Rebufo",
+      "formato": "mito vs realidad",
+      "gancho": "Si sigues pegado al coche de delante en recta, te estás frenando solo.",
+      "visual": "close-up of worn racing slick tire surface in pit lane",
+      "escenas": [
+        {
+          "titulo": "¿Notas que tus neumáticos mueren",
+          "texto": "antes de la última vuelta?",
+          "emoji": "",
+          "visual": "close-up of worn racing slick tire surface in pit lane",
+          "visuales": [],
+          "foto": "",
+          "grafico": null
+        },
+        {
+          "titulo": "Cuidar el neumático no es",
+          "texto": "ir más lento, es deslizar menos.",
+          "emoji": "",
+          "visual": "close-up of worn racing slick tire surface in pit lane",
+          "visuales": [],
+          "foto": "",
+          "grafico": null
+        }
+      ],
+      "cta": "Responde por mensaje directo.",
+      "sticker": {
+        "tipo": "pregunta",
+        "texto": "¿En qué curva sueles desgastar más los neumáticos?",
+        "opciones": [],
+        "auto": true
+      },
+      "fondo": "color",
+      "estilo": "animado",
+      "caption": "Aprende a usar el rebufo a tu favor sin perder el control en las curvas rápidas. ¿En qué circuito te cuesta más adelantar?",
+      "hashtags": "",
+      "audio": "voz_y_musica",
+      "voz": "hombre",
+      "ritmo_voz": "normal",
+      "musica": "ambiental",
+      "guion": [
+        "Si sigues pegado al coche de delante en recta, te estás frenando solo.",
+        "Aprovecha el rebufo para reducir la resistencia del aire y ganar velocidad.",
+        "Cuidado en las curvas rápidas porque ese aire revuelto quita carga y subvira.",
+        "Sepárate un poco antes de girar para evitar perder el control del coche."
+      ],
+      "beats": [
+        {
+          "t": "Si sigues pegado al coche de delante en recta, te estás frenando solo.",
+          "img": "side close-up of the driver's feet on a sim racing pedal set (three metal pedals on an aluminium frame), black trainers, pressing the brake pedal firmly while driving. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no real road, no text"
+        },
+        {
+          "t": "Aprovecha el rebufo para reducir la resistencia del aire y ganar velocidad.",
+          "img": "medium shot of the man from the front, looking intently at the monitor with a focused expression, hands gesturing slightly as if feeling the aerodynamic drag; the person is Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no real road, no text"
+        },
+        {
+          "t": "Cuidado en las curvas rápidas porque ese aire revuelto quita carga y subvira.",
+          "img": "over-the-shoulder view of the big monitor showing the game from the cockpit camera, the road and the corner ahead flowing smoothly towards the viewer, no car body visible, showing a fast cornering line. Setting: a silver aluminium sim racing rig with a black bucket seat and a plain round black steering wheel with no logos or badges in a bright modern room with white walls; one single large curved monitor mounted on the rig directly in front of the steering wheel, centred at the driver's eye level, always in. not a real car interior, no real road, no text"
+        },
+        {
+          "t": "Sepárate un poco antes de girar para evitar perder el control del coche.",
+          "img": "close-up of the driver's hands on a sim racing steering wheel with buttons, mounted on an aluminium rig, making a smooth and precise correction turn to the right. Tight framing: only that detail fills the image, no face, no monitor, no room. not a real car interior, no real road, no text"
+        }
+      ],
+      "estilo_visual": "bright and sharp photography, vivid colors, highly detailed, realistic lighting, no blur",
+      "visual_cierre": "mechanic checking tire temperatures with infrared gun",
+      "cierre_bio": "Tienes más trucos de aerodinámica en el enlace del perfil.",
+      "foto": "",
+      "anim": "fade",
+      "serie": "",
+      "episodio": 0,
+      "look": 84,
+      "plantilla": 1351,
+      "layout": "faceless",
+      "stickers": [
+        "🛞",
+        "💬",
+        "⏱️"
+      ],
+      "entrada": "REBUFO Y AIRE SUCIO",
+      "nota": 8.0,
+      "persona": "Kerbo, a stylized 3D cartoon young man with short curly black hair, big brown eyes, a plain red and black hood"
+    }
+  ]
+}

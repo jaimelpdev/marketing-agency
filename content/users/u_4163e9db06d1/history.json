@@ -1,72 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-12-04",
-      "tema": "Pedal de freno de dos piezas",
-      "formato": "mito vs realidad",
-      "tipo": "historia",
-      "layout": "faceless",
-      "plantilla": 1931,
-      "look": 182,
-      "serie": "Mito o realidad",
-      "objetivo": "comunidad"
-    },
-    {
-      "date": "2026-12-05",
-      "tema": "Guía paso a paso para configurar coche en Spa",
-      "formato": "guía paso a paso",
-      "tipo": "carrusel",
-      "layout": "dividido",
-      "plantilla": 110,
-      "look": 53,
-      "serie": "",
-      "objetivo": "conversion"
-    },
-    {
-      "date": "2026-12-05",
-      "tema": "Desafío de la semana: comparte tu setup para la primera curva",
-      "formato": "Desafío comunitario",
-      "tipo": "carrusel",
-      "layout": "cine",
-      "plantilla": 471,
-      "look": 199,
-      "serie": "",
-      "objetivo": "comunidad"
-    },
-    {
-      "date": "2026-12-05",
-      "tema": "Setup lluvia vs seco",
-      "formato": "comparativa",
-      "tipo": "carrusel",
-      "layout": "cine",
-      "plantilla": 34,
-      "look": 36,
-      "serie": "",
-      "objetivo": ""
-    },
-    {
-      "date": "2026-12-06",
-      "tema": "Checklist para la primera curva bajo lluvia",
-      "formato": "checklist visual",
-      "tipo": "post",
-      "layout": "cine",
-      "plantilla": 1159,
-      "look": 163,
-      "serie": "",
-      "objetivo": "comunidad"
-    },
-    {
-      "date": "2026-12-06",
-      "tema": "Telemetría en tiempo real – cómo usarla para mejorar la primera curva",
-      "formato": "mini tutorial",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 948,
-      "look": 199,
-      "serie": "",
-      "objetivo": "conversion"
-    },
-    {
       "date": "2026-12-06",
       "tema": "Explora los retos semanales de la app",
       "formato": "Conversión suave",
@@ -100,12 +34,6 @@
       "objetivo": "confianza"
     },
     {
-      "date": "2026-12-07",
-      "tipo": "reel",
-      "src": "red",
-      "tema": "[IG · ❤️16 💬1] Errores en el volante del simulador: por qué pierdes décimas en cada giro → Acompaña el giro con total suavidad para no romper la adherencia"
-    },
-    {
       "date": "2026-12-08",
       "tema": "Subviraje",
       "formato": "guía paso a paso",
@@ -126,12 +54,6 @@
       "look": 69,
       "serie": "",
       "objetivo": "alcance"
-    },
-    {
-      "date": "2026-12-08",
-      "tipo": "reel",
-      "src": "red",
-      "tema": "[IG · ❤️27 💬1] Bajar tus tiempos en ACC o iRacing exige frenar siempre en el mismo sitio exacto. → Frena siempre en el mismo punto exacto y sin salirte. → "
     },
     {
       "date": "2026-12-09",
@@ -189,12 +111,6 @@
       "objetivo": "comunidad"
     },
     {
-      "date": "2026-12-10",
-      "tipo": "reel",
-      "src": "red",
-      "tema": "[IG · ❤️28 💬1] Mirar el morro en el simracing arruina tus tiempos por vuelta 🏁 → Busca siempre el vértice de la curva antes de llegar a ella. → Levanta la "
-    },
-    {
       "date": "2026-12-11",
       "tema": "Mira lejos",
       "formato": "el error que todos cometen",
@@ -209,7 +125,7 @@
       "date": "2026-12-11",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️32 💬4] Configurar la suspensión a ciegas arruina tus mejores vueltas → Domina una base estable antes de cambiar nada en tu coche → Modifica un solo"
+      "tema": "[IG · ❤️33 💬4] Configurar la suspensión a ciegas arruina tus mejores vueltas → Domina una base estable antes de cambiar nada en tu coche → Modifica un solo"
     },
     {
       "date": "2026-12-12",
@@ -707,7 +623,7 @@
       "date": "2026-12-20",
       "tipo": "carrusel",
       "src": "red",
-      "tema": "[IG · ❤️6 💬1] Tu pantalla lejos arruina el FOV y tus tiempos en simracing 🚀 → Acerca el monitor a la base del volante, así reduce la distancia ocular. → A"
+      "tema": "[IG · ❤️9 💬1] Tu pantalla lejos arruina el FOV y tus tiempos en simracing 🚀 → Acerca el monitor a la base del volante, así reduce la distancia ocular. → A"
     },
     {
       "date": "2026-12-21",
@@ -813,7 +729,7 @@
       "date": "2026-12-22",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️86 💬1] Pérdida de tracción en curva: el error al soltar el acelerador → Dosifica el acelerador de forma suave en lugar de cortar gas de golpe. → Ev"
+      "tema": "[IG · ❤️87 💬1] Pérdida de tracción en curva: el error al soltar el acelerador → Dosifica el acelerador de forma suave en lugar de cortar gas de golpe. → Ev"
     },
     {
       "date": "2026-12-23",
@@ -1023,7 +939,7 @@
       "date": "2026-12-27",
       "tipo": "reel",
       "src": "red",
-      "tema": "[IG · ❤️36 💬1] Derrapar en simracing: cómo encontrar el límite del neumático → Busca el chirrido de las ruedas en el volante → Controla ese pequeño desliza"
+      "tema": "[IG · ❤️38 💬1] Derrapar en simracing: cómo encontrar el límite del neumático → Busca el chirrido de las ruedas en el volante → Controla ese pequeño desliza"
     },
     {
       "date": "2026-12-28",
@@ -1125,6 +1041,23 @@
       "objetivo": ""
     },
     {
+      "date": "2026-12-29",
+      "tema": "Acelerador progresivo",
+      "formato": "el error que todos cometen",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1816,
+      "look": 230,
+      "serie": "Tip rápido del día",
+      "objetivo": "alcance"
+    },
+    {
+      "date": "2026-12-29",
+      "tipo": "carrusel",
+      "src": "red",
+      "tema": "[IG · ❤️2 💬1] Qué incluye gratis LAPRIQ y qué es de pago, sin letra pequeña → Gratis para siempre: un simulador, el análisis de tu última vuelta, el mes 1"
+    },
+    {
       "date": "2026-12-30",
       "tema": "Telemetría",
       "formato": "detrás de las cámaras",
@@ -1167,6 +1100,23 @@
       "look": 132,
       "serie": "",
       "objetivo": ""
+    },
+    {
+      "date": "2026-12-30",
+      "tema": "Gestionar combustible",
+      "formato": "desafío comunitario",
+      "tipo": "carrusel",
+      "layout": "cine",
+      "plantilla": 561,
+      "look": 84,
+      "serie": "Desafío de la semana",
+      "objetivo": "comunidad"
+    },
+    {
+      "date": "2026-12-30",
+      "tipo": "reel",
+      "src": "red",
+      "tema": "[IG · ❤️6 💬1] ¿Sientes que el volante te miente en las curvas? → Un gain demasiado alto satura el motor y oculta los detalles del agarre. → Modifica la ga"
     },
     {
       "date": "2026-12-31",
@@ -1213,6 +1163,29 @@
       "objetivo": "conversion"
     },
     {
+      "date": "2026-12-31",
+      "tipo": "reel",
+      "src": "red",
+      "tema": "[IG · ❤️29 💬1] Ajuste de la caja de cambios: cómo clavar los desarrollos → Ajusta las marchas según cada circuito y recta. → Busca que la marcha más alta l"
+    },
+    {
+      "date": "2027-01-01",
+      "tema": "Telemetría",
+      "formato": "detrás de las cámaras",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1610,
+      "look": 194,
+      "serie": "Detrás de la app",
+      "objetivo": "confianza"
+    },
+    {
+      "date": "2027-01-01",
+      "tipo": "reel",
+      "src": "red",
+      "tema": "[IG · ❤️4 💬1] Estrategia de boxes en simracing: calcula el momento justo de entrada → Monitorea el desgaste de tus neumáticos durante la tanda para evitar"
+    },
+    {
       "date": "2027-01-02",
       "tema": "Sesiones cortas y centradas",
       "formato": "desafío comunitario",
@@ -1235,50 +1208,6 @@
       "objetivo": ""
     },
     {
-      "date": "2027-01-03",
-      "tema": "Gestionar combustible",
-      "formato": "desafío comunitario",
-      "tipo": "carrusel",
-      "layout": "cine",
-      "plantilla": 397,
-      "look": 127,
-      "serie": "Desafío de la semana",
-      "objetivo": "comunidad"
-    },
-    {
-      "date": "2026-12-29",
-      "tema": "Acelerador progresivo",
-      "formato": "el error que todos cometen",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 1816,
-      "look": 230,
-      "serie": "Tip rápido del día",
-      "objetivo": "alcance"
-    },
-    {
-      "date": "2026-12-30",
-      "tema": "Gestionar combustible",
-      "formato": "desafío comunitario",
-      "tipo": "carrusel",
-      "layout": "cine",
-      "plantilla": 561,
-      "look": 84,
-      "serie": "Desafío de la semana",
-      "objetivo": "comunidad"
-    },
-    {
-      "date": "2027-01-01",
-      "tema": "Telemetría",
-      "formato": "detrás de las cámaras",
-      "tipo": "reel",
-      "layout": "faceless",
-      "plantilla": 1610,
-      "look": 194,
-      "serie": "Detrás de la app",
-      "objetivo": "confianza"
-    },
-    {
       "date": "2027-01-02",
       "tema": "Ayudas",
       "formato": "mito vs realidad",
@@ -1290,6 +1219,17 @@
       "objetivo": ""
     },
     {
+      "date": "2027-01-03",
+      "tema": "Gestionar combustible",
+      "formato": "desafío comunitario",
+      "tipo": "carrusel",
+      "layout": "cine",
+      "plantilla": 397,
+      "look": 127,
+      "serie": "Desafío de la semana",
+      "objetivo": "comunidad"
+    },
+    {
       "date": "2027-01-04",
       "tema": "Preparar el adelantamiento",
       "formato": "el error que todos cometen",
@@ -1299,6 +1239,61 @@
       "look": 158,
       "serie": "",
       "objetivo": "comunidad"
+    },
+    {
+      "date": "2027-01-02",
+      "tema": "Telemetría de velocidad mínima",
+      "formato": "el error que todos cometen",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 1021,
+      "look": 10,
+      "serie": "",
+      "objetivo": "alcance"
+    },
+    {
+      "date": "2027-01-03",
+      "tema": "Telemetría del acelerador",
+      "formato": "detrás de las cámaras",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 2292,
+      "look": 120,
+      "serie": "Detrás de la app",
+      "objetivo": "confianza"
+    },
+    {
+      "date": "2027-01-05",
+      "tema": "Transferencia de pesos",
+      "formato": "tip rápido del día",
+      "tipo": "reel",
+      "layout": "faceless",
+      "plantilla": 302,
+      "look": 230,
+      "serie": "Tip rápido del día",
+      "objetivo": ""
+    },
+    {
+      "date": "2027-01-06",
+      "tema": "Desgaste",
+      "formato": "mito vs realidad",
+      "tipo": "historia",
+      "layout": "faceless",
+      "plantilla": 1351,
+      "look": 84,
+      "serie": "",
+      "objetivo": "comunidad"
+    },
+    {
+      "date": "2027-01-08",
+      "tema": "Gestionar combustible",
+      "formato": "guía paso a paso",
+      "tipo": "carrusel",
+      "layout": "cine",
+      "plantilla": 833,
+      "look": 194,
+      "serie": "Desafío de la semana",
+      "objetivo": ""
     }
   ]
 }
