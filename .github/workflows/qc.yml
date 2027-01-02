@@ -44,10 +44,17 @@ jobs:
           AGENCIA_ADMIN_TOKEN: ${{ secrets.AGENCIA_ADMIN_TOKEN }}
           BUNDLE_SOCIAL_KEY: ${{ secrets.BUNDLE_SOCIAL_KEY }}
         run: python scripts/qc_cola.py
+      - name: Cifrar los vídeos
+        if: always()
+        env:
+          SELLO_SECRETO: ${{ secrets.GEMINI_API_KEY }}
+          AGENCIA_API: ${{ vars.AGENCIA_API || 'https://agencia-marketing.lopezsimrace29.workers.dev' }}
+          AGENCIA_ADMIN_TOKEN: ${{ secrets.AGENCIA_ADMIN_TOKEN }}
+        run: python scripts/visor.py guardar
       - name: Guardar
         run: |
           git config user.name "agencia-bot"
           git config user.email "agencia-bot@users.noreply.github.com"
-          git add content || true
+          git add -A content docs
           git diff --cached --quiet || git commit -m "🔍 Revisión de vídeos programados"
           for i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && break; sleep 8; done

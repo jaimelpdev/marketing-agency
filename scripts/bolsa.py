@@ -513,6 +513,27 @@ def add_slots(queue, bolsa, now, tz, log=print, days=3, user=None):
     return added
 
 
+def carruseles_vacios(queue, now, log=print):
+    """Un carrusel descartado (fotos realistas, texto roto…) deja un hueco que nada rellenaba y ese día Instagram se quedaba
+    sin publicar: su hueco pasa a ser de reel."""
+    n = 0
+    for q in queue:
+        if q.get("status") == "hueco" and q.get("tipo") in ("carrusel", "post") and datetime.fromisoformat(q["publishAt"]) > now:
+            q["tipo"] = "reel"
+            for k in ("redes", "img_rehecha", "img_ok", "img_avisos"):
+                q.pop(k, None)
+            log(f"  🔁 El carrusel del {q['publishAt'][:16]} se descartó: en su lugar saldrá un reel")
+            n += 1
+    return bool(n)
+
+
+def tiktok_ocupado(queue, h):
+    """¿Ya sale otro vídeo en TikTok ese día? (los reels antiguos de Instagram se suben allí otro día)"""
+    dia = datetime.fromisoformat(h["publishAt"]).date()
+    return any(q is not h and q.get("status") == "scheduled" and "TikTok" in (q.get("redes") or [])
+               and datetime.fromisoformat(q.get("tiktokAt") or q["publishAt"]).date() == dia for q in queue)
+
+
 def un_reel_al_dia(queue, now, tz, log=print):
     """Quita los huecos de reel de un día que ya tiene otro reel (dos el mismo día se quitan vistas)."""
     vistos, quitar = set(), []
@@ -606,7 +627,8 @@ def fill(user, queue, tz, log=print):
             save(uid, bolsa)
     except Exception as e:  # noqa: BLE001
         log(f"    (predictor no disponible: {str(e)[:80]})")
-    changed = un_reel_al_dia(queue, now, tz, log)
+    changed = carruseles_vacios(queue, now, log)
+    changed = un_reel_al_dia(queue, now, tz, log) or changed
     changed = add_slots(queue, bolsa, now, tz, log, user=user) or changed
     try:  # días sin el PC del dueño: los huecos de las próximas 30 h sin vídeo de Veo listo se montan con Pexels
         import stock
@@ -702,7 +724,8 @@ def fill(user, queue, tz, log=print):
         log(f"  📌 Hueco de {h['tipo']} del {when.strftime('%d/%m %H:%M')} ← «{b.get('tema', '')}» (nota {b.get('nota')})")
         if h["status"] == "pending" and user.get("social"):
             try:
-                pid_z = daily.zernio_schedule(user, h, {"tema": h.get("tema"), "hashtags": b["veo"].get("hashtags", "")}, tz)
+                pid_z = daily.zernio_schedule(user, h, {"tema": h.get("tema"), "hashtags": b["veo"].get("hashtags", "")}, tz,
+                                             solo={"instagram"} if h["tipo"] == "reel" and tiktok_ocupado(queue, h) else None)
                 if pid_z:
                     h["status"], h["zernioPostId"] = "scheduled", pid_z
                     log(f"    📅 Programado en {', '.join(h.get('redes') or ['redes'])}: {h['tipo']} · {h['publishAt']}")

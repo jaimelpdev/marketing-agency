@@ -615,7 +615,9 @@ def extender_redes(user, horas_atras=96):
             continue
         redes = set(it.get("redes") or ["IG"])
         falta = set()
-        if "tiktok" in nets and "TikTok" not in redes and not it.get("zernioPostIdExtra"):
+        import bolsa
+        if "tiktok" in nets and "TikTok" not in redes and not it.get("zernioPostIdExtra") \
+                and not (datetime.fromisoformat(it["publishAt"]) > now and bolsa.tiktok_ocupado(queue, it)):  # ese día ya sale otro allí: irá después
             falta.add("tiktok")
         if yt and not it.get("ytBundleId") and not it.get("yt_intentado"):
             falta.add("youtube")

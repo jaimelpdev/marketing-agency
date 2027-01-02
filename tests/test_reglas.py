@@ -572,6 +572,22 @@ class PromesasFalsas(unittest.TestCase):
         self.assertTrue(reglas.PROMESA.search("Tienes más consejos para mejorar tus tiempos en el enlace de mi perfil"))
         self.assertFalse(reglas.PROMESA.search("Comenta LAPRIQ y te paso el enlace por privado"))
 
+class HuecoDeCarrusel(unittest.TestCase):
+    def test_pasa_a_reel(self):
+        from datetime import datetime, timedelta, timezone
+
+        import bolsa
+        now = datetime.now(timezone.utc)
+        f = lambda h: (now + timedelta(hours=h)).isoformat()  # noqa: E731
+        q = [{"tipo": "carrusel", "status": "hueco", "publishAt": f(5), "redes": ["IG"]}, {"tipo": "carrusel", "status": "scheduled", "publishAt": f(50)},
+             {"tipo": "reel", "status": "scheduled", "publishAt": f(-100), "redes": ["IG", "TikTok"], "tiktokAt": f(5)}]
+        self.assertTrue(bolsa.carruseles_vacios(q, now, lambda *_: None))
+        self.assertEqual([x["tipo"] for x in q], ["reel", "carrusel", "reel"])
+        self.assertNotIn("redes", q[0])
+        self.assertTrue(bolsa.tiktok_ocupado(q, q[0]))
+        self.assertFalse(bolsa.carruseles_vacios(q, now, lambda *_: None))
+
+
 class Visor(unittest.TestCase):
     """Los vídeos sin publicar van cifrados y nunca se pierde ninguno."""
 

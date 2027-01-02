@@ -45,6 +45,7 @@ def main(ids):
                     print(f"  ↺ Guion de historia recuperado: «{b.get('tema')}»")
                     break
         bolsa.save(uid, bol)
+        bolsa.carruseles_vacios(queue, now, print)
         # montar ya lo que haga falta para los huecos de las próximas 48 h
         for h in sorted([q for q in queue if q.get("status") == "hueco"], key=lambda q: q["publishAt"]):
             when = datetime.fromisoformat(h["publishAt"]).astimezone(tz)
