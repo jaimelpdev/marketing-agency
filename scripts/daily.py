@@ -30,6 +30,7 @@ from playwright.sync_api import sync_playwright
 
 from common import api, summarize, zernio_reconcile
 import brain
+import limpieza
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
@@ -686,7 +687,14 @@ def think_only(user, key, queue):
     uid = user["id"]
     mem_path = CONTENT / "users" / uid / "memoria.json"
     mem = brain.load(mem_path)
+    notas = ((user.get("config") or {}).get("plan") or {}).get("notas") or []
     if not brain.needs_reflection(mem):
+        try:  # entre semana, si han cambiado las notas o las reglas, se limpian
+            if mem.get("actualizada") and limpieza.pasar(mem, notas, key, log):
+                brain.save(mem_path, mem)
+                api("PUT", f"/admin/status/{uid}", {"estrategia": "", "queue": summarize(queue), "memoria": brain.public(mem)})
+        except Exception as e:  # noqa: BLE001
+            log("  ⚠ No se pudieron limpiar las reglas:", e)
         return
     history = load_json(CONTENT / "users" / uid / "history.json", {"items": []})
     published = fetch_published(user)
@@ -695,6 +703,11 @@ def think_only(user, key, queue):
     try:
         mem = brain.reflect(mem, user, history, published, key, lambda *a: log(*a))
         brain.save(mem_path, mem)
+        try:
+            limpieza.pasar(mem, notas, key, log)
+            brain.save(mem_path, mem)
+        except Exception as e:  # noqa: BLE001
+            log("  ⚠ No se pudieron limpiar las reglas:", e)
         log(f"  🧠 Estrategia semana {mem['semana']}: fase {mem['fase']} · arco «{mem['arco_semana'].get('tema', '')}» · series: {', '.join(x['nombre'] for x in mem['series']) or '-'}")
         api("PUT", f"/admin/status/{uid}", {"estrategia": "", "queue": summarize(queue), "memoria": brain.public(mem)})
     except Exception as e:
@@ -819,6 +832,12 @@ def plan_user(browser, user, key, force=False, redo=None):
             log(f"  🧠 Estrategia semana {mem['semana']}: fase {mem['fase']} · arco «{mem['arco_semana'].get('tema', '')}» · series: {', '.join(s['nombre'] for s in mem['series']) or '-'}")
         except Exception as e:
             log("  ⚠ El estratega no pudo actualizar la memoria (se usa la anterior):", e)
+    if not redo and mem.get("actualizada"):
+        try:  # antes de planificar: fuera lo que se repite o se contradice
+            if limpieza.pasar(mem, notas, key, log):
+                brain.save(mem_path, mem)
+        except Exception as e:  # noqa: BLE001
+            log("  ⚠ No se pudieron limpiar las reglas:", e)
     allowed = plan_conf.get("formatos") or ["reel", "historia", "post", "carrusel"]
     nets = {a.get("platform") for a in (user.get("social") or [])}
     if not (user.get("ig") or {}).get("connected") and "instagram" not in nets and (nets or not (os.environ.get("PRUEBA") or user.get("_prueba"))):

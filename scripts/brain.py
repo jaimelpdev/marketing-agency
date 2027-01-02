@@ -14,6 +14,7 @@ import re
 import time
 from datetime import datetime, timedelta
 
+import limpieza
 import reglas
 import requests
 
@@ -299,7 +300,10 @@ NOTAS DEL DUEÑO (tienen prioridad, respétalas siempre)
 {chr(10).join('- ' + str(n.get('t', n) if isinstance(n, dict) else n) for n in notas) or '(ninguna)'}
 
 MEMORIA ANTERIOR DE LA AGENCIA
-{json.dumps({k: v for k, v in mem.items() if k not in ('metricas',)}, ensure_ascii=False)[:5000]}
+{json.dumps({k: v for k, v in mem.items() if k not in ('metricas', 'reglas')}, ensure_ascii=False)[:5000]}
+
+REGLAS YA RETIRADAS POR CONTRADECIR A OTRA CON MÁS PESO (no las vuelvas a escribir, ni con otras palabras)
+{limpieza.retiradas(mem)}
 
 RESULTADOS REALES EN LAS REDES (engagement = me gusta + 3 × comentarios)
 {json.dumps({k: v for k, v in met.items() if k != 'todas'}, ensure_ascii=False)[:3000] or '(aún sin datos)'}
@@ -567,7 +571,7 @@ def public(mem):
     if not mem:
         return None
     keep = ("semana", "fase", "objetivo_mes", "arco_semana", "mezcla", "series", "aprendizajes", "que_evitar",
-            "promesas_pendientes", "ideas", "tono_comunidad", "hitos", "resumen_para_dueño", "actualizada")
+            "promesas_pendientes", "ideas", "tono_comunidad", "hitos", "resumen_para_dueño", "actualizada", "reglas")
     return {k: mem.get(k) for k in keep}
 
 
@@ -789,7 +793,111 @@ Responde SOLO con JSON: {{"frases":["…"],"caption":"…","cambios":["qué corr
     except (TypeError, ValueError):
         pass
     cambios = [str(c) for c in (j.get("cambios") or []) if str(c).strip()]
+    piece.setdefault("equipo", {})["corrige"] = len(cambios)
     log(f"    🔎 Revisor (nota {piece.get('nota', '-')}): {len(cambios)} corrección(es)" + (f" — {'; '.join(cambios)[:220]}" if cambios else ""))
+
+
+def verificar_guion(piece, prod, key, log=print, saber=""):
+    """Verificador: lee el guion ya terminado sin haberlo escrito ni corregido y solo dice qué frases no están respaldadas.
+    Devuelve {número de frase: motivo} ({} = todo bien) o None si no se pudo comprobar. Las frases del cierre no entran:
+    son fijas (la del producto sale de confianza.json, ya comprobada)."""
+    fr = [b["t"] for b in piece.get("beats") or []]
+    n = len(fr) - (2 if prod else 1)
+    if n < 1 or not saber:
+        return None
+    prompt = f"""Eres el VERIFICADOR de una agencia. No has escrito este guion y no puedes cambiarlo: solo compruebas si cada frase es verdad.
+
+TEMA: {piece.get('tema', '')}
+FRASES A COMPROBAR:
+""" + "\n".join(f"{k + 1}. {x}" for k, x in enumerate(fr[:n])) + f"""
+
+CONOCIMIENTO VERIFICADO (lo único que cuenta como prueba):
+{saber}
+
+Marca una frase SOLO si:
+- contradice el conocimiento o invierte causa y efecto;
+- da una cifra, una función o un dato que no está en el conocimiento;
+- contradice a otra frase del guion;
+- aconseja algo que empeora lo que dice arreglar.
+No marques una frase por el estilo, por simplificar, por ser un gancho o por explicar lo mismo con otras palabras.
+
+Responde SOLO con JSON: {{"fallos":[{{"n":1,"motivo":"qué está mal, en menos de 15 palabras"}}]}} (lista vacía si todo está bien)"""
+    try:
+        j = writer_json(prompt, key, log)
+    except Exception as e:  # noqa: BLE001
+        log(f"    ⚠ Verificador: {str(e)[:120]}")
+        return None
+    if not isinstance(j, dict) or not isinstance(j.get("fallos"), list):
+        return None
+    out = {}
+    for f in j["fallos"]:
+        try:
+            k = int(f["n"])
+        except (KeyError, TypeError, ValueError):
+            continue
+        if 1 <= k <= n:
+            out[k] = str(f.get("motivo") or "sin respaldo")[:160]
+    return out
+
+
+def arreglar_frases(piece, fallos, key, log=print, saber=""):
+    """Corrector, segunda vuelta: reescribe solo las frases que el verificador ha marcado."""
+    fr = [b["t"] for b in piece["beats"]]
+    prompt = f"""Un verificador ha encontrado frases incorrectas en este guion de vídeo. Reescribe SOLO esas frases.
+
+TEMA: {piece.get('tema', '')}
+GUION:
+""" + "\n".join(f"{k + 1}. {x}" for k, x in enumerate(fr)) + """
+
+FRASES A CORREGIR:
+""" + "\n".join(f"{k}: {m}" for k, m in sorted(fallos.items())) + f"""
+
+CONOCIMIENTO VERIFICADO (lo técnico sale solo de aquí):
+{saber}
+
+- Misma longitud o más corta, español de España, tuteo, y que siga encajando con las frases de al lado.
+- Sin cifras que no estén en el conocimiento. La frase 1 es el gancho: un error y lo que cuesta.
+Responde SOLO con JSON: {{"frases":{{"número":"frase nueva"}}}}"""
+    try:
+        j = writer_json(prompt, key, log)
+    except Exception as e:  # noqa: BLE001
+        log(f"    ⚠ Corrector: {str(e)[:120]}")
+        return False
+    nuevas = j.get("frases") if isinstance(j, dict) else None
+    if not isinstance(nuevas, dict):
+        return False
+    hecho = False
+    for k in fallos:
+        x = de_voseo(re.sub(r"\s+", " ", str(nuevas.get(str(k)) or "")).strip())[:220]
+        if not x or x == fr[k - 1] or len(x.split()) > len(fr[k - 1].split()) + 2 or any(d not in saber for d in re.findall(r"\d+(?:[.,]\d+)?", x)):
+            continue
+        if k == 1 and reglas.gancho_malo(x):
+            continue
+        piece["beats"][k - 1]["t"] = x
+        hecho = True
+    if hecho:
+        piece["guion"] = [b["t"] for b in piece["beats"]]
+        if 1 in fallos:
+            piece["gancho"] = piece["beats"][0]["t"]
+    return hecho
+
+
+def control_final(piece, prod, key, log=print, saber=""):
+    """Verifica, devuelve al corrector lo que falle y verifica otra vez. Apunta el resultado en piece["equipo"]["verifica"]:
+    ok · arreglado · falla (no se debe publicar) · sin revisar (la IA no contestó o el tema no tiene base)."""
+    eq = piece.setdefault("equipo", {})
+    fallos = verificar_guion(piece, prod, key, log, saber)
+    if fallos:
+        log("    🛂 Verificador: " + "; ".join(f"frase {k}: {m}" for k, m in fallos.items())[:300])
+        quedan = verificar_guion(piece, prod, key, log, saber) if arreglar_frases(piece, fallos, key, log, saber) else fallos
+        # si la segunda comprobación no contesta, sigue contando el fallo que sí se vio
+        eq["verifica"] = "arreglado" if quedan == {} else "falla"
+        if eq["verifica"] == "falla":
+            eq["fallos"] = list((quedan or fallos).values())[:3]
+    else:
+        eq["verifica"] = "sin revisar" if fallos is None else "ok"
+    log(f"    🛂 Verificación: {eq['verifica']}")
+    return eq["verifica"]
 
 
 USED = {}  # entradas del conocimiento ya usadas en esta ejecución, para no repetir tema en la semana
@@ -976,6 +1084,7 @@ Responde SOLO con JSON: {{"entrada":"la entrada del conocimiento que explicas (o
                 USED.setdefault(user.get("id"), []).append(str(j["entrada"]).split(":")[0][:60])
                 guardar_entrada(user, j["entrada"])
                 piece["entrada"] = str(j["entrada"]).split(":")[0].strip()[:60]
+            piece["equipo"] = {"investiga": piece.get("entrada", "") if j.get("entrada") else ""}
             best_hook(piece, user, key, log, saber)
             previas = [b["t"] for b in piece["beats"]]
             review_script(piece, negocio, key, log, saber)
@@ -986,6 +1095,7 @@ Responde SOLO con JSON: {{"entrada":"la entrada del conocimiento que explicas (o
                 import confianza
                 confianza.poner_frase(user, piece, prod)
             acortar(piece, prod, key, log)
+            control_final(piece, prod, key, log, saber)
             mal = reglas.fallos_guion(piece, prod)
             if mal:
                 log(f"    ⚠ El guion aún incumple: {'; '.join(mal)}")
