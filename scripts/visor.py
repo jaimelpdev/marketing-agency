@@ -135,7 +135,7 @@ def sin_publicar(uid, archivos, ahora=None):
     out = []
     for a in archivos:
         p = Path(a)
-        if p.name in LIBRES or a.endswith(EXT) or str(p.parent) in vistos:
+        if p.name in LIBRES or a.endswith(EXT) or (str(p.parent) in vistos and p.name != "base.mp4"):  # base.mp4: la versión limpia, sin voz
             continue
         if "/lanzamiento/" in a and p.name in ("video.mp4", "cover.jpg"):  # el lanzamiento publicado
             continue
