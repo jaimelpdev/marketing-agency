@@ -2246,25 +2246,17 @@
     "date": "2026-12-28",
     "source": "auto",
     "tipo": "carrusel",
-    "tema": "Gestionar combustible",
     "publishAt": "2027-01-03T14:00:00+01:00",
-    "caption": "Gestiona el combustible en simracing y gana décimas en pista\n\n→ Carga los litros justos para evitar peso extra en la parrilla\n→ Evita que el coche sea más lento y desgaste antes los neumáticos\n→ Diferencia los tiempos de clasificación del ritmo real de carrera\n\nLAPRIQ calcula el ritmo y el desgaste con tu estrategia de carrera para optimizar el combustible.\nComenta LAPRIQ y te paso el enlace\n✅ Plan gratis para siempre: 1 simulador y el análisis de tu última vuelta\n\n#simracing #simracingespana #telemetria #racingtips #lapriq",
-    "media": [
-      "media/u_4163e9db06d1/2026-12-28/2026-12-28-02-carrusel/01.jpg",
-      "media/u_4163e9db06d1/2026-12-28/2026-12-28-02-carrusel/02.jpg",
-      "media/u_4163e9db06d1/2026-12-28/2026-12-28-02-carrusel/03.jpg",
-      "media/u_4163e9db06d1/2026-12-28/2026-12-28-02-carrusel/04.jpg",
-      "media/u_4163e9db06d1/2026-12-28/2026-12-28-02-carrusel/05.jpg",
-      "media/u_4163e9db06d1/2026-12-28/2026-12-28-02-carrusel/06.jpg"
-    ],
-    "status": "scheduled",
+    "status": "hueco",
     "attempts": 0,
-    "producto": true,
-    "gancho": "El reto: Calcula los litros justos sin ir pesado de más en la parrilla.",
     "redes": [
       "IG"
     ],
-    "zernioPostId": "6b31ea70cd9c9cb5e5d7f48b"
+    "img_rehecha": [
+      "3: La imagen es una fotografía realista de una persona en lugar de un dibujo 3D estilizado.",
+      "4: La imagen muestra una foto realista del interior de un coche en vez del estilo de dibujo 3D requerido."
+    ],
+    "tema": ""
   },
   {
     "id": "2026-12-29-05-reel",
@@ -2295,20 +2287,53 @@
     "date": "2026-12-31",
     "source": "bolsa",
     "tipo": "historia",
-    "tema": "",
+    "tema": "Batería del volante",
     "publishAt": "2027-01-03T09:00:00+01:00",
     "caption": "",
-    "media": [],
-    "status": "hueco",
-    "attempts": 0
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-29-04-historia/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "Quedarse sin batería en el volante arruina toda la sesión.",
+    "producto": true,
+    "bolsa": "b-2026-12-29-04-historia",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-29-04-historia/cover.jpg",
+    "redes": [
+      "IG"
+    ],
+    "zernioPostId": "6b384779178a1c82690433bf",
+    "revisada": true
   },
   {
     "id": "2027-01-04-auto-historia",
     "date": "2027-01-01",
     "source": "bolsa",
     "tipo": "historia",
-    "tema": "",
+    "tema": "Salidas con coches manuales",
     "publishAt": "2027-01-04T09:00:00+01:00",
+    "caption": "",
+    "media": [
+      "media/u_4163e9db06d1/bolsa/b-2026-12-28-03-historia/video.mp4"
+    ],
+    "status": "scheduled",
+    "attempts": 0,
+    "gancho": "Si sueltas el embrague demasiado rápido, provocas pérdida de tracción.",
+    "bolsa": "b-2026-12-28-03-historia",
+    "cover": "media/u_4163e9db06d1/bolsa/b-2026-12-28-03-historia/cover.jpg",
+    "redes": [
+      "IG"
+    ],
+    "zernioPostId": "6b38477d36f6daad24bbe9f8",
+    "revisada": true
+  },
+  {
+    "id": "2027-01-05-auto-reel",
+    "date": "2027-01-02",
+    "source": "bolsa",
+    "tipo": "reel",
+    "tema": "",
+    "publishAt": "2027-01-05T14:00:00+01:00",
     "caption": "",
     "media": [],
     "status": "hueco",
