@@ -16,3 +16,12 @@ for pid in os.environ.get("IDS", "").split():
         print(json.dumps(out, ensure_ascii=False, indent=1))
     except Exception as e:  # noqa: BLE001
         print(pid, "ERROR", str(e)[:300])
+
+# lo que la app enseña en el calendario de cada cuenta (solo fechas y estados)
+for u in daily.api("GET", "/admin/users").get("users", []):
+    st = u.get("status") or {}
+    q = sorted(st.get("queue") or [], key=lambda x: x.get("publishAt", ""))
+    print("CALENDARIO", u.get("id"), "actualizado", st.get("updated") or st.get("at"), "piezas", len(q), "redes", [a.get("platform") for a in u.get("social") or []],
+          "acceso a los vídeos", bool((st.get("memoria") or {}).get("visor")), "claves", sorted(st), "peticiones", sorted((u.get("requests") or {})))
+    for x in q[-12:]:
+        print("  ", x.get("publishAt", "")[:16], x.get("tipo"), x.get("status"))
